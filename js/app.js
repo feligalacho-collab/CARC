@@ -1,198 +1,162 @@
 'use strict';
 /*
- * app.js — El "cerebro" de la app. Guarda qué vista y qué fecha se están mirando,
- * dibuja la pantalla y responde a los botones, clics y teclas.
+ * app.js — El "cerebro" de la app: descarga las noticias, decide qué pestaña
+ * y filtro se muestran, dibuja la pantalla y responde a los botones.
  */
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const contenido = $('#contenido');
-  const tituloPeriodo = $('#titulo-periodo');
-  const VISTAS = ['dia', 'semana', 'mes'];
+  const chips = $('#chips');
+  const estado = $('#estado');
+  const estadoTexto = $('#estado-texto');
+  const pildora = $('#pildora-nuevas');
+  const btnActualizar = $('#btn-actualizar');
 
-  let vista = VISTAS.includes(Almacen.preferencia('vista')) ? Almacen.preferencia('vista') : 'dia';
-  let fecha = Fechas.hoy();
-  let desplazarLinea = true;    // al entrar a un día, mover la línea de tiempo a la hora útil
-  let progresoAnterior = null;  // para animar la barra desde donde estaba
-  let recienHecha = null;       // id de la tarea que se acaba de completar (para la animación)
-  let celebrar = false;
+  const CLAVE_CACHE = 'carc.noticias.cache.v1';
+  const CLAVE_PESTANA = 'carc.pestana';
+  const URLS_DATOS = [
+    // Directo del repositorio: se ve apenas el robot guarda noticias nuevas.
+    `https://raw.githubusercontent.com/${CONFIG.repo}/refs/heads/${CONFIG.rama}/datos/noticias.json`,
+    // La copia publicada junto con la app (GitHub Pages).
+    'datos/noticias.json',
+  ];
 
-  /* ------------------------------ Dibujar ------------------------------ */
-  function render() {
-    const scrollPrevio = contenido.querySelector('.linea-scroll')?.scrollTop ?? null;
+  let pestana = leerLocal(CLAVE_PESTANA) === 'ultimo' ? 'ultimo' : 'paraVos';
+  let filtro = 'todos';
+  let cantidad = CONFIG.noticiasPorPagina;
+  let datos = null;          // { actualizado, noticias: [...] }
+  let pendientes = null;     // noticias nuevas que esperan a que toques la píldora
+  let nuevasIds = new Set(); // para marcar las recién llegadas
+  let error = false;
+  let ultimaRevision = 0;
 
-    document.querySelectorAll('[data-vista]').forEach((b) => {
-      b.setAttribute('aria-selected', String(b.dataset.vista === vista));
-    });
-    tituloPeriodo.textContent = vista === 'dia' ? Fechas.tituloDia(fecha)
-      : vista === 'semana' ? Fechas.tituloSemana(Fechas.inicioSemana(fecha))
-        : Fechas.tituloMes(fecha);
-    document.title = `${tituloPeriodo.textContent} · CARC`;
-
-    contenido.dataset.vista = vista;
-    contenido.innerHTML = Vistas[vista](fecha);
-
-    if (vista === 'dia') despuesDeDibujarDia(scrollPrevio);
-
-    if (recienHecha) {
-      contenido.querySelector(`[data-id="${recienHecha}"]`)?.classList.add('recien-hecha');
-      recienHecha = null;
-    }
+  function leerLocal(clave) {
+    try { return localStorage.getItem(clave); } catch { return null; }
+  }
+  function escribirLocal(clave, valor) {
+    try { localStorage.setItem(clave, valor); } catch { /* sin espacio */ }
   }
 
-  function despuesDeDibujarDia(scrollPrevio) {
-    // Barra de progreso animada.
-    const barra = contenido.querySelector('.progreso-barra');
-    const porcentaje = Number(barra.dataset.porcentaje);
-    const k = Fechas.clave(fecha);
-    const desde = progresoAnterior?.clave === k ? progresoAnterior.porcentaje : 0;
-    barra.style.width = `${desde}%`;
-    void barra.offsetWidth; // fuerza al navegador a aplicar el ancho inicial
-    requestAnimationFrame(() => { barra.style.width = `${porcentaje}%`; });
-    progresoAnterior = { clave: k, porcentaje };
-
-    if (celebrar) {
-      contenido.querySelector('.resumen').classList.add('celebrar');
-      celebrar = false;
-    }
-
-    // Altura y posición de la línea de tiempo.
-    const scroll = contenido.querySelector('.linea-scroll');
-    ajustarAlto(scroll);
-    if (desplazarLinea || scrollPrevio === null) {
-      scroll.scrollTop = minutoInicial();
-      desplazarLinea = false;
-    } else {
-      scroll.scrollTop = scrollPrevio;
-    }
+  /* ---------------------------- Descargar ---------------------------- */
+  async function descargar() {
+    const respuestas = await Promise.allSettled(URLS_DATOS.map(async (url) => {
+      const r = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json();
+    }));
+    const validas = respuestas
+      .filter((r) => r.status === 'fulfilled' && Array.isArray(r.value?.noticias))
+      .map((r) => r.value);
+    if (!validas.length) throw new Error('No se pudieron descargar las noticias');
+    // Si las dos copias responden, nos quedamos con la más nueva.
+    return validas.sort((a, b) => String(b.actualizado).localeCompare(String(a.actualizado)))[0];
   }
 
-  /** La línea de tiempo ocupa el resto de la pantalla (con un mínimo). */
-  function ajustarAlto(scroll) {
-    if (!scroll) return;
-    const arriba = scroll.getBoundingClientRect().top + window.scrollY;
-    const altoBarra = $('.barra').offsetHeight;
-    const disponible = window.innerHeight - arriba - 16;
-    scroll.style.height = `${Math.max(disponible >= 360 ? disponible : window.innerHeight - altoBarra - 32, 320)}px`;
-  }
-
-  /** A qué hora arranca visible la línea de tiempo. */
-  function minutoInicial() {
-    const k = Fechas.clave(fecha);
-    if (k === Fechas.clave(Fechas.hoy())) return Math.max(0, Fechas.minutosAhora() - 90);
-    const primera = Almacen.tareasDelDia(k).find((t) => t.hora);
-    const minutos = primera ? Fechas.aMinutos(primera.hora) - 30 : Infinity;
-    return Math.max(0, Math.min(7 * 60, minutos));
-  }
-
-  /* ----------------------------- Navegación ----------------------------- */
-  function cambiarVista(nueva) {
-    if (!VISTAS.includes(nueva)) return;
-    vista = nueva;
-    desplazarLinea = true;
-    Almacen.guardarPreferencia('vista', vista);
-    render();
-    window.scrollTo(0, 0);
-  }
-
-  function navegar(direccion) {
-    if (vista === 'dia') fecha = Fechas.sumarDias(fecha, direccion);
-    else if (vista === 'semana') fecha = Fechas.sumarDias(fecha, 7 * direccion);
-    else fecha = Fechas.sumarMeses(fecha, direccion);
-    desplazarLinea = true;
-    render();
-  }
-
-  function irA(nuevaFecha, nuevaVista = vista) {
-    fecha = nuevaFecha;
-    if (nuevaVista !== vista) cambiarVista(nuevaVista);
-    else { desplazarLinea = true; render(); }
-  }
-
-  /** ¿La fecha "AAAA-MM-DD" se ve en la pantalla actual? */
-  function esVisible(k) {
-    if (vista === 'dia') return k === Fechas.clave(fecha);
-    if (vista === 'semana') {
-      const inicio = Fechas.inicioSemana(fecha);
-      return k >= Fechas.clave(inicio) && k <= Fechas.clave(Fechas.sumarDias(inicio, 6));
-    }
-    return k.slice(0, 7) === Fechas.clave(fecha).slice(0, 7);
-  }
-
-  /* ------------------------------- Tareas ------------------------------- */
-  function nuevaTarea(base = {}) {
-    const k = base.fecha ?? Fechas.clave(fecha);
-    let hora = base.hora;
-    if (hora === undefined) {
-      // Propone la próxima hora en punto si es hoy, o las 9:00 para otro día.
-      const esHoy = k === Fechas.clave(Fechas.hoy());
-      hora = esHoy ? Fechas.desdeMinutos(Math.min(23, Math.floor(Fechas.minutosAhora() / 60) + 1) * 60) : '09:00';
-    }
-    Formulario.abrir(null, { fecha: k, hora });
-  }
-
-  function editarTarea(id) {
-    const t = Almacen.tarea(id);
-    if (t) Formulario.abrir(t);
-  }
-
-  function alternarTarea(id) {
-    const t = Almacen.alternarHecha(id);
-    if (!t) return;
-    if (t.hecha) {
-      recienHecha = id;
-      if (navigator.vibrate) navigator.vibrate(10);
-      const delDia = Almacen.tareasDelDia(t.fecha);
-      celebrar = vista === 'dia' && delDia.every((x) => x.hecha);
-    }
-    render();
-  }
-
-  Formulario.configurar({
-    guardar(id, datos) {
-      if (id) {
-        Almacen.actualizarTarea(id, datos);
-        render();
-        if (!esVisible(datos.fecha)) avisoVer('Tarea movida al', datos.fecha);
-      } else {
-        Almacen.agregarTarea(datos);
-        render();
-        if (esVisible(datos.fecha)) avisar('Tarea creada');
-        else avisoVer('Tarea creada para el', datos.fecha);
+  async function actualizar({ manual = false } = {}) {
+    ultimaRevision = Date.now();
+    btnActualizar.classList.add('girando');
+    try {
+      const nuevo = await descargar();
+      error = false;
+      if (datos && nuevo.actualizado === datos.actualizado) {
+        if (manual) avisar('Ya estás al día ✅');
+        return;
       }
-    },
-    borrar(id) {
-      const borrada = Almacen.borrarTarea(id);
-      render();
-      avisar('Tarea borrada', {
-        texto: 'Deshacer',
-        hacer() { Almacen.restaurarTarea(borrada); render(); },
-      });
-    },
-  });
+      escribirLocal(CLAVE_CACHE, JSON.stringify(nuevo));
 
-  function avisoVer(texto, k) {
-    const d = Fechas.desdeClave(k);
-    avisar(`${texto} ${Fechas.textoCorto(d)}`, { texto: 'Ver', hacer: () => irA(d) });
+      const conocidas = new Set((pendientes || datos)?.noticias.map((n) => n.id) || []);
+      const recien = datos ? nuevo.noticias.filter((n) => !conocidas.has(n.id) && !Perfil.oculta(n.id)) : [];
+
+      // Si estás leyendo más abajo, no te movemos la lista: mostramos un aviso arriba.
+      if (datos && !manual && window.scrollY > 200 && recien.length) {
+        pendientes = nuevo;
+        mostrarPildora(recien.length);
+        datos.actualizado = nuevo.actualizado;
+        pintarEstado();
+      } else {
+        aplicar(nuevo, recien);
+        if (manual) avisar(!recien.length ? 'Ya estás al día ✅' : recien.length === 1 ? '1 noticia nueva' : `${recien.length} noticias nuevas`);
+      }
+    } catch (e) {
+      console.warn(e);
+      error = true;
+      if (manual || !datos) avisar('No se pudieron cargar las noticias. Revisá tu conexión.');
+      if (!datos) render();
+    } finally {
+      setTimeout(() => btnActualizar.classList.remove('girando'), 400);
+    }
   }
 
-  // Lo que pasa al soltar una tarea arrastrada.
-  Arrastre.iniciar(contenido, (id, destino) => {
-    const t = Almacen.tarea(id);
-    if (!t) return;
-    const antes = { fecha: t.fecha, hora: t.hora };
-    const cambios = { fecha: destino.fecha };
-    if (destino.hora !== undefined) cambios.hora = destino.hora;
-    if (cambios.fecha === antes.fecha && (cambios.hora === undefined || cambios.hora === antes.hora)) return;
-
-    Almacen.actualizarTarea(id, cambios);
+  function aplicar(nuevo, recien = []) {
+    datos = nuevo;
+    pendientes = null;
+    pildora.hidden = true;
+    nuevasIds = new Set(recien.map((n) => n.id));
     render();
-    const d = Fechas.desdeClave(cambios.fecha);
-    const cuando = cambios.hora ? ` a las ${cambios.hora}` : (cambios.hora === '' ? ' (sin hora)' : '');
-    const texto = cambios.fecha !== antes.fecha ? `Movida al ${Fechas.textoCorto(d)}${cuando}` : `Movida${cuando}`;
-    avisar(texto, { texto: 'Deshacer', hacer() { Almacen.actualizarTarea(id, antes); render(); } });
-  });
+  }
 
-  /* ------------------------------- Avisos ------------------------------- */
+  function mostrarPildora(n) {
+    pildora.textContent = `↑ ${n} ${n === 1 ? 'noticia nueva' : 'noticias nuevas'}`;
+    pildora.hidden = false;
+  }
+
+  /* ----------------------------- Dibujar ----------------------------- */
+  function pintarEstado() {
+    if (!datos) {
+      estadoTexto.textContent = error ? 'Sin conexión' : 'Cargando…';
+      return;
+    }
+    const minutos = (Date.now() - Date.parse(datos.actualizado)) / 60000;
+    const atrasado = minutos > 90;
+    estado.classList.toggle('atrasado', atrasado || error);
+    estadoTexto.textContent = `${atrasado ? '' : 'En vivo · '}actualizado ${Vistas.hace(datos.actualizado)}`;
+  }
+
+  function listaActual() {
+    const todas = datos.noticias;
+    if (filtro !== 'todos') return Algoritmo.ultimoMomento(todas).filter((n) => n.genero === filtro);
+    return pestana === 'paraVos' ? Algoritmo.paraVos(todas) : Algoritmo.ultimoMomento(todas);
+  }
+
+  function render() {
+    document.querySelectorAll('[data-pestana]').forEach((b) => {
+      b.setAttribute('aria-selected', String(b.dataset.pestana === pestana));
+    });
+    pintarEstado();
+
+    if (!datos) {
+      chips.innerHTML = '';
+      contenido.innerHTML = error
+        ? Vistas.vacio('No se pudieron cargar las noticias', 'Revisá tu conexión a internet y probá de nuevo.',
+          '<button type="button" class="btn primario" data-reintentar>Reintentar</button>')
+        : Vistas.cargando();
+      return;
+    }
+
+    const conteo = {};
+    datos.noticias.forEach((n) => { if (!Perfil.oculta(n.id)) conteo[n.genero] = (conteo[n.genero] || 0) + 1; });
+    if (filtro !== 'todos' && !conteo[filtro]) filtro = 'todos';
+    chips.innerHTML = Vistas.chips(filtro, conteo);
+
+    const lista = listaActual();
+    if (!lista.length) {
+      contenido.innerHTML = pestana === 'paraVos' && filtro === 'todos'
+        ? Vistas.vacio('Por ahora no hay noticias de tus temas',
+          'Mirá todas las noticias en "Último momento" o sumá más temas en tus gustos.',
+          '<button type="button" class="btn primario" data-ir-ultimo>Ver último momento</button>')
+        : Vistas.vacio('No hay noticias acá', 'Probá con otro filtro.');
+      return;
+    }
+
+    contenido.innerHTML = Vistas.lista(lista, {
+      cantidad,
+      agrupar: pestana === 'ultimo' || filtro !== 'todos',
+      mostrarMotivo: pestana === 'paraVos' && filtro === 'todos',
+      nuevas: nuevasIds,
+    });
+  }
+
+  /* ------------------------------ Avisos ------------------------------ */
   const aviso = $('#aviso');
   let temporizadorAviso = null;
 
@@ -203,84 +167,173 @@
       const boton = document.createElement('button');
       boton.type = 'button';
       boton.textContent = accion.texto;
-      boton.addEventListener('click', () => { ocultarAviso(); accion.hacer(); });
+      boton.addEventListener('click', () => { aviso.classList.remove('visible'); accion.hacer(); });
       aviso.appendChild(boton);
     }
     aviso.classList.add('visible');
-    temporizadorAviso = setTimeout(ocultarAviso, 5000);
+    temporizadorAviso = setTimeout(() => aviso.classList.remove('visible'), 4500);
   }
 
-  function ocultarAviso() {
-    aviso.classList.remove('visible');
+  /* ------------------------------ Eventos ------------------------------ */
+  const noticiaDe = (el) => {
+    const fila = el.closest('[data-id]');
+    return fila && datos ? datos.noticias.find((n) => n.id === fila.dataset.id) : null;
+  };
+
+  function irArriba() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  /* ------------------------------- Eventos ------------------------------- */
-  document.querySelectorAll('[data-vista]').forEach((b) => {
-    b.addEventListener('click', () => cambiarVista(b.dataset.vista));
+  document.querySelectorAll('[data-pestana]').forEach((b) => {
+    b.addEventListener('click', () => {
+      pestana = b.dataset.pestana;
+      filtro = 'todos';
+      cantidad = CONFIG.noticiasPorPagina;
+      escribirLocal(CLAVE_PESTANA, pestana);
+      render();
+      irArriba();
+    });
   });
-  $('#btn-anterior').addEventListener('click', () => navegar(-1));
-  $('#btn-siguiente').addEventListener('click', () => navegar(1));
-  $('#btn-hoy').addEventListener('click', () => irA(Fechas.hoy()));
-  $('#btn-nueva').addEventListener('click', () => nuevaTarea());
-  $('#btn-categorias').addEventListener('click', () => EditorCategorias.abrir(render));
+
+  chips.addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-filtro]');
+    if (!chip) return;
+    filtro = chip.dataset.filtro;
+    cantidad = CONFIG.noticiasPorPagina;
+    render();
+    chips.querySelector(`[data-filtro="${filtro}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    irArriba();
+  });
+
+  // Al abrir una noticia, el algoritmo aprende (también con clic del medio o "abrir en otra pestaña").
+  const alAbrir = (e) => {
+    const enlace = e.target.closest('[data-abrir]');
+    if (!enlace) return;
+    const n = noticiaDe(enlace);
+    if (n) {
+      Perfil.registrarLectura(n);
+      enlace.closest('.noticia').classList.add('leida');
+    }
+  };
+  contenido.addEventListener('click', alAbrir);
+  contenido.addEventListener('auxclick', alAbrir);
 
   contenido.addEventListener('click', (e) => {
-    const check = e.target.closest('[data-accion="alternar"]');
-    if (check) { alternarTarea(check.closest('[data-id]').dataset.id); return; }
-
-    const tarea = e.target.closest('[data-id]');
-    if (tarea) { editarTarea(tarea.dataset.id); return; }
-
-    const agregar = e.target.closest('[data-nueva-fecha]');
-    if (agregar) { nuevaTarea({ fecha: agregar.dataset.nuevaFecha }); return; }
-
-    const dia = e.target.closest('[data-ir-dia]');
-    if (dia) { irA(Fechas.desdeClave(dia.dataset.irDia), 'dia'); return; }
-
-    // Clic en un hueco de la línea de tiempo: nueva tarea a esa hora (redondeada a 30 min).
-    const linea = e.target.closest('[data-drop-linea]');
-    if (linea) {
-      const minutos = Math.floor((e.clientY - linea.getBoundingClientRect().top) / 30) * 30;
-      nuevaTarea({ fecha: linea.dataset.dropFecha, hora: Fechas.desdeMinutos(Math.min(23 * 60 + 30, Math.max(0, minutos))) });
+    const accion = e.target.closest('[data-accion]');
+    if (accion) {
+      const n = noticiaDe(accion);
+      if (!n) return;
+      const g = Generos.de(n.genero);
+      if (accion.dataset.accion === 'mas') {
+        Perfil.masDeEsto(n);
+        accion.classList.add('hecho');
+        avisar(`Vas a ver más de ${g.nombre} ${g.emoji}`);
+      } else {
+        Perfil.noMeInteresa(n);
+        const fila = accion.closest('.noticia');
+        fila.classList.add('saliendo');
+        setTimeout(render, 250);
+        avisar(`Vas a ver menos de ${g.nombre}`, {
+          texto: 'Deshacer',
+          hacer() { Perfil.deshacerOcultar(n); render(); },
+        });
+      }
+      return;
     }
-  });
-
-  // Teclado: Enter abre una tarea o un día del mes; espacio marca la tarea como hecha.
-  contenido.addEventListener('keydown', (e) => {
-    const el = e.target;
-    if (el.matches('.tarea') && e.key === 'Enter') { e.preventDefault(); editarTarea(el.dataset.id); }
-    else if (el.matches('.tarea') && e.key === ' ') { e.preventDefault(); alternarTarea(el.dataset.id); }
-    else if (el.matches('.celda') && (e.key === 'Enter' || e.key === ' ')) {
-      e.preventDefault();
-      irA(Fechas.desdeClave(el.dataset.irDia), 'dia');
+    if (e.target.closest('[data-ver-mas]')) {
+      cantidad += CONFIG.noticiasPorPagina;
+      render();
+      return;
     }
+    if (e.target.closest('[data-ir-ultimo]')) {
+      $('[data-pestana="ultimo"]').click();
+      return;
+    }
+    if (e.target.closest('[data-reintentar]')) actualizar({ manual: true });
   });
 
-  // Atajos: ← → para moverse, T = hoy, D/S/M = vistas, N = nueva tarea.
-  document.addEventListener('keydown', (e) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
-    if (document.querySelector('dialog[open]') || e.target.closest('input, textarea, select')) return;
-    const atajos = {
-      ArrowLeft: () => navegar(-1), ArrowRight: () => navegar(1),
-      t: () => irA(Fechas.hoy()), d: () => cambiarVista('dia'),
-      s: () => cambiarVista('semana'), m: () => cambiarVista('mes'), n: () => nuevaTarea(),
-    };
-    const accion = atajos[e.key] || atajos[e.key.toLowerCase()];
-    if (accion) { e.preventDefault(); accion(); }
+  pildora.addEventListener('click', () => {
+    if (!pendientes) return;
+    const conocidas = new Set(datos.noticias.map((n) => n.id));
+    aplicar(pendientes, pendientes.noticias.filter((n) => !conocidas.has(n.id)));
+    irArriba();
   });
 
-  window.addEventListener('resize', () => {
-    if (vista === 'dia') ajustarAlto(contenido.querySelector('.linea-scroll'));
+  btnActualizar.addEventListener('click', () => actualizar({ manual: true }));
+
+  /* ---------------------------- Mis gustos ---------------------------- */
+  const dialogoGustos = $('#dialogo-gustos');
+  dialogoGustos.addEventListener('click', (e) => {
+    if (e.target === dialogoGustos || e.target.closest('[data-cerrar]')) dialogoGustos.close();
   });
 
-  // Si la app está abierta en dos pestañas, mantenerlas sincronizadas.
-  window.addEventListener('storage', () => { Almacen.recargar(); render(); });
+  function textoNivel(p) {
+    if (p <= 0) return 'No me interesa';
+    if (p < 1.5) return 'Un poco';
+    if (p < 2.5) return 'Bastante';
+    if (p < 3.5) return 'Mucho';
+    return '¡Me encanta!';
+  }
 
-  // Mover la línea roja de "ahora" cada minuto.
-  setInterval(() => {
-    const ahora = contenido.querySelector('.ahora');
-    if (ahora) ahora.style.top = `${Fechas.minutosAhora()}px`;
-  }, 60 * 1000);
+  $('#btn-gustos').addEventListener('click', () => {
+    const ordenados = [...Generos.lista].sort((a, b) => Perfil.peso(b.id) - Perfil.peso(a.id));
+    $('#lista-gustos').innerHTML = ordenados.map((g) => {
+      const p = Perfil.peso(g.id);
+      return `
+        <li class="fila-gusto${p <= 0 ? ' apagado' : ''}" style="--gen:${g.color}">
+          <span class="gusto-nombre">${g.emoji} ${Vistas.esc(g.nombre)}</span>
+          <span class="gusto-barra"><span style="width:${(p / Perfil.PESO_MAXIMO) * 100}%"></span></span>
+          <span class="gusto-nivel">${textoNivel(p)}</span>
+        </li>`;
+    }).join('');
+    dialogoGustos.showModal();
+  });
+
+  const alTerminarEncuesta = () => {
+    pestana = 'paraVos';
+    filtro = 'todos';
+    cantidad = CONFIG.noticiasPorPagina;
+    render();
+    irArriba();
+    avisar('¡Listo! Armamos tu portada ✨');
+  };
+
+  $('#btn-rehacer').addEventListener('click', () => {
+    dialogoGustos.close();
+    Encuesta.abrir(alTerminarEncuesta);
+  });
+
+  $('#btn-reiniciar').addEventListener('click', () => {
+    if (!window.confirm('¿Borrar tus gustos y tu historial y empezar de cero?')) return;
+    Perfil.reiniciar();
+    dialogoGustos.close();
+    render();
+    Encuesta.abrir(alTerminarEncuesta);
+  });
+
+  /* ------------------------------ Arranque ------------------------------ */
+  // Mostrar al instante las últimas noticias guardadas, mientras llegan las nuevas.
+  try {
+    const cache = JSON.parse(leerLocal(CLAVE_CACHE));
+    if (cache && Array.isArray(cache.noticias)) datos = cache;
+  } catch { /* sin cache */ }
 
   render();
+  actualizar();
+  if (!Perfil.encuestaHecha()) Encuesta.abrir(alTerminarEncuesta);
+
+  // Buscar noticias nuevas cada pocos minutos, y al volver a la app.
+  setInterval(() => { if (!document.hidden) actualizar(); }, CONFIG.minutosEntreActualizaciones * 60000);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && Date.now() - ultimaRevision > 60000) actualizar();
+  });
+  // Refrescar los "hace X min".
+  setInterval(() => {
+    pintarEstado();
+    document.querySelectorAll('.noticia').forEach((fila) => {
+      const n = noticiaDe(fila);
+      const span = fila.querySelector('.noticia-hora span');
+      if (n && span) span.textContent = Vistas.hace(n.fecha);
+    });
+  }, 30000);
 })();

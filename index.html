@@ -9,123 +9,66 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CARC">
-  <meta name="description" content="Calendario para organizar mis tareas del día a día.">
-  <title>CARC · Mis tareas</title>
+  <meta name="description" content="Tu canal de noticias personalizado, actualizado todo el día.">
+  <title>CARC · Noticias</title>
   <link rel="icon" href="icono.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header class="barra">
     <div class="barra-interior">
-      <div class="marca" aria-hidden="true">
-        <span class="marca-icono">✓</span>
-        <span class="marca-texto">CARC</span>
+      <div class="marca">
+        <span class="marca-icono" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5"/></svg>
+        </span>
+        <div class="marca-texto">
+          <strong>CARC Noticias</strong>
+          <span id="estado" class="estado"><span class="punto-vivo"></span><span id="estado-texto">Cargando…</span></span>
+        </div>
       </div>
-
-      <h1 id="titulo-periodo" class="titulo-periodo"></h1>
-
-      <nav class="navegacion" aria-label="Navegar por fechas">
-        <button id="btn-anterior" class="btn-icono" type="button" aria-label="Anterior" title="Anterior (←)">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-        </button>
-        <button id="btn-hoy" class="btn" type="button" title="Ir a hoy (T)">Hoy</button>
-        <button id="btn-siguiente" class="btn-icono" type="button" aria-label="Siguiente" title="Siguiente (→)">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-        </button>
-      </nav>
-
-      <div class="selector-vista" role="tablist" aria-label="Vista del calendario">
-        <button type="button" role="tab" data-vista="dia">Día</button>
-        <button type="button" role="tab" data-vista="semana">Semana</button>
-        <button type="button" role="tab" data-vista="mes">Mes</button>
-      </div>
-
-      <button id="btn-categorias" class="btn-icono" type="button" aria-label="Categorías" title="Categorías">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+      <button id="btn-actualizar" class="btn-icono" type="button" aria-label="Buscar noticias nuevas" title="Buscar noticias nuevas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
       </button>
+      <button id="btn-gustos" class="btn-icono" type="button" aria-label="Mis gustos" title="Mis gustos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+      </button>
+    </div>
+
+    <div class="barra-interior">
+      <div class="pestanas" role="tablist" aria-label="Orden de las noticias">
+        <button type="button" role="tab" data-pestana="paraVos">✨ Para vos</button>
+        <button type="button" role="tab" data-pestana="ultimo">⚡ Último momento</button>
+      </div>
+    </div>
+
+    <div class="barra-interior">
+      <div id="chips" class="chips" role="toolbar" aria-label="Filtrar por género"></div>
     </div>
   </header>
 
-  <main id="contenido" class="contenido"></main>
+  <button id="pildora-nuevas" class="pildora" type="button" hidden></button>
 
-  <button id="btn-nueva" class="fab" type="button" aria-label="Nueva tarea" title="Nueva tarea (N)">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-  </button>
+  <main id="contenido" class="contenido" aria-live="polite"></main>
 
-  <!-- Formulario para crear / editar una tarea -->
-  <dialog id="dialogo-tarea" aria-labelledby="titulo-dialogo">
-    <form id="form-tarea" class="panel-dialogo" novalidate>
-      <h2 id="titulo-dialogo" tabindex="-1" autofocus>Nueva tarea</h2>
-
-      <label class="campo">
-        <span>Título</span>
-        <input name="titulo" type="text" maxlength="120" placeholder="¿Qué tenés que hacer?" required autocomplete="off">
-      </label>
-
-      <div class="campos-fila">
-        <label class="campo">
-          <span>Fecha</span>
-          <input name="fecha" type="date" required>
-        </label>
-        <label class="campo">
-          <span>Hora <button type="button" id="btn-sin-hora" class="enlace">Sin hora</button></span>
-          <input name="hora" type="time" step="300">
-        </label>
-      </div>
-
-      <label class="campo">
-        <span>Duración</span>
-        <select name="duracion">
-          <option value="15">15 min</option>
-          <option value="30">30 min</option>
-          <option value="45">45 min</option>
-          <option value="60">1 h</option>
-          <option value="90">1 h 30 min</option>
-          <option value="120">2 h</option>
-          <option value="180">3 h</option>
-          <option value="240">4 h</option>
-        </select>
-      </label>
-
-      <fieldset class="campo">
-        <legend>Prioridad</legend>
-        <div class="segmentado">
-          <label class="opcion-prio op-alta"><input type="radio" name="prioridad" value="alta"><span>Alta</span></label>
-          <label class="opcion-prio op-media"><input type="radio" name="prioridad" value="media"><span>Media</span></label>
-          <label class="opcion-prio op-baja"><input type="radio" name="prioridad" value="baja"><span>Baja</span></label>
-        </div>
-      </fieldset>
-
-      <fieldset class="campo">
-        <legend>Categoría</legend>
-        <div id="opciones-categoria" class="opciones-categoria"></div>
-      </fieldset>
-
-      <label class="campo">
-        <span>Notas <small>(opcional)</small></span>
-        <textarea name="notas" rows="2" maxlength="500"></textarea>
-      </label>
-
-      <div class="acciones">
-        <button type="button" id="btn-borrar" class="btn peligro">Borrar</button>
-        <span class="espacio"></span>
-        <button type="button" class="btn" data-cerrar>Cancelar</button>
-        <button type="submit" class="btn primario">Guardar</button>
-      </div>
-    </form>
+  <!-- Encuesta de gustos -->
+  <dialog id="dialogo-encuesta" aria-labelledby="titulo-encuesta">
+    <div class="panel-dialogo" id="encuesta"></div>
   </dialog>
 
-  <!-- Editor de categorías -->
-  <dialog id="dialogo-categorias" aria-labelledby="titulo-categorias">
+  <!-- Mis gustos: lo que aprendió el algoritmo -->
+  <dialog id="dialogo-gustos" aria-labelledby="titulo-gustos">
     <div class="panel-dialogo">
-      <h2 id="titulo-categorias" tabindex="-1" autofocus>Categorías</h2>
-      <p class="ayuda">Elegí un nombre y un color para cada categoría.</p>
-      <ul id="lista-categorias" class="lista-categorias"></ul>
-      <button type="button" id="btn-agregar-categoria" class="btn">+ Agregar categoría</button>
+      <h2 id="titulo-gustos" tabindex="-1" autofocus>Mis gustos</h2>
+      <p class="ayuda">
+        Esto es lo que el algoritmo sabe de vos. Cada vez que abrís una noticia, ese género sube un poco;
+        cuando tocás 👎, baja.
+      </p>
+      <ul id="lista-gustos" class="lista-gustos"></ul>
       <div class="acciones">
+        <button type="button" id="btn-reiniciar" class="btn peligro">Empezar de cero</button>
         <span class="espacio"></span>
-        <button type="button" class="btn" data-cerrar>Cancelar</button>
-        <button type="button" id="btn-guardar-categorias" class="btn primario">Guardar</button>
+        <button type="button" id="btn-rehacer" class="btn">Rehacer encuesta</button>
+        <button type="button" class="btn primario" data-cerrar>Listo</button>
       </div>
     </div>
   </dialog>
@@ -133,11 +76,12 @@
   <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
   <!-- El orden importa: cada archivo usa los anteriores -->
-  <script src="js/fechas.js"></script>
-  <script src="js/almacen.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/generos.js"></script>
+  <script src="js/perfil.js"></script>
+  <script src="js/algoritmo.js"></script>
   <script src="js/vistas.js"></script>
-  <script src="js/arrastre.js"></script>
-  <script src="js/formulario.js"></script>
+  <script src="js/encuesta.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

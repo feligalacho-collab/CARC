@@ -23,7 +23,7 @@ const buscar = (q) => google(`search?q=${encodeURIComponent(`${q} when:2d`)}`);
  * Las de arriba tienen prioridad: si la misma noticia aparece dos veces, queda la primera.
  */
 const FUENTES = [
-  { genero: 'futbol', url: 'https://www.ole.com.ar/rss/ultimas-noticias/', nombre: 'Olé' },
+  { genero: 'futbol', url: 'https://www.ole.com.ar/rss/ultimas-noticias/', nombre: 'Olé', siNoEsFutbol: 'deportes' },
   { genero: 'futbol', url: buscar('fútbol') },
   { genero: 'deportes', url: buscar('tenis OR básquet OR "fórmula 1" OR rugby OR vóley OR hockey') },
   { genero: 'economia', url: 'https://www.ambito.com/rss/pages/economia.xml', nombre: 'Ámbito' },
@@ -105,7 +105,9 @@ function leerItems(xml, fuente) {
     const fecha = new Date(textoPlano(etiqueta(item, 'pubDate')) || textoPlano(etiqueta(item, 'dc:date')));
 
     let genero = fuente.genero;
-    if (genero === 'deportes' && ES_FUTBOL.test(titulo)) genero = 'futbol';
+    const textoCompleto = `${titulo} ${resumen}`;
+    if (genero === 'deportes' && ES_FUTBOL.test(textoCompleto)) genero = 'futbol';
+    else if (fuente.siNoEsFutbol && !ES_FUTBOL.test(textoCompleto)) genero = fuente.siNoEsFutbol;
 
     return {
       id: createHash('sha1').update(link || titulo).digest('hex').slice(0, 12),
