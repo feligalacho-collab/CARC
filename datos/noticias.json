@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:38:46.127Z",
+ "actualizado": "2026-12-02T22:44:50.564Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -35,7 +35,7 @@
    "fuente": "Google Noticias (politica)",
    "genero": "politica",
    "ok": true,
-   "cantidad": 52
+   "cantidad": 100
   },
   {
    "fuente": "Google Noticias (politica)",
@@ -112,6 +112,46 @@
  ],
  "noticias": [
   {
+   "id": "4dd3ab75de8f",
+   "titulo": "Xbox simplifica el desarrollo de videojuegos con devkits comerciales y pruebas para hasta 10.000 jugadores",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDZwazlYejdvVGhXaHZXbzdzS3BTdEVfbVlWTDBvZU9FUFhxcWJheFNZSTVnSHRFNGJ2Y2ZObDhMeU5kU3lySWxnNHNiampvZHN4M3dDTTZXQnhWYXAyaFVPaEZmNUJCd0YybEtpMzhCeVQ3Z1BzVGVjZEdGR0YyMWZfS1pjbmMxWVE4NGotS3JpalZRdTYwVVdyZkdkRWJlblphejFTNFRyLXZOczFwdWl3ZmlUMzhUc3N6Z1JudHB4UllJYXJxVEU4RWpwclgxNDZwZHBrZw?oc=5",
+   "fuente": "Fanáticos del Hardware",
+   "fecha": "2026-12-02T22:42:04.000Z",
+   "genero": "videojuegos",
+   "imagen": null
+  },
+  {
+   "id": "188fd28bb285",
+   "titulo": "Cómo está la tabla histórica de títulos del fútbol argentino",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEdwNVZfSzRrX0puaTVZVm5FclN5X2VJVUVmNWFVZ2Z4Q2VkUWV1OWNkX0VEYm8wZVU0QXpIZGU2bG5PTm9SMDJlZEZoT2RlS0I2RkRrRVRXWnhGcU12V1JzWGdTcmNZYzZQcVZWQnlUQklrVkF3ZzJmMmo0QjRuMGFGQzIxN0NYdjlkVnM3RUc2aGRlRHdFS2E4cTY5NDBfeVBjeEFlWGs?oc=5",
+   "fuente": "Diario Popular",
+   "fecha": "2026-12-02T22:36:00.000Z",
+   "genero": "futbol",
+   "imagen": null
+  },
+  {
+   "id": "6359b0b6bfdc",
+   "titulo": "Básquet rosarino: Temperley y Gimnasia empiezan a definir al campeón de la Superliga",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEQxTDN4LVBaOW5jbk1xakhmeGtkOFU2UWxrYjJHNHg3WmRLWE9WWEZiVjlsS2NmVTU5dG94cWVLMWEzTWNadWRvcUQwM0pyT3BBcHNnWjNPeFA3VVdYcVNXUmVJZnMyWVZiSEtZZmVkYzBNT0puRWhpbWlFZDhTMFM5bHdXa2ZCN2hlV3ZJZkI4b2tNNm0wdWlWNXUzS2xyNUxrVUJxYXQ2TlRET1c3YV9MN3llUEhTbXFZX0JZQ2JoZlBIR0hjT2530gHPAUFVX3lxTFAzVmhhZTlianJOR19fVzlTTkZjN1NqVTNSWXgzUnJNcTZHQ0p4SDZuTUZfX3RMZE5wOVdGZFNIZXRPVDhqQXdXZnBUZ2k1LXRBZmw3VXZRSmQxVlRFZXVGVXdBOVhIWHd6cFZBWXhDVWpMTlB1ajQ0dWpwSEJIVEtzeEZRdmNzUkhoWFF1bGJYZFI5OGtQSlF2c1g2bHpmVTVPUG42dXRRbEptLW1pU2ZqbEJyRjNvMHNxcXNjR2c3MmEyb0R0blR5cVRqb09GZw?oc=5",
+   "fuente": "La Capital",
+   "fecha": "2026-12-02T22:36:00.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
+   "id": "60a8b529356a",
+   "titulo": "Franco Colapinto competirá en las pruebas de postemporada de Fórmula 1 en Abu Dhabi",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJPVzJMTG56ckgtYW1DN2k3NEFiXzhLS29JUGEwZk9Ed0NLcUR5TUxhTnhodlN4OVBEdXZzRjVTTTBLMnNOYUZMbFlBMzN3VmRTeTBqMjNlVWpubklUeHByek1leFFKaGNpd2hXX3NCLXJOd3V6NC0tZXlXRUdVM25kQl9JM3AyeXlIZ0Z5ZEVVSHl5bGNxdHlaV0d0NTBNeDltdFNidGVoc0JXWm5vN1hwVHMzSVdDYmFCbmVlTk43R0ZvZGd6bTlfd9IB0AFBVV95cUxQVy1pNkk3bUFZTU5iRlBlQ3FPWER1eUxkclRnTXd3ek1QZWV4NlJyY2hNOUdLUFRtdnkySFdyWUx6TnJNcVE5bU05eWtoajlZcWp1dUxzYTBxQ2ZzYmktdVFDUDJXLXVBNlVQRFNUVWExYklldlhSLU9CTXI3TnVWWFJ2OG4zTXQtRV9CNmFhd2ctT2dvTWVTQnc2RU5tcjE3MVc4c0w5SWI1T2VOWXg4SkJTRXQtSDE1UEhoaE5uSjFpdDlHT1RORnVrRmktZUI0?oc=5",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-02T22:35:24.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "50eefbba0e7d",
    "titulo": "Javier Milei, EN VIVO: \"Los argentinos cambiaron: nadie va a votar para atrás\", afirmó en la nueva ronda de negocios del RIGI",
    "resumen": "",
@@ -122,13 +162,13 @@
    "imagen": null
   },
   {
-   "id": "b0440f13292c",
-   "titulo": "Un año histórico cierra Villa Cubas en el hockey local",
+   "id": "4116aa922b86",
+   "titulo": "Tragedia en la cumbia: murió a los 52 años el fundador de una legendaria banda y una de las voces de la música tropical durante casi 4 décadas",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1lBUEVxMi1QWGJuMFhZTlR2LXJuNVNRSzJfZjd5VHMxOWNXT0JPc0lVNkJNNjVFWTMzNElvVGVPb0ZuT2VfZjBsRDZLby1TNFFPaHY0ZUEzcmZreW9ta1hRamx4X2Y4WHdZUXpkeUVlbldPOERBU0ZqX090em40QVhsbmJxZ0ZUak1KQzdWZHBRaDdIOUZtaGhMVXV5ZVh5?oc=5",
-   "fuente": "Diario Inforama - Catamarca",
-   "fecha": "2026-12-02T22:31:09.000Z",
-   "genero": "deportes",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR0VKaTVkbVdvbWxyTDQ3UFNJUmdEVjdoam9SZ2pIeVkweVd3dFRvbHBaRldMWEdrZkN3N1dxYmhVSVBPcEJpc2tWOXd4dUthSWtpVzMyX2RETGdJcXhlYUhnal9DRExxOWtmQXNkamdoVzl5OFlSZDRud2VkTnhvUE83bWpGZkNaRE9JM09xN0NGN2dveFV5bjllRVFVTlhlREIySnFudEV3UU1qak1fQ0lrV19wUllvS3JhUzFFRjhzdFpJZXgxaEJDSEotR3Bqc2VESmN6bEJ1MmVkUmo0eHd0d0RqMVQ1dEk0Ylg3dnF1Vkc4WVRCdFIwUnFmQUVzR2N0a1ZEYmJxVFNETHNGMEwxd3RtM2pmNlE?oc=5",
+   "fuente": "Canal26",
+   "fecha": "2026-12-02T22:31:29.000Z",
+   "genero": "musica",
    "imagen": null
   },
   {
@@ -152,23 +192,13 @@
    "imagen": null
   },
   {
-   "id": "f122ef76cdd7",
-   "titulo": "¡EN VIVO! Barcelona vs Atlético de Madrid por LaLiga 2026-2027",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWlaXzBFM1AyZFlzN055blMxVFQ1cmxMVVFNTGpweXdfdnZxMWxGRGpIUjJaQXNrN0hkcm1GZUhvenAwX2tQc1pZdndBRGF3eVo1M0tJNTJrbGxIRDN2NmUxci05S0dNM0lFVG1sbzc3NzdMb3hYSnVUX2pFS1g4Uk0wdjl6LUVwOFhOeVAzQTJ5Snh3bldYN2JTX0YxdzRLOVZr?oc=5",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-02T22:27:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "de352063d544",
    "titulo": "Impresionante: Agostina Hein volvió a romper otro récord sudamericano en el Mundial de Pekín",
    "resumen": "Con apenas 18 años, la nadadora campanense finalizó cuarta en los 800 metros libre de pileta corta y sumó una nueva plusmarca continental en una actuación histórica en China.",
    "link": "https://www.ole.com.ar/poli/agostina-hein-record-sudamericano-mundial-pekin-pileta-corta_0_ebeXnTTXIQ.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T22:26:59.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/12/02/YzrANVFWM_1200x630__1.jpg"
   },
   {
@@ -209,6 +239,16 @@
    "fuente": "Revista Semana",
    "fecha": "2026-12-02T22:16:15.000Z",
    "genero": "videojuegos",
+   "imagen": null
+  },
+  {
+   "id": "5e51a61102f9",
+   "titulo": "Bournemouth y Brighton and Hove empataron sin goles",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzVROEo4N1RYNnB5TGhQRDkxSzFFMHZHUU1ZbXpwdGFpTDVtWV9uZTVsaVhvUXphWElOQ2NfWndwUW9HX2U5VGttb210OEEzVUp1Q0NrUGMtTFYxTWtIRkU2bWFWYmF1RWpUZEpVQ01BcmtJa3NyN0dkOTFUSDh0UVNmbVNySGY3RVUtRThjaDQxZmpnNkU5RzZfRUFPanBFVUpXNHBkQnR2ZXfSAbABQVVfeXFMTmo5VkVGdjlNeHVlTkszdGFuV2tYMm9idkdDb2xmM0VNbnhHZWpXQlVwWWFFeXhzNlpfLWoyN1kyM0FwQTY2WnpBTkk5T0tvVk5JeHVtM1NiQXRGUWdlN1dwVFcyRHA4Mkp6MEhqcl9LNVF3T2F0R00xRjMyWk5ZS2xvU3RBQy1aaEl4M244ZGxoeEx1ZmZ4Nl9JTUR6OVotaVlBNnFTWGE5N01oQWtwVnU?oc=5",
+   "fuente": "DSports",
+   "fecha": "2026-12-02T22:16:09.000Z",
+   "genero": "futbol",
    "imagen": null
   },
   {
@@ -289,6 +329,16 @@
    "fuente": "El Gráfico",
    "fecha": "2026-12-02T22:09:12.000Z",
    "genero": "futbol",
+   "imagen": null
+  },
+  {
+   "id": "b0440f13292c",
+   "titulo": "Un año histórico cierra Villa Cubas en el hockey local",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1lBUEVxMi1QWGJuMFhZTlR2LXJuNVNRSzJfZjd5VHMxOWNXT0JPc0lVNkJNNjVFWTMzNElvVGVPb0ZuT2VfZjBsRDZLby1TNFFPaHY0ZUEzcmZreW9ta1hRamx4X2Y4WHdZUXpkeUVlbldPOERBU0ZqX090em40QVhsbmJxZ0ZUak1KQzdWZHBRaDdIOUZtaGhMVXV5ZVh5?oc=5",
+   "fuente": "Diario Inforama - Catamarca",
+   "fecha": "2026-12-02T22:09:03.000Z",
+   "genero": "deportes",
    "imagen": null
   },
   {
@@ -388,7 +438,7 @@
    "link": "https://www.ole.com.ar/autos/max-verstappen-sale-formula-1-nicolas-varrone-daytona-24-horas_0_EUBGOyJVAL.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T21:51:48.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/12/02/Ge3dfZKau_1200x630__1.jpg"
   },
   {
@@ -408,8 +458,18 @@
    "link": "https://www.ole.com.ar/futbol-internacional/julian-alvarez-reaccion-ovacion-aplausos-hinchada-barcelona-cule-llamativo-camp-nou-liga_0_r0VOUqell2.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T21:50:06.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/12/02/1fQ9BWIrO_1200x630__1.jpg"
+  },
+  {
+   "id": "dbb27f89cc8f",
+   "titulo": "Video: la llamativa reacción del Camp Nou con Julián Álvarez :: Olé - ole.com.ar",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORXViajZGYl9IYVExSkdaQ2wxdTAzQlR1by1nN2xQSENuaEtzd1dwOVh0S3oxVWZHbnpLdmRiN19Tb2JxeFVfMjZqd2cwTUotUkg2cXhLRWdueFBITHh5UWNzbHdFeTlFcFd4eGljeHI5bXhjU3B1QlpqSnJmdmd1Y2JkVThsemt2YWtGbG8xYk9lMERrVlNqbWp6SV9UODV2dk0zcXk0TmRJSFYwRVJvVklENF95cnJVVUNGZkEzVENvdmsxN1dOaE13ZEdiTXdqUlEwTjQwZlBicjRsQVhBSk1SYmg?oc=5",
+   "fuente": "Olé",
+   "fecha": "2026-12-02T21:50:06.000Z",
+   "genero": "deportes",
+   "imagen": null
   },
   {
    "id": "9359c2b3ac13",
@@ -432,6 +492,16 @@
    "imagen": null
   },
   {
+   "id": "005b8bcc061c",
+   "titulo": "Conmoción en Brasil: murió Palhinha, ídolo de San Pablo, en un accidente automovilístico",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWhnbm0wNU00clBvQW1XQVlvTVJoWDhJVzUtQ0FsaF9NZ05TaHNibC1VWXZKT3NvQlg1NU90Yk16T0RqNUVSbllyUy1CWHdxOFhtNE92Umg3VHQ0NGthQVRKTm4xYzdRYzBlT3g4QXpZM1YyVndwQkdrMXVBMXRySUJ0a081UzVvM1hqWnlCVktGWVJPdDVZNV9GRlhqZTJzbEVYb1VxaDhRQ2l3V3NIMVZTY0g0VElMVllOX29SSWFxQWs?oc=5",
+   "fuente": "Página|12",
+   "fecha": "2026-12-02T21:48:08.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "8eff4885da65",
    "titulo": "Walkmans se suma a la «Mega Disco Solidaria» en Juventud Deportiva",
    "resumen": "",
@@ -448,7 +518,7 @@
    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/participacion-mac-allister-liverpool-sunderland-gol-video_0_KCSzCowdhX.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T21:45:19.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/12/02/5E4ygUBlv_1200x630__1.jpg"
   },
   {
@@ -528,8 +598,28 @@
    "link": "https://www.ole.com.ar/futbol-primera/atleticotucuman-pedrotroglio-copaargentina-union-decano-marioleito_0_eZZIvwH6mt.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T21:36:39.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/10/24/l5LCZQkHc_1200x630__1.jpg"
+  },
+  {
+   "id": "bea03c83cebb",
+   "titulo": "La última de Franco Colapinto: el cronograma y horarios del GP de Abu Dhabi",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaFhfY01fNjNqWjRBRC1KeUJYQ2NVNEJxOWpjejhub2ttNEtMcG8zOFhCWExtaEQtY18wVG40S1dvaUprbHNEWlcwcHBEcWFmMWszNVJlbzAxeXhTaC16MUFjb0laazc2SzNaR2Fjd1ZqRFpKVm9CdFVYeWcyUmcwTjRQeVpHaHJVS0dKQlM4czZwdjlyaUM5N1FER0ptMW04Sm1rblpZaXRtTGRIOElLYVlBY1NrbmRGUE8ybl9n?oc=5",
+   "fuente": "La Nueva Provincia",
+   "fecha": "2026-12-02T21:36:21.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
+   "id": "f122ef76cdd7",
+   "titulo": "¡EN VIVO! Barcelona vs Atlético de Madrid por LaLiga 2026-2027",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWlaXzBFM1AyZFlzN055blMxVFQ1cmxMVVFNTGpweXdfdnZxMWxGRGpIUjJaQXNrN0hkcm1GZUhvenAwX2tQc1pZdndBRGF3eVo1M0tJNTJrbGxIRDN2NmUxci05S0dNM0lFVG1sbzc3NzdMb3hYSnVUX2pFS1g4Uk0wdjl6LUVwOFhOeVAzQTJ5Snh3bldYN2JTX0YxdzRLOVZr?oc=5",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-02T21:35:00.000Z",
+   "genero": "deportes",
+   "imagen": null
   },
   {
    "id": "b281053f3348",
@@ -538,7 +628,7 @@
    "link": "https://www.ole.com.ar/tenis/argentina-open-teme-petrodolares-prepara-cambio-historico_0_N0JrRmAmON.html",
    "fuente": "Olé",
    "fecha": "2026-12-02T21:34:47.000Z",
-   "genero": "futbol",
+   "genero": "deportes",
    "imagen": "https://www.ole.com.ar/images/2026/12/02/CdkQUkFRS_1200x630__1.jpg"
   },
   {
@@ -639,6 +729,16 @@
    "fuente": "Municipalidad de Salta",
    "fecha": "2026-12-02T21:29:25.000Z",
    "genero": "musica",
+   "imagen": null
+  },
+  {
+   "id": "0ed4dfefb1e0",
+   "titulo": "Muere Palhinha, leyenda del fútbol brasileño, en un accidente de tráfico a los 58 años",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQm14akVqcmo2cVJyME8wU2lKQjltUXNpeHhpMkpEdVFHODk1N2NlcEVDay14SV9VOVphMFdnenMxVU96X0FUODZCM3hRQTVfTVVaaXlydzA0N2V1YjVXLWRHRzRYck1DWDdtRTBUSk1DT2pQcWlJUGwyOWxQbzhSYkNlWEtTTWtCd2RBSkdiOVpMUQ?oc=5",
+   "fuente": "The Mirror US en Español",
+   "fecha": "2026-12-02T21:29:00.000Z",
+   "genero": "futbol",
    "imagen": null
   },
   {
@@ -752,6 +852,16 @@
    "imagen": null
   },
   {
+   "id": "d1621bd5143a",
+   "titulo": "La Tigresa del Oriente llegará al cine con una película sobre su vida: esto revela el primer teaser",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcU5TSHNjLS1qdUFEcnh5bTNfaUpUdmk1dTdWb2R2d3FISzhfR05OWUlCaWN2MUVkMkg5dGY2clZmTGtxLUdYNWw2N0RLZ3p3OVVVRnRQUXVkc1JQam5qYndYZjRSTDRUbF9FNnpKcjZCZnNqQ19HRm5lYmVaVk45Y1Q0TDRKTDlhLVY2cXczS0RhOEt5RnBGNzlxM29EdHNFa3dGcF9RaHl1NVJZT255SkkydllSbWtNazdESHZIS0ZCWjN0ODlEUTFDM2FwME0wdW5DUzZLNEV5RUpM0gHwAUFVX3lxTFAxNk9naVVobGY4aFBVRkFmQW93TkF6ZTEtb1JRd2x3X2xCckVlSDBld0NYR2JoNERJM1g4MF9BNlA5aTgxcjZZLTlpRndKYmxoSVlyODFLaXppanc3dWUxcEZ6RHVpSW1FWFlBWVpJYmczN05VdTN2MHNDSFA4RFcwOE43OGU1SGVfdGF3eUJSYTk1VVJZc0RXYWtvNXlNY0IzVVhIc2NvNmUzRDRRdV9NejlvWWxBc0xoZ043SG5rZ3BlM3pqTVhMRDFmUUtGYlBiVVAwcFhYSUpNYnlpMGtaUGxTME1oNzNtLVVnb1UwdQ?oc=5",
+   "fuente": "Diario Correo",
+   "fecha": "2026-12-02T21:20:11.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "e6103b0d3dff",
    "titulo": "Estos son los imperdibles de Netflix para terminar el año",
    "resumen": "",
@@ -782,12 +892,32 @@
    "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1b4/live/ebea05b0-ece3-11f1-bea7-dbdff43ac2cf.jpg"
   },
   {
+   "id": "a4d4ae8c7965",
+   "titulo": "🔥 ¡LA MESA DEL DIEZ! ¡Aquí el fútbol se vive, se analiza y se debate sin filtros! La pasión por tu equipo y la polémica tienen un lugar en nuestra mesa. 👀💥 🗓️ Lunes, miércoles y viernes ⏰ De 12:00 m. a 1:00 p. m. 📲 Míralo por el canal de YouTube de El Diez",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pb3V6bjZnd1BjWUpaeTNmYnF6Y3NzZENaRVV3VW9QdTh6d05mQjlrUkFaelVtbGlsdnZsS3NsY1Bnalk2Ym5ETUhBSWlxc1AyT1E?oc=5",
+   "fuente": "Instagram",
+   "fecha": "2026-12-02T21:17:35.000Z",
+   "genero": "futbol",
+   "imagen": null
+  },
+  {
    "id": "98839bd2dfd1",
    "titulo": "Torres confirmó que Puerto Madryn contará con la primera cancha de rugby de césped sintético de Chubut y anunció una nueva cancha de fútbol para Alumni",
    "resumen": "",
    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPQ2V1NVF2SEFrS1YzdjFZU2hXZUpSM0Zsa2N1a3JOY1g3UXpBdUNBYU12TFNfdFdlNkFQdWwtZGFxenJWd09oeDh1S3EwSlYyQVF0b05qUEFBMjJQUk82TXhZUDZFMjhwc1JsS3RDUW56dmJNT2hweHJlRy1xUkdvSEVVRU1reS1fR0RzZlREYnJoSml1R2pvY21EOFc0WW94U29sQUFwWVhORlRTWjMyMzVHYTB1REg3QnVIcnRNMUNRQnhPbzR0RndRXzlZSGN5MWJ2Zk5TTVU4X2E4eUpIRlU3aDU0WFJVR1BvelljeE04RUFNZ0JZMnN0NnYwZFppZUVLTVBIVnFzbGJhdGFLcnVKSFNUWERBUXk2UVBjbGwxcERXYUZiU19vWC1KcFlTVkw2bA?oc=5",
    "fuente": "El Chubut",
    "fecha": "2026-12-02T21:16:46.000Z",
+   "genero": "futbol",
+   "imagen": null
+  },
+  {
+   "id": "a1d0f0e47606",
+   "titulo": "Primera cancha de rugby sintética de Chubut y fútbol once para Alumni: Torres anunció dos obras clave en Madryn",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZGN0T0NVSWdvQzFjcHphUGN4TWhQUlU1TmhmRkRGWmVOcjFsZWwxVndIdkhlN0tRaVluQ1FFdHdMd210ODZlQkhEaFlKSHVxSTZBS3hQVXR5OE52YTJ4V0JSbW5vV1F4MmRranJua2YtV2t4d1ZWOEpjd1FDQ2kzdDhpTi00YUtVcVhwTVR0YjR4cmtDcTdGN3dOQzVHMmNCbTVUal82QlJnSE5uZkowSmZhTm5wMWpsc2hRMmo0S1ZObGlSaDdCanNQMFllOTBObjZ4RWM0ai1IMHJXTm1iMkpkQ21sRnk3MUlhNmlkYWpLbzlwcFNTOGhrdEI0dzTSAYQCQVVfeXFMT1VDWmY4WUxXTkE4WE5Uc1g0RGpaajF3X2xMS1JfaVVSZWhqcHVLUjFDdkxTejhLaTh4WDRQMUJiLXdJX2llVHd3dkN5ZTRGTXMxcTA1WDY3U0dMODctMWo1RjVmQzNhV09Kc2hkVlRUQ1BodThwOHdZZXdaOWJNOEhnZTZyTFdIdDdxWUN3RTJFSzMzcFdpbk4zbU1tUEVZc2pBdnAwODNNSE5CWVBMcGFsSmNoZjU1UXFHVEtsZEhZZnBPQzREd205cm1YMHo4TDZtWDB6V2RYdHQ5a21XLTRhUHRLYTdOanU4WUF1QkNVakgxdDBpUVgtT0hpbDN0ZU9xVVU?oc=5",
+   "fuente": "Diario Crónica",
+   "fecha": "2026-12-02T21:16:01.000Z",
    "genero": "futbol",
    "imagen": null
   },
@@ -849,6 +979,16 @@
    "fuente": "EL PAÍS",
    "fecha": "2026-12-02T21:09:45.000Z",
    "genero": "musica",
+   "imagen": null
+  },
+  {
+   "id": "3ad69b87daee",
+   "titulo": "Milei acelera su pacto con Trump: el Gobierno busca blindar en el Congreso el acuerdo comercial con Estados Unidos",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbE1TWGltVkUtRWs3WTFGYTRuSGNySlVOTFhoODZEU0Vzd2VrY2VSWjBrakRqYThNbDlZOC1BSng1YWJBSktJTlIzb3dyUjVzWWQ5c0dWUC1wMXZPVE5XUUZSVlJZb19URFh5OEx3MEFZRHFVRnpVNF9BOGNoanJYR3pjZS16RUJTNVg0NGNTZV81aW1Obnd3MG9KVXk3SFBDUVRJOTBLMFEzU1Q5V1VpaFU1S2xrQmQyZzZKX0M2dHBGSkt0ODZBdlBpS2hOcWFPdnczVENLeHhkUHJpTkt5RV9BdUdRRUh5UVNfQzBqb09tcjdoVlNNOGI5eERRYlk?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T21:09:34.000Z",
+   "genero": "politica",
    "imagen": null
   },
   {
@@ -998,7 +1138,7 @@
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQmZ0a3ZsbkNFTWZzTGE1ODhnTm9uM2E2LXoyNmZFUG44X1hvNkpkdHMtMlRwRUtwazFVT3VDS21CTjQ1UnNPRnpZRnd4dnRrcXQ2MlVhZEZESFNncDJ6OFktOHk4dnE0UnVTMWxVOEhscnJGOWhBZnd0d1JGZW5YbFUxVXRVRkJHOWFoazVFWDFrN0F2TV9PXzF6VTY4QXREZXNmdHRyMGRlV1l0a2Y3OWdXS0VQNTcwMHBrMnlCSEE0SGpJYWRiSkxQNWVmZ3psc2NBbnpDQUtIWFZGaHhXRjJGWTZ2WFZWRXhjV1BuMC1VdXozUnRORWwxZ9IBlgJBVV95cUxPajVpaWhCeU1GZnN6MThWY3FZSzNuMUtZSVAzM1U2ZDFBdGI1ZzRGdFBRVF9ONVJ4MDZoN2NzWGdhODRiWkZDNXg0bHdQc2gxZk1jYTZpOE4xemZZb3VReExONDZmZjZXWW1ad0p2YlhzdDgwdmh3aWpwdDQ2N1RVYWRHaW9NV2dNUDAwNmZDSlFUMUw1UW9IQXhlVTI1NU03SDdOUXVUbmN3WGprb24tcnFpaHhtWG0xUXF1U2M3bW5iQWdtaFEwYThIZEh2ZmZkcFlTT3UtWlJvM2liOHJSRVNWNFRZTUhBa0JJVnVVRUphc1VBc3pqLWN0YmhudlZoSEdGU2k0U214M3B0NERQbWlBVDhoUQ?oc=5",
    "fuente": "Infobae",
    "fecha": "2026-12-02T20:59:00.000Z",
-   "genero": "ciencia",
+   "genero": "mundo",
    "imagen": null
   },
   {
@@ -1152,6 +1292,16 @@
    "imagen": null
   },
   {
+   "id": "31ba17a6829e",
+   "titulo": "Axel Kicillof cerrará en La Plata el curso de formación política del ICP junto a Julio Alak",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN0ctak13Y2RiX1ZqWE8xLXRXb2QybUQ3cW5JbUZGQjZQLVU1R3A3cl9PcmpKaWdXWENTMnh5LU1fRHJCeDFWZ1Y2MFptT2RuVU5hdGlNbGZMSV9ZT01Dbi1FVEZtSUVCcjJrRUh0cWZ2S25USWFmakJRQ3QzWjZHQUV5U1VreEVFSno5OUVVMlZId0laeWJvLURGek5uZlhBcmlGcFM5TGZFLXRadlJ0WTJtWkJXYVZ5NlNENEg4MlpiUnQzMkZv0gHHAUFVX3lxTE83Ry1qTXdjZGJfVmpYTzEtdFdvZDJtRDdxbkltRkZCNlAtVTVHcDdyX09yakppZ1dYQ1MyeHktTV9EckJ4MVZnVjYwWm1PZG5VTmF0aU1sZkxJX1lPTUNuLUVURm1JRUJyMmtFSHRxZnZLblRJYWZqQlFDdDNaNkdBRXlTVWt4RUVKejk5RVUyVkh3SVp5Ym8tREZ6Tm5mWEFyaUZwUzlMZkUtdFp2UnRZMm1aQldhVnk2U0Q0SDgyWmJSdDMyRm8?oc=5",
+   "fuente": "0221",
+   "fecha": "2026-12-02T20:44:00.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "5601d9c1d1a7",
    "titulo": "Crónica de una tragedia anunciada",
    "resumen": "",
@@ -1169,6 +1319,16 @@
    "fuente": "El Economista - Últimas noticias económicas y financieras",
    "fecha": "2026-12-02T20:43:00.000Z",
    "genero": "deportes",
+   "imagen": null
+  },
+  {
+   "id": "d8a3c451d754",
+   "titulo": "María Becerra fue la artista más escuchada de Argentina en Spotify durante 2026",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDljMnJRVVdDYVZid0I4aFNCcFBuMUVEZW5iZVNkdVFGZ29LdG5aSm43WFpiYjVXQ08zdUlBamhPRXZvXzFQa3luWWp3UUo3WUlGdkItbG5ONWh0ZHNMS3RsTjV0ZzZSelJ3VXJsUUI4ZjVQaVN1YkJBakZRN1ZaeWFMa0EtZnh6Ym03N1kzdEVHM2QxU3ZvWjl1M2FLSEhCUFU3OExjaEtmYTItUU1VdzFQeWNqa285Z0hCcjFBOWdTWE1sTWIzN0hNWQ?oc=5",
+   "fuente": "Perfil",
+   "fecha": "2026-12-02T20:42:10.000Z",
+   "genero": "musica",
    "imagen": null
   },
   {
@@ -1222,6 +1382,16 @@
    "imagen": null
   },
   {
+   "id": "746fd5fffb62",
+   "titulo": "Carossi Básquet despidió el 2026 después de una temporada con encuentros en Esquel, Trevelin y Chile",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeW5DZDdma3hnTm50T0hEOWJKR0M5WFFuSjNLUndEbDFlNFl4ZjN3QU1kMzZ2ZzRrNkpZVVhoeG1BVGJrcDhwUFR6ZkVaa0ZnM09lU0JJX2dOUThjUV80djBwalJnOWR0UUZwSUYyVjM3R3hZY1FVMWRwVW5zaS11YzBfRFU2WXdLWnlmbHRXWmtYTnRGdUtUS05kMjk5VURLNTdFd2d2U2Vzb01YU3ZIREx3U0JZeVM5WTlGWW10bUd4UTTSAcMBQVVfeXFMT3luQ2Q3Zmt4Z05udE9IRDliSkdDOVhRbkozS1J3RGwxZTRZeGYzd0FNZDM2dmc0azZKWVVYaHhtQVRia3A4cFBUemZFWmtGZzNPZVNCSV9nTlE4Y1FfNHYwcGpSZzlkdFFGcElGMlYzN0d4WWNRVTFkcFVuc2ktdWMwX0RVNll3S1p5Zmx0V1prWE50RnVLVEtOZDI5OVVESzU3RXdndlNlc29NWFN2SERMd1NCWXlTOVk5RlltdG1HeFE0?oc=5",
+   "fuente": "EQSnotas",
+   "fecha": "2026-12-02T20:32:37.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "d20994d10a11",
    "titulo": "Nintendo Switch reunirá los tres juegos de ‘Gal Gun’ en una colección en 2027",
    "resumen": "",
@@ -1252,6 +1422,16 @@
    "imagen": "https://i.blogs.es/dde363/aircas2/1024_2000.jpeg"
   },
   {
+   "id": "ecbeb7d2b4d4",
+   "titulo": "Puerto: denuncian que buscan construir dos edificios sobre las canchas de tenis",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2h4SEw1Rk82OVpGY2NOUldLWWdBY3pNTnFnbVZ3bUoyaXBtMGhSUUswMERfZ1dWdjlFUVJKcnRwempiRW1XSHI0NlRlQ3JubGoxSXVwdTlNZFNqbFROUHpSYlZwOHJXSndSaGEwX0JPSzRERXgyMDBkTFhlalVhNjJBWHQ4QzZRWmtRS0hiVW9BMTM1cjUzOXZUa3RKMDdLc08yYzhGXzNTMC1OaW50MFBOLW1NOWpyVmfSAboBQVVfeXFMTkNoeEhMNUZPNjlaRmNjTlJXS1lnQWN6TU5xZ21Wd21KMmlwbTBoUlFLMDBEX2dXVnY5RVFSSnJ0cHpqYkVtV0hyNDZUZUNybmxqMUl1cHU5TWRTamxUTlB6UmJWcDhyV0p3UmhhMF9CT0s0REV4MjAwZExYZWpVYTYyQVh0OEM2UVprUUtIYlVvQTEzNXI1Mzl2VGt0SjA3S3NPMmM4Rl8zUzAtTmludDBQTi1tTTlqclZn?oc=5",
+   "fuente": "LT10",
+   "fecha": "2026-12-02T20:29:50.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "ec98290b473a",
    "titulo": "XBOX anuncia cambios importantes en pro de los desarrolladores y los jugadores también se beneficiarán: cada consola de venta al público será un kit de desarrollo",
    "resumen": "",
@@ -1269,6 +1449,16 @@
    "fuente": "República de Corrientes",
    "fecha": "2026-12-02T20:29:44.000Z",
    "genero": "futbol",
+   "imagen": null
+  },
+  {
+   "id": "1e60d7272317",
+   "titulo": "Tras la puesta en vigencia del FAL, la CGT advirtió que es \"un disparo al sistema previsional en crisis\"",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZUpvR1QtSkRWRGFUUFUtLUtUYk43Q1Jub3lCcEwwQW1sNllSeDM2N1hjYXNlSlNUQ3dSdkV1X1dqd3AyRlVRVHRXWG5UVThJbXF2ZjgwTmpXRVBpQTllSmZ5S0JMX2g5dC1ITmFCOURLNjdRZWVQYWFJejlNWTBvVzdaUEV0N1dSZ19jb2paSmZyUFRZN2tENVRtVXpRcTBRbG9ubVBxY2lxc0ZXbThjY0FZOGt6d0Z2dVd5bURuOFIzODJHUWgzVlNoRVZDTlA2dE40bnBscGJUQldFVkxxQmxHazBka0RyeEpRRlBmWQ?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T20:28:54.000Z",
+   "genero": "politica",
    "imagen": null
   },
   {
@@ -1372,22 +1562,22 @@
    "imagen": null
   },
   {
+   "id": "28b27cf96b60",
+   "titulo": "Llega hoy a Netflix 'La bola negra': la película de los Javis que representará a España en los Oscar se estrena en Estados Unidos",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc21ZUHhsR21qZGtaSU13VHFrUXZTa245dXpjUGZzQms4UTFBVWF1TFBjRzdDMDU2eUQycWxVajJJbGlscVVnSnBwYXBKekpvZWxNZ2ZUM3lxNWJYWWh5eUJDVmtFdDJROC1COS1qX3puSnlOV3ZqaC1uRHJRWVZXTDYwQlUzMC1GLUs3UXpsNFB6N1d6UGNHMl9pdEhLS0ZHZjNrUkp2WdIBrAFBVV95cUxOdWVmMDB2ci1Gc0xZd2hSNHI1eC1QQXFxbWx2bU5OQm82NTRYWVZiQ0ROeE80ZWs4cTdFU3lCMWJtTTBRUVlSenN3ZjdhOG9XR08xaGozVS1aeDVLSHBGbUNzQVBzaDRjejVmX3pubWI2Q2ZLazdXbE40dDBIZTJUNk45bTUwTGNvcFhkbGtpQWNtSThYdEtydS03ejZEWnlOU0ROSEIzbzRNYmVU?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-02T20:22:05.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "c06fe5ca677a",
    "titulo": "Córdoba fue sede de un encuentro nacional e internacional de deporte inclusivo que reunió a más de 1.300 personas",
    "resumen": "",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVdCeUxnQTRMVE5Hd2ZUYmZ5LW1VUTBEOVI2ZVFpck1GS01xTHVLMHFMa3NRaHphZ2RaSXhkZnlrNFVkZzlnckhSaU1OS2Y2WXVNaTRZdGY3U3k4NGJnMUNnTUlKSEFYVlZaT0tSNVRHWFpnelBuQm5BU0xtVEQwamZMdjQyX1o3ZzVtUnA1MXNsMHVJME9SRUpSa1F4dW1ZMWtaRnNiOFd1OE1DN005ck93SWhLZXVJcG1sSnlkYnd5RXJ4MldGaU55LXpWSGtDTlgxTVpZaw?oc=5",
    "fuente": "Prensa Cba",
    "fecha": "2026-12-02T20:21:44.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
-   "id": "82f8e463383e",
-   "titulo": "Aprender Haciendo lleva a Florencia Mutio a Concepción del Uruguay para brindar una charla de hockey",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdjc0YTZTTGRKWHVjaGtPTkxHT2NCV0dxM1ZOUXRLd0JLMWRfR1g5a0pyaFNSWFlEM3BIOFdycFdVVzNXM0RrX3J1aEhJaU44bkFLWG5SUjZnMlpIeFhuQXUtUEVRZHh6dVd1TTBHT3gySkxOYWhONFg2ekd6NXljbVdJVGh2RkdULURlVEh4dDFyTmRKSnNhQUdueWdMU0hnTjlUSTVwVDNjd2VnNWtOQ09JcWYxQnVudklYelhFY2dEa2xmWkhUZHpnM2VQLUswMm9jdlI0MHNaZG1BQ0lHWTNFQTV2WHRwV2fSAe8BQVVfeXFMTmJhUlVTQ2NCWGhtU3hkdmJxYUU0ZDF2T0F3azViR2V4UC10azNMVlZkSTVfTnM1MEFTbmlqWHIybUFvN01PVEw2SEdxelFQamVTS0QtVThXY3I2WmNCVGlualRraEg1eXBBS1JKZkp6MUFQLUdGb1VCclhCQnp1WW4wS09sSENUNzFXU1pqQUVQX204SGJDNUlscUVUS2RUaHd5T19aSGhjbkp0RnZQODJiQmpTUmNGWW5GMUhkemRwOVR3QWNUSDlOQVhCMGtYSHJibmRQZzVWWWM3akdJWDZMbHozQ1p1ZE90SFc5TXM?oc=5",
-   "fuente": "La Pirámide",
-   "fecha": "2026-12-02T20:21:13.000Z",
    "genero": "deportes",
    "imagen": null
   },
@@ -1482,6 +1672,16 @@
    "imagen": null
   },
   {
+   "id": "424a1c76540a",
+   "titulo": "Hockey: 9 de Julio y Sportivo Norte cerraron el Clausura con victorias",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXdnSHBUdkt0VkFoTmh2THByM3FSSVJiRk91WWdfRl9SOEQwRFJ4YlFOa0JjX3NQTENjcnJsRHg3bWZQVGhEb20ydXRzV3Z2Ukw4UzFHUXBqUjJGYnRiOFFxcDU5ZnBscnktcFB1RmVWVE1WS3lQUy1mZi1WdkxwSFZOVDF5dEtveWx0WDV6TF81Y29RZDF6Y0ZJLTFaR3lwYkd2OXJRbGdSVHNU0gGsAUFVX3lxTE1Vd2dIcFR2S3RWQWhOaHZMcHIzcVJJUmJGT3VZZ19GX1I4RDBEUnhiUU5rQmNfc1BMQ2NycmxEeDdtZlBUaERvbTJ1dHNXdnZSTDhTMUdRcGpSMkZidGI4UXFwNTlmcGxyeS1wUHVGZVZUTVZLeVBTLWZmLVZ2THBIVk5UMXl0S295bHRYNXpMXzVjb1FkMXpjRkktMVpHeXBiR3Y5clFsZ1JUc1Q?oc=5",
+   "fuente": "Diario La Opinión de Rafaela",
+   "fecha": "2026-12-02T20:15:00.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "99e555022eb9",
    "titulo": "Con pantallas gigantes y música en vivo: así será la Fan Fest por la final entre Boca y Platense en Santiago del Estero",
    "resumen": "",
@@ -1562,16 +1762,6 @@
    "imagen": null
   },
   {
-   "id": "cd6e1c7c256d",
-   "titulo": "Carossi Básquet despidió el 2026 después de una temporada con encuentros en Esquel, Trevelin y Chile",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2ZreEwzb0JNXzU2Z09FbjR0ZDIzOUNNZFpRS0tITkFGblZxUHZEeWZORF9POEtSOE5hUTQ0WDQwQUEtQ01ZVkQ0TVlYMkloVkoxQURaMlRxcGw0eFVfZGxwQ3NWX21EMlNxNEc1R3plQ3g4S1lXbXhQdnVvbzQ0SjVTX3ZZVUZ1WTJGS0tDVzVPdE8yNDIwSWtqdTFWYVdTc2J5SWtldWFnUm11dC1hRkwwSlfSAcMBQVVfeXFMT3luQ2Q3Zmt4Z05udE9IRDliSkdDOVhRbkozS1J3RGwxZTRZeGYzd0FNZDM2dmc0azZKWVVYaHhtQVRia3A4cFBUemZFWmtGZzNPZVNCSV9nTlE4Y1FfNHYwcGpSZzlkdFFGcElGMlYzN0d4WWNRVTFkcFVuc2ktdWMwX0RVNll3S1p5Zmx0V1prWE50RnVLVEtOZDI5OVVESzU3RXdndlNlc29NWFN2SERMd1NCWXlTOVk5RlltdG1HeFE0?oc=5",
-   "fuente": "EQSnotas",
-   "fecha": "2026-12-02T20:10:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "fc474eecf8fe",
    "titulo": "El Teatro Comedia recibe \"Bailarinas incendiadas\", una obra-fiesta sobre las tragedias del ballet romántico",
    "resumen": "",
@@ -1639,6 +1829,16 @@
    "fuente": "Nueva Rioja",
    "fecha": "2026-12-02T19:59:00.000Z",
    "genero": "futbol",
+   "imagen": null
+  },
+  {
+   "id": "2c2ead87c7ff",
+   "titulo": "Con La Peluca, Luis Gerardo Méndez, María Evoli y Emiliano Rocha descubrieron que el cine es la más bella catástrofe",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMGo2OE9meTY5dnlQdThscUhOZXliZkVXLWxrbE1RMk1WSVZwLVNiVzZPUm5wMFA5ejJLb1ZXVllTcllydFhOa2RNamJOcXNMd3JfU0p0NDBhNzFjOUNtQXltbU90VUV0VHRZbTh4QnoxV0tFLW9SZFFNc0dGWkh2VnlLQWtIcU5tWTFvN2E1cUZhNGtGNFQ4dWpUQ3JNbjg0c3h0TUFmNnhiZGRxTGhwWjNOU1otLVoxeXQ0SHRjVllrckxlRjJtQkZfUUxQYjBENG9LZzFCRkk4UWtqN1NSM0dR?oc=5",
+   "fuente": "The Hollywood Reporter",
+   "fecha": "2026-12-02T19:58:14.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -1772,6 +1972,16 @@
    "imagen": null
   },
   {
+   "id": "20b3dcc62f00",
+   "titulo": "Aprender Haciendo lleva a Florencia Mutio a Concepción del Uruguay para brindar una charla de hockey",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUWI2dzU1VjVISzBYbm1La1pRaXowNzJGLU9fRkVpQV8xTDBEa3ZheGp4T1cybEVSTl9zZlVNaUJ4RTcyUzNGVVJPZzlzLUV3UnUxc0M5NFlnb2h4SkQ2a016OVl5TVNHOWp1eEFrWTZFSXA1QmEybEw0M2wwRGZIcUxiTnFLTkhrSE1WaEhNWVJvSm9HbmRsaXhnd2VkRXl6MlZ0ZFZSRzV5azR1d29nZGJVc1lhRFExLUdDWGYyUzJnaVg3UUQzNl9ucHQ0YXRJeTRxWjdEaTM1Ry1uUTdYbV81UjNtNE8zWlh3OXN6ZHNlQ3fSAfMBQVVfeXFMT1FiNnc1NVY1SEswWG5tS2taUWl6MDcyRi1PX0ZFaUFfMUwwRGt2YXhqeE9XMmxFUk5fc2ZVTWlCeEU3MlMzRlVST2c5cy1Fd1J1MXNDOTRZZ29oeEpENmtNejlZeU1TRzlqdXhBa1k2RUlwNUJhMmxMNDNsMERmSHFMYk5xS05Ia0hNVmhITVlSb0pvR25kbGl4Z3dlZEV5ejJWdGRWUkc1eWs0dXdvZ2RiVXNZYURRMS1HQ1hmMlMyZ2lYN1FEMzZfbnB0NGF0SXk0cVo3RGkzNUctblE3WG1fNVIzbTRPM1pYdzlzemRzZUN3?oc=5",
+   "fuente": "APFDigital",
+   "fecha": "2026-12-02T19:44:42.000Z",
+   "genero": "deportes",
+   "imagen": null
+  },
+  {
    "id": "2a560e26a89f",
    "titulo": "La historia de La Tigresa del Oriente llega al cine: lanzan conmovedor teaser de su película biográfica y revelan el desgarrador momento que atravesó",
    "resumen": "",
@@ -1822,6 +2032,16 @@
    "imagen": null
   },
   {
+   "id": "3f0b2ecb696f",
+   "titulo": "Jóvenes futbolistas del programa municipal 25 Fútbol Camp viajaron a probarse en Nueva Chicago",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa1lvekJYeW8wdjZqdldRc3Z4N25JOW9IM0laOTU5NTF3VmFjT2FoNTFJR2pyRGJ0ZTNBc2JjeFlzQVNCd3N5ZkdOX0VjaDJxUTZVeTk3eFRXOE1tY0lyUnBIaWNXdVVfamxsMHAxSlEzLUJLeUJrX0NMY2YtTW1mdmJ5Y0U1T21yZEpVMnVBYlczS29jaEpmWVc1Yl9CZWtibkQ3YUg0a25vVlFTaldCRHliUWQ1UHNFVlNQVzh5bw?oc=5",
+   "fuente": "25 se Informa",
+   "fecha": "2026-12-02T19:41:54.000Z",
+   "genero": "futbol",
+   "imagen": null
+  },
+  {
    "id": "585aacb9d4a3",
    "titulo": "Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
    "resumen": "",
@@ -1848,6 +2068,16 @@
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjNkemlkVU1nLUVCLS1kTDhEajl2OWlfTWtFYW5QS1ZHUVJwQWI4VGlQWWRZNUYycXk5V0c2VDdSWS10ODFaU0lWbE1DQVJjNjhVcm5ra1FZOXVncEF3QWJMel96bThoeVpTU0F5WWtCYjJURzdIRENRNmo1Qzg0UlAtTmV4NEg2MUxZUGpMTnVaWlNvc0RTcnNuU3o4NGFpbmwzY2VQMG9Ieno5OEQ0R1dlRWlHMDQ0eEhRZWlIc2FZdWk0UWVENm9va1FwQkVOS1MxLUo4MU5ISnJteTZDRjJvc1Vveld2SGJ2WURnQzQxcmplVm9F0gGLAkFVX3lxTFBGYkJjdzBtOGlMaS1RNjhMVnBzU25BUnRTOVIyYTZMaHNmb194cV95dnJsbzZFOEtFZDhuU2RhR1JGclVoOWVIY0tnNGZ6MGVsbnQ0alBiaGwyWWoyYkZiTjJLZDB4aXZLRWZfbFZ3RHRsWEZmTm5yOHA0OEEwMHFZbHJiOWh6T3Q1S09zclQ2MUtvNnpwWUlPYzZMemZyRlRmNFJQUENpMWVmYVU5cWRHWEgtS1JNLXFWeWFJclVMV0JUOWMxX2kxbDJuaHZZMmxzMzJlRm0wYjdpbWN5ZUo4MTAtY0RZNTFUaERrMjJWaTJYQ1NxbmxaWlY0TDExNTdjODFxOE1NWWJXdw?oc=5",
    "fuente": "Diario AS",
    "fecha": "2026-12-02T19:40:00.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
+   "id": "2032a77273c0",
+   "titulo": "La Tigresa del Oriente llega al cine: Tondero presenta el primer teaser de su película biográfica",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlFqdk9FekR3NENrNTExOThXdzNHRUtFREpFUDFVbTB3Vm5vWHVfYkF5V2ZCTXBDMEZXYnNvUFJmZy1NSWJIWDdtLUJ2UmxLQ0htQzgwOGZ3OFZaUlZPVFBZcmJ4VHNCWjd5VzNCbk02SVdZeFBBYkFNODhRNTk5czNUWWpESC0xWHZfMU4wSDBCY19pcjBsWmlmand5LXc0dFdUY1Y4WHRTRHdYQm1xbUwySVd2bElQT3phOERVTC1JbUpKRWlZaFltUXYzV2VHX0hN?oc=5",
+   "fuente": "RPP Noticias",
+   "fecha": "2026-12-02T19:39:36.000Z",
    "genero": "cine",
    "imagen": null
   },
@@ -1939,6 +2169,16 @@
    "fuente": "Infobae",
    "fecha": "2026-12-02T19:26:00.000Z",
    "genero": "salud",
+   "imagen": null
+  },
+  {
+   "id": "967238885c0f",
+   "titulo": "Kicillof y Alak cerrarán en La Plata un curso de formación política con más de 20 mil inscriptos",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVDl4bmRwTmpTUUNTdlppQTJsTFJuX3FlbjlZS0dfSWVGOTAwSnZhOW03RzRVYW1WQXJTTkxDcm5YY0lhNGR1SnFBYUdVdWwxV29OXzNrUF85NGdVQUdMUExndDU3dmprLVRlOV82OFI2RURFTkVyamxKazFqajFSbjVOeDRjMmdZV1U2Wkp1Vk5yYjBhOFdQMDFsU21IVUk0aUJDckdDUlRfVWRpWHBBWThJMmdZMTNyQlRSZDJWQ1RKaW4wZWh3bUktX2tiNF92TDM3UU5pLWdsbFZYa1lJR1A0dWNzS283d0g1UUNyWnRXMGFhVDBMZjA4MWo?oc=5",
+   "fuente": "Diario El Día de La Plata",
+   "fecha": "2026-12-02T19:22:00.000Z",
+   "genero": "politica",
    "imagen": null
   },
   {
@@ -2059,6 +2299,16 @@
    "fuente": "FM Rock & Pop 95.9",
    "fecha": "2026-12-02T19:07:30.000Z",
    "genero": "musica",
+   "imagen": null
+  },
+  {
+   "id": "a7dbb2e10500",
+   "titulo": "Vigo, una ciudad de película: un festival con estrenos mundiales, inteligencia artificial y entrada gratuita",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXRLd3FuUkhadzAwZjlYYXRUUkt1eUs4Q0p2MFRBcnBsRXFMSndoTW1qb2FmTzZ2ZVJ2VW1ISXBTQnRXYWhFY096dWRYalNpMmVrdTBkNlpSb2RxM1FRQ0JKcVRRVmdmMVctRERkb25ndlB1eGpFTW11ZGZYVnJTNElTVG1GYXctN3NWTjRkSEpqU1QyVnh2WXVzRFkwemVNaHfSAacBQVVfeXFMTnR1MFNreWJya1dQandzM3NTUkJCRFRpZzNvRmloNkQzeTJfaFVhMnJIWFdBQzFVeE1iLWdKdFZxX1ZaVlFTakNfUlYxa2VGN0dqOExZM1RjekZtSzlZZmQwQUY5SnNNeU5nT0ZNZUg5dGRfLUh5cDA3MGxsWlZnZ1JnU1NaeXhHYjFKMXhXV2lyVURvUXhrNURjcDNWcXhyQU5QdVBoS1k?oc=5",
+   "fuente": "Faro de Vigo",
+   "fecha": "2026-12-02T19:07:14.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -2462,6 +2712,16 @@
    "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4a8/live/4eabf160-e8d7-11f1-a3b9-79c60ec9ab33.jpg"
   },
   {
+   "id": "a7e2aac79762",
+   "titulo": "Alarmante caída de la coparticipación: las provincias acumulan diez meses de retroceso",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2U1Q245WUp1d3B1OEFsRmJFYkNrMnBWU0pCNzN2SXNka1MycXlUbVhwMC12NW9ucjlPeVVPcjZWc19jc3M0XzZsRUZSNmZlXzQtOXJiQkxpcEZwUzZBYXp6cmVOUm1jQXJWM2dBRTJEZVFiczlQQl82OHkwMkV2M3VLWGt0ODdBUHJzZXJtbnI1Q2h4bTBJWGFXRlN2YjlrbjFOd1BuN0V6ZUJaeXhtQ3U3MnBxdm1DOEl1ZGV5UnFOdTU2VG9NTExlSExTeERaZDVVU3Rtd3p1QQ?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T18:22:30.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "ed7606e30f89",
    "titulo": "Se enojó y se fue: Sofi Gonet abandonó la tapa de los \"Personajes del Año\"",
    "resumen": "",
@@ -2512,16 +2772,6 @@
    "imagen": null
   },
   {
-   "id": "37304d44a0e0",
-   "titulo": "¡EN VIVO! Real Madrid visita a la Real Sociedad con la necesidad de ganar",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0xLN1J2elFhemN1ZTF3emoxWEl2ZEVSQXF1cWpfRHo3NW9BSVpiZHR5TGpmMkNaaFJMUXgwR0N0T0hSNFBGSlpVSmw5U1lESFBwYTBTQy1aeW80NVBVdTZzZEtoMHR4UHZUdkM3T1pIaE4xVkJDMU9QUHNTb0g2M0phQWJhMWVTa3k0M2ZJYTBMbzFuOWhDQ0VTOHV0VmhUYTdFMl9QQUNDTlRhTi1r?oc=5",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-02T18:16:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "b5fe7bce923a",
    "titulo": "Los desafíos de los adultos mayores frente a la tecnología: \"El miedo es la mayor barrera\"",
    "resumen": "",
@@ -2539,16 +2789,6 @@
    "fuente": "El Sotano Perdido",
    "fecha": "2026-12-02T18:13:18.000Z",
    "genero": "videojuegos",
-   "imagen": null
-  },
-  {
-   "id": "a91277858d33",
-   "titulo": "Pergamino Básquet anunció el regreso de Leonardo Tortonesi",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZG9jYW5jaTlKa2NDQzZzekZFMkxNZGs0dEhoSm9Rd2M3ZzNFRDdXT0U1N0xmOGVKNERHVDJ2aEZzeEttVm96ZVpWZHVtaHByeFJXdEVkZ1V6MWtRc0pMWmZiUkgwSkY1dnB2N1NoVUFVYXFoaGhCYmt4U2NXaldCbTViWQ?oc=5",
-   "fuente": "La Opinión | Pergamino",
-   "fecha": "2026-12-02T18:12:00.000Z",
-   "genero": "deportes",
    "imagen": null
   },
   {
@@ -2672,16 +2912,6 @@
    "imagen": null
   },
   {
-   "id": "4ca68b30037e",
-   "titulo": "Demuelen canchas de tenis en Dique 2 sin aviso previo",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnRNQkFac1EwWVdIU3RjVko1NnVxTERhRTB4cC1UQUxUMjA4NEhsYy1ncVMxTW15WENWNVUtd25QVDlPWm1PMEwzQ3dnNzZ3Y3gxZ1owTjByYXNsR2s0dmZfMHdkVkt0Tm5OdTY0QllFblhUOWhtTnhhckY0Rk5ubjZhbzZPZWg1d3lOU1hFY2FodEpEQ3R2cEx4WTZUUGtoMUHSAZoBQVVfeXFMT09UOWlhMG80TUxUMnVsSnRhSEtpQUdLM1JoQ2Zyc3RvUG9hZXhWSWNpRVh6R1ZZNS1RRC0zQnU2R1RDcWhWX3dhVFFrUUpjbHBqeGI1a1hOQ1VLbENEOV9iazVhakVYRk5Id21WUTJIWWFLclZCWXF5bTNmR1RQQ1NzcXdQa0x3WFExSVZxRWpjWGwzam0yeDFJUQ?oc=5",
-   "fuente": "Novedades del Sur",
-   "fecha": "2026-12-02T18:03:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "13c737aea2d0",
    "titulo": "Las 20 mejores películas de Michael Caine, el East End hecho cine: de 'Alfie' y 'La huella' a 'El hombre que pudo reinar'",
    "resumen": "",
@@ -2782,16 +3012,6 @@
    "imagen": null
   },
   {
-   "id": "f1143d35dc78",
-   "titulo": "Un medio analizó la elección de Jordie Barrett a Mejor Jugador del Año en los World Rugby Awards 2026",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRURXQmJDNE55Nkg1QXVGNjJnVjRoRWEydW14Z1dNZEV5UDNYN3k2MU5NN1NmQjNPVF9qZE9YN0lRSUIzX3hnbDhLSTFaemtQSll6T2FUVXN3dlpzS3lHUF92U0V4MmtyS216ZEg0MWtsZDV6bXNNMjNteUdBTEhtVkY2dVVFNjQwcjNfYXdSTF9SN1RERHVCMnZKY2dWT2p1OFd0SGJmUDRYVGxzWDNDZjFXUkRMXzNkTWNNMVB2SUtKOWRjVTFTSFZRUVNVOVVRZHNERjFiN3pPUVh4ejZub2J0TGJoV3k3MEZ2QnZSUXpHUXNqdDNUa1Nn?oc=5",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-02T17:57:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "1709f299221e",
    "titulo": "¿Qué tiene de nuevo la versión extendida de Spider-Man: Un nuevo día? Duración y escenas extra para Avengers: Doomsday",
    "resumen": "",
@@ -2799,16 +3019,6 @@
    "fuente": "MARCA",
    "fecha": "2026-12-02T17:53:06.000Z",
    "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "560a4c8b87b0",
-   "titulo": "Hernán Barreda recibió el CAP, el mayor honor del rugby del Jockey Club",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ09OSlpZcmoyWkc4NS1YX1haSmRtQjhYdm5Eejh0T0E5LUhFdmtrZ3hLbUpmS1FKVnhONzB1eEFEOFhfOEVRVXlaa3lVRFF0TEdSRUVOeXBvUDdfRFdBQWRTdTE5Tk5FY21vQ1VWMDBudE9nbmRaRjNxT3BTQi1BNjY1STEyaG0waWZWZnZqNUloX0lNM0NpaVc2Wm1Jbjk5aUUwN01rbw?oc=5",
-   "fuente": "Sur 24 Noticias",
-   "fecha": "2026-12-02T17:52:54.000Z",
-   "genero": "deportes",
    "imagen": null
   },
   {
@@ -2852,13 +3062,13 @@
    "imagen": null
   },
   {
-   "id": "62972d35d9dd",
-   "titulo": "Otmar Szafnauer, exjefe de equipo de Aston Martin, revela la decisión de Honda que lo llevó al desastre en 2026",
+   "id": "ad681639de4c",
+   "titulo": "Milei destacó el empleo informal y proyecta optimismo electoral",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEVFMDNkY2JscVVUc2FzWnotWElCVV9oREVwalk1ZkRVem4zR2hTbnFJaEFTTndubUNrOWcyTVBJQzhwajBiNHVfZDU0WmZkYmNBRjkwVGNia281WnlmbHZnQkZmdUpaMmhETHJLZGFKMnpSRlBoU0dLZ1dZcl9Bc0JQeHFzMHh3UHRXbnJYZWJGZw?oc=5",
-   "fuente": "Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
-   "fecha": "2026-12-02T17:46:51.000Z",
-   "genero": "deportes",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcjJaRHNVZ2N3WDA3SU5NVEd6aVBScjI4dU42MVdjOFZ4NnI2WTVGbV8wdzhxSDBkbUhrNkE0aWczVTA0X0Nrd0RGTEh5OWR1LVdJcmdGRUJOR3FvMGY2eUlZUDN1S1Mwb0x0UzBqWG5MMjNibXgyb3ZwcFdGdzNnUVdYTHVsMV9XWWlvNXFvTVhtTURuZWYzblRSOEtnYzVURU83N29qYVVXSTE2N1NIVy1uQ21LM3JKektOZkd6VHg?oc=5",
+   "fuente": "Crónica Digital",
+   "fecha": "2026-12-02T17:46:35.000Z",
+   "genero": "politica",
    "imagen": null
   },
   {
@@ -2882,16 +3092,6 @@
    "imagen": null
   },
   {
-   "id": "e2f3a4942fc5",
-   "titulo": "Directivos de Tarucas y Sudamérica Rugby visitaron a Acevedo de cara al Súper Rugby Américas 2027",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOW43Q3NidFlMOGhiSms3cjg1YzQwVXNkNVdwcTRqd0FoZGpjNFJuejI4T0RfSWN3djNCX0VPMm91X2F0N1VyUnVzdHpUS0dkRlYxRmpob0RuUWQtc2t3a092SU5hOTFTOXl6bmhGWXVkVl9LaFRGVmg2RmpBSXRsNW1ZR0NNMGExNGdBcWdEdzlmbTR2NElTaDdFaXJpWER0TFFkYnB0eTB0aXJ5eW14MHdvZ3FLNGRrQVZDMkU3bXpmVE4zUWZ5UGxfUF9IbWVBVVJPbzEtOHI?oc=5",
-   "fuente": "Tendencia de Noticias",
-   "fecha": "2026-12-02T17:44:00.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "391abc61626f",
    "titulo": "Supermercados Toledo agoniza entre góndolas vacías, caída de ventas y un pedido de quiebra",
    "resumen": "",
@@ -2909,6 +3109,16 @@
    "fuente": "Martin Cid Magazine",
    "fecha": "2026-12-02T17:41:56.000Z",
    "genero": "videojuegos",
+   "imagen": null
+  },
+  {
+   "id": "a8eaa8b4aa50",
+   "titulo": "La Tigresa del Oriente tendrá una película biográfica: mira aquí su primer teaser",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1hDN1hNcXhCSm1XNUZ3dnRTQWNuMW1KT25UN1UtVTZJaTZjWEVqR1BOZUVyR2Q2eUpmUzlHaEFvbVJRNy1lMnppa2pXeVBhYVd4UVlwN3dzT090a1lKNVVYa0gzZTZWN1pFTHVnczMxWElpcVdDYnJyRGkxUzZwODFQNW1GUzVWYWpXQ0pob3FiUHVjZ2taQUV2SHZjVHVaenNOZ0g1MTY4cUdfUG5yRDVNSkNGa2VQT2FIc19HONIB2gFBVV95cUxPb2lWMVdqYzRNWE5OZ0R6V3FBbXVCVG5maDlTWWtKZEpzSHBZYktuaWF6Z2RSWTRNQ2IzTGJmalkzNERJMWUxc2xOME81ZlVDSmJFb3REcWJIYm83Z0lTNGo3VjRfZVpaQWFNdUR1Umx4cE83Nkg1NWNoOEk3WndUVU1TclZNNHdBU0hUQ2g5ZS1VTWJGRnFVa1g3aEl1bG03Y3pveWh0SW5CNTA4c0ZJbnN4QkRHM3IyR3hPNXg2bGhDaHJkSDlGejZMeHJOcjdFM2tBYTlCZGc0UQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02T17:41:00.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -2952,26 +3162,6 @@
    "imagen": null
   },
   {
-   "id": "561d75cf9ba4",
-   "titulo": "Colapinto cierra su gran 2026 en la Fórmula 1: días, horarios y cronograma del GP de Abu Dhabi",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFhLbTlPdTRQenJaallhZ0NSRG5GWGRTNFdnY01zM25HNnA3NUtCaG1ISFctd3FpT09qWUJoM2tjbGY0M2FLbnVUTnNJbDRIbzFWekxScGJuSWRLY1dlOHhjWGp5aVVCRTVUSkh6Z0dadDZIT0RYeklkeGk4a3c1YWRYbEppT2tkQ0pxSTVzYk1aclhuNV9rQ2RfTlJDR05WdE5sdTl0VXh4REl3Wm9VOGN4NXBFU3ZwZTVMcFlVTGVaVkR2YWFwaDZoLWd6dGI1TE1wU3VtWUUtdmR5QklxNUFnd9IB6AFBVV95cUxObnRJbXJYVUExUUlmQjFMRnZsZ1lqVTQ5QnRmTjJTcGxVdDljNl9EeWVsSTNxMC1fZll5TEszblVEMVFEZFdRX2hJVDFvMTBhS2VqT3o3WjkwckstcWZxemUybFRTTWVPaGRSNHdFNWRVVlpUT3JNbFlIaGx5Xy0yeTZQakI1Rk04TFZ6YWhHd1drNDVrcUtzcGZrYzMyVjZ4QlJjc1VvM0Jjb09VTFE5MFVoMjJxQjZpeDJBMnhBdW5sYTdfUVpxVnp4TkxlLVBmZW41VXlUenFVTFZ6d0VSbWFBblM1ZFlx?oc=5",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-02T17:35:32.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
-   "id": "a8eaa8b4aa50",
-   "titulo": "La Tigresa del Oriente tendrá una película biográfica: mira aquí su primer teaser",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1hDN1hNcXhCSm1XNUZ3dnRTQWNuMW1KT25UN1UtVTZJaTZjWEVqR1BOZUVyR2Q2eUpmUzlHaEFvbVJRNy1lMnppa2pXeVBhYVd4UVlwN3dzT090a1lKNVVYa0gzZTZWN1pFTHVnczMxWElpcVdDYnJyRGkxUzZwODFQNW1GUzVWYWpXQ0pob3FiUHVjZ2taQUV2SHZjVHVaenNOZ0g1MTY4cUdfUG5yRDVNSkNGa2VQT2FIc19HONIB2gFBVV95cUxPb2lWMVdqYzRNWE5OZ0R6V3FBbXVCVG5maDlTWWtKZEpzSHBZYktuaWF6Z2RSWTRNQ2IzTGJmalkzNERJMWUxc2xOME81ZlVDSmJFb3REcWJIYm83Z0lTNGo3VjRfZVpaQWFNdUR1Umx4cE83Nkg1NWNoOEk3WndUVU1TclZNNHdBU0hUQ2g5ZS1VTWJGRnFVa1g3aEl1bG03Y3pveWh0SW5CNTA4c0ZJbnN4QkRHM3IyR3hPNXg2bGhDaHJkSDlGejZMeHJOcjdFM2tBYTlCZGc0UQ?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T17:35:00.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "dd67f18bf8a3",
    "titulo": "Los casos de dengue crecieron 1.200% en el mundo: por qué el mosquito tiene más tiempo para transmitir el virus",
    "resumen": "",
@@ -2979,6 +3169,16 @@
    "fuente": "Infobae",
    "fecha": "2026-12-02T17:34:00.000Z",
    "genero": "salud",
+   "imagen": null
+  },
+  {
+   "id": "fbda08b5c1b3",
+   "titulo": "La escena inspirada en Orson Welles que se coló en una película española del franquismo",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjhtVUVHZE5LNmhPcHJQTW5SNFprdUlMNlVQeFdtdnlxR1U3Q04zYmFpNHhNUVdpSWR2bVV4R1BESWt3WFJVemgxRUFGZS1HcnRpQzJxaVMxeEJMTlh5aENFZ01RLWRFcVVWNWg5NFVIc25KdDNFZlZYRUtZTmo1RktyR3dXSlBjenlWR0VGUVB3TFFLTUs2RktUTXdVSDNqZnFtNVNLTGYxbWpsM0dBeVR5S3M2ZlladVl2eDFaWFpCTk01MU1kRFZSSEs0QXl0QjVvZFV6bDDSAewBQVVfeXFMUFgtT3pNN3dFeDlSRm5HUkJfUDV5Q0JRRnNZc0dPVk0wWi1QekpGZERNYzk4NG9WUW9sMHVlSHJ0U0NhcVlWU1Nub3pYajFQYURxT1F2Q2htcE1OV0tPWVYza05vNWp4TGgyMjBTdEtyWEJYaDRTc1ctY0xBR3llYWFsejZjTUhnRUlJVHo2MVRveGZQQ29uV0hwT0NSUXlnUmpEOERHYjNvZGhQRFBlekI2OXpVUUFVd1lUd0p6LVJ0Wm9ZR055dUxFbGVvUUc3aXEtWEQyOVVnVTZhN3M4MFNMbkhudFduakVvaDM?oc=5",
+   "fuente": "Cadena SER",
+   "fecha": "2026-12-02T17:33:56.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -3062,6 +3262,16 @@
    "imagen": null
   },
   {
+   "id": "185eab56e3f9",
+   "titulo": "Susana Giménez habló de la salud de Mirtha Legrand y contó si irá a su último programa: “Tiene mi amor incondicional”",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS19hMkJVREdFcUJuZ0wyS3k2NTJpVk1CSHJ0NzVON2dpWVppay0zM2VjSndKU0RFSDRqak5teVQxc1ZlMjJuMmVpeFM1bUVaNDROSE5NdG56UUVzS1BhNUM1QV9Ydk5FN2dYc2lCTHNiZUs0dkZWbElKUXVHLXNfUDVCdGdncjc1VFA5TFB0WndYMTRXYzFySUtRMVZqRzEwejVGMjc2ckNjV2EwcTlRWE9SN1dLOS1WYVQ3UXdjdG9CMkRqdXBWdVdUQ0k3T2RpTzRmbWctRkRNWGVzcEpWaUIteDlvbEhEUmc?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-12-02T17:30:00.000Z",
+   "genero": "espectaculos",
+   "imagen": null
+  },
+  {
    "id": "dffd3bf69258",
    "titulo": "La historia de La Tigresa del Oriente llegará al cine en una película biográfica",
    "resumen": "",
@@ -3099,6 +3309,16 @@
    "fuente": "TN",
    "fecha": "2026-12-02T17:27:14.000Z",
    "genero": "musica",
+   "imagen": null
+  },
+  {
+   "id": "3abeb50f675d",
+   "titulo": "Cuatro osos negros del Himalaya escaparon de su recinto y mataron a un cuidador en un zoológico de la India",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc2ExZloyeTZlZTlYeElaNHBISjdQdDhXTVZKa3d0RV9SM3VfNV93ZWdWMWY5VWpOczJIWFRjbFMxLTY3UElsOXJmT2M2dUZpc3hFa1F2aU1BWFQ2RjBKNGNRSWpWWEpURWFkMjdEM3F2UWpLTjZBTFRxNmlVTEVKRF9xOHZBVDdleFd6VWE3TTQ1QmhwbTFlSW93QkZma2ZBUWRrQU5SMWZYX2ZMalFqWFRaZXYtVTlWeGwtWVQzQndHNlZJZzNyMWxPWkdkTEFfRXdUZXdkTjRaNmRjaWZpa2dNYldFbWUzOERhbUwxdE52WjhaQ3lCbGdEdGZFdmfSAf8BQVVfeXFMUHNhMWZaMnk2ZWU5WHhJWjRwSEo3UHQ4V01WSmt3dEVfUjN1XzVfd2VnVjFmOVVqTnMySFhUY2xTMS02N1BJbDlyZk9jNnVGaXN4RWtRdmlNQVhUNkYwSjRjUUlqVlhKVEVhZDI3RDNxdlFqS042QUxUcTZpVUxFSkRfcTh2QVQ3ZXhXelVhN000NUJocG0xZUlvd0JGZmtmQVFka0FOUjFmWF9mTGpRalhUWmV2LVU5VnhsLVlUM0J3RzZWSWczcjFsT1pHZExBX0V3VGV3ZE40WjZkY2lmaWtnTWJXRW1lMzhEYW1MMXROdlo4WkN5QmxnRHRmRXZn?oc=5",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-02T17:26:38.000Z",
+   "genero": "mundo",
    "imagen": null
   },
   {
@@ -3192,16 +3412,6 @@
    "imagen": null
   },
   {
-   "id": "4c9fb34885d9",
-   "titulo": "Experiencia Audi con la Fórmula 1 desde Argentina",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm42VFI3dUdidzY5aUt6OVV6RzBTWlVsZVRTRDExQ0c3QlRlNkN4MGh5bTdaaTFpMndYZEZackYxYWJRTllzOEQzY0EtOERPUkotYzF2TEoyTk9HYU12RVE0M3hIMFV4Q3RTSzZ2alR5VkFTd3V1bzJGWE93RXQ2ZA?oc=5",
-   "fuente": "Campeones",
-   "fecha": "2026-12-02T17:19:51.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "0df90a8bebfa",
    "titulo": "Calculá tu aguinaldo de diciembre 2026: la fórmula exacta para saber cuánto cobrás y cuándo vence",
    "resumen": "",
@@ -3212,16 +3422,6 @@
    "imagen": null
   },
   {
-   "id": "8a97dc95c099",
-   "titulo": "Verstappen, campeón de Fórmula 1, correrá en las 24 Horas de Daytona en enero",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUh5S2E2UURPemd6QWJXeHc2WG44WHdreVJqTkc0czVtdFRscmNFQkNxRzg1Q1UxaUFoR2lNQmpfU1ZDOWI1WmtONWhoOHJuakFSZ3ZiMVlORUR2ZTQ4eU9sS0NkcmJRM1RpNElNRXpubjNQVmhTNmlQVk80WmpBVXFwTWdyUXdPU0l4ck1iV1JBM3FMMjNDMEI2c2otRkd1?oc=5",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-02T17:16:58.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "b7832f726072",
    "titulo": "¿Quién perdió más? Estos fueron los mayores fracasos de taquilla en 2026",
    "resumen": "",
@@ -3229,6 +3429,16 @@
    "fuente": "La Crónica de Hoy",
    "fecha": "2026-12-02T17:16:20.000Z",
    "genero": "cine",
+   "imagen": null
+  },
+  {
+   "id": "f0b19fdc56b1",
+   "titulo": "Marcelo Tinelli se le plantó a Jorge Rial por su fuerte crítica al cambio de look: \"Esto...\"",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDM1VGhFMWxfRmFpb1F4dTVTWGF4M2pkNlRGWlRPWXQySVZjQ09ydGg5RnlEYzNyTl9TU2tqYy16VjBlRmpXZ1p4V3Q3QWJuekRfb2hNRWZTS2Y3R1RSMVotVEc5SVBUMEpjYWg1M0VkZ3VBU2pWX2pvOGNyZWNlWVVyay1PbF9JSDBlWGdfYWxnZ1pzVllRVktnT05tVjNya3JNa2xvS1dxR2pBNlBCRlhHamVIRWo5OEHSAb8BQVVfeXFMUEx2eGFPODJCSm91Vm5UZVB1SzVpdGw2R3BWU0ZhblFBczZ4eVlzSE9pYUI3cEprZllwQ3JYSmktX3F3WWRLbHlmT0tRdGs3TmZXMVM2Z2daUmRNOWFjdGF5ZTNLUzctTkI5OUVyOFVTQWdrb3pBZkVZLU9CNGdhbVM1U0JjWXdyVTVZRkMyRlhlTnZ2ZEIydjhCOVYyTjhEekptU2tvUkpUSDRzVjFNcXpoSDVpZkh1b09aX1hibm8?oc=5",
+   "fuente": "A24.com",
+   "fecha": "2026-12-02T17:15:46.000Z",
+   "genero": "espectaculos",
    "imagen": null
   },
   {
@@ -3282,6 +3492,16 @@
    "imagen": null
   },
   {
+   "id": "0917bec39fa1",
+   "titulo": "Arnold Schwarzenegger regresa al cine navideño con una película en la que interpreta a Santa Claus",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelphTnVDSF9fS0dNdGdWOTVuOVdkUkNVbzlFY3lDTmlobFcyZ3pqRkdBVENCdGMyVjEyOVVGRGNNQi1kWDc0VmR0WmQ1WFVFODV2cHY4QzZxdWdJZUVlR3hJLUoxZldYcUsyV0xraV9rODljbFpYZ1NpZ3NxaXhWbGFSNFBXdXJYRXVyWlpoV2RpaW1odE1Ic2VueHR3WmhWdHVISnZVMlZ0ZWFfSGhHc19VU0tIa1RWLXhsSnQ0QnUxY1NTdlN0WDYyaDRMNk0?oc=5",
+   "fuente": "CRC 891",
+   "fecha": "2026-12-02T17:09:19.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "e32975b1d84b",
    "titulo": "Se anuncian nuevas funciones para Pokémon Pokopia Pase de Expansion—Parte 2: Accesorios Asombrosos con la moda como protagonista",
    "resumen": "",
@@ -3309,16 +3529,6 @@
    "fuente": "Nintenderos",
    "fecha": "2026-12-02T17:03:47.000Z",
    "genero": "videojuegos",
-   "imagen": null
-  },
-  {
-   "id": "658e817bba7b",
-   "titulo": "¡El mejor rugby en Disney+ Plan Premium! Agenda completa del fin de semana",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUR3T0pOUTkwZnVjcGZkazdYc2dDakRKVG00MEJ1NzBCMXFTU2QxS1JlYU53SDhsd2gzLURTZUtHNUVDRHo4aFhlMFBHNUZrU1h1NzJUT2FGajV6ZWk1ZEIyVmoxb1ZlQWp5S21BWFpEYlVPUkxiZldUekNaTTdtaW9KcW1WVS1IV0oyMXVrcHlQNm1kekxmSDFpXzEwaTMyYnVDSFhEVXBMUQ?oc=5",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-02T17:03:45.000Z",
-   "genero": "deportes",
    "imagen": null
   },
   {
@@ -3382,16 +3592,6 @@
    "imagen": null
   },
   {
-   "id": "a224cfab6e67",
-   "titulo": "Rolex y el cierre dorado del tenis 2026: tres torneos, tres coronas y una marca que late al ritmo del circuito",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSb1poTWpILTJMcVo2UFdoN0NXdE5teWQtTG9MWXFEa3hQbzYzdFJ4RVJuSXFHaWJhdUVXbFM5RUVvS1NSa0RjZ2x1OFMxdmxENmR3WUxlbkVWWERucXZTREx4RGF3ZkZxNGR2QXE1Nlp2bUFySFRlQ3FoaFNzMVBKQk1RZExfOHMtZmtUajgwWEZNVlJkVEZfTEs1dGhKZnNzVTMyWDhBaEZUT0Fjb19SMWlITkxVZnl1WUJWeWVvRUtEYW5SdHBXVnA4QnNMSkpReHpka0UwVHVNZlE?oc=5",
-   "fuente": "El Planeta Urbano",
-   "fecha": "2026-12-02T16:56:34.000Z",
-   "genero": "deportes",
-   "imagen": null
-  },
-  {
    "id": "870e66971aa4",
    "titulo": "Eduardo Duhalde tildó de \"mufa\" a Javier Milei",
    "resumen": "",
@@ -3409,16 +3609,6 @@
    "fuente": "Infobae",
    "fecha": "2026-12-02T16:55:00.000Z",
    "genero": "tecnologia",
-   "imagen": null
-  },
-  {
-   "id": "a91613d1d210",
-   "titulo": "Leo Tortonesi vuelve a Pergamino Básquet para aportar experiencia y liderazgo",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVNrRXZ4VEh5UnBkeHh3RHhYTDNtSThRcG5ibmFVMDVpVkZWR0ZfM09TbDdrRzVDdXduYUw4OGcwZ0QydU9FZFJsT0ZiazZEZDFlVEhDSTZ0Z1VVV3piUEZmZnpySUoyVEE4TWhsLTRRY3R1WkotWkhjWWI3ZmtyTHJtZFJ0SHZqdUVPdDJZZ3B2S1p6eHpDVHZOUjNRSWtTVi1zTlFPbjFwcW12cm1OcFYtSE15LTEzQVFzMjVRZnZLN0JCbGc?oc=5",
-   "fuente": "El Tiempo de Pergamino",
-   "fecha": "2026-12-02T16:52:07.000Z",
-   "genero": "deportes",
    "imagen": null
   },
   {
@@ -3442,6 +3632,16 @@
    "imagen": null
   },
   {
+   "id": "c9560ae15746",
+   "titulo": "Chile respondió al Gobierno sobre Malvinas tras la denuncia por un vuelo sin autorización",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSjV0QWF4ZzFvWndMVndmZFJfVm1CLXZVSkt4ZHJGZWgyY0lxVmhKS25TdWdqNVJGanNRb0YtMTRvT2h0R3BOWlhDX0RkNnFWcHhOS2JMdmJNVUJGS0NVeTlhSEk2SUdBZWx3eUoyUjZJSnhVYmNlNHROcVg5eE95ZmRkSkZMY0tmbFVvRUhJOXNxMXYzckhsTl9aNlQ3UWxWRE5DcFZRcFFqaFNXR0U3WEpCOEhWSGRNdG9Wa1BHNFdBQU5OdEVWQmRiTC05ZVczQzI5TzRmb3JSbFZDX0JF?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T16:44:57.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "b52c005c0e22",
    "titulo": "El luminoso cambio de look de Pampita en medio de su vuelta con Martín Pepa",
    "resumen": "",
@@ -3459,6 +3659,16 @@
    "fuente": "Infobae",
    "fecha": "2026-12-02T16:42:00.000Z",
    "genero": "ciencia",
+   "imagen": null
+  },
+  {
+   "id": "67525bedf5e2",
+   "titulo": "VÍDEO | Javier Bardem confiesa cuál es su película favorita desde que era niño: \"Le dije a Spielberg que me debía mucho dinero\"",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSnBkWXJ0VndVcnF2emUwbW1MUUdxSG9QenVuV0FLNERoeXRCbm1rMk5MVlhHQ01iNWV3OFVfSER0MHNQU3NxOUFScGFPR3NSNm5jZU9sQ0l5MzZncmE3d2t4NFdscUgySkdEQ29lbk1NWWRleVpUYWFqSU9UUEViSmJsblpGVFFBOEdRVHhpY1dQc2U5SEJiUHgtVkVXRDVaaHF1OWVCWTNKTGtlVWN1MTJsN0NrWV94Wm15amh4Rkh1VmgteHFzT3JVVXdIQmZMRGt5YWJ6X00ydnpoYm5UaWQtblRtY281R2lQc3RtSGFMZjBOYXJnQVF6Y3dhX2VsaWVEYmhXM3M0MlV4SVlqa9IBkAJBVV95cUxPUWJZbGUxWkk5U0x0ZzhvMmpVS0NKOG1RcHdyUGx4V2VzOXNSOWxJWDdHZ19aa0dEaEhhTkFWRktWVVBpNGVqbFpSNkx0aFlmVmozaGg4UmhJQUZYTTlGd0hvN0dUWURJX2E1SUduTkg0T1FBLWNnLXJIallwM1o3bWotYzF1Qk1yQUhXdDU2Tm56ZlNOeGJWdkQ2OVYwdmlaWFNNSGc0S0t5VjFfSDhhQ1dMUExwOTRURXRuVmZDQ0QycGs4WmlXX3pvS2RmZE1CeE50TjFMWGl2bHFQdVA2cE40andWVmxELUV3VWhHeUI2RFh1dnZ6M1E5YkFaT21qXzFfTXQ5UnBOeG44QXhqUA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-02T16:40:43.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -3490,6 +3700,16 @@
    "fecha": "2026-12-02T16:34:43.000Z",
    "genero": "mundo",
    "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6791/live/1c0ccc10-ee6e-11f1-b90e-97940d1d4fba.jpg"
+  },
+  {
+   "id": "5580fd9bae46",
+   "titulo": "El Gobierno recurre a la última instancia judicial por la expropiación de Aerolíneas Argentinas",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXlfdXJEQ1NHWUZKZWZuOGxEMDA5MmJyLVRuQ2V1YlZlUjJ5V2ZWODhOWElYNnNJTDkyTWFsUGxpdkxjYnVrYTRRV3VuSG0zcnQ3U0FxTjVlWTZOek4zc1VTekttTVhBNFotRHdzbWJubzJsX1l3djB5N1hidHdkMjJsVnBxSFVkZnpyLXVMV2xhN1ZVLXo5bkV6M1huempZT2V5UmhDZ0t0LThZMkxCN2RwSWhIQklQUjNnZ0NOZWkyUGQyYV9NZkRlTdIBxAFBVV95cUxOeVVMaHV6dkUxQVlYanlFcUZTTGNDYjNJUXdkUTczSzd0eVRRMHJTRXRGRjN2UTVKMVRZYnQxME5nc1JhNVYtTmpydl92SnUwVmd1clRoZm5za2ZfNnc1YmJDVVgwbk5tc2dVN29vbl9fbjJFbFNrMjdmbEd2eXlyOXNzM2hMeENlZ2N4OTc4YWJOUWNob2R4VTRGcmdGdWtPYXc2emd1QXkzeTJDXzBSOWM2amZkQkhCRkU5c1ZlWjNyNXZS?oc=5",
+   "fuente": "Elonce.com",
+   "fecha": "2026-12-02T16:32:25.000Z",
+   "genero": "politica",
+   "imagen": null
   },
   {
    "id": "ab0303f28f0f",
@@ -3612,16 +3832,6 @@
    "imagen": null
   },
   {
-   "id": "92cc73e6b0d7",
-   "titulo": "Suno lanza función de remezcla con IA para música navideña",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjZ5bFA0bDNNak1JSzVWajhVOEpKV203QUt1TDUxWFRxX0FJMG1ESm5FUXo5V09LdWZvRHhwUEx1WHNSX2J4WFRnZVBHWFJONjNmU1pDTjVYdG5fSER1ZlhkVlVMemZ6bjdSUVFVcHNjTnBSMzV6Y2FmdUxLYks4NWV4SmVrOG50QWxyWlFWVTJvS1lYek9vbE13aUlpNzgyendjbTRPT1NvaFNhZWpia1F3?oc=5",
-   "fuente": "Billboard",
-   "fecha": "2026-12-02T16:04:20.000Z",
-   "genero": "musica",
-   "imagen": null
-  },
-  {
    "id": "10ee656f4ac7",
    "titulo": "Wanda Nara y Benjamín Vicuña, ¿juntos en el cine? Qué se sabe de la segunda película de la empresaria",
    "resumen": "",
@@ -3642,16 +3852,6 @@
    "imagen": "https://i.blogs.es/a7b49a/portada-dots-chatgpt/1024_2000.jpeg"
   },
   {
-   "id": "62f2c5089611",
-   "titulo": "Las Grutas inaugura la temporada de verano con un recital gratuito de Valentino Merlo",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTc2RkxSSkQ1NlZqSXVRSnQxM0U4aElRQzY3cFpLVldjNG5KR1pBclhpX0FzSlJibTJ2YTdORDlnYWZpMFRFWnJuYlRkcFdlLW4wRGdIWV9VX3pSSmNoUzBlQ040OXFpRUZTZDhJdmRTOGo3MWpqeHFPd19UM3ZBVWE4dnhRemZfU0I0NkVSTWhGX2pqSzFqb2xFTFh2Vno3LVJ5U3VXdWNEMUY4cDJIYmdLSlhfTkNVTFRXQ1N3UHkwQVkxT2ZVV0VhU25yOFk?oc=5",
-   "fuente": "Red43",
-   "fecha": "2026-12-02T16:00:14.000Z",
-   "genero": "musica",
-   "imagen": null
-  },
-  {
    "id": "0b17cc1b5037",
    "titulo": "Cuánto cuesta morir en Argentina: precios de sepelios, parcelas y cremaciones",
    "resumen": "Los presupuestos varían según la localidad, el tipo de ceremonia y los adicionales; las coberturas anticipadas también requieren revisar la letra chica.",
@@ -3669,6 +3869,16 @@
    "fuente": "MDZ Online",
    "fecha": "2026-12-02T16:00:00.000Z",
    "genero": "videojuegos",
+   "imagen": null
+  },
+  {
+   "id": "87a27399ac57",
+   "titulo": "Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmRFdzR5VU5xb2pRRG5JRnEyUGdOUjlfR3Zxa05WeWZGMXNZenNGY0Y2NlRwQnpXZGtEbDhiZnBmaFIzYmtBb3VmU1dmdWZ4eHZyOURVWDFXeWxTeFBxYUhzdHNaZ3F1RklmWUt1aGtiMm9XMXByMTF6RWdlaGtqWG56MzIxc0E1OWVveXlZeS1zSW80RVVNc0xpUWc4bGx2MXk1ZUpUTFljY1p3bVlxQWFXT3pZR1luUmZZaGNicTlMTVJuTEg3Ry01QlZOQnBWRTE5d25TVGQ0WGZ5MGhENW5YMl9LTlA1REtOWmlRLVFpd0ltN2FHeURqYmzSAfwBQVVfeXFMTjRmUFZUMmJ6N0VkNlE2empIUGlEaXNOakp5SjRYZTVWSHowT2lWREhYc3RqcEJrcE5wZ3hyMEdORjNqY2lvZ1NndEtBb0hDbGRRQ1gybzhNZFZhdXpWZ3hJeDc1R05tQ3J4bEZMVTczZmh2RGJUZjlqT2REbnF3b2ZtNDJVLWQ1MktUUTl5NWVWWkZpNFBmYTFuYXljc1JkQVNOenYyZE1uZmVPenFoRW1oRlFyRl83NkRxU0F4WklSd0VBYXVNdGxYLUZEaV84Y2FIMl83a18teGNCN0ZjLU9aY3RkanNVa1VXN0xqSV9OdFl1SHVsb0c4Q2Zh?oc=5",
+   "fuente": "DW.com",
+   "fecha": "2026-12-02T15:59:56.000Z",
+   "genero": "tecnologia",
    "imagen": null
   },
   {
@@ -3862,6 +4072,16 @@
    "imagen": null
   },
   {
+   "id": "1194a89ae38f",
+   "titulo": "NUEVA ENCUESTA CLAVE PARA MILEI: recupera respaldo, pero hay un dato económico que enciende las alarmas de cara a 2027",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV0FhN2RfaTBjdUxrZE5ZbF9XY0Q0MHBDMEItZVYzNXRtV3BEbFZ2MGVFX1V2U2xzM3d0clNxYzdZcDB0eVhWTFdtM2ZoTS1MdXQxRkg4dlJOTkYyaU4xQVRkRE95VWt3LXZyRDJBa0JyRGkwLWlMbGlTUXNxQ2UtSTJtUW9KdEZyQWE1M0xjRVMwaTFFWmEwdGRFV3AyVWFEdFZFOVRaemc5ZUZEYnZxMmtUVXRCdUtCbnZqaWZneGlSaGFNUS02eUxleXhRZURPOHhYTHJiUdIB3AFBVV95cUxPdEZzRV9YUHlXM1g5c3dpRTBLakVJNlFfcWMxS0dVelZoQjZRYWtoZDNnOEdKa3g3Rlg4OS1UTjJZcmtMaDVWN1pXanVTYXpTTlh5SGpQR1Etc1lkcjJkRE05anVtN3dROG1uVFQxN0RyaF9IanBEWi1tNy05MERtOU1rWUhUaWpNMEdUcnBfYjdmUzRNVW1iSGxDb19fbGdhQ2xrYVlNYnRGaEtEUFdIY3ZUR3p2WmZueUxxOUxITks1SWJpY1Uyam5Gd3NlaG9Fd1FoQnN5MjhpR3d4?oc=5",
+   "fuente": "El Economista - Últimas noticias económicas y financieras",
+   "fecha": "2026-12-02T15:09:00.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "779e47abffe0",
    "titulo": "Hensen Huang negó haber compartido información confidencial con una presunta espía china y defendió a Nvidia ante el Congreso de EEUU",
    "resumen": "El CEO de la compañía tecnológica aseguró que nunca sospechó que Alice Huang tuviera vínculos con los servicios de inteligencia de Pekín y afirmó que tampoco recibió advertencias del gobierno estadounidense. La…",
@@ -3972,6 +4192,26 @@
    "imagen": null
   },
   {
+   "id": "4a56ea89fbbe",
+   "titulo": "La insólita decisión que tomó Alex Caniggia con Melody Luz tras la polémica por sus dichos sobre Wanda Nara",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1Jsa1RYd1NsMmZkWkdrRnVYSUNINWd1U2NUaUY1aXZuOUhqLVloLWR5SjRseDBGR3RjUDlEVHFaVDQtdi1oUEtZam9uS1Y3aUdvY3lPeEg4djdpMDlSYWdlbjVVcEVDck1xRnBVMC1hd3NxaWpLbkNmTGxrYnBheEFLV1p5UExCTnIwYkRCdFgxRHRYUmJaVmt5NnIxUVdzQVdETk1vemVXWFgwSFNGOVV5bm9XYXIzT0JLd1VxeHNWX0x3bmc?oc=5",
+   "fuente": "Pronto",
+   "fecha": "2026-12-02T14:58:58.000Z",
+   "genero": "espectaculos",
+   "imagen": null
+  },
+  {
+   "id": "27b6bcf987a8",
+   "titulo": "Milei condiciona el acuerdo electoral con el PRO al respaldo en el Congreso",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGZFUWlyZkdjelZUTEhhdGtkQllJVS1ZdVlYUzJrU295T3VnVmhaVjF4eUNtZU9KMnY1RzU4emo3VXRQaE9UQU9mdVR6MjJQcVQ3NUlVVmVxaDVKY1VsWUxXV1ZRazAtc0U4TmROTm1UM3hGUGRMUmN1YnR2NHBfN2x5aVJnV2YwU2lPRmVjRU5Ma3ZlcTFPZTFpOGttNzd4TFhUTzhGWXJJYzQzU2RYNndyVlNpWEhhYTNQSlFKSERnNWtSbEdqSl9aUTA?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T14:58:35.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "949178cf3759",
    "titulo": "Rubio alerta en la OTAN: la guerra en Ucrania se \"metastatiza\" hacia otros países aliados",
    "resumen": "",
@@ -4028,6 +4268,16 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR0ptSGFBbUNJa2NUVU9vcGJoRklxMHFKV1lfcVBXdURsWE04dFA4T0x4T0xLMzMyRGxWQW45azQwLXQ2TjFFVjVkbXZuZWhiMENDS3VqY0FkMHZweXBjVmFldnRMczZPZGdyUVFDSnlzSTJ0LTh1NjJoVE8zMWJnMVh4Umhqem9TdzFWcTZVTjVuQ0Ywbzd2b3VtMzV6dFlIcUlhNTdNOU1HNWs?oc=5",
    "fuente": "Cine O'culto",
    "fecha": "2026-12-02T14:52:57.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
+   "id": "b05c45f5a5a8",
+   "titulo": "Minh Hang recibió el premio a la \"Película vietnamita más popular\" en el Festival Internacional de Cine de Hanoi de 2026.",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5COGNEeHNkVUlwWTU0X25Pa195ZFFyR09vWGFNWjdjd0drTkREelFTV1VaQm5YOWNrZEpIejREbm1hQjBKRXEwSmIyWEdvQWw5dGNj?oc=5",
+   "fuente": "شبكة تواصل الإخبارية",
+   "fecha": "2026-12-02T14:51:48.000Z",
    "genero": "cine",
    "imagen": null
   },
@@ -4312,6 +4562,16 @@
    "imagen": "https://media.ambito.com/p/0384fe0b86634a31c7e03e2838a8d720/adjuntos/239/imagenes/042/734/0042734364/ilan-goldfajnjpg.jpg"
   },
   {
+   "id": "c458b9da7af5",
+   "titulo": "El Gobierno y el BID cerraron un financiamiento por u$s6.000 millones para 2027",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVV2ZC1xbUtXSThQMkt0dnhhTkZvZ1FTelZrRzJYYjcyaWgtWG50Qm8xZlZsMHpyemZURzFqdzZOc2hLdlYyazdyMUI5R2wtdkVPNlkzMk51SFBpb0R1OXhhd0VoQzlEaTBONzdNWmFaUk5tQi15X1hvci1rQXJpSUtFbzRvOWM0cER3VThHOTJxSWlNMlY3Qm5BUkI4QjFoR0k4d2hfa2JEUW5Ud09MTHBKS2I3VEJ2S1AzVnl1bUd2OHhOS1JSQlJrT1FNQU0?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-02T14:17:57.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "bbcdfe593e83",
    "titulo": "‘El día de la revelación’, la última gran película de ciencia ficción de Steven Spielberg, confirma su fecha d",
    "resumen": "",
@@ -4322,11 +4582,21 @@
    "imagen": null
   },
   {
-   "id": "8cca98d61668",
+   "id": "e5b204d94049",
    "titulo": "Una nueva película de Hong Sang-soo siempre es un regalo: llega a cines 'El día que ella volvíó'",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4UzNSOFp0RXRPajJ0WF9jOGZUbGNpNHFnR0RkZ0VUQ1RIb0hoVnRjTm1ZRVduWGRrQ1NDcFEzUHpHQXZsQW16LTVTOEZtcHFaMDZYVzNFVDVKcHpFOEk0WmJORUl6TGpjVlVSVnM5ZTjSAXBBVV95cUxQOFMzUjhadEV0T2oydFhfYzhmVGxjaTRxZ0dEZGdFVENUSG9IaFZ0Y05tWUVXblhka0NTQ3BRM1B6R0F2bEFtei01UzhGbXBxWjA2WFczRVQ1SnB6RThJNFpiTkVJekxqY1ZVUlZzOWU4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcEdFLXJob1doN3BjQndsTXFhN2k4RU9DMlEySDlxRWRsVlNjWDB6OG9mMl95VTdTR1FsQjVIWll4VXUxQ0s5eUp2bVNJTUZaVk1LSmRuVzRKeklUSmszWjFrbFlCRFVXVEhB0gFwQVVfeXFMUDhTM1I4WnRFdE9qMnRYX2M4ZlRsY2k0cWdHRGRnRVRDVEhvSGhWdGNObVlFV25YZGtDU0NwUTNQekdBdmxBbXotNVM4Rm1wcVowNlhXM0VUNUpwekU4STRaYk5FSXpMamNWVVJWczllOA?oc=5",
    "fuente": "SensaCine.com",
+   "fecha": "2026-12-02T14:15:00.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
+   "id": "5823644630ce",
+   "titulo": "¡Un documental de Nathan Fielder acaba de hacer historia en los premios de cine!",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCTVYwcXNGekNYUjRidTJxMVBDQURVb2JSc1Y3RTlLVi1DS2Y5SDBLOFQ2RVhPNjF3Zkt1dmNXS3l2UHhuaXZsNkdQcFFqMkQ4UkFIeDR1aUtnUjFxay1GS2ZVS2lUS0FmTlo1ZFFIclM5VlNqN3BYMkhMaw?oc=5",
+   "fuente": "LifeBoxset",
    "fecha": "2026-12-02T14:15:00.000Z",
    "genero": "cine",
    "imagen": null
@@ -4372,6 +4642,16 @@
    "imagen": null
   },
   {
+   "id": "6fe6561acad5",
+   "titulo": "Courteney Cox se pasa al thriller y Netflix ya adquirió su nueva película",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlZTc1REcU81TDFfajNmN29fLWl3Sm9QcWEwRjJlZElXNGljS0FHY0xkcXhxS3dueGhObEFBaWNIQTE5cUN5OWloUU9oSTFlRUliLUl0ZWZ1RzlpN3dLOXQ5SnM2RW84Y1JaOUFfVTI0Rlh4a3MxN19nREMtZTlxOA?oc=5",
+   "fuente": "LifeBoxset",
+   "fecha": "2026-12-02T14:10:00.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "c1df10bf22f1",
    "titulo": "Cumbre del Mercosur: ¿qué está en juego con las tensiones políticas y comerciales dentro del bloque?",
    "resumen": "",
@@ -4399,16 +4679,6 @@
    "fuente": "Clarin.com",
    "fecha": "2026-12-02T14:07:53.000Z",
    "genero": "espectaculos",
-   "imagen": null
-  },
-  {
-   "id": "95a072bd305b",
-   "titulo": "Una ley de Chaco podría prohibir la venta de GTA 6",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGZIZTVMbTF3Wlg2M0E1a2R3YnNwTVNPNzNpNk5tcldWS2t3NXcxR2V3VFBLWU9EQkZqbkk2VDZMTnpub1pXdGVjRk16Q2lVRzQwU0c0TWJZV182UWUxanFEM2xreTlDcWVZaDhDUThkWm83VExObDllY1NmbUJydTJFRXREeExyeEJjSGtsWQ?oc=5",
-   "fuente": "Diario Época Corrientes",
-   "fecha": "2026-12-02T14:04:06.000Z",
-   "genero": "videojuegos",
    "imagen": null
   },
   {
@@ -4452,6 +4722,16 @@
    "imagen": null
   },
   {
+   "id": "fdf7b6e07ee5",
+   "titulo": "Bad Bunny volvió a ser el artista más escuchado en 2026 en el mundo en Spotify",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdHRTdzJBaUJrNU8tR1NPZmN4NVlBT21IbDNjUEJsSXhGQnpRRHpVV1diRFREbmYtdWJRTkhaLUhzZEJIS0Jxbi1nUk1aTlliTkRKMG9oZi1fZzY5allKLXF4OUxnaVNOWUI4NFZjN1QyT1lvcHFvZEU0Z0RGaThMTjBCVVkzUWpMWmlYNnp2cENPdk43QTNaQkNNOGIyZFNvVnJBVENGeGVuYmo2dXhFRE9LbGxlX1dsdEFPNFUzd1p0NmYwbmfSAcYBQVVfeXFMT3R0U3cyQWlCazVPLUdTT2ZjeDVZQU9tSGwzY1BCbEl4RkJ6UUR6VVdXYkRURG5mLXViUU5IWi1Ic2RCSEtCcW4tZ1JNWk5ZYk5ESjBvaGYtX2c2OWpZSi1xeDlMZ2lTTllCODRWYzdUMk9Zb3Bxb2RFNGdERmk4TE4wQlVZM1FqTFppWDZ6dnBDT3ZON0EzWkJDTThiMmRTb1ZyQVRDRnhlbmJqNnV4RURPS2xsZV9XbHRBTzRVM3dadDZmMG5n?oc=5",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-02T13:59:00.000Z",
+   "genero": "espectaculos",
+   "imagen": null
+  },
+  {
    "id": "338616a02300",
    "titulo": "Rusia controla a Bielorrusia como en la era soviética y no quiere que el grano ucraniano atraviese su territorio",
    "resumen": "",
@@ -4482,10 +4762,10 @@
    "imagen": null
   },
   {
-   "id": "b5e86ed934c3",
+   "id": "7e4153fe30ff",
    "titulo": "Fujiko, la película japonesa premiada, llega a Norteamérica",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb1BwQmJUa0VDb0djWkY2UzM3ZlEwbEM4c2VKX1pHWG1xS3lITGJOTXo0V2JGUFVFcUk4eTR5TWZ3alBEZEZLcGtLa3JMMlgtaWhkei1LaUhjb25lNWlxVV9wYVpqQ01FUVVOUjFwczRFcmNPNTdodW9tUjVGbUl3ZGNnbF9FVnk2cFhzbUVyNnpvLUo4ZFZnODJxUFhMLXFpM1FJblZaS0ZCUFRqcE9CQlZOd1VwQjBkckdndmlhZExfYzV0ZDk40gHHAUFVX3lxTFBvUHBCYlRrRUNvR2NaRjZTMzdmUTBsQzhzZUpfWkdYbXFLeUhMYk5NejRXYkZQVUVxSTh5NHlNZndqUERkRktwa0trckwyWC1paGR6LUtpSGNvbmU1aXFVX3BhWmpDTUVRVU5SMXBzNEVyY081N2h1b21SNUZtSXdkY2dsX0VWeTZwWHNtRXI2em8tSjhkVmc4MnFQWEwtcWkzUUluVlpLRkJQVGpwT0JCVk53VXBCMGRyR2d2aWFkTF9jNXRkOTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEZOSzR1VGVEUGpSTlVIc3dRWUlVdmk1LUpJdDNNWGVOMlM1dDJUbkFfeE1PVXIwejAwOVIyWXlmZHVEb3RWaHFmWm4tQ1hBa2RSbXBqZkN2WEdRR3dhY1QyME1pa3dKQk5XaXhWWjBiZVIwZndYWW11V0gzTk9ZQnRHNGt1RFc2NDByeW14MTRBQmFHZHdjaTgwSVNGaEtyZHFlcmR1bjVwRDNjSUZPQVRpY2ZWaTNVSXdxRUtCUm1lZ9IBxwFBVV95cUxQb1BwQmJUa0VDb0djWkY2UzM3ZlEwbEM4c2VKX1pHWG1xS3lITGJOTXo0V2JGUFVFcUk4eTR5TWZ3alBEZEZLcGtLa3JMMlgtaWhkei1LaUhjb25lNWlxVV9wYVpqQ01FUVVOUjFwczRFcmNPNTdodW9tUjVGbUl3ZGNnbF9FVnk2cFhzbUVyNnpvLUo4ZFZnODJxUFhMLXFpM1FJblZaS0ZCUFRqcE9CQlZOd1VwQjBkckdndmlhZExfYzV0ZDk4?oc=5",
    "fuente": "MUNDIARIO",
    "fecha": "2026-12-02T13:51:58.000Z",
    "genero": "cine",
@@ -4562,6 +4842,16 @@
    "imagen": null
   },
   {
+   "id": "f8f2a5c04704",
+   "titulo": "El Gobierno nacional envió al Senado el acuerdo comercial con Estados Unidos",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOV9WQUFrRWxMUVE1X0VBcDMwWDJWUVFidGFNaXRfTjh2RkJWSkRYd045NmNOeUJMMzZ4R3M3R2RSZm0tbDdCenBLN0RwOXhYVUNEUVM4YjJHMnZWZHo2NjZuWGE0SFRUd19aWWNya3k4eFktdW5fVGpGbVd4MmI2d3hhRkxVVGR5YlpUYlk4Y3hIR2M4by1odFJZcGFJaHo2b3lqYndZRHlTVzR3ZThGaDNTT2lZa1M5ZnRrUW5B0gHDAUFVX3lxTFBsS0g0bERUelI0VERGQmtpZHJBR2gteVQ3bDRlNnB0VXl1dzhkcmo5c1hmY2lua3hZWmR6TExJSzBFeVBub0t5cXI3Q2hEaGVPSjFWdWtEbWZzb0JCLUhEb2JFTDBCc1ZybGlOMnI3YlU0NTJDV3BrM3RabnFpZUFBRzZKcFhOV25hTm5PMGlwOHNKUDRzQmJuYmtLRGtRU2JGckppalZrbjAtaTFlMFRBV1ZhT1VFY2pZNWwxeTcxMW5Qbw?oc=5",
+   "fuente": "Sitio Andino",
+   "fecha": "2026-12-02T13:35:00.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "c2ac8278bb8c",
    "titulo": "El cine misionero conquista cuatro premios nacionales con “Mitra, apaga la luz para poder ver”",
    "resumen": "",
@@ -4578,6 +4868,16 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnVKMUxXSmU4d21aanhWVzAyRTMyUENkM29DaVd5V1RpMXVtQnN4X0FhZWVXQXpnOWotLURNYXExZHZpeUhyQllCaHBXT09NdTh2ekFUOWdnSmxGaUFZb2NmX3cwakNPSW1jbkF0NDFaYURRZDkzVEZJUE5rR0M2ZmlVNEdDZFpFNnVrb0pCYXNjZmdPalotSUxkV042UzRGaVpmcFNDXy0yWWRiclRTTGZ1U0RiTXZJanF0YVY0a9IBxAFBVV95cUxNV0xmUl9YOXM0UmFkOEZ2RlZxZFFDX1Uya0pzSlNHQlo5UElYdTI2TXdEUUlSRkl4SS1MeWtQYXhzdjRzUnd2eTFOdmVTS0xWZUlEVHZTS2lxSjRQZUJkajFvYkxRZEFRRTJWWVg4QVVVNzdJUFlmbkR3Y0piMXFwd3l3enVFQURuMzBmVlkydjEyQ3pDODlWcG1YVU1FQ01WTWFVYnVHcUdJVk5IOTBmV1NnY3RjSm5JcnFXM2VfVVVua0xp?oc=5",
    "fuente": "Clarin.com",
    "fecha": "2026-12-02T13:32:54.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
+   "id": "16df405f9d83",
+   "titulo": "Milei defendió su proyecto político y se mostró confiado rumbo a 2027",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3VtcFZVZEpKLWpCSmZ2OU1Demkwa3BnRWtFZXhuV3dzdmduUWU1RGE1ZUljN2pDWW45d0hTVTcyMkVPYXl3b3l3WTQ3TWF1RFRRc2JHVmstQUVzeXBNeFpWWWFnbnpDRVRDbWNkdFI1NFpBU1MzMC1FajB5bXB2a3hnN3JGZU8yVnBBTVNUUGlwcU1lNWw4TFpRQXlGUG1WMjhyN010eHJ3dmlVVkNzTzVsSVhCbDhHVFpCejBkM3F1T0tvLXVTWmFzd3NGY2RUS3VaaGttajVEZnNpYk53Ul9vTlVzWjMtYWRFVXpHR1ZiZmPSAYcCQVVfeXFMTlctcEliRE50dWtGazRnY1RmN2MxZ25kUEx3TWtnU2U1VUtaandjaTV1eXBSQ2RSb21kRWEzdk5QQXc2dllWamI4RHhKZkZvVk9yUV9HT0d5a1dmVU0yalBzZUpTbzFOWHo3aENoZXZRcDNLZG1xTjFoY1FFWUFndU9FY2Z1Mkg2aFVaWTJpeEV2LXRleW56ck1OOU9zbnltMzZzc3BiQ3lPbEhsMlV3TkZKYjR1WkFubEhqXzJvdWJRaFdLSC1VdUpENGllYVR6d3d6bzE5a2E3SEE0Z1hPUGRJSE1DTFk4TnljckRIMGlyTDVfbzJtQ1RPYlg1UThsZTFIeVFoX2s?oc=5",
+   "fuente": "TN",
+   "fecha": "2026-12-02T13:24:04.000Z",
    "genero": "politica",
    "imagen": null
   },
@@ -4650,6 +4950,16 @@
    "fecha": "2026-12-02T13:07:00.000Z",
    "genero": "tecnologia",
    "imagen": "https://i.blogs.es/7c40a5/pexels-md-jamal-uddin-797061-40649342/1024_2000.jpeg"
+  },
+  {
+   "id": "7c6b01392e82",
+   "titulo": "Mario Pergolini calificó de “fracaso” su gestión en Boca Juniors",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUhWNVk5M3IzM0VJdVVmUlNKYXJLWlg4SndJTW9EMnQ0YWw5bHRzb25jY19SX3UtbV81dDlwbmthWmFNc1l3X2luNXBMZDdDWkdYbzhWaWxrV3hRZGVEclNFMlVmd0hsUXVhY1VYWUh0dWdQNXhFSG1iNEcwVnZzd25QdDU5SDNVcWMybTRqa2xSYS1TMWFqcVhXUDJDaFNqUG1tcVJ3UE9kSEI1RElDMNIBsAFBVV95cUxPWUhWNVk5M3IzM0VJdVVmUlNKYXJLWlg4SndJTW9EMnQ0YWw5bHRzb25jY19SX3UtbV81dDlwbmthWmFNc1l3X2luNXBMZDdDWkdYbzhWaWxrV3hRZGVEclNFMlVmd0hsUXVhY1VYWUh0dWdQNXhFSG1iNEcwVnZzd25QdDU5SDNVcWMybTRqa2xSYS1TMWFqcVhXUDJDaFNqUG1tcVJ3UE9kSEI1RElDMA?oc=5",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-02T13:03:00.000Z",
+   "genero": "espectaculos",
+   "imagen": null
   },
   {
    "id": "73f302500bad",
@@ -4868,6 +5178,16 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd0wyUFY3RDhCVEFxVzd1UW9tdWphOUp2eXFNLW1KdXQwdHZnRTEwUFFUN1plbmVSaUJDRmxxUEJ2eXhwRHFVQm5scFVnV1c5VWJpR3NyZlZtTVV5cXpNaGtHb2xYWXRJellYUVNWU1d6V2VnbFZkTFQxS1FtempiSFJ2eTVCSDBEOU1uMEVyUl9CdE9qSElDVGR6RUJVOFQzSldlMXhpeGo4UDFBc0hQLXcyaURVaWNFaFB6LUlfUzdCZ2I0dENuQkZOaFRMVExTcHZIblZ2azFxYXdjaG1uMm84ZEczSjg?oc=5",
    "fuente": "Infobae",
    "fecha": "2026-12-02T12:15:57.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
+   "id": "2e5ab79512f1",
+   "titulo": "El titular del BID explicó cómo se distribuirán los U$S6.000 millones para la Argentina y respaldó al Gobierno",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLUVIUl9sTjJxdWU5SlNfcFNtWE1pemxGZnlvOHptWTlNMlB0d05fV3NJLUJCd2xYYm5Bd1ZEMGdSLWZoVXZmODVHZl84ckVuUFd0MWpyN1ItS1F4WGtXNjk0ckhlZHJBeXZJQW55aGNUQWZyUmdNSF9NdjZxeWNSNFY3c0piZDNrandwN0U3QWNMLVFKZGYwVlFDLUxoZDR0UE5KY3R1dlRCT21ialBqU0VWQ3pETTdIaUxKU05wTmJRdnhBc1B2TnRuakVZVUtFSzVnNUFEbEk1ZS1nN0daadIB5gFBVV95cUxPc202YVBOWTBuNTQtZFlhcWxDU19Fbm5KZllqWlFnaC14VzRuemFIUEV3SlhKZ2dpTFN1aEVQdWsxMTdzQ1NKbUFvMWVyX3VCRkJUUXpRWFFUMTJZcHh3QzBWSHJwbEpZSkNMQkhUb2tMbFM0VWhLMmpLZ3FrdjR5VEk2ZmYzQTJWSkRKQzNUYUpxM2pJQzNqOElFcTZ6b0RxOXRzT2NqM2QtbUY1MXhzc0haRVJabGUyWjRKeVBzakN3TDJxUnluSjRCWTR1MVBSdjhnY2x0Szl4N00zWGxCcmYySHZndw?oc=5",
+   "fuente": "La Gaceta",
+   "fecha": "2026-12-02T12:14:12.000Z",
    "genero": "politica",
    "imagen": null
   },
@@ -5122,6 +5442,16 @@
    "imagen": null
   },
   {
+   "id": "671c8cad3dee",
+   "titulo": "Daniel Guzmán, actor y director de cine: \"Estoy endeudado a nivel económico y emocional. Todos estamos más endeudados de lo que creemos\"",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT2pDMFdOWFUtb05UZXJhbDd3aW41VGVhYWdtN1NUUG4zaDRfd3Y5MnoydHdLTnp2YlUwSVlRMEJVdllxMHNkVjFGY1ZpY3JMMWlIa2x2UFhWYmhCLU9memw0WWROUjlPdlU5d1FMX1htbk1SeF9mQ2lHdXVxMFc1aWpXeXRLOG5XcUFTUzRZbl9UbEp5RDBKekxoLUF0LW5ZbXkxbzZuSmdCWUxidF9fLVNWb1puZ2VSX1o1cVp1WUR5eDFZOUR5Z08wbUNyWEUwM2xDeDNBNVpIcWx2bnN4M2c0SVo4WWtqRUdQSjM4dkQ?oc=5",
+   "fuente": "Fotogramas ES",
+   "fecha": "2026-12-02T11:23:31.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "ad2470701a00",
    "titulo": "Promulgan la reforma del Tribunal Fiscal bonaerense, que crea una tasa del 0,75% para apelar",
    "resumen": "Los contribuyentes que recurran ante el organismo tendrán que pagar la nueva tasa. Lo recaudado irá a un fondo para el personal, y los vocales cobrarán lo mismo que los del Tribunal de Cuentas.",
@@ -5130,6 +5460,16 @@
    "fecha": "2026-12-02T11:21:00.000Z",
    "genero": "economia",
    "imagen": "https://media.ambito.com/p/3aad88e3ffddc5d8c8544a6f66da589c/adjuntos/239/imagenes/043/809/0043809435/1200x675/smart/tribunal-fiscal-apelacion.jpg"
+  },
+  {
+   "id": "6e5ce20f811b",
+   "titulo": "7 restaurantes de Buenos Aires, entre los mejores de Latinoamérica 2026",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3RlNkNUUUxXeWRlbkFyM1pOZldOa0M2NVdaLXgxdTVFRzVNeVRxbUpzNFRHeF9aWXlLLVBrRWYyV3k2QnFTNFhoU0c2V2p2OW1ZcWxPSF9MbHJjQ19VbmlqaHdyQ1pPNGduWFJfR1EyRWhScXYwR0trWlQwMk1NaXFBM2V4dld5RmVtMGMyTWpjZnN4MjBTdEhGajdqOEo5X3BzSWdB0gGrAUFVX3lxTFBjUjhZWk51ejNoMW1ybVFucm1tTnhXX1plNGlZUlllYTAtZ3F1WHI4Ui1CUHE4dTJrXzYtVFNKZ0Q5RkF3cXdTNHR2a3QyZy03TlJXUFd4NjBBSnBaa29JRG9YRkxNQXVzTXkzOGJVNVZQYXhlRF9BaVlzalV5NlhETWIyRWh4RERFbzR4bHBSZk9hYUZGaXFTQUowd0NlZzA1cTc5azc3cmJKWQ?oc=5",
+   "fuente": "Clarin.com",
+   "fecha": "2026-12-02T11:20:29.000Z",
+   "genero": "mundo",
+   "imagen": null
   },
   {
    "id": "61ad657a83bd",
@@ -5159,6 +5499,16 @@
    "fuente": "Rosario3",
    "fecha": "2026-12-02T11:05:00.000Z",
    "genero": "tecnologia",
+   "imagen": null
+  },
+  {
+   "id": "d3629621fe64",
+   "titulo": "Belly y Conrad vuelven sin Jeremiah: todo lo que se sabe del salto al cine de 'El verano en que me enamoré'",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOajRqeWFCOExiWGVZLXN0dWtENUQtU0VaMkZfcTlqVHpMbHJiaG1UMm93czBVVXBXdDQzWFpmUmN3eE9NQ2Z1cTVNSWswdmZkMUxIWUJJN204YjZ1ZXdlWDg1TXFmUnJkdmpBdnFIX0dZc1RuUC10MnFJc0QxR09HQmhVdDlyYXEyY05HTnNpdjhDVDQxaDVRMnRCWnA1dEtuMnlTaFJCX3lsNTBWMGfSAbMBQVVfeXFMTjczajROUFZRbzVSNnhIUVhYNWtoZUJ5Rkprb19KUW43Qm9waGNReWdJd1hXLVREVzI4akNXNTJsNjF2V0NRN1Axc2NKanZLYjNvRlB6SVI2cWJvMkZpMGNfZll1XzFIY2paN1B4bXZXNjRTWUFFalhuQjl0aUN2UFlsd193N2VCaGcyYTRPZ0tqZG9QaUhzSnpSUUxNd0VQQ3ZXdjlzTy1BWTN6aTRpdVV2QkE?oc=5",
+   "fuente": "El Independiente",
+   "fecha": "2026-12-02T11:04:44.000Z",
+   "genero": "cine",
    "imagen": null
   },
   {
@@ -5242,6 +5592,16 @@
    "imagen": null
   },
   {
+   "id": "00fe76fb6b92",
+   "titulo": "Mauricio Macri presentó “La tarea conjunta” el documental sobre toda su presidencia",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3BwNlk3aDV0dVYxbXMyTXQ2LUZvRmNwNlBNNFpjVTlFQVlRTVpZaFdUTTh6NTNKZmcyUlVyMGdkZTl5WXJmSWllX0M2dU1kWVgzMXFTdnRCOUptSEQ0VmFfb0dVQzlON25Uc1JhV0dRM0NGYkFUX3ZLMUZobFh5TkxiczRVR29pOF9RLWhJNF8zemo4TUdqXzBzRG1yQ2h6NTBQNTZvWlJlblBxMTdxUnJiYlBadW1IQkxkTlcxVHY?oc=5",
+   "fuente": "https://www.lafolkargentina.com.ar/",
+   "fecha": "2026-12-02T10:48:00.000Z",
+   "genero": "politica",
+   "imagen": null
+  },
+  {
    "id": "fe5092c7a6c0",
    "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
    "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
@@ -5292,6 +5652,16 @@
    "imagen": null
   },
   {
+   "id": "7fc83d99a44e",
+   "titulo": "Ganó cuatro premios Oscar, hizo historia en el cine y puedes verla gratis en RTVE Play hasta el 19 de diciembre",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wTEt5VEJYQktzNm11dUtjUU9fRnExLTZFcDRPOFlfSGdKMVlaS1NQMUpMaklTWkM5Z3Vxb181TzMxZVFvVFhDZ3h6aGpybDRieXR6cng1dmtsY0lOVHVaMmRRRXpUZEVKdVE?oc=5",
+   "fuente": "ActualTV",
+   "fecha": "2026-12-02T10:31:04.000Z",
+   "genero": "cine",
+   "imagen": null
+  },
+  {
    "id": "caaa91a09188",
    "titulo": "Primer Premio cambia de propietarios",
    "resumen": "",
@@ -5302,33 +5672,13 @@
    "imagen": null
   },
   {
-   "id": "bd113a9db3cc",
-   "titulo": "Netflix incorpora a los exdirectivos de Warner Bros. Mike De Luca y Pam Abdy para lanzar un nuevo sello de cine",
+   "id": "be18e6ebcc56",
+   "titulo": "El Gobierno eliminó más de 80 mil puestos de trabajo en el Estado desde la asunción de Milei",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelRhbEppVFdUR2cwMldKSEJ4RS1PRS04WHE2cGt6WW02d1FKMGxpWDJjYmRHQll1aVJJM2ZHQlhwc3RuLUU3eG1nX1Z4R1dYWWEzc3AyOFRWc2QxemJsRDE5T0RjVDFVNlZRazdwbnU1ZHlLdHhGSFRWaWxjbkxEcm5BaGRPdG55UUs4ZTh2ZTJaMjhPbkN2eWNWeW8wR2FFc0hYRTVoZVhJSE5mVl94YUZSeFBXLXRUX19uM3B0ZTVNY0RNck1fN1BTRkw1aDBBTHVOTHZCV1RMWHAxWU5fbG5JMWtDaGxx?oc=5",
-   "fuente": "produ",
-   "fecha": "2026-12-02T10:25:39.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "6f4571dca6ee",
-   "titulo": "No somos parte del mundo",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZ0FIMl9ZZTQ1QzhPWF9xNXZwRXdhLXB6YzZlUkp4Zk5QRU1PZlZsSUhkMG00YlliOVFmSG9ob2hSdTk5dE1nY3otT1FCVlBaWDNxay1yaUQ0aktaYWxPZWlYYUYwUTAycDNhTlFEV2huLXptcUE?oc=5",
-   "fuente": "Academia de cine",
-   "fecha": "2026-12-02T10:25:35.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "fc569035420e",
-   "titulo": "Prime Video arrolla a cualquier película navideña actual con 'En busca del saco mágico': es el Arnold Schwarzenegger más divertido en años",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wOE9XUFJUUTBHbS1qdVFoRHh6T1E5MTVhNkJOS1hqS3hzS1h1aV9yVEJNc0FoeEF4NlZqYU83RVZyV1lTanZxWGVtcXFPMXVwUW5yc3RLQ2ZoemVvc3A2MkFTT2dWRjFPSTJzNGk5aXjSAXBBVV95cUxNcDhPV1BSVFEwR20tanVRaER4ek9ROTE1YTZCTktYakt4c0tYdWlfclRCTXNBaHhBeDZWamFPN0VWcldZU2p2cVhlbXFxTzF1cFFucnN0S0NmaHplb3NwNjJBU09nVkYxT0kyczRpOWl4?oc=5",
-   "fuente": "SensaCine.com",
-   "fecha": "2026-12-02T10:21:53.000Z",
-   "genero": "cine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVRPQXJWcDNhQld6aVJhdnc2T2lyOUlRa3RZVFlFVi05X042SkR1NkZZd1ZOREMwZ05uU2NWZV9RbEtPVmdIN3YxQ1U0eWZBQUhIVjlEcV9FZENYandrdUctTUtlSnBsZjR0aGhRNVM2bUlXNFg5aGtNZTN4R2lXS2NaUHBRcTRmQUx5Q0s0UGRPNXh3Mmt2Q2VvUlZ6dFctLWpTNXVobHNEcTRUTGNaS0ZHMkd6VVRqYy0tSGtETQ?oc=5",
+   "fuente": "Sonido Gremial",
+   "fecha": "2026-12-02T10:26:05.000Z",
+   "genero": "politica",
    "imagen": null
   },
   {
@@ -5402,16 +5752,6 @@
    "imagen": null
   },
   {
-   "id": "54df7e6c7615",
-   "titulo": "\"Potencial para los Premios Oscar 2027\": La nueva película del director de 'Ida' y 'Cold War', visualmente impecable pero sin matices",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0JRdHdFY2Q5ejByQU1QaU1SUVRFUm01eE0zNmF2RW05dEk2MWo4MUNCM2VYdDZyY3BtbV9RR1ZwNnA5Y2VuWi1LXzhfcjM4TVhfc014YU9fTkNKa3dBYmZyc2xRZmlZVFJOVUR1UU5ZUkU1Q2RMTWJ3ZnV4SzhQRkt4S2QtVlhiQUd1N3JGaTY1NWN2OEVrYjluWGtWVmNlZ2hLX3VMN1dDMlI3Z0lJV2FnQVNHVFFZUmc?oc=5",
-   "fuente": "Fotogramas ES",
-   "fecha": "2026-12-02T09:38:57.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "967f301f8c54",
    "titulo": "Creció la venta de autos 0km en noviembre en Neuquén, tras varios meses de caída: ¿Qué modelo se mantiene en el podio?",
    "resumen": "",
@@ -5419,16 +5759,6 @@
    "fuente": "Lmneuquen.com",
    "fecha": "2026-12-02T09:35:00.000Z",
    "genero": "economia",
-   "imagen": null
-  },
-  {
-   "id": "dbfdcae3f0f2",
-   "titulo": "Llega a Netflix el reencuentro de Mario Casas y Blanca Suárez: primer tráiler de ‘En nombre de otro’",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbEhjcExRaE9RMkUzTXJZTGhpZ21yN2toR3VESDBpTFhGSU9CLXl3UVBadmlDb00xWnZkT3F2Zjh5Q2JmZXRnTHBJdVhDMmRTdWRrLS1mRUw0eFByTDd5WGVITkt1TEtDWVNka2V1ak1LN29EQnhSUWhwSE51ckN2cnd5Ulh2b3JHc3Y5TjNvd3ZSUXlrV1h1WkZhV0NQcVRLbnR6UkZMOEhtR09HUXZoMGZwU2QwQUktVXE2ZEJTTVluN3FKR2ltaU53Zi1KYXZ2dHZBVjl2Z9IB6wFBVV95cUxOcHZkRDV6YmVnX21DRkY0ZnNXWjlXcHQxR1NySlYtYWFZaGtyQ0FfbGlOam5CM0JlTklrOUlLZTVvN2VaZDdPV1FHT2NobzZTWmFqNUtsQ1dXZ2hiUUNZaHgzMXRBeEliZG0zR3c2dm5RQU82MzllS1BVQVA0aWNNM3VyX3JsNlpQSjB6cWFpQkpRTWhWeU81aUtsWXU5RXlLenRsLWpuZlpNamdTQzhqbnR0NGh4c1NTTkE5MURmVjByT0dyTWk5TDNfVWpEdWZZQlBuYkgyZUFwVUNOb0kxc29EbGRkVU10ckZR?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-02T09:33:41.000Z",
-   "genero": "cine",
    "imagen": null
   },
   {
@@ -5452,6 +5782,16 @@
    "imagen": null
   },
   {
+   "id": "6f18c2793632",
+   "titulo": "Mercado Pago quiere pelearle un negocio de u$s16.500 M a los bancos",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHRIVEVPcmM3RTYxcnpXTExvaXFreXdibU90MS1Hc2gzdW93emZ6bkNOclJiZHVfcXFrTFp6U2V0cl9haVlzSmhsR0pJaEhycVFnajhwLTNPVS1aQm1fcDdxZVN6WXJHOVBJMUJyV0c2OWtnTTA4MUJkMFFXUGEzd0dXUkpJNXdjUjNTSTBTUnZhQXAwRzhUaFE0dktjLWxIamRLSVJtRdIBrAFBVV95cUxOWVpfTnh6dFdTUGplOW1KOXlPSnl2d0VCMl92RzkxNEotMllXbDZITkIxejFvN19hWkp5QkI1VGQ2bWRfaENRc1czSjhOODdROWZ1QlAxeHd5NkZsM1djZWkzVUNadjRaSm9VaUhTRFVHSXU0OGNxUlRrdW1GSWlMaUZjbk9QQ19NSHdJTWg2UVVLLXdWVGJ1QUFJZ2dwaDlDN0JPZlBvUXg4WHpB?oc=5",
+   "fuente": "iProUP",
+   "fecha": "2026-12-02T09:07:00.000Z",
+   "genero": "economia",
+   "imagen": null
+  },
+  {
    "id": "b954833aa9f7",
    "titulo": "El nuevo Renault Kwid ya se vende en Argentina y recupera el título del auto más barato del mercado: cuesta 1,6 millones de pesos menos que antes",
    "resumen": "",
@@ -5472,16 +5812,6 @@
    "imagen": null
   },
   {
-   "id": "a2b82efe6f2b",
-   "titulo": "Premian a una científica argentina que creó un método para extraer litio diez veces más rápido y sin perder agua",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOVRObnNsX29DQm5fQVhvUjBiNkhmblc1WnlPQXhQWlZDbDh2TF9LWkYxOXE1X1NEb1JsX3dzZmV5cGhvS3pFOFpjX3NPUXVFVk9qaERoUXBzNzljTjJMTVhfS1kwSW9udEtaRVU3d19uRUU1bHdXZlZqTVdVVkp1aGlBSDF1RTREejhkR3JLb3VRcDh6V1FCdzVka2NNNDdjWnJ5Rm5rbHNEdXZQOTNNQzJ0dnhmUlJlbXJncGlzY2syMm52V2lmejBvQ1NfWmRERGp1aVJhOGFCYzlnUGR1RA?oc=5",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-02T09:01:38.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
    "id": "54700bae3af4",
    "titulo": "Qué hace un Forward Deployed Engineer: el perfil que buscan las empresas y gana desde US$ 2.700 al mes",
    "resumen": "",
@@ -5492,16 +5822,6 @@
    "imagen": null
   },
   {
-   "id": "78dbd42d7351",
-   "titulo": "\"El mejor western de la historia\". Con una valoración de 8,8 sobre 10, esta película de Clint Eastwood es la mayor obra maestra del cine del oeste",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWTM5TlAxdHdIcjBpLXZUTUVhQzRLMm9uR1JRTjBNT3ZiSHRKZ05VbzJrckJyT2dXTndRMlV6SXdGQnUwU09FRlI3YndMSERDMkg1aG5oWDhmMnlGMGdidnFLZ1FrdU1YQ2RsWGp5b2R6b0ZnT0hqdjZUQ3dWYkhZMWZoeENzWS1ORXdvb0U0MlNmUzJReVh3anpVaHNlLXQ3UVVpejlRNEkta3hMb1dOcDJ6RUFTRDdMWjlURFBjQVpqV3llVDJPaE1jNF9jamd60gHWAUFVX3lxTE5lcUlyOFFDb2VteXQzNk5SOWNfTnU1TGZUZ3FmSDR4UEowRGRiUnB4QkI5YWI5VWpUQ01QRTlVTElHTERMclJNdWZENGdWejVhbm5XRklfN25Tck84UnctNnU1enB1VFlBOXVHY1Vib0N2MHV4dTBvX2N4b0pQanVzMEJldFRkLVV2X0kzMTNJRzJERUl3RC1EMS1UeWFOSHZYbnp3UFlGcmJHS280dDA4eDV4RGZ6QkpwbEtmdnBTNHJtMnZZcmF6Skw0Yk95TV93RE1URFE?oc=5",
-   "fuente": "Espinof",
-   "fecha": "2026-12-02T09:00:27.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "93ab427cc586",
    "titulo": "Fiorella Bottaioli, la revelación de Gordon: de cómo fue interpretar a la guerrillera de la serie a las extenuantes jornadas de rodaje",
    "resumen": "",
@@ -5509,16 +5829,6 @@
    "fuente": "La Nación",
    "fecha": "2026-12-02T09:00:01.000Z",
    "genero": "espectaculos",
-   "imagen": null
-  },
-  {
-   "id": "3cc2a9987f6b",
-   "titulo": "Argentina vuelve a apostar por las represas y reactiva megaproyectos energéticos en tres zonas clave",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa25DeDhvNVNVdnBVQWpuN0lkSWpNWkZGU0lnZW5FcThvVWh1M0xOQjd6TXJ5WEdPMnNFRkpEWGw0V3pyUFBFUUZrUlNuY0s2OXVQbjkzX193TGFaYXVYeE1wcDRCSEtFQS1lclh1SXFOUDg3Z09PV0ZNazJmb25xQUVyd2FoSVBkcHZrOXZmeEt4cmpldU1qTVJkU3lJa0d4Zk9JWDI5dC1EMWo3SURldnZFT3N1WU5TWGxOa2hqZ0stVGlZT05XWDMxNllSaFlnZXZGUTc1eUhaMW9q0gH3AUFVX3lxTE9Ydk5VT3N4cEdUZzdpVHk1S0lMZHViYk5LYW1XRm1uZ1NIMGljVDgzWVJFTFVObzJ3TUhHTGVOUDZPZXo1OTRhaWdfVnhaeXdJU1Q5eml5OXV3YkdpLVFPbTJHYktwcnNJYkdrNmNibGtTUkQ5dVA1T1RpelVVNU9BSlZFT2tXR0ZjSFBwemlPT1ptel9tUS1XN05SRUtFR2lQRU85ZUJ1anhkRjNZb3ZtNmpSWld4SzdIVWtBU1dTTjAyeFFYUnZpZWZBblNsSGVJYUFONmFEWnY3am5mbDJmanhVX25hSGRVZnJsdl9HVEFOY2t3QkE?oc=5",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-02T09:00:00.000Z",
-   "genero": "tecnologia",
    "imagen": null
   },
   {
@@ -5542,16 +5852,6 @@
    "imagen": null
   },
   {
-   "id": "22d1b5f73cfc",
-   "titulo": "Milei busca mostrar respaldo político y atraer inversiones: coincidirá con gobernadores en una ronda de negocios del RIGI",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSC1MMnpiZGM3aFZLU0Rhd3M5cjNUbnl3NllpRUVILTAzYmhxQTNUZEZGcUU2OUVWMlBiU2U4TEM1WDluYTVHcXVySG9RUzZ1ZGU0SlptRm40SENXMTJtNm9zN0swY3REYmdCWTNiUEIyVzB4OEdqWERLbFBGY0I2dEplR0kwRkVMV0RTRmVTUkdGdVp5VGI2QjdLRncyLXFwbVdkV0hUOEhPYlBJdjJYdlF3VEJqR215R2VvQ0NTN19ObnFZM2czMnBZOXFVMUdHRzh6dmcybWNxei10VHJLMV9nRTZ3ek8xdW5vaU92X2nSAYQCQVVfeXFMT09zUzZqeHBZaS1EVHNvTm51SU9XUzF4bFBaZHVReE5IMFpBX0dxc2dMTFpmajk1Z0Y3MGd6cWJrQ2trcExmNkppUFdxYi1wWDVSeEtDNTVYSUhUSXVqenNDVmVQUWF0cE9wWklQU2ZDSnlOYTkwdWFXRjVCT20yazQxRU9yeENrdVdsY1RqeXZWbF9INWYtY2M2RzFJWEhpZG0wNTZMUGFDVlFMUzNyN1NaTXdoT28xczdvNktjYm1uVm80eXlWcGlZXzRyTnBWSXNwVm1Wd01OTjZ5NDZ3LTBOc2JoRjNRQXdXZ2pZUkJtbFgtY1ltVDJDUlJaeW5tazhFaUk?oc=5",
-   "fuente": "TN",
-   "fecha": "2026-12-02T08:48:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
    "id": "4c1f87851a7f",
    "titulo": "Los ciberdelincuentes ahora apuntan a los celulares: cómo operan y qué hacer para proteger tu dinero",
    "resumen": "",
@@ -5559,16 +5859,6 @@
    "fuente": "Clarin.com",
    "fecha": "2026-12-02T08:45:35.000Z",
    "genero": "tecnologia",
-   "imagen": null
-  },
-  {
-   "id": "0651f96f9993",
-   "titulo": "Ana de Armas arruina la vida de Keanu Reeves en su debut en Hollywood que puedes ver en streaming",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2tSY2MxeHJzU3Z2YVBvdXhCc21Hb2czUGhubmdUd21IQ2pZbHR2VEZSR1F4ZGZZWGtxdkVSTkZhb2JIeGxtZ2t6S2lCVC0xX3hxd1MxaGZ5dklDZ2RVUC1XVEQ4aXNnbHZGYTRwZ2lmaU5HSzBRcEh2Zm83Smk0UlV2MV9rWXBOSy04eDlfZWZLVXFfcWJOUV9VSDlJSS10ZW1VYlZ2Zzduc3dCVXN2am5KNWlzd2NILW0wcDg0TmYtWTAzU0VzNmdFb0JRRmIzVURndDZ5Z9IB6wFBVV95cUxQT0RGSW1rR3JwM3Zpa0JvMEdQcE0weTZLdkhxd0Z4VDBDUHBmeUpUYXI5a05fV21CT3dKUGROQjBfdkNzVjN4bHN2RW1RZUt0cE92MnU2ZzJ1RDJuZkdFZUcwem1lSmpTWERxVFpmdERNVXdGcmZoZVQxUjZvaUNXWkE3eXMtZDh5N1Vqc21rMmEwTnpOQmxlcEZVRi05elRGVk1rWTZSc0pyNzZqUGs1LURYd21SSDF5U3RSY2JBTTFld1FMZFo3X1J3M19zQXJnZFdoWmJpMWloTnFWdlZUS3FkOUlBTEdJdnhV?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-02T08:45:00.000Z",
-   "genero": "cine",
    "imagen": null
   },
   {
@@ -5582,13 +5872,13 @@
    "imagen": null
   },
   {
-   "id": "5449b1dd2c2c",
-   "titulo": "Primer tráiler de ‘Perspectiva’: Denzel Washington y Robert Pattinson planean el atraco del siglo en Netflix",
+   "id": "8d1737bd9032",
+   "titulo": "Dólar oficial: las señales de alerta hacia 2027",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdEZ3eGtoNFl1dzNhajFoTTNnMUdhdzB0a0lmRi10LUhwdjNMVXFCOThqc1A5a1E4SHZVY2VZOF9CbFQ0TEFKZGU4dGJhWUtSVEhyT3JZMV9WT3BtNHhZZC1KMFhwU1hvRVY4bEYtRUk0VTI4bUl4cUk3MUx3N2hrSG14eU5xb0h0bFBLeGwzQmNlRXVzYm82ZjNBN0ZSY2U0NW5yY0FJcWJ2MzZYTHV3blRBeDc1WGZwYndxRFlZVWYweVoxSElJNDhCdm9QRi0wR2FqeFhBUGtSUG5oenJySlFn0gH2AUFVX3lxTE1pU21jWUU0U3pBS3c4Xy0xUU91R0pGMXlzMEY0YjhvQkhLLW9MalN0ZVJ3TExTd1lmc202b2psRUltTl96blFYOEplNnJhX2dxeDFNRmRyZnhZS01zdDNUWkVjOVdXT2FxbFd3OHJQTTVuaHpCTzUxd29mdFl4S2pLdlFSS21xVXBwbEI2VzBmWXpxOHJTYzM3QU00WTM1QWlSbV9RT1VUR3E5YjVqMUV4OXlCMlQ1U0toZUdKVF9IeTZJQnFSbHRaaFNHalMxVmprNDVGdUViaFdZN0ZlQTdLZWlISXpENmFLQk5yQzloczdDMXRQZw?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-02T08:30:00.000Z",
-   "genero": "cine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFVBd1NJWGFVMTVOdzRxTU10dTVXc2htOFp1VlFZWFQxWDFwMmFlVmdwcm1rVEhCemc0ZHNEZWZHekhjTG92d095MUpPdHdUM0FvU2g3N0h0cnIzcTVQOGFIS3ZTVjNiVkJuSVpmS183Z0tLODFZTWItVDlCaXlUdy1TMV9sbW9rTEIzemdVWXY0ZEp2NzY1ZV9qbDR0WVJyUFZXM2RzQUxCUTh4MjByUDc5OXNtc004UFVUWXdoWQ?oc=5",
+   "fuente": "Dolarhoy.com",
+   "fecha": "2026-12-02T08:28:26.000Z",
+   "genero": "economia",
    "imagen": null
   },
   {
@@ -5612,16 +5902,6 @@
    "imagen": null
   },
   {
-   "id": "b5dc37198908",
-   "titulo": "Primer vistazo y fecha confirmada de la segunda temporada de ‘The Studio’: Emma Stone, festivales de cine y muchas más sorpresas",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdHFGZjVueGpnUy1wbC1xT3JncXZ6aW1zOWNEd250TnFCYnZRai0zRFdyYmdhYk1rY2V1Ml9HdTZvWm5zZnNHdUc1SkdSVjg4QndoYUs1MF9MUzFOWndPa3JlR3ZoV1dIUmhFS2w5OG1FYk9ySlNzY095WDhRcTQtZ3luX2ZGRmkybUtzYXg0U1BTdFBCb0dETWFJM21rWGNoNzRwVmlkY2dvSEY4WFBrT0FaUmJUenVqN2VtSVpfNnQ0S056cjhDQXRqQWJzWlNuWW1VNWliNFdXczV1ZjdzR2Z1NG1rQWNLRlVyQkd1cHZDU1VTQXJBamJtQU1yQnhVMmNMUGpR0gGgAkFVX3lxTFBSZmFBZ0x3ckNsMjJzVkkycFVfSHRrMXFGNGxobUFoZXgzZEVKZHJrc0VIZTFjVEhSMk1QeVpLWno0ZmxnV2Y3RVNPbVRhZ2ZES0U5eW1sZFlRR3NoNC1zejZBNXVpdWk0R2xIOEk4aWdxcUU0SzJoajVIVTlmTFM4RkgtUGlYYk9HZm5xZHNtT3RtWEY0TkxwRTZ0dzhVWHlabDBpNnpwRW03MkFNMTQxQ3kzcFljSmJqOWdqcm5ISU9FWmZyNG9GSXEzNjE3c2NFTXNmaGdmRVpBRm5Da2hFamFXVnRjb2lVcEh2T3lzWHBCbGQxeHdxSVhuVVNjTF8zeEtsUEhoRHgzaGxJaU96b3hNaVFOODE5N25ya2Nxaw?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T08:07:00.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "f066d07519bd",
    "titulo": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
    "resumen": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
@@ -5642,26 +5922,6 @@
    "imagen": null
   },
   {
-   "id": "3b9034e0c6bd",
-   "titulo": "La revista de cine IndieWire se “olvida” de ‘La bola negra’ en su top de lo mejor del año después de su apoyo continuado: estas son las películas más valoradas",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQS3BPdzZ0T1lrT0xPa2hIWHo5Mi1yWjdMQmVLZmtwaHpiSnVkM2NraGExY1hGOGJxYkdnVV9aY3F6amtvYlB4WU1HdUp4azF0NVhXeHNtY0FoTE8yb0duWTZkdUNYdVp3N2pDdThyOVNjeHpjQ0hRd2xaYmhCakt5X2pjWUNwYXZhS0dqdnJrUDdzYnBpdFZGSDd6eVFYeEZJZzBxemVKb2FlVTNYQnFCcUlfQ1E2Z3gya0FnU01WdEhFUjJ5T1ZkRmJtTWVka3RSQ3ZVV2RwRDJIYUhTbjJGQ1lKX0Rzc2JkZm45N2xCWVZYWGJKMDItZV82bUM0RzJWVWN4ZkQwa09NcmJ3MGlhVVhiNzlCYWpGQlpIWGxQakpTMUc3bU0yWExQRWhtQdIByAJBVV95cUxPMC1ib3d4c1dXMHA2bkVjd2xmVlRrRDBCZDNkNjkyWkxsdDNqa1czRVQ0Y28zUjdjQ3pMSVRHNGhLcnBvRXN1bFlLRENSRW9RMjhlUlJXYmhsVDh5YW5jTUswZ25jcjNZdnpULVl2cnV1QnN4Q0dCNXU3bEZ4SzVueUFvd3Y1X1RaNDZyekxxRng1V2FMTmFhSWZ5SWUtSXpfdXdSOTdKU2ptVC0yMHZYbVdxalJBTk1wdkJ5Um95X1hiTml6T2d5RlBfN3A2UWNPeF9PVnlyYkh3cDVmMFlDSlRFeVI2Tmw5LWliSkQ4Ul8wZl9TVWttZ0l6dEVyYnpHNnE0TjM4RkhQQkZWc1N5aEpKWUxBSWl6SF81dGlDcFg4N2FRekpLMUVTX0NOSnF1bVdKMFJmOE15U1k5bUVOMGVzdVpFeXlh?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T07:33:00.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "4af43a993c59",
-   "titulo": "El Gobierno envió al Senado la ley de comercio recíproco entre la Argentina y los Estados Unidos",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORU11c2c2VWVMLWkzcjhXUVYwUE41dVVIVVljQ09rampEYlpBbmZFXzVHcnd3Y0l1OVZKeXdmcU9zS204Ui1PbXU1WmowQjJkUUdJYktiUUY1MUpHcE9md01hQnhZRXdKbFljZGR5UXJwbFg5NVlDTmp0STlTYktFQ0FpYmlFQnF4VlZuV2ZaNFJuYVlGS2N4R2EyendyeWRLNHVfT0tnZVNkVmJNSkkxd0tZbnk0SUtkcjRMTGUtWGk4bmJWczd5Q01TejZNa3dWMVM1bkx0VEvSAfMBQVVfeXFMUGhBX3R3enZoeXA1QWtzTUZ5NHNlNzRzaDk0SnN6MjB3YTNIMEtrR3RyLWFOd21fR3VpbURDc3VRQ2w5YktsMllxVXNLZXNkNmxkTkxzZllpc1B3MmFIOFd5NlVreU1mejFyMDM5RzlWU214Rl9fUDRfckVNcUUtc0RLTDdyWXJMbXJ3UGtLZ1FZeXVSaDF0MG9nTU5INE4zb2oyQ2ZLZEdkTy1zMjBBOG85R0JYZzlRZkNKU0ZQWVdienpUMXRqTTZTVFhJNTFLdTJvMU85ajRFNE8wVi1VTjhoczBDTkZ4c3FfQ2t4R1NJUlY4?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T07:17:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
    "id": "6a14d4270e77",
    "titulo": "Efemérides de hoy: qué pasó un 2 de diciembre",
    "resumen": "",
@@ -5669,16 +5929,6 @@
    "fuente": "Página|12",
    "fecha": "2026-12-02T07:04:32.000Z",
    "genero": "mundo",
-   "imagen": null
-  },
-  {
-   "id": "eb789bcc805e",
-   "titulo": "Mortal choque frontal en la ruta 12: un hombre de 40 años murió tras embestir su auto contra un camión",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHduQV9KdS1INzNtREJMY01VeW1HWF9vb0xZbFdCYUotc0pFcGZTMXV1TUZ2cUhNY28tT2F5amVFdGdRWFU4Vk8tc2NjRmRMWjdkZXZtUUwwN1phakpfZWR0T0c5OEczb1E1V29ReFpXWnN6bGtaa0p0VGllWENaNEt6OXRtdU5IUFFaVkxmZVNaTktxdHZ3dW9oTm12NTF4QWhkWWVzSDFvZ05PMUxvOTNMRXVkTTIybGtlS1d3?oc=5",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-02T07:01:29.000Z",
-   "genero": "politica",
    "imagen": null
   },
   {
@@ -5702,26 +5952,6 @@
    "imagen": null
   },
   {
-   "id": "2b6fbd897ef4",
-   "titulo": "Amenazó a una mujer por negarse a pagar una deuda con favores sexuales y fue detenido en General Rodríguez",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObnBLTGpfamRkcU5Ram1PVlhJZmIwWFR0X3Q0aDhDQktuWFlrcjJ1MV8wS0JYS3dYbEV2a21SOWE4Z3NwWE5ROGFZLXBvdW1ublVjZnV1a2JRZ0ZSSVQtSEF6em42VWRxYWtyQ3hJQXY2XzBBNDNhTHd3SmdGVDJ2RTY3a0t6NjdIc21nMjIwT05KVExHUzJJYWNLeHF6eHp4d1A1cGRwcHdjSUo0ODY4WkhsNDROWTdna2czanlheW9iMjRSbzdYM3ZKQWpkdExXZTBvY2FkY2c1eHE5b2dNbC1DdWpmYXZTRzJQR3FrdXJQRHdW0gGPAkFVX3lxTE5sdk1OZnRtSDNVMDR3Z290SFVtUXhpbklXS2lIc2tDSHBEUUozOUNIRW8wRWM2Ulc2eUV6SHFBbjhrUEtZZnZTMDFEQk5adUJ4ME5hOHZDdlc1ZmthZ3NkdmZrRGJQclFiM1RpWDlvald1LXE1ZUpWWDczc1Rfdk9KSnlNUlNjZVh0U0tCY3E0RF9uUzNxOEc0R2RoNWhwWGp2QXVHNmJIdE5EUVNoNThQR2J5UG00cDFza1VCdjFJMXRBOURGMHdPRWg0TmxUVHlmcVVrSUwwcklrZDVXdXVzd0FWNHFPZy1nN2xRRkhpYTBDd1pOOTBaU0l6ZW1YUlBZR2hEMnVzb05yT0R5SVU?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T06:16:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "1691bc8dc31f",
-   "titulo": "A 40 años de la condena de Ramón Camps, el represor “dueño de la vida y la muerte” que se jactaba de sus crímenes",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT2RzUFp1aTZSdDdaMEVCeGsyT0ZEUHRpSzRQVVYyS3d3bkw4OGJDdE1qaWM4U0VnX25OZ3B3M1o1d2UyeHU1R1J2NUFiVkc2MUZFOXFxR2ZqdWhZQURXMlNCX1o5T2I3TWVrMnRmS1hCSnF5b29NSzZ5Nlo5VzJJb2hvS3dLQWFnOXAwbm43WXNmdE16SnNScEtaZFBCSnNERDVnc0trM2QtZ0xFQWZheDVLZG84MzVFMzltZHI3TGRoQV9hWXI3b2RnSThlWkNzcXB3V19veEFCOE02VkIwSXptNGRWbmZST01r0gGGAkFVX3lxTFBERUYzblcxOTVpeEJITFFUZmMzd0hUaGdncWRrSkFhWTlfeVpKTjJTT2pLeFNNNzFpYTdZcTBrd2t1VVdoYnV5TzFMYkM3R09NQjJ1TUxlMHFmcjBCaUNoY3FUeFRwcW9SSFFhX28zQkdJZVB2T3BRRzZ4cV9iT3JyR09NRWRaTDNMVjVKTnR4dzJUY3d2Q0pGaFJXY0lSekItOU83OHF3VUN2MGdrSTVNYnc1X1kxYXdIamF2aFhLZmFKYXlMdnNsaEFmVUc5YWEtWV9jUjliNDNHZG9MWC0yTDdVYTlnYWJjZ25ROC1ZSjRpUTJnaDNLOEdyU2JZeWpkQk9aRGc?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T06:06:35.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
    "id": "a04e2104e2a3",
    "titulo": "Puli Demaria. Entramos a su espectacular fiesta de 50 en una carpa de circo: todas las fotos y los invitados famosos",
    "resumen": "",
@@ -5732,26 +5962,6 @@
    "imagen": null
   },
   {
-   "id": "c5b6ee98e845",
-   "titulo": "'El verano en que me enamoré. La película': Fecha de estreno, protagonistas, trama y todo lo que sabemos sobre la secuela de la serie",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyM01Gd2ZZV3F3dTlleklrbUljN2RWZkxuWll3ZldvNGRBTUdsekF1aDY2dXg5N3JsMzFtUlpXaTZVY0J3U21hcWRhaXR1ZDZvZ0Z0N0hDLW5Ud2JXR0g0WHFDODh6MldyYmFiOEo1ZWLSAXBBVV95cUxQMjNNRndmWVdxd3U5ZXpJa21JYzdkVmZMblpZd2ZXbzRkQU1HbHpBdWg2NnV4OTdybDMxbVJaV2k2VWNCd1NtYXFkYWl0dWQ2b2dGdDdIQy1uVHdiV0dINFhxQzg4ejJXcmJhYjhKNWVi?oc=5",
-   "fuente": "SensaCine.com",
-   "fecha": "2026-12-02T06:00:00.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "ab2a535b7b98",
-   "titulo": "Cinco películas para recordar a Michael Caine, icono del cine",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWThyTGV6ci13dW5kemJWT2twV3dGQ3Z0UEtOUmVJMEJPVXotRE1LQWlPRmZ0Q3NyVF9DNlVkYzFyT1cwXzZTNUVZOVNIYkhuTjhUV0NFVkh6OUhWYU51eVdIRmI4Y19XTUNIaFNERHRhSGd1eFV1T3FzRFJRc3htbkRBOVBPUXowSzdnNW4tZm0yVG00NEw3WlZUY09odlplVDFZQQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-02T05:55:00.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "11a5dda38837",
    "titulo": "Por cada argentino que vende dólares, hay dos que compran: cuál es el destino de los billetes adquiridos",
    "resumen": "",
@@ -5759,16 +5969,6 @@
    "fuente": "Infobae",
    "fecha": "2026-12-02T05:43:00.000Z",
    "genero": "economia",
-   "imagen": null
-  },
-  {
-   "id": "c191cd454457",
-   "titulo": "Incomodidad en el Gobierno por las dudas y aclaraciones sobre el avión británico que voló desde Chile a Malvinas",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN1NfUjJ4Z25sQXB3TTlOUkR0X3BMa2h4MktEN0J4dFZNNlVUVVBRenhTbUV1akxzZ2JEaEtqVEVJMHBfUnh2Rm9XNHdqdHhmTmhIdU1MOGtXQTdhZGE2QU1Hd0ZwaFZhUWVFWXVZcFp0WG1ocWowZ3IxMnhRQV9pMy1ielNhTUIyWW1KQ211S1RqTEUzWU1xb21EbGxkeDQ1dExLVmRqdGtHNzlhQno2aERXOUpZYWxQcnJCNFpnU2M5OHp4Y1lSX05VUzRrNVBWSFJ6M2Y2OUVqa3JvLW91cW8wTGhodS1McmFEekpn0gGIAkFVX3lxTE1jMEh3UjJsRWcwcUZjMVVMS0JueXg4SGplV0lELXA1aVBYaFdzMVB5MG1tdEJiNkFHZm5pUVFLcHRKZElsTnRaSFZaU1NLcC1DSF9fMnUzYnk3ZS1XNGg5YkpOcE54T3lCQ2ZwQ3Rla2ZxckowN1o3a1RmQm5ld1R0ZFRGemp4SDJOdjU1VkVzUS1kaHprYzBqNUxCd0JzQ3BCZUYxTzV0NkkwdFVCeHQ5dDVlS1lnRUFYektaOHZDRTlQUVJzb0VMZWNCZWZKOEtjZjMzS3FWUEFvRUI2NkxNeHQyNmVmVmtFX0pya0NTb21KM09vRi1VdkZuYVJQbkwta3RRTjZWTA?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T05:21:00.000Z",
-   "genero": "politica",
    "imagen": null
   },
   {
@@ -5832,36 +6032,6 @@
    "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92a6/live/e531f3d0-edac-11f1-8bcf-db2bf2d90500.jpg"
   },
   {
-   "id": "b56f47b4f7ee",
-   "titulo": "Olivia Colman quiere interpretar a M en la nueva película de James Bond",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVZwbDZkM2F1ZS02UTM1aWkzN01zSWRyYUJiYWNBcDJNWHRUaXBBdFRJY0lqU1NCVE1rLWhlYTk1aktyY1ZSYk5vNkJKMGtyelE0eXFrX09XTlpfN3Q3TnBtVW5YWW9vd1BPc0duTVhub1VWTXd6a3hGLXZQLWhNYW9RYlBzcUhTczBXMmtDN2laY3hUSjNqR3owMENoX2lfdkQ3Z0swdzhHV1c4Y1hxdm9PR1hPRnFxZVl1bDkxa0jSAcYBQVVfeXFMTURKaUZ3V2V2b0V3OGRkVjZfeUdZLWVRSF9ScEdraFpHVEVSdEQtblU2Y0F0M0JaYW8tZFJibl9JMkNhOGljcXZ0RklWR3o4V2RpSHBydmRhSkJjdW0tV1ZyN0YyRkx1YUozTFVHLU14eEdtY3BIcm05UGJtejRGSlhNRTU2eHBfaTZfQXJETW45VmJmeGQtNzBXMUlRWDBnelpSSV94d0xDcGhoTktKUS1ySGl1aUVQQ2wtcmtQdmdiZDhvdHNR?oc=5",
-   "fuente": "MUNDIARIO",
-   "fecha": "2026-12-02T04:32:58.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
-   "id": "6807a4e349f3",
-   "titulo": "Un choque entre dos motos se cobró la vida de un suarense",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0Z4Rzlpc1VfcW1rV19Cc0Fhbk9iNnVKa0hHSEpRZElhRjJqS29MUzVxNkoxZWRyb1dqSUR2LXNOS3k3X1lSYjJ6dElNcnl2Qk9iSmE5aGcyVXlZZlQtM3ZMbjlqdkVKdjFtVXlqbm5vYjFDUEdIMkJQckF0ejhsZTl1Z1V5WUREczlaNjhjQTNIMmZlZjIyOUI1Sl9ka21lMkVyZU9NZGhIZlpqMkRMcGZQRy1sYUE?oc=5",
-   "fuente": "La Nueva Radio Suárez",
-   "fecha": "2026-12-02T04:30:49.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "f3e2e03d8234",
-   "titulo": "El zapatismo llega a Netflix: “Me interesa ver a Marcos más quijotesco que guevarista”",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkpSdzdNLVEtR2k1YThBNmlETU5VQnFfZzNhOEdsQThjQld3VThMNlVXSFhvOW5hdnlrMDUtZEdNQmdMTkhtSGtnOVd0OUJUaTYtTENsNFdJeG5tTUlXeHJwcG9UclEtemhvVU5GQTdWYVpLVkd0RHVidjRkbkRTeG5RTndBS0oxaUQyUlEtdjFTRkJVbDVKVHFfXzB2Tzhmcm5ROUFNMVpVdTJ1dEM5LUNwZXFBYjB2T1dXd19yWDNpMENvajQ1ZnJuY9IB3wFBVV95cUxPcGVKaDdYQ3V0RXRMelcyd0RMOV84aGd4eWgydzRLRlB4OHN6TG0tYy1Taldyd2xNeF9VRVBqMUZlNUdEWmVYbElJVlVWYTRWRUVlSlpRdFJGTjFzam5xekVhXzZzZERZV1JNMVk1OUhFeW5MbWZVYUdfbXR4YllsbThiVjRERjZlSFNFbEFfb3ZDRl9Ubm9Nb0FZWFFHZHlCVkxXdWNsRTFLMHRaX1dZa1Z5aEpEeW9PMm9nbXBkaTZaWEljMW50V1dDQXdEUjV1VGllX3VoVU5GS0FZeW44?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-02T04:30:01.000Z",
-   "genero": "cine",
-   "imagen": null
-  },
-  {
    "id": "01479c4d78d0",
    "titulo": "La polémica “remigración” de Vox, una propuesta sin definir que podría afectar a millones de personas: “Solo genera incertidumbre en las familias migrantes”",
    "resumen": "",
@@ -5879,6 +6049,16 @@
    "fuente": "EL PAÍS",
    "fecha": "2026-12-02T04:30:00.000Z",
    "genero": "ciencia",
+   "imagen": null
+  },
+  {
+   "id": "b08ec3721645",
+   "titulo": "El dólar bate récords y el riesgo país sube y baja",
+   "resumen": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDNIY0JZcHJya214UG14YlRWY3FJTUlyM1I1QldybGNjc1JKLXk2aVIxMmZDVWJUTGJ1eElqUWRjNDhHd0tQSXFqQmlKMldkOURFM1dSVUZ2MG9VUVNZV2ZxTnM2TnhSd0R3eHdUTTc2bmxWVGlnd01HcU9qVHJ1YkttUTlobzNic20tbzl1d0IxbF9kX1JLeTBiQU1vQW1xdUYzWFZab0ZHMkY2M2FNZ2htZThVcXMzLTI1Z1lfUDk?oc=5",
+   "fuente": "Diario El Día de La Plata",
+   "fecha": "2026-12-02T04:22:09.000Z",
+   "genero": "economia",
    "imagen": null
   },
   {
@@ -5912,33 +6092,13 @@
    "imagen": null
   },
   {
-   "id": "8fa4c28e3f50",
-   "titulo": "Una adolescente sufrió quemaduras en el 60% del cuerpo mientras grababa un reto para redes sociales",
+   "id": "a40748cd9346",
+   "titulo": "La reacción de Mario Pergolini al conocer el hábito que Paula Chaves le pidió modificar a Pedro Alfonso en el baño: “No lo hagas”",
    "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ2lZUEZrVEYxQjBSdjN0LVktWDJoMFMteFFXQjRvQ3FJZVQ4RXVTdVozZEhDZFpwUmppY1pIYjNOMDYyWTZJVDhWaXZrZ1ZoLVNXUUdnTXBMUVk4Q1VwRS1rTGtZMFE4UnE4R05yOXhRXzQ5cEZTbzlSWEs3YU5qM1M2Nl96QXBJLUlzU0lWeXVPM0ZnTlhpMzBWNEJ2cjV2MWp1WC1xU3hBaEVHejZJeE5rdHNST2IxaHI5SlFJSW16R1VPdVBqTTg0WTdpamhxSU5fZzNqZmY3VU3SAfYBQVVfeXFMT0xPdWJFZDg5Z0NTTi14bDREVVQ1WWFLR050T2VZQkl3ZHhsaHJOdlFUcE1hMmo5eU1VcGRLRzBTMFlnejhWUy10aG9ON1I2d0lQaWg2NGNCODZ6OW9OVWMzSTFJSWxSOElSdVlBSmxaR01OT2xhZVhxQ1lrQkRhQlB6M0F5RGtpSUlhZElwamZXcWF6eTkzY1lKZ2EzQ0p4Q1l5YkJVc0M4dkQ3MU5Qc1djb3ZrLU9TZmN5NXhsWFBsTWZsOG4wT0UxNlVjRDlRUGNfWlNoZWF5b2V2NWpPVFhMUXJ2N2k5TndvTThGMDFrNml0b25B?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNks0WEdCQm9GXzgyWnhRWE8xRC1VMEZ0VENZaXBHcDVNSm5Lb1pzVExTWWRqZFA1MHd5bVhzaWtpb1gxZ1ZoZmF3ZHRWVDlVN0ZIaXVUTkVDYURzVUlkeDFKYmlOaTZoOHB1TzMyLWtkY3NKMXFEUkMxcWhkdHhJbExtSlBZUDZjTXFvc0ZybzZGUEtvV3VhaEZxUVRsaXB3SUctVW5MdlB4dHpuM0VnWG9TUUZqWlhDMDdzaDBabTBqUnZ6WG50RTdncm5OcEhqUEw4aUNDWlZ3aHg2eXhIUHNhLXpRNWNJeXBoMXJiN002RC1hS2xycEREVlc0YXRw0gGbAkFVX3lxTFBDdUJjd2pDakREeTNIb1JhQkRTbjhKSUlxQkxrR2ZXWURoOEFCSlhaY2xZQ1VOaUJmWGZkUHZTYlN4Q1NRc0o4aXZyM01Bc1M5Qy1VZWZDNEtSNVZLdm9SNDNFOTZNZk9qanE2UXBJaFk1djRNZXlkQjRCSnJOeDN6d05GUHlVOWZLR3J1aDRoZW9CeGtpY01CRmJZT2ZZV1BSb1ZjUlJaZ241WUwzcmlydnBGYXFoX3F6VXhxVmxWYk9BUVNqWk5RTlZTa1h2bzlQQ2RGMkt6UjM1eTJmZW5QYXdJRXdwaFRrY0NZamZJTkprM0ZXRGEySkxzczdXZHZQdndmejllV3F3Z0U5bHc5N0Z4RUJlcEhoQnc?oc=5",
    "fuente": "Infobae",
-   "fecha": "2026-12-02T03:17:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "67da6b69c69b",
-   "titulo": "Las perlitas de los Martín Fierro de la Salud 2026: reencuentros, alfombra azul y el homenaje a una figura histórica",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZk1KMmtCc0M2M0VlSDBOV0kyQ1VvNlROUFNsVmZmVXdJblVLbU9ocjNHMEJuVzFGVmNJWVRRMXFmbWVyWGxpWlVrbkZaaU1NYkdrbE1QYXRkWFRyNUtsWFNVUWRGLXc5UGlyeHRhRG9yLVQ4cFlBOWdSWGNXekVXcnp5MVMyazRBeDhuOGNrUXJTdHAwdWNDbHh1dm1FUUFXM2laR1lNZW9kTmplSTFvbWFkelZmMi1RaWhnMG5IeVBQMjYwczFYTGRNZDdVYkcxMEdGaVhna0ZJc29NdXQ4S3BTNmtaUjJVTlFibdIBhwJBVV95cUxNSFYtTVB3VGFDcTJhVXJkbHdUTHNvQmFybWJ3bGs2TjYxTWR1eHR5c21OMkUyM0VDV1VyVUxkbnFfdWFvbkRRSzFGX0ljUDBYLXE2LXIzZnN0Wkd1LW1BQUFCOVU4eHZJejYwUWt5ajJpOE03MVVla0V3dnFtTGw3czVELWNMdHFxUTZiR3pJb2NRSHBCa0lqcEZJazM4cGt1TVlDdXE3VmdXQ3BIQmN0bzM4X1BFUDhLM0luTndyOWpkVzZTUGRadnQzMUJtTklfLWgtcjktcGtjN1BGc21iSzdOS29sN1pueWZ5cGhPalhBclliZzdaMUQxTHItYnZ4QnNiRnAyYw?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02T03:07:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "e0aee120e958",
-   "titulo": "Trabajadores digitales en Argentina: superan los 4 millones y explican el 30% del empleo urbano",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkp5Y01WYjJCZWhRZmpwQ2ZvcDlFNGViY2x3eDVIUUJaMjFrc3FPQmpoTmNtRjdOaUFFdklBdThTN3dSYXEyV0lmVFR2TVpTNHlGNUtjbHpFVXRaR2FIQjVSdjUzZmtMYlpjdXdIN0ZHc3J1bGFVTVRya1E4MVpwdGNlX2NFY1hHQVpHTWU2VGd6YVc2bVJpbEVyX3ltSnBLZVlDcDBxay1aMTVUUWdXTjJnMWhKTlpTT1NDVUlOVVluM0l00gHYAUFVX3lxTFBmOGhsWTZzeWJFajd1dnV3bUt4bHRCS1ZDTWtRakxYbXlIWDFiSGlieWZhY05ZOXlSWmI0NEFtVDdTOUZTbFI2RkVHNGs0QUE1QTVmQVRxbEF2WEllTThmcWNraG00ODE5QTdibW43c3BqZ193ajhNa0tMbFZBb2Nody1Lei1YbUVRU2pqdDhXSnpBaE1QWFNFSjgzT2RhTXVtRmZ6d25UQnVwVVB4SU1EQlhtRmFJdUV4ZFdTTFBoMjd1M2hTUXRoQ0lMOVpBYXZJak9CM1ZPYw?oc=5",
-   "fuente": "El Destape",
-   "fecha": "2026-12-02T03:06:41.000Z",
-   "genero": "politica",
+   "fecha": "2026-12-02T03:12:00.000Z",
+   "genero": "espectaculos",
    "imagen": null
   },
   {
@@ -5972,36 +6132,6 @@
    "imagen": "https://media.ambito.com/p/5e77c86b6b8120bd839af870fe83410e/adjuntos/239/imagenes/042/259/0042259894/bank-of-america.jpg"
   },
   {
-   "id": "62cf830e2d29",
-   "titulo": "El fenómeno de las motos: por qué es uno de los pocos mercados que se expande en un contexto de ajuste económico",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOel9EWjVwNEJMM2c2Nmo4S3JLR3gzNFE4RjNHT2duNndXLVprT0dBX29BT3Voa3U4ajdWaDJqWmRZMjJOZVZQM01BYUNkNU94NWV3STNqNFVXY21felFaU21LQXJHemF5eW1GR0xqUkF2dXo0ejRFLTlMVm42NzR4QjJsdjdYcERlTFVOcnVNMG52X25TYWRsQzdmN3VBbkJVbUQ1Yl8tcWM4T2pYbHhiellHNHlSY3dUYlA4MVV6VkdlTVhvc05xNmxDbnB5eERPUnRKZE5jM3o?oc=5",
-   "fuente": "La Nación",
-   "fecha": "2026-12-02T03:00:00.000Z",
-   "genero": "economia",
-   "imagen": null
-  },
-  {
-   "id": "4d8e778d5a4b",
-   "titulo": "Argentina y Brasil, las naciones son más importantes que sus presidentes",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQk5kNV9UaU5WR3kwX1plYmpuZHFNb1lKTzFVdk9WcFdEeGxpRDF5dHd4Y3FBMzBZeEkzR0ZqZURLVy1VN2dHd3AzSl9tZ21SSi14bGZvZTdURmhSQmJMQnNqUGprcGV2b3hXWjI5S1BzSWJ2SmZ2bXU5c2RVSmhGeklTUnRyVlh4YnpNN0xhNS1zOXUtVC1QVW91QWlaSk5aTGg0YTE0RGhHaFdVM3VoSmpjU05QSV9haWc?oc=5",
-   "fuente": "Los Andes",
-   "fecha": "2026-12-02T03:00:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "6b5e85f2a9d8",
-   "titulo": "Los Personajes del Año 2026: quiénes son los 76 elegidos y por qué los seleccionamos",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPekFDSHpzM2JwOV9wWkhwMXdQSXpDdWFKNTctcjZGNzZMMlF4TW9sWjdvVnhudS1pWDc5MDEyR2RWVVMzbEdaWjlDdkM4RC1SbXM4TVRxSDJXM3JkRFJhLV9Pam9RTW44dWk0U2t1VTNhUG55RVR0UTNvZTR4VHlKblp3NnYyX1dOM21HWVJ3NnNLZkFMeGlJMzdDNlQ0UG1Ed1M4dzM3V0l3MlkyQ0ozaWt2YmhCYWZNS2Z2Q0lWR1o1Qk5KcWNYYWVoWmVjZGp2RExpNHVRclo?oc=5",
-   "fuente": "Revista GENTE",
-   "fecha": "2026-12-02T02:42:53.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
    "id": "674765bf1235",
    "titulo": "Donald Trump dejó de buscar un acuerdo con Irán y endureció su postura",
    "resumen": "",
@@ -6009,36 +6139,6 @@
    "fuente": "Ambito",
    "fecha": "2026-12-02T01:56:30.000Z",
    "genero": "mundo",
-   "imagen": null
-  },
-  {
-   "id": "e5db9ef9fd40",
-   "titulo": "VIDEO. El temporal provocó inundaciones en Salta: General Güemes, una de las zonas más afectadas",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWmdfUUt0R2VnN1hyUzRGUG9RbkN5VFFGSjBrRmJ0dzJYVEhtanpGNmhmWnN4MzFTUTRaRktENEJTemN3c2ZzZzRjVmVEdVFzWjR2SWFBN1JORjN4WmhjX1BuTzVkcDVaNUJ6b1dZQldrTGoyRnVnOGh5aWp6eTJTdXZrclZsOU4zbEQyVGN3c2JXRzl5YzhrZjV3Ym1ZMkY2Nm9peVQzTDFxZ0VzRHVLNzUzLUh0bExIWC1TTXl5LUxKRFQyS2kzUVMxZHRDLXV3T1RUWXFkR0hKTVnSAeABQVVfeXFMTmh0UGZCMThOeGt6Vzk2Uzh4SF9iVkd3eWo3N2ItcHBGRUlOdmZUYkR3S2s5S0twTTl2OWFlQ2E4RDd5ZWxud1h0RGh1Y1BCNXQySmRNc01FQ1FXdHF5ZVVjeXdoLWlmeWN5eFRjLW5faHRPRGU0OVJWYkhRMUlUdDJ3bld1RXpGdkZRV0RFS1c0NnBVeV9Wcjd1bEdsRENNbnN4aDNmS2pKbkl4VkUzUU9vZVNwRG96WWhmaGxaMXFsai1CUkNibl95RGFOTFVGamJpRGdWbnQwaHBqQ1ZBS04?oc=5",
-   "fuente": "El Tribuno",
-   "fecha": "2026-12-02T01:56:00.000Z",
-   "genero": "politica",
-   "imagen": null
-  },
-  {
-   "id": "8c7be3827d51",
-   "titulo": "Comerciantes santiagueños advirtieron en Libertad de Opinión la caída del consumo y el aumento de los costos",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pMdVBUMF9rR25zdTVmXzRIaUpDRC1tUEJ6Q1ZJek1EZEI4aEdMMkRTQUhwWElPRVhla2RDeW5xZ3B6S3hYX0FTaUxnVlVqT2RjMGdaNnpKdGlYTlV1ZS1CcVFkamUyQjBrSjlfOE93YmhuNUhKMUc3Y2ZmVDZ1cnJwTG5BUng5VjVqSGpieUtLaWJ5bk9uWFlWaExjUFVKeHpOcU1FLUlIczRfckliZUI3OXU1ZGlJd0VGRExTUFNkNkxKLVRmNQ?oc=5",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-12-02T01:49:11.000Z",
-   "genero": "economia",
-   "imagen": null
-  },
-  {
-   "id": "e8adbb238539",
-   "titulo": "Una niña de 12 años fue abusada y quedó embarazada por segunda vez en seis meses",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR2pfblpDOFloSlJ6WEhJYzBLRDJVdUl6dFVLMUh2QXRDZjNobWZ1cGZ6dmpMSkVKM0JtSHRQYzBsU2xDaV9NN1pxZzlqT2xSMlVWelAtdWJvRGVqWjFoNFVzbGVCMlJmaVJDUHhmNS1sdlNJOEJIOGRDemtjbHljXzM2Z2I5Mk1KaVNkNVYzSjFFWklNWXU4cTRCSFZxSF9icFNoN3Vla2hranh4aWhyMFBGQ3VlX3NDQWYyc0xUV3V0SkExRUR4RFJpSk9BNUJmOUNDc1Rjdm0wVDBrQWVldtIB4AFBVV95cUxPR2pfblpDOFloSlJ6WEhJYzBLRDJVdUl6dFVLMUh2QXRDZjNobWZ1cGZ6dmpMSkVKM0JtSHRQYzBsU2xDaV9NN1pxZzlqT2xSMlVWelAtdWJvRGVqWjFoNFVzbGVCMlJmaVJDUHhmNS1sdlNJOEJIOGRDemtjbHljXzM2Z2I5Mk1KaVNkNVYzSjFFWklNWXU4cTRCSFZxSF9icFNoN3Vla2hranh4aWhyMFBGQ3VlX3NDQWYyc0xUV3V0SkExRUR4RFJpSk9BNUJmOUNDc1Rjdm0wVDBrQWVldg?oc=5",
-   "fuente": "Mendoza Post",
-   "fecha": "2026-12-02T01:47:15.000Z",
-   "genero": "politica",
    "imagen": null
   },
   {
@@ -6062,16 +6162,6 @@
    "imagen": null
   },
   {
-   "id": "3b0f76e7e8da",
-   "titulo": "Mora en alza en deudas familiares",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XLWVNdC1hMnZHVm03OElBN1hmWjF6TDcwbWFOZDNhX216WHY4Q3FDOXJfejFES21XeG96QmV4R2ppUXZ3OXpvTnF5bzZJZkZqZnU0TGpJQnhDbjhMeGVwYkpPa0RTUmRHWXhxZWxONU5ma1A1ZUZwNzBxVW1CZw?oc=5",
-   "fuente": "Página|12",
-   "fecha": "2026-12-02T00:24:31.000Z",
-   "genero": "economia",
-   "imagen": null
-  },
-  {
    "id": "df6693329c52",
    "titulo": "Sandra Bullock, Hugh Jackman y otras celebridades despiden a Michael Caine",
    "resumen": "",
@@ -6079,16 +6169,6 @@
    "fuente": "CNN en Español",
    "fecha": "2026-12-02T00:21:00.000Z",
    "genero": "espectaculos",
-   "imagen": null
-  },
-  {
-   "id": "f2ba58d6aa38",
-   "titulo": "Martín Llaryora afirmó que la Argentina está en recesión, le pidió a Milei que salga del dogmatismo y avaló suspender las PASO",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY2toUkVFbm40T1pXOWYzdGlIYnJsUmtySE8zLVprWTBVeGVyMlVBdmROUjFfakx0SkZKaWNyQlZ0Z2R4REZLaURXUm16ZlpKaUZkNFU1MzFSZlM3TzN4N2tVQTdoN1EtYTdEQXdVVnZPbURBbm04WlFkSzhIWEJGV0xjQVpYWFRqM09pMFduRFk4UmVxbE0wbmxwcXFXNjlhOUVPeUxrSVRTVDE3M0Z3V2JhLU1GZjVkbGxDMW9UbUxXVUdWZlFNa2xnNTE2b2hRa0xBeDlnb290cVZ2c0hyczUwaU0tQ2lES2xlMFljMVNkeDJTYnlN0gGLAkFVX3lxTFA5ZG1rTVN3R1dTRWRkUFhSOEQtQ21TQVJyNGNVTkFUNE1hNHk5c1NQOTlZRlRrV3gxdzFQYUFoNmctWE1ycXo3YTd3a3NDXzRWTXdPSWRTOEVyNlIxTWNIYmN2cEtBc1A4aVpNdXVlNFdwZ3JpUmZnMTlBUEtFX2o5M29JUV9YWF9DcnJLb3ZsbWhNRmxIZkNvWEVoSWI4RGlDU1dwaTh0LU55UnNOZjFHUmx5bW1hSlVDSk1TNzJyZTZKNW1laGg4SWJRZk5YSGpqVFhrbDhpVWVncGtvZXVTa2lSNVJZOG1zR0FEN0ktSTl2VWRlcFkzWUxtd1FXYkdCc1Rlekh4T3NuNA?oc=5",
-   "fuente": "TN",
-   "fecha": "2026-12-02T00:08:00.000Z",
-   "genero": "politica",
    "imagen": null
   },
   {
@@ -6300,36 +6380,6 @@
    "fecha": "2026-12-01T20:29:49.000Z",
    "genero": "mundo",
    "imagen": null
-  },
-  {
-   "id": "7dee63697903",
-   "titulo": "Publicidad “basura” hecha con IA: por qué Oxford eligió “slopaganda” como palabra del año",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTkhpeWV0XzhOR1lQTHZ4Q3NfakJLUEVpN0pUVUk1OExzamR2VF9fdW9uc2ZXdGNiNENkWWQ5SkxMMm05SWRZNkt0a0VOaFlNcmx6am1IMm9hbnRfa2tQbms4UnRkb3ZPZk5mcmU5NzlfZUFrN3RzcXYyR0V6Q2dFQVhtR0JDRl91TVd6UWh2YWtsQ1hNQjVDVnJDcHRDVmNVMWs4Z2FDSklFSVJRZDdyMDQta2FnYjVlMDRTZG9aUHZLenpFbW4teFl0cHdzX2hjakduTFE3b2FyaHM?oc=5",
-   "fuente": "El Litoral",
-   "fecha": "2026-12-01T20:29:35.000Z",
-   "genero": "mundo",
-   "imagen": null
-  },
-  {
-   "id": "f93007454265",
-   "titulo": "Qué puede pasar con Dani Alves tras la revisión de su absolución en el Tribunal Supremo de España",
-   "resumen": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUtHckpPanR3MWVYcDZ0MHVGQnAyMnBna2lRaFZIaEZQN0xrb2R1ZjNzOU1fSHlpTC1yS3RJVU5WTF9ZMWNjUlVWSDZJX2hHb0xJaFVYNHVLQUg5SC1WQ2RYd21yX3FQLUxHRlRuczlBdkpFOERJLWVLSS1BRmxFcGZaTmYzU28zd1Nrb25BQUdPdFA0UEI5NllUbWYwY0ZUdGN1blUwQWdaZ0tFYVl1LWVMdlBvY0R0dWwtRmNhV0PSAcABQVVfeXFMT0VLR3JKT2p0dzFlWHA2dDB1RkJwMjJwZ2tpUWhWSGhGUDdMa29kdWYzczlNX0h5aUwtckt0SVVOVkxfWTFjY1JVVkg2SV9oR29MSWhVWDR1S0FIOUgtVkNkWHdtcl9xUC1MR0ZUbnM5QXZKRThESS1lS0ktQUZsRXBmWk5mM1NvM3dTa29uQUFHT3RQNFBCOTZZVG1mMGNGVHRjdW5VMEFnWmdLRWFZdS1lTHZQb2NEdHVsLUZjYVdD?oc=5",
-   "fuente": "Minutouno",
-   "fecha": "2026-12-01T20:29:00.000Z",
-   "genero": "mundo",
-   "imagen": null
-  },
-  {
-   "id": "e5f47c2a628b",
-   "titulo": "Muere el legendario actor Michael Caine a los 93 años",
-   "resumen": "Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.",
-   "link": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "fecha": "2026-12-01T20:13:33.000Z",
-   "genero": "mundo",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1984/live/7a1f19e0-edb8-11f1-841d-a532edfc37e5.jpg"
   },
   {
    "id": "b3b5f3975842",
