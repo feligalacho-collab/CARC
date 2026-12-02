@@ -1,6 +1,6 @@
 {
-  "name": "Central · Noticias",
-  "short_name": "Central",
+  "name": "Central al Día",
+  "short_name": "Central al Día",
   "description": "Todas las noticias del Canalla en un solo lugar, al instante y con notificaciones.",
   "lang": "es",
   "start_url": "./",

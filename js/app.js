@@ -193,7 +193,7 @@
 
   /* ------------------------ Invitar e instalar ------------------------ */
   const URL_APP = 'https://feligalacho-collab.github.io/CARC/';
-  const TEXTO_INVITACION = 'Bajate Central: todas las noticias del Canalla en un solo lugar, con notificaciones al instante 💙💛';
+  const TEXTO_INVITACION = 'Bajate Central al Día: todas las noticias del Canalla en un solo lugar, con notificaciones al instante 💙💛';
   const dialogoInvitar = $('#dialogo-invitar');
   dialogoInvitar.addEventListener('click', (e) => {
     if (e.target === dialogoInvitar) dialogoInvitar.close();
@@ -211,10 +211,10 @@
   $('#btn-copiar-link').addEventListener('click', copiarLink);
   $('#btn-compartir-app').addEventListener('click', async () => {
     if (!navigator.share) { copiarLink(); return; }
-    try { await navigator.share({ title: 'Central · Noticias', text: TEXTO_INVITACION, url: URL_APP }); } catch { /* cancelado */ }
+    try { await navigator.share({ title: 'Central al Día', text: TEXTO_INVITACION, url: URL_APP }); } catch { /* cancelado */ }
   });
 
-  // Cartel "Instalá Central": solo si la app no está instalada todavía.
+  // Cartel "Instalá Central al Día": solo si la app no está instalada todavía.
   const CLAVE_CARTEL = 'carc.central.cartel';
   const cartel = $('#cartel-instalar');
   const instalada = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;

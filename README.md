@@ -1,4 +1,4 @@
-# Central · Noticias
+# Central al Día
 
 Todas las noticias de **Rosario Central** en un solo lugar, en un feed estilo Instagram:
 publicaciones grandes con foto, titular, resumen y el link a la nota en azul.

@@ -239,7 +239,7 @@ async function notificar(nuevas) {
   const primeras = nuevas.slice(0, 3);
   for (const n of primeras) {
     await enviar({
-      title: `Central · ${n.fuente}`,
+      title: `Central al Día · ${n.fuente}`,
       message: n.titulo,
       click: n.link,
       ...(n.imagen ? { attach: n.imagen } : {}),
@@ -247,7 +247,7 @@ async function notificar(nuevas) {
   }
   if (nuevas.length > primeras.length) {
     await enviar({
-      title: 'Central',
+      title: 'Central al Día',
       message: `Hay ${nuevas.length - primeras.length} noticias nuevas más de Central`,
       click: 'https://feligalacho-collab.github.io/CARC/',
     });
