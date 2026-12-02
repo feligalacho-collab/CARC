@@ -14,7 +14,7 @@ const TEMA = 'rosario-central';
 const DIAS_A_GUARDAR = 7;
 const MAXIMO = 250;
 const TIEMPO_ESPERA_MS = 12000;
-const MAX_PAGINAS_POR_VUELTA = 40; // cuántas notas abrir para buscar su foto
+const MAX_PAGINAS_POR_VUELTA = 150; // cuántas notas abrir para buscar su foto
 const TEMA_NTFY = process.env.NTFY_TOPIC || '';
 const ICONO = 'https://feligalacho-collab.github.io/CARC/icono-180.png';
 
@@ -303,7 +303,7 @@ async function principal() {
     .filter((n) => !yaConocidas.has(n.id) || !n.imagen || n.imagen.includes('bing.com/th') || n.link.includes('news.google.com'))
     .filter((n) => n.revisada !== 2)
     .slice(0, MAX_PAGINAS_POR_VUELTA);
-  await enParalelo(sinFoto, 4, async (n) => { await completarConLaNota(n); n.revisada = 2; });
+  await enParalelo(sinFoto, 8, async (n) => { await completarConLaNota(n); n.revisada = 2; });
 
   if (!final.length) {
     console.log('No se consiguió ninguna noticia de Central; no se modifica el archivo.');
@@ -311,7 +311,7 @@ async function principal() {
   }
 
   // ¿Cambió algo? Si no, no tocamos el archivo (así no se llenan los commits).
-  const huella = (lista) => lista.map((n) => `${n.id}|${n.imagen || ''}|${n.link}`).join('\n');
+  const huella = (lista) => lista.map((n) => `${n.id}|${n.imagen || ''}|${n.link}|${n.revisada || 0}`).join('\n');
   if (anterior?.tema === TEMA && huella(final) === huella(anteriores)) {
     console.log('Sin noticias nuevas.');
     return;
