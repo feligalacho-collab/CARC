@@ -1,7 +1,8 @@
 /*
- * actualizar-noticias.mjs — Junta noticias de varios diarios (RSS) y las guarda
- * en datos/noticias.json. Lo corre GitHub Actions cada 20 minutos
- * (ver .github/workflows/noticias.yml). No necesita instalar nada: solo Node 20+.
+ * actualizar-noticias.mjs — Junta noticias de Rosario Central y las guarda en
+ * datos/noticias.json. Si hay noticias nuevas, manda una notificación al celular
+ * (con la app ntfy). Lo corre GitHub Actions cada 5 minutos
+ * (ver .github/workflows/noticias.yml). Solo necesita Node 20+.
  *
  * Para probarlo a mano:  node scripts/actualizar-noticias.mjs
  */
@@ -9,46 +10,70 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
 const ARCHIVO = new URL('../datos/noticias.json', import.meta.url);
-const HORAS_A_GUARDAR = 48;
-const MAX_POR_GENERO = 60;
-const TIEMPO_ESPERA_MS = 15000;
+const TEMA = 'rosario-central';
+const DIAS_A_GUARDAR = 7;
+const MAXIMO = 250;
+const TIEMPO_ESPERA_MS = 12000;
+const MAX_PAGINAS_POR_VUELTA = 30; // cuántas notas abrir para buscar su foto
+const TEMA_NTFY = process.env.NTFY_TOPIC || '';
+const ICONO = 'https://feligalacho-collab.github.io/CARC/icono.png';
 
-// Google Noticias en español de Argentina.
-const google = (ruta) => `https://news.google.com/rss/${ruta}${ruta.includes('?') ? '&' : '?'}hl=es-419&gl=AR&ceid=AR:es-419`;
-const tema = (t) => google(`headlines/section/topic/${t}`);
-const buscar = (q) => google(`search?q=${encodeURIComponent(`${q} when:2d`)}`);
+const bing = (q) => `https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setmkt=es-AR&setlang=es`;
+const google = (q) => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=es-419&gl=AR&ceid=AR:es-419`;
 
 /*
- * Fuentes de noticias. Cada una tiene un género.
- * Las de arriba tienen prioridad: si la misma noticia aparece dos veces, queda la primera.
+ * Fuentes. Primero los diarios directos (traen foto y link real), después los buscadores.
+ * Si una fuente falla, las demás siguen funcionando.
  */
 const FUENTES = [
-  { genero: 'futbol', url: 'https://www.ole.com.ar/rss/ultimas-noticias/', nombre: 'Olé', siNoEsFutbol: 'deportes' },
-  { genero: 'futbol', url: buscar('fútbol') },
-  { genero: 'deportes', url: buscar('tenis OR básquet OR "fórmula 1" OR rugby OR vóley OR hockey') },
-  { genero: 'economia', url: 'https://www.ambito.com/rss/pages/economia.xml', nombre: 'Ámbito' },
-  { genero: 'economia', url: tema('BUSINESS') },
-  { genero: 'politica', url: buscar('política Argentina') },
-  { genero: 'politica', url: tema('NATION') },
-  { genero: 'mundo', url: 'https://feeds.bbci.co.uk/mundo/rss.xml', nombre: 'BBC Mundo' },
-  { genero: 'mundo', url: tema('WORLD') },
-  { genero: 'tecnologia', url: 'https://www.xataka.com/feedburner.xml', nombre: 'Xataka' },
-  { genero: 'tecnologia', url: tema('TECHNOLOGY') },
-  { genero: 'ciencia', url: tema('SCIENCE') },
-  { genero: 'salud', url: tema('HEALTH') },
-  { genero: 'musica', url: buscar('música OR recital OR disco OR cantante') },
-  { genero: 'cine', url: buscar('película OR serie OR Netflix OR estreno cine') },
-  { genero: 'videojuegos', url: buscar('videojuegos OR PlayStation OR Nintendo OR Xbox OR gamer') },
-  { genero: 'espectaculos', url: tema('ENTERTAINMENT') },
-  { genero: 'deportes', url: tema('SPORTS') },
+  { nombre: 'Olé', url: 'https://www.ole.com.ar/rss/ultimas-noticias/' },
+  { nombre: 'Olé', url: 'https://www.ole.com.ar/rss/futbol-primera/' },
+  { nombre: 'La Capital', url: 'https://www.lacapital.com.ar/rss/ovacion.xml' },
+  { nombre: 'La Capital', url: 'https://www.lacapital.com.ar/rss/home.xml' },
+  { nombre: 'Rosario3', url: 'https://www.rosario3.com/rss/deportes.xml' },
+  { nombre: 'Rosario3', url: 'https://www.rosario3.com/rss.xml' },
+  { nombre: 'Rosario Central', url: 'https://www.rosariocentral.com/feed/' },
+  { nombre: 'El Ciudadano', url: 'https://www.elciudadanoweb.com/feed/' },
+  { nombre: 'TyC Sports', url: 'https://www.tycsports.com/rss/rosario-central.xml' },
+  { nombre: 'TyC Sports', url: 'https://www.tycsports.com/rss.xml' },
+  { nombre: 'ESPN', url: 'https://www.espn.com.ar/espn/rss/futbol/news' },
+  { nombre: 'Clarín', url: 'https://www.clarin.com/rss/deportes/' },
+  { nombre: 'Infobae', url: 'https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/' },
+  { nombre: 'La Nación', url: 'https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml' },
+  { nombre: 'Bing Noticias', url: bing('"Rosario Central"') },
+  { nombre: 'Bing Noticias', url: bing('Rosario Central canalla') },
+  { nombre: 'Bing Noticias', url: bing('"Rosario Central" Libertadores OR Sudamericana OR "Copa Argentina" OR "Liga Profesional"') },
+  { nombre: 'Google Noticias', url: google('"Rosario Central" when:7d') },
+  { nombre: 'Google Noticias', url: google('"Rosario Central" (site:ole.com.ar OR site:espn.com.ar OR site:tycsports.com) when:7d') },
+  { nombre: 'Google Noticias', url: google('"Rosario Central" (site:lacapital.com.ar OR site:rosario3.com OR site:rosariocentral.com) when:7d') },
+  { nombre: 'Google Noticias', url: google('"No hay guerreros sin heridas" OR "canallas" Central when:7d') },
 ];
 
-// Si una noticia de "deportes" en realidad es de fútbol, la pasamos a fútbol.
-const ES_FUTBOL = /f[úu]tbol|boca|river|messi|selecci[óo]n|scaloni|libertadores|sudamericana|champions|premier|liga profesional|racing|independiente|san lorenzo|hurac[áa]n|estudiantes|v[ée]lez|gol(es)?\b|mundial 2026/i;
+/* ------------------------ ¿Es una noticia de Central? ------------------------ */
+const SEGURO_CENTRAL = /rosario central|\bcanalla(s)?\b|arroyito|gigante de arroyito|\bcarc\b/i;
+const OTRO_CENTRAL = /central c[óo]rdoba|banco central|central norte|central ballester|centroam|am[ée]rica central|estaci[óo]n central|central nuclear|central (t[ée]rmica|hidroel)|asia central|europa central|central park|comit[ée] central|gobierno central|\bbcra\b/i;
+const CONTEXTO_FUTBOL = /rosario|f[úu]tbol|liga|copa|partido|\bdt\b|t[ée]cnico|\bgol|refuerzo|hincha|plantel|arquero|delantero|defensor|volante/i;
+
+function esDeCentral(texto) {
+  if (SEGURO_CENTRAL.test(texto)) return true;
+  return /\bcentral\b/i.test(texto) && !OTRO_CENTRAL.test(texto) && CONTEXTO_FUTBOL.test(texto);
+}
+
+// Etiqueta según el torneo o el tema.
+const ETIQUETAS = [
+  ['libertadores', /libertadores/i],
+  ['sudamericana', /sudamericana/i],
+  ['copa-argentina', /copa argentina/i],
+  ['clasico', /cl[áa]sico|newell|[ñn]ubel|\blepra\b/i],
+  ['liga', /liga profesional|torneo (apertura|clausura)|\bapertura\b|\bclausura\b|copa de la liga|fecha \d+|trofeo de campeones/i],
+  ['mercado', /refuerzo|mercado de pases|fichaje|transferencia|pr[ée]stamo|renov[óoa]|incorpor/i],
+  ['femenino', /femenin[oa]|las canallas/i],
+  ['inferiores', /reserva|inferiores|juveniles|sub[- ]?\d\d/i],
+];
+const etiquetar = (texto) => (ETIQUETAS.find(([, re]) => re.test(texto)) || [null])[0];
 
 /* ------------------------------ Leer RSS ------------------------------ */
 const ENTIDADES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-
 function decodificar(s) {
   return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (todo, e) => {
     if (e[0] === '#') {
@@ -58,139 +83,227 @@ function decodificar(s) {
     return ENTIDADES[e.toLowerCase()] ?? todo;
   });
 }
-
 function textoPlano(s) {
   let t = s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
-  t = decodificar(t);
-  t = t.replace(/<[^>]*>/g, ' ');
-  t = decodificar(t);
-  return t.replace(/\s+/g, ' ').trim();
+  t = decodificar(t).replace(/<[^>]*>/g, ' ');
+  return decodificar(t).replace(/\s+/g, ' ').trim();
 }
-
 function etiqueta(item, nombre) {
   const m = item.match(new RegExp(`<${nombre}\\b[^>]*>([\\s\\S]*?)<\\/${nombre}>`, 'i'));
   return m ? m[1] : '';
 }
-
-function buscarImagen(item) {
+function imagenDelItem(item) {
   const patrones = [
-    /<media:content[^>]+url="([^"]+)"[^>]*>/i,
+    /<media:content[^>]+url="([^"]+)"/i,
     /<media:thumbnail[^>]+url="([^"]+)"/i,
     /<enclosure[^>]+url="([^"]+)"[^>]+type="image/i,
     /<enclosure[^>]+type="image[^"]*"[^>]+url="([^"]+)"/i,
+    /<News:Image>([^<]+)<\/News:Image>/i,
     /<img[^>]+src=["']([^"']+)["']/i,
     /&lt;img[^&]+src=(?:&quot;|")([^&"]+)/i,
   ];
   for (const p of patrones) {
     const m = item.match(p);
-    if (m && /^https:\/\//.test(decodificar(m[1]))) return decodificar(m[1]);
+    if (!m) continue;
+    let url = decodificar(m[1]).trim();
+    if (/bing\.com\/th/.test(url)) url = `${url.replace(/^http:/, 'https:')}&w=800&h=800&c=7`;
+    if (/^https:\/\//.test(url)) return url;
   }
   return null;
 }
-
 const normalizar = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-  .replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 90);
+  .replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 80);
+const idDe = (texto) => createHash('sha1').update(texto).digest('hex').slice(0, 12);
 
 function leerItems(xml, fuente) {
   const items = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
   return items.map((item) => {
-    const link = textoPlano(etiqueta(item, 'link')) || textoPlano(etiqueta(item, 'guid'));
-    const medio = textoPlano(etiqueta(item, 'source')) || fuente.nombre || 'Google Noticias';
-    let titulo = textoPlano(etiqueta(item, 'title'));
-    // Google Noticias agrega " - Nombre del diario" al final del título.
-    if (titulo.endsWith(` - ${medio}`)) titulo = titulo.slice(0, -(medio.length + 3));
-    const esGoogle = fuente.url.includes('news.google.com');
-    let resumen = esGoogle ? '' : textoPlano(etiqueta(item, 'description'));
-    if (resumen.length > 220) resumen = `${resumen.slice(0, 217).replace(/\s+\S*$/, '')}…`;
-    const fecha = new Date(textoPlano(etiqueta(item, 'pubDate')) || textoPlano(etiqueta(item, 'dc:date')));
+    let link = textoPlano(etiqueta(item, 'link')) || textoPlano(etiqueta(item, 'guid'));
+    // Bing manda el link real escondido en el parámetro "url".
+    try {
+      const u = new URL(link);
+      if (u.hostname.endsWith('bing.com') && u.searchParams.get('url')) link = u.searchParams.get('url');
+    } catch { /* link raro */ }
 
-    let genero = fuente.genero;
-    const textoCompleto = `${titulo} ${resumen}`;
-    if (genero === 'deportes' && ES_FUTBOL.test(textoCompleto)) genero = 'futbol';
-    else if (fuente.siNoEsFutbol && !ES_FUTBOL.test(textoCompleto)) genero = fuente.siNoEsFutbol;
+    const medio = textoPlano(etiqueta(item, 'source')) || textoPlano(etiqueta(item, 'News:Source')) || fuente.nombre;
+    let titulo = textoPlano(etiqueta(item, 'title'));
+    if (titulo.endsWith(` - ${medio}`)) titulo = titulo.slice(0, -(medio.length + 3));
+    const esGoogle = link.includes('news.google.com');
+    let resumen = esGoogle ? '' : textoPlano(etiqueta(item, 'description'));
+    if (resumen.length > 300) resumen = `${resumen.slice(0, 297).replace(/\s+\S*$/, '')}…`;
+    const fecha = new Date(textoPlano(etiqueta(item, 'pubDate')) || textoPlano(etiqueta(item, 'dc:date')));
+    const texto = `${titulo} ${resumen}`;
 
     return {
-      id: createHash('sha1').update(link || titulo).digest('hex').slice(0, 12),
+      id: idDe(normalizar(titulo)),
       titulo,
       resumen,
       link,
       fuente: medio,
       fecha: Number.isNaN(fecha.getTime()) ? new Date().toISOString() : fecha.toISOString(),
-      genero,
-      imagen: buscarImagen(item),
+      etiqueta: etiquetar(texto),
+      imagen: imagenDelItem(item),
+      _central: esDeCentral(texto),
     };
-  }).filter((n) => n.titulo && /^https?:\/\//.test(n.link));
+  }).filter((n) => n.titulo && n._central && /^https?:\/\//.test(n.link));
+}
+
+async function pedir(url, ms = TIEMPO_ESPERA_MS) {
+  return fetch(url, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36',
+      Accept: 'text/html,application/rss+xml,application/xml,text/xml,*/*',
+      'Accept-Language': 'es-AR,es;q=0.9',
+    },
+    redirect: 'follow',
+    signal: AbortSignal.timeout(ms),
+  });
 }
 
 async function descargar(fuente) {
-  const respuesta = await fetch(fuente.url, {
-    headers: { 'User-Agent': 'Mozilla/5.0 (CARC Noticias; lector RSS)', Accept: 'application/rss+xml, application/xml, text/xml, */*' },
-    signal: AbortSignal.timeout(TIEMPO_ESPERA_MS),
-  });
-  if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
-  return leerItems(await respuesta.text(), fuente);
+  const r = await pedir(fuente.url);
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return leerItems(await r.text(), fuente);
+}
+
+/* ------------- Abrir la nota para conseguir su foto (og:image) ------------- */
+function meta(html, nombre) {
+  const a = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${nombre}["'][^>]+content=["']([^"']+)["']`, 'i'));
+  const b = html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${nombre}["']`, 'i'));
+  return decodificar((a || b || [])[1] || '');
+}
+
+async function completarConLaNota(n) {
+  try {
+    const r = await pedir(n.link, 8000);
+    if (!r.ok) return;
+    if (!r.url.includes('news.google.com')) n.link = r.url;
+    const html = (await r.text()).slice(0, 400000);
+    const img = meta(html, 'og:image') || meta(html, 'twitter:image');
+    if (img) {
+      const absoluta = new URL(img, r.url).href;
+      if (absoluta.startsWith('https://')) n.imagen = absoluta;
+    }
+    if (!n.resumen) {
+      const d = meta(html, 'og:description');
+      if (d && !/google/i.test(d)) n.resumen = d.slice(0, 300);
+    }
+  } catch { /* la nota no respondió: queda como está */ }
+}
+
+async function enParalelo(lista, cantidad, fn) {
+  const cola = [...lista];
+  await Promise.all(Array.from({ length: cantidad }, async () => {
+    while (cola.length) await fn(cola.shift());
+  }));
+}
+
+/* ------------------------------ Notificar ------------------------------ */
+async function notificar(nuevas) {
+  if (!TEMA_NTFY || !nuevas.length) return;
+  const enviar = (cuerpo) => fetch('https://ntfy.sh/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ topic: TEMA_NTFY, icon: ICONO, tags: ['blue_heart', 'yellow_heart'], ...cuerpo }),
+    signal: AbortSignal.timeout(10000),
+  }).then((r) => console.log(`Notificación: HTTP ${r.status}`)).catch((e) => console.log(`Notificación falló: ${e.message}`));
+
+  const primeras = nuevas.slice(0, 3);
+  for (const n of primeras) {
+    await enviar({
+      title: `Central · ${n.fuente}`,
+      message: n.titulo,
+      click: n.link,
+      ...(n.imagen ? { attach: n.imagen } : {}),
+    });
+  }
+  if (nuevas.length > primeras.length) {
+    await enviar({
+      title: 'Central',
+      message: `Hay ${nuevas.length - primeras.length} noticias nuevas más de Central`,
+      click: 'https://feligalacho-collab.github.io/CARC/',
+    });
+  }
 }
 
 /* ------------------------------ Programa ------------------------------ */
 async function principal() {
-  let anteriores = [];
-  try {
-    anteriores = JSON.parse(await readFile(ARCHIVO, 'utf8')).noticias || [];
-  } catch { /* primera vez */ }
+  let anterior = null;
+  try { anterior = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch { /* primera vez */ }
+  const anteriores = anterior?.tema === TEMA ? anterior.noticias : [];
+  const yaConocidas = new Set(anteriores.map((n) => n.id));
 
   const resultados = await Promise.allSettled(FUENTES.map(descargar));
   const estado = [];
-  const nuevas = [];
+  const nuevasCrudas = [];
   resultados.forEach((r, i) => {
     const f = FUENTES[i];
-    const nombre = f.nombre || `Google Noticias (${f.genero})`;
     if (r.status === 'fulfilled') {
-      nuevas.push(...r.value);
-      estado.push({ fuente: nombre, genero: f.genero, ok: true, cantidad: r.value.length });
-      console.log(`✔ ${nombre}: ${r.value.length}`);
+      nuevasCrudas.push(...r.value);
+      estado.push({ fuente: f.nombre, url: f.url, ok: true, cantidad: r.value.length });
+      console.log(`✔ ${f.nombre}: ${r.value.length}  ${f.url}`);
     } else {
-      estado.push({ fuente: nombre, genero: f.genero, ok: false, error: String(r.reason?.message || r.reason) });
-      console.log(`✘ ${nombre}: ${r.reason?.message || r.reason}`);
+      estado.push({ fuente: f.nombre, url: f.url, ok: false, error: String(r.reason?.message || r.reason) });
+      console.log(`✘ ${f.nombre}: ${r.reason?.message || r.reason}  ${f.url}`);
     }
   });
 
-  const limite = Date.now() - HORAS_A_GUARDAR * 3600 * 1000;
-  const ahora = Date.now() + 10 * 60 * 1000; // ignora fechas "del futuro"
-  const vistos = new Set();
-  const titulos = new Set();
-  const porGenero = {};
-  const final = [];
-
-  // Primero las nuevas (en orden de prioridad de fuentes), después las que ya teníamos.
-  for (const n of [...nuevas, ...anteriores]) {
-    const t = new Date(n.fecha).getTime();
-    if (t < limite || t > ahora) continue;
-    const clave = normalizar(n.titulo);
-    if (vistos.has(n.id) || titulos.has(clave)) continue;
-    vistos.add(n.id);
-    titulos.add(clave);
-    final.push(n);
+  const limite = Date.now() - DIAS_A_GUARDAR * 864e5;
+  const futuro = Date.now() + 10 * 60 * 1000;
+  const porId = new Map();
+  for (const n of [...anteriores, ...nuevasCrudas]) {
+    const t = Date.parse(n.fecha);
+    if (t < limite || t > futuro) continue;
+    const { _central, ...limpia } = n;
+    const existente = porId.get(n.id);
+    if (!existente) porId.set(n.id, limpia);
+    else {
+      // Si la misma noticia vino de otra fuente con foto o link real, la completamos.
+      if (!existente.imagen && limpia.imagen) existente.imagen = limpia.imagen;
+      if (existente.link.includes('news.google.com') && !limpia.link.includes('news.google.com')) {
+        existente.link = limpia.link;
+        existente.fuente = limpia.fuente;
+      }
+      if (!existente.resumen && limpia.resumen) existente.resumen = limpia.resumen;
+    }
   }
 
-  final.sort((a, b) => b.fecha.localeCompare(a.fecha));
-  const recortado = final.filter((n) => {
-    porGenero[n.genero] = (porGenero[n.genero] || 0) + 1;
-    return porGenero[n.genero] <= MAX_POR_GENERO;
-  });
+  const final = [...porId.values()].sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, MAXIMO);
 
-  if (!recortado.length) {
-    console.log('No se consiguió ninguna noticia; no se modifica el archivo.');
-    process.exitCode = 1;
+  // Buscar la foto de las notas nuevas (y de las que no tienen foto grande).
+  const sinFoto = final
+    .filter((n) => !yaConocidas.has(n.id) || !n.imagen || n.imagen.includes('bing.com/th'))
+    .filter((n) => !n.revisada)
+    .slice(0, MAX_PAGINAS_POR_VUELTA);
+  await enParalelo(sinFoto, 6, async (n) => { await completarConLaNota(n); n.revisada = true; });
+
+  if (!final.length) {
+    console.log('No se consiguió ninguna noticia de Central; no se modifica el archivo.');
     return;
   }
 
+  // ¿Cambió algo? Si no, no tocamos el archivo (así no se llenan los commits).
+  const huella = (lista) => lista.map((n) => `${n.id}|${n.imagen || ''}|${n.link}`).join('\n');
+  if (anterior?.tema === TEMA && huella(final) === huella(anteriores)) {
+    console.log('Sin noticias nuevas.');
+    return;
+  }
+
+  // Notificar solo noticias nuevas y recientes (y no la primera vez, para no mandar 100 avisos).
+  const nuevas = anterior?.tema === TEMA
+    ? final.filter((n) => !yaConocidas.has(n.id) && Date.now() - Date.parse(n.fecha) < 3 * 3600e3)
+    : [];
+  console.log(`Noticias nuevas para avisar: ${nuevas.length}`);
+  await notificar(nuevas);
+
   await mkdir(new URL('.', ARCHIVO), { recursive: true });
   await writeFile(ARCHIVO, `${JSON.stringify({
+    tema: TEMA,
     actualizado: new Date().toISOString(),
     fuentes: estado,
-    noticias: recortado,
+    noticias: final,
   }, null, 1)}\n`);
-  console.log(`Guardadas ${recortado.length} noticias.`);
+  console.log(`Guardadas ${final.length} noticias de Central.`);
 }
 
 principal();
