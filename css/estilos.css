@@ -177,6 +177,7 @@ svg { display: block; }
 }
 
 .foto {
+  text-decoration: none;
   position: relative;
   display: block;
   aspect-ratio: 1 / 1;
