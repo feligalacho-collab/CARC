@@ -14,7 +14,7 @@ const TEMA = 'rosario-central';
 const DIAS_A_GUARDAR = 7;
 const MAXIMO = 250;
 const TIEMPO_ESPERA_MS = 12000;
-const MAX_PAGINAS_POR_VUELTA = 30; // cuántas notas abrir para buscar su foto
+const MAX_PAGINAS_POR_VUELTA = 40; // cuántas notas abrir para buscar su foto
 const TEMA_NTFY = process.env.NTFY_TOPIC || '';
 const ICONO = 'https://feligalacho-collab.github.io/CARC/icono.png';
 
@@ -30,12 +30,7 @@ const FUENTES = [
   { nombre: 'Olé', url: 'https://www.ole.com.ar/rss/futbol-primera/' },
   { nombre: 'La Capital', url: 'https://www.lacapital.com.ar/rss/ovacion.xml' },
   { nombre: 'La Capital', url: 'https://www.lacapital.com.ar/rss/home.xml' },
-  { nombre: 'Rosario3', url: 'https://www.rosario3.com/rss/deportes.xml' },
-  { nombre: 'Rosario3', url: 'https://www.rosario3.com/rss.xml' },
-  { nombre: 'Rosario Central', url: 'https://www.rosariocentral.com/feed/' },
   { nombre: 'El Ciudadano', url: 'https://www.elciudadanoweb.com/feed/' },
-  { nombre: 'TyC Sports', url: 'https://www.tycsports.com/rss/rosario-central.xml' },
-  { nombre: 'TyC Sports', url: 'https://www.tycsports.com/rss.xml' },
   { nombre: 'ESPN', url: 'https://www.espn.com.ar/espn/rss/futbol/news' },
   { nombre: 'Clarín', url: 'https://www.clarin.com/rss/deportes/' },
   { nombre: 'Infobae', url: 'https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/' },
@@ -145,7 +140,8 @@ function leerItems(xml, fuente) {
       imagen: imagenDelItem(item),
       _central: esDeCentral(texto),
     };
-  }).filter((n) => n.titulo && n._central && /^https?:\/\//.test(n.link));
+  }).filter((n) => n.titulo && n._central && /^https?:\/\//.test(n.link)
+    && !/[\u0400-\u04ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/.test(n.titulo));
 }
 
 async function pedir(url, ms = TIEMPO_ESPERA_MS) {
@@ -173,8 +169,40 @@ function meta(html, nombre) {
   return decodificar((a || b || [])[1] || '');
 }
 
+/*
+ * Google Noticias no da el link real de la nota. Este es el mismo paso que hace
+ * la página de Google cuando tocás una noticia: le pide el link real a su servidor.
+ */
+async function linkRealDeGoogle(link) {
+  const id = link.match(/\/articles\/([^?/]+)/)?.[1];
+  if (!id) return null;
+  const r = await pedir(`https://news.google.com/articles/${id}`, 8000);
+  if (!r.ok) return null;
+  const html = await r.text();
+  const firma = html.match(/data-n-a-sg="([^"]+)"/)?.[1];
+  const hora = html.match(/data-n-a-ts="([^"]+)"/)?.[1];
+  if (!firma || !hora) return null;
+  const pedido = `["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],"${id}",${hora},"${firma}"]`;
+  const r2 = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', 'User-Agent': 'Mozilla/5.0' },
+    body: `f.req=${encodeURIComponent(JSON.stringify([[['Fbv4je', pedido, null, 'generic']]]))}`,
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!r2.ok) return null;
+  const partes = (await r2.text()).split('\n\n');
+  const datos = JSON.parse(partes[1]);
+  const fila = datos.find((x) => x[0] === 'wrb.fr');
+  const url = fila && JSON.parse(fila[2])[1];
+  return typeof url === 'string' && /^https?:\/\//.test(url) ? url : null;
+}
+
 async function completarConLaNota(n) {
   try {
+    if (n.link.includes('news.google.com')) {
+      const real = await linkRealDeGoogle(n.link).catch(() => null);
+      if (real) n.link = real;
+    }
     const r = await pedir(n.link, 8000);
     if (!r.ok) return;
     if (!r.url.includes('news.google.com')) n.link = r.url;
@@ -272,10 +300,10 @@ async function principal() {
 
   // Buscar la foto de las notas nuevas (y de las que no tienen foto grande).
   const sinFoto = final
-    .filter((n) => !yaConocidas.has(n.id) || !n.imagen || n.imagen.includes('bing.com/th'))
-    .filter((n) => !n.revisada)
+    .filter((n) => !yaConocidas.has(n.id) || !n.imagen || n.imagen.includes('bing.com/th') || n.link.includes('news.google.com'))
+    .filter((n) => n.revisada !== 2)
     .slice(0, MAX_PAGINAS_POR_VUELTA);
-  await enParalelo(sinFoto, 6, async (n) => { await completarConLaNota(n); n.revisada = true; });
+  await enParalelo(sinFoto, 4, async (n) => { await completarConLaNota(n); n.revisada = 2; });
 
   if (!final.length) {
     console.log('No se consiguió ninguna noticia de Central; no se modifica el archivo.');

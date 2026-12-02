@@ -1,118 +1,122 @@
 'use strict';
 /*
- * vistas.js — Arma el HTML de la lista de noticias y de los filtros.
- * Solo genera HTML: no maneja clics ni guarda nada.
+ * vistas.js — Arma el HTML de las publicaciones (estilo Instagram) y de la fila
+ * de "historias" con los medios. Solo genera HTML: no maneja clics.
  */
 const Vistas = (() => {
-  const fHora = new Intl.DateTimeFormat('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false });
-  const fDia = new Intl.DateTimeFormat('es-AR', { weekday: 'long', day: 'numeric', month: 'long' });
-
-  /** Escapa texto para meterlo en HTML sin riesgos. */
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
   ));
-
   const urlSegura = (u) => (/^https?:\/\//i.test(u || '') ? esc(u) : '#');
 
-  /** "recién", "hace 5 min", "hace 2 h", "ayer"… */
-  function hace(fechaISO, ahora = Date.now()) {
-    const min = Math.max(0, Math.round((ahora - Date.parse(fechaISO)) / 60000));
+  /** "recién", "5 min", "2 h", "3 d" — como Instagram. */
+  function hace(fechaISO, largo = false) {
+    const min = Math.max(0, Math.round((Date.now() - Date.parse(fechaISO)) / 60000));
     if (min < 1) return 'recién';
-    if (min < 60) return `hace ${min} min`;
+    if (min < 60) return largo ? `hace ${min} min` : `${min} min`;
     const h = Math.floor(min / 60);
-    if (h < 24) return `hace ${h} h`;
-    return h < 48 ? 'ayer' : `hace ${Math.floor(h / 24)} días`;
+    if (h < 24) return largo ? `hace ${h} h` : `${h} h`;
+    const d = Math.floor(h / 24);
+    return largo ? `hace ${d} ${d === 1 ? 'día' : 'días'}` : `${d} d`;
   }
 
-  function nombreDia(fecha) {
-    const hoy = new Date();
-    const ayer = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() - 1);
-    if (fecha.toDateString() === hoy.toDateString()) return 'Hoy';
-    if (fecha.toDateString() === ayer.toDateString()) return 'Ayer';
-    const t = fDia.format(fecha);
-    return t.charAt(0).toUpperCase() + t.slice(1);
+  /** Iniciales y color fijo para el "avatar" de cada medio. */
+  function avatar(fuente) {
+    const palabras = fuente.replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean);
+    const iniciales = (palabras.length > 1 ? palabras[0][0] + palabras[1][0] : (palabras[0] || '?').slice(0, 2)).toUpperCase();
+    let h = 0;
+    for (const c of fuente) h = (h * 31 + c.charCodeAt(0)) % 360;
+    return { iniciales, color: `hsl(${h} 45% 38%)` };
   }
 
-  /** Una fila de la tabla de noticias. */
-  function fila(n, { mostrarMotivo = false, nueva = false } = {}) {
-    const g = Generos.de(n.genero);
-    const fecha = new Date(n.fecha);
-    const leida = Perfil.leida(n.id);
+  /** El link "lindo" que se muestra en azul. */
+  function linkVisible(n) {
+    try {
+      const u = new URL(n.link);
+      if (u.hostname.includes('news.google.com')) return `Leer la nota en ${n.fuente}`;
+      const ruta = decodeURIComponent(u.pathname).replace(/\/$/, '');
+      return u.hostname.replace(/^www\./, '') + ruta;
+    } catch {
+      return n.link;
+    }
+  }
+
+  function publicacion(n, nueva) {
+    const a = avatar(n.fuente);
+    const etiqueta = n.etiqueta && ETIQUETAS[n.etiqueta];
+    const imagen = n.imagen
+      ? `<img src="${urlSegura(n.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer"
+           onerror="this.closest('.foto').classList.add('sin-foto'); this.remove()">`
+      : '';
     return `
-      <article class="noticia${leida ? ' leida' : ''}${nueva ? ' nueva' : ''}" data-id="${esc(n.id)}" style="--gen:${g.color}">
-        <div class="noticia-hora">
-          <strong>${fHora.format(fecha)}</strong>
-          <span>${hace(n.fecha)}</span>
-        </div>
-        <div class="noticia-cuerpo">
-          <div class="noticia-etiquetas">
-            <span class="etiqueta-genero">${g.emoji} ${esc(g.nombre)}</span>
-            <span class="fuente">${esc(n.fuente)}</span>
-            ${nueva ? '<span class="etiqueta-nueva">Nueva</span>' : ''}
+      <article class="post${nueva ? ' nueva' : ''}" data-id="${esc(n.id)}">
+        <header class="post-cabecera">
+          <span class="avatar" style="background:${a.color}">${esc(a.iniciales)}</span>
+          <div class="post-medio">
+            <strong>${esc(n.fuente)}</strong>
+            ${etiqueta ? `<span>${esc(etiqueta)}</span>` : ''}
           </div>
-          <h3 class="noticia-titulo">
-            <a href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" data-abrir>${esc(n.titulo)}</a>
-          </h3>
-          ${n.resumen ? `<p class="noticia-resumen">${esc(n.resumen)}</p>` : ''}
-          <div class="noticia-acciones">
-            ${mostrarMotivo ? `<span class="motivo">${esc(Algoritmo.motivo(n))}</span>` : ''}
-            <button type="button" class="accion" data-accion="mas" title="Mostrarme más de ${esc(g.nombre)}">👍 Más de esto</button>
-            <button type="button" class="accion" data-accion="menos" title="Ocultar y mostrar menos de ${esc(g.nombre)}">👎 No me interesa</button>
-          </div>
+          ${nueva ? '<span class="punto-nueva" title="Nueva">Nueva</span>' : ''}
+          <time datetime="${esc(n.fecha)}" data-fecha="${esc(n.fecha)}">${hace(n.fecha)}</time>
+        </header>
+
+        <a class="foto${n.imagen ? '' : ' sin-foto'}" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          ${imagen}
+          <span class="foto-texto">${esc(n.titulo)}</span>
+        </a>
+
+        <div class="post-acciones">
+          <a class="icono-btn" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir la nota">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          </a>
+          <button class="icono-btn" type="button" data-compartir aria-label="Compartir">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 11 14M22 3l-7 19-4-8-8-4z"/></svg>
+          </button>
         </div>
-        ${n.imagen ? `<img class="noticia-imagen" src="${urlSegura(n.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+
+        <div class="post-texto">
+          <h2><a href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.titulo)}</a></h2>
+          ${n.resumen ? `<p>${esc(n.resumen)}</p>` : ''}
+          <a class="post-link" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer">${esc(linkVisible(n))}</a>
+          <time class="post-fecha" data-fecha-larga="${esc(n.fecha)}">${hace(n.fecha, true)}</time>
+        </div>
       </article>`;
   }
 
-  /**
-   * La lista completa.
-   * agrupar: separa por día ("Hoy", "Ayer") — se usa en "Último momento".
-   */
-  function lista(noticias, { cantidad, agrupar = false, mostrarMotivo = false, nuevas = new Set() }) {
-    const visibles = noticias.slice(0, cantidad);
-    let html = '';
-    let diaActual = '';
-    for (const n of visibles) {
-      if (agrupar) {
-        const dia = nombreDia(new Date(n.fecha));
-        if (dia !== diaActual) {
-          html += `<h2 class="separador-dia">${dia}</h2>`;
-          diaActual = dia;
-        }
-      }
-      html += fila(n, { mostrarMotivo, nueva: nuevas.has(n.id) });
-    }
+  function feed(noticias, { cantidad, nuevas }) {
+    let html = noticias.slice(0, cantidad).map((n) => publicacion(n, nuevas.has(n.id))).join('');
     if (noticias.length > cantidad) {
-      html += `<button type="button" class="btn ver-mas" data-ver-mas>Ver más noticias (${noticias.length - cantidad})</button>`;
+      html += `<button type="button" class="btn ver-mas" data-ver-mas>Ver más publicaciones</button>`;
+    } else {
+      html += '<p class="fin">Ya viste todas las noticias de los últimos días 💙💛</p>';
     }
-    return `<section class="lista-noticias">${html}</section>`;
+    return html;
   }
 
-  function vacio(titulo, texto, boton = '') {
-    return `
-      <div class="vacio">
-        <div class="vacio-icono" aria-hidden="true">📭</div>
-        <h2>${titulo}</h2>
-        <p>${texto}</p>
-        ${boton}
-      </div>`;
+  /** Fila de círculos con los medios (como las historias de Instagram). */
+  function historias(noticias, filtro) {
+    const conteo = new Map();
+    noticias.forEach((n) => conteo.set(n.fuente, (conteo.get(n.fuente) || 0) + 1));
+    const medios = [...conteo.entries()].sort((a, b) => b[1] - a[1]).slice(0, 20).map(([f]) => f);
+    const circulo = (valor, texto, contenido, estilo = '') => `
+      <button type="button" class="historia" data-filtro="${esc(valor)}" aria-pressed="${filtro === valor}">
+        <span class="historia-aro"><span class="historia-circulo" style="${estilo}">${contenido}</span></span>
+        <span class="historia-nombre">${esc(texto)}</span>
+      </button>`;
+    return circulo('', 'Todas', '<img src="icono.svg" alt="">')
+      + medios.map((f) => {
+        const a = avatar(f);
+        return circulo(f, f, esc(a.iniciales), `background:${a.color}`);
+      }).join('');
   }
 
   function cargando() {
-    return `<div class="lista-noticias">${'<div class="esqueleto"></div>'.repeat(6)}</div>`;
+    return '<div class="post esqueleto"><div></div><div></div><div></div></div>'.repeat(2);
   }
 
-  /** Botones de filtro por género. Primero los que más te gustan. */
-  function chips(filtro, conteo) {
-    const ordenados = [...Generos.lista].sort((a, b) => Perfil.peso(b.id) - Perfil.peso(a.id));
-    const boton = (id, texto, color = '') => `
-      <button type="button" class="chip" data-filtro="${id}" aria-pressed="${filtro === id}"
-        ${color ? `style="--gen:${color}"` : ''}>${texto}</button>`;
-    return boton('todos', 'Todo') + ordenados
-      .filter((g) => conteo[g.id])
-      .map((g) => boton(g.id, `${g.emoji} ${esc(g.nombre)}`, g.color))
-      .join('');
+  function vacio(titulo, texto, boton = '') {
+    return `<div class="vacio"><img src="icono.svg" alt="" width="64" height="64"><h2>${titulo}</h2><p>${texto}</p>${boton}</div>`;
   }
 
-  return { lista, vacio, cargando, chips, hace, esc };
+  return { feed, historias, cargando, vacio, hace, esc };
 })();

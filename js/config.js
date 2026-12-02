@@ -8,9 +8,25 @@ const CONFIG = {
   repo: 'feligalacho-collab/CARC',
   rama: 'claude/charming-bell-wapvea',
 
-  // Cada cuántos minutos la app se fija si hay noticias nuevas.
-  minutosEntreActualizaciones: 3,
+  // Canal de notificaciones de la app ntfy. Tiene que ser el mismo que en
+  // .github/workflows/noticias.yml (NTFY_TOPIC).
+  temaNotificaciones: 'carc-central-bffd6cd220ad',
 
-  // Cuántas noticias se muestran antes del botón "Ver más".
-  noticiasPorPagina: 40,
+  // Cada cuántos segundos la app se fija si hay noticias nuevas.
+  segundosEntreRevisiones: 60,
+
+  // Cuántas publicaciones se muestran antes del botón "Ver más".
+  porPagina: 20,
+};
+
+// Nombres de las etiquetas que pone el robot según el torneo o el tema.
+const ETIQUETAS = {
+  libertadores: 'Copa Libertadores',
+  sudamericana: 'Copa Sudamericana',
+  'copa-argentina': 'Copa Argentina',
+  liga: 'Liga Profesional',
+  clasico: 'Clásico',
+  mercado: 'Mercado de pases',
+  femenino: 'Femenino',
+  inferiores: 'Inferiores',
 };

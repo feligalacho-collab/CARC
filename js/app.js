@@ -1,81 +1,72 @@
 'use strict';
 /*
- * app.js — El "cerebro" de la app: descarga las noticias, decide qué pestaña
- * y filtro se muestran, dibuja la pantalla y responde a los botones.
+ * app.js — El "cerebro": descarga las noticias de Central, dibuja el feed,
+ * revisa cada minuto si hay nuevas y maneja los botones.
  */
 (() => {
-  const $ = (selector) => document.querySelector(selector);
+  const $ = (s) => document.querySelector(s);
   const contenido = $('#contenido');
-  const chips = $('#chips');
+  const historias = $('#historias');
   const estado = $('#estado');
-  const estadoTexto = $('#estado-texto');
   const pildora = $('#pildora-nuevas');
   const btnActualizar = $('#btn-actualizar');
 
-  const CLAVE_CACHE = 'carc.noticias.cache.v1';
-  const CLAVE_PESTANA = 'carc.pestana';
-  const URLS_DATOS = [
-    // Directo del repositorio: se ve apenas el robot guarda noticias nuevas.
+  const CLAVE_CACHE = 'carc.central.cache.v1';
+  const CLAVE_BIENVENIDA = 'carc.central.bienvenida';
+  const URLS = [
     `https://raw.githubusercontent.com/${CONFIG.repo}/refs/heads/${CONFIG.rama}/datos/noticias.json`,
-    // La copia publicada junto con la app (GitHub Pages).
     'datos/noticias.json',
   ];
 
-  let pestana = leerLocal(CLAVE_PESTANA) === 'ultimo' ? 'ultimo' : 'paraVos';
-  let filtro = 'todos';
-  let cantidad = CONFIG.noticiasPorPagina;
-  let datos = null;          // { actualizado, noticias: [...] }
-  let pendientes = null;     // noticias nuevas que esperan a que toques la píldora
-  let nuevasIds = new Set(); // para marcar las recién llegadas
+  let datos = null;
+  let pendientes = null;
+  let nuevas = new Set();
+  let filtro = '';
+  let cantidad = CONFIG.porPagina;
   let error = false;
   let ultimaRevision = 0;
 
-  function leerLocal(clave) {
-    try { return localStorage.getItem(clave); } catch { return null; }
-  }
-  function escribirLocal(clave, valor) {
-    try { localStorage.setItem(clave, valor); } catch { /* sin espacio */ }
-  }
+  const leer = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const escribir = (k, v) => { try { localStorage.setItem(k, v); } catch { /* sin espacio */ } };
+  const esDeCentral = (d) => d && d.tema === 'rosario-central' && Array.isArray(d.noticias);
 
   /* ---------------------------- Descargar ---------------------------- */
   async function descargar() {
-    const respuestas = await Promise.allSettled(URLS_DATOS.map(async (url) => {
+    const resp = await Promise.allSettled(URLS.map(async (url) => {
       const r = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json();
     }));
-    const validas = respuestas
-      .filter((r) => r.status === 'fulfilled' && Array.isArray(r.value?.noticias))
-      .map((r) => r.value);
-    if (!validas.length) throw new Error('No se pudieron descargar las noticias');
-    // Si las dos copias responden, nos quedamos con la más nueva.
+    const validas = resp.filter((r) => r.status === 'fulfilled' && esDeCentral(r.value)).map((r) => r.value);
+    if (!validas.length) throw new Error('Sin noticias');
     return validas.sort((a, b) => String(b.actualizado).localeCompare(String(a.actualizado)))[0];
   }
 
-  async function actualizar({ manual = false } = {}) {
+  async function revisar({ manual = false } = {}) {
     ultimaRevision = Date.now();
     btnActualizar.classList.add('girando');
     try {
       const nuevo = await descargar();
       error = false;
       if (datos && nuevo.actualizado === datos.actualizado) {
-        if (manual) avisar('Ya estás al día ✅');
+        if (manual) avisar('No hay noticias nuevas por ahora');
         return;
       }
-      escribirLocal(CLAVE_CACHE, JSON.stringify(nuevo));
-
+      escribir(CLAVE_CACHE, JSON.stringify(nuevo));
       const conocidas = new Set((pendientes || datos)?.noticias.map((n) => n.id) || []);
-      const recien = datos ? nuevo.noticias.filter((n) => !conocidas.has(n.id) && !Perfil.oculta(n.id)) : [];
+      const recien = datos ? nuevo.noticias.filter((n) => !conocidas.has(n.id)) : [];
 
-      // Si estás leyendo más abajo, no te movemos la lista: mostramos un aviso arriba.
-      if (datos && !manual && window.scrollY > 200 && recien.length) {
+      if (datos && !manual && window.scrollY > 300 && recien.length) {
         pendientes = nuevo;
-        mostrarPildora(recien.length);
-        datos.actualizado = nuevo.actualizado;
-        pintarEstado();
+        pildora.textContent = `↑ ${recien.length} ${recien.length === 1 ? 'publicación nueva' : 'publicaciones nuevas'}`;
+        pildora.hidden = false;
       } else {
         aplicar(nuevo, recien);
-        if (manual) avisar(!recien.length ? 'Ya estás al día ✅' : recien.length === 1 ? '1 noticia nueva' : `${recien.length} noticias nuevas`);
+        if (manual) {
+          avisar(recien.length
+            ? `${recien.length} ${recien.length === 1 ? 'noticia nueva' : 'noticias nuevas'}`
+            : 'No hay noticias nuevas por ahora');
+        }
       }
     } catch (e) {
       console.warn(e);
@@ -83,6 +74,7 @@
       if (manual || !datos) avisar('No se pudieron cargar las noticias. Revisá tu conexión.');
       if (!datos) render();
     } finally {
+      pintarEstado();
       setTimeout(() => btnActualizar.classList.remove('girando'), 400);
     }
   }
@@ -91,249 +83,148 @@
     datos = nuevo;
     pendientes = null;
     pildora.hidden = true;
-    nuevasIds = new Set(recien.map((n) => n.id));
+    nuevas = new Set(recien.map((n) => n.id));
     render();
-  }
-
-  function mostrarPildora(n) {
-    pildora.textContent = `↑ ${n} ${n === 1 ? 'noticia nueva' : 'noticias nuevas'}`;
-    pildora.hidden = false;
   }
 
   /* ----------------------------- Dibujar ----------------------------- */
   function pintarEstado() {
     if (!datos) {
-      estadoTexto.textContent = error ? 'Sin conexión' : 'Cargando…';
+      estado.textContent = error ? 'Sin conexión' : 'Cargando…';
       return;
     }
-    const minutos = (Date.now() - Date.parse(datos.actualizado)) / 60000;
-    const atrasado = minutos > 90;
-    estado.classList.toggle('atrasado', atrasado || error);
-    estadoTexto.textContent = `${atrasado ? '' : 'En vivo · '}actualizado ${Vistas.hace(datos.actualizado)}`;
-  }
-
-  function listaActual() {
-    const todas = datos.noticias;
-    if (filtro !== 'todos') return Algoritmo.ultimoMomento(todas).filter((n) => n.genero === filtro);
-    return pestana === 'paraVos' ? Algoritmo.paraVos(todas) : Algoritmo.ultimoMomento(todas);
+    const ultima = datos.noticias[0];
+    estado.textContent = ultima ? `Última noticia ${Vistas.hace(ultima.fecha, true)}` : 'Sin noticias recientes';
   }
 
   function render() {
-    document.querySelectorAll('[data-pestana]').forEach((b) => {
-      b.setAttribute('aria-selected', String(b.dataset.pestana === pestana));
-    });
     pintarEstado();
-
     if (!datos) {
-      chips.innerHTML = '';
+      historias.innerHTML = '';
       contenido.innerHTML = error
-        ? Vistas.vacio('No se pudieron cargar las noticias', 'Revisá tu conexión a internet y probá de nuevo.',
+        ? Vistas.vacio('No se pudieron cargar las noticias', 'Revisá tu conexión y probá de nuevo.',
           '<button type="button" class="btn primario" data-reintentar>Reintentar</button>')
         : Vistas.cargando();
       return;
     }
-
-    const conteo = {};
-    datos.noticias.forEach((n) => { if (!Perfil.oculta(n.id)) conteo[n.genero] = (conteo[n.genero] || 0) + 1; });
-    if (filtro !== 'todos' && !conteo[filtro]) filtro = 'todos';
-    chips.innerHTML = Vistas.chips(filtro, conteo);
-
-    const lista = listaActual();
-    if (!lista.length) {
-      contenido.innerHTML = pestana === 'paraVos' && filtro === 'todos'
-        ? Vistas.vacio('Por ahora no hay noticias de tus temas',
-          'Mirá todas las noticias en "Último momento" o sumá más temas en tus gustos.',
-          '<button type="button" class="btn primario" data-ir-ultimo>Ver último momento</button>')
-        : Vistas.vacio('No hay noticias acá', 'Probá con otro filtro.');
-      return;
-    }
-
-    contenido.innerHTML = Vistas.lista(lista, {
-      cantidad,
-      agrupar: pestana === 'ultimo' || filtro !== 'todos',
-      mostrarMotivo: pestana === 'paraVos' && filtro === 'todos',
-      nuevas: nuevasIds,
-    });
+    historias.innerHTML = Vistas.historias(datos.noticias, filtro);
+    const lista = filtro ? datos.noticias.filter((n) => n.fuente === filtro) : datos.noticias;
+    contenido.innerHTML = lista.length
+      ? Vistas.feed(lista, { cantidad, nuevas })
+      : Vistas.vacio('Todavía no hay noticias', 'El robot está buscando. Volvé en unos minutos.');
   }
 
   /* ------------------------------ Avisos ------------------------------ */
   const aviso = $('#aviso');
-  let temporizadorAviso = null;
-
-  function avisar(texto, accion = null) {
-    clearTimeout(temporizadorAviso);
-    aviso.innerHTML = `<span>${Vistas.esc(texto)}</span>`;
-    if (accion) {
-      const boton = document.createElement('button');
-      boton.type = 'button';
-      boton.textContent = accion.texto;
-      boton.addEventListener('click', () => { aviso.classList.remove('visible'); accion.hacer(); });
-      aviso.appendChild(boton);
-    }
+  let temporizador = null;
+  function avisar(texto) {
+    clearTimeout(temporizador);
+    aviso.textContent = texto;
     aviso.classList.add('visible');
-    temporizadorAviso = setTimeout(() => aviso.classList.remove('visible'), 4500);
+    temporizador = setTimeout(() => aviso.classList.remove('visible'), 3500);
   }
 
   /* ------------------------------ Eventos ------------------------------ */
-  const noticiaDe = (el) => {
-    const fila = el.closest('[data-id]');
-    return fila && datos ? datos.noticias.find((n) => n.id === fila.dataset.id) : null;
-  };
-
-  function irArriba() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  document.querySelectorAll('[data-pestana]').forEach((b) => {
-    b.addEventListener('click', () => {
-      pestana = b.dataset.pestana;
-      filtro = 'todos';
-      cantidad = CONFIG.noticiasPorPagina;
-      escribirLocal(CLAVE_PESTANA, pestana);
-      render();
-      irArriba();
-    });
-  });
-
-  chips.addEventListener('click', (e) => {
-    const chip = e.target.closest('[data-filtro]');
-    if (!chip) return;
-    filtro = chip.dataset.filtro;
-    cantidad = CONFIG.noticiasPorPagina;
+  historias.addEventListener('click', (e) => {
+    const h = e.target.closest('[data-filtro]');
+    if (!h) return;
+    filtro = h.dataset.filtro;
+    cantidad = CONFIG.porPagina;
     render();
-    chips.querySelector(`[data-filtro="${filtro}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
-    irArriba();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  // Al abrir una noticia, el algoritmo aprende (también con clic del medio o "abrir en otra pestaña").
-  const alAbrir = (e) => {
-    const enlace = e.target.closest('[data-abrir]');
-    if (!enlace) return;
-    const n = noticiaDe(enlace);
-    if (n) {
-      Perfil.registrarLectura(n);
-      enlace.closest('.noticia').classList.add('leida');
-    }
-  };
-  contenido.addEventListener('click', alAbrir);
-  contenido.addEventListener('auxclick', alAbrir);
-
-  contenido.addEventListener('click', (e) => {
-    const accion = e.target.closest('[data-accion]');
-    if (accion) {
-      const n = noticiaDe(accion);
-      if (!n) return;
-      const g = Generos.de(n.genero);
-      if (accion.dataset.accion === 'mas') {
-        Perfil.masDeEsto(n);
-        accion.classList.add('hecho');
-        avisar(`Vas a ver más de ${g.nombre} ${g.emoji}`);
-      } else {
-        Perfil.noMeInteresa(n);
-        const fila = accion.closest('.noticia');
-        fila.classList.add('saliendo');
-        setTimeout(render, 250);
-        avisar(`Vas a ver menos de ${g.nombre}`, {
-          texto: 'Deshacer',
-          hacer() { Perfil.deshacerOcultar(n); render(); },
-        });
-      }
-      return;
-    }
+  contenido.addEventListener('click', async (e) => {
     if (e.target.closest('[data-ver-mas]')) {
-      cantidad += CONFIG.noticiasPorPagina;
+      cantidad += CONFIG.porPagina;
       render();
       return;
     }
-    if (e.target.closest('[data-ir-ultimo]')) {
-      $('[data-pestana="ultimo"]').click();
+    if (e.target.closest('[data-reintentar]')) {
+      revisar({ manual: true });
       return;
     }
-    if (e.target.closest('[data-reintentar]')) actualizar({ manual: true });
+    const compartir = e.target.closest('[data-compartir]');
+    if (compartir) {
+      const id = compartir.closest('[data-id]').dataset.id;
+      const n = datos.noticias.find((x) => x.id === id);
+      if (!n) return;
+      try {
+        if (navigator.share) await navigator.share({ title: n.titulo, url: n.link });
+        else {
+          await navigator.clipboard.writeText(n.link);
+          avisar('Link copiado');
+        }
+      } catch { /* cancelado */ }
+    }
   });
 
   pildora.addEventListener('click', () => {
     if (!pendientes) return;
     const conocidas = new Set(datos.noticias.map((n) => n.id));
     aplicar(pendientes, pendientes.noticias.filter((n) => !conocidas.has(n.id)));
-    irArriba();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  btnActualizar.addEventListener('click', () => actualizar({ manual: true }));
+  btnActualizar.addEventListener('click', () => revisar({ manual: true }));
+  $('.logo').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-  /* ---------------------------- Mis gustos ---------------------------- */
-  const dialogoGustos = $('#dialogo-gustos');
-  dialogoGustos.addEventListener('click', (e) => {
-    if (e.target === dialogoGustos || e.target.closest('[data-cerrar]')) dialogoGustos.close();
+  /* -------------------------- Notificaciones -------------------------- */
+  const dialogo = $('#dialogo-notificaciones');
+  $('#nombre-canal').textContent = CONFIG.temaNotificaciones;
+  dialogo.addEventListener('click', (e) => {
+    if (e.target === dialogo || e.target.closest('[data-cerrar]')) dialogo.close();
+  });
+  dialogo.addEventListener('close', () => escribir(CLAVE_BIENVENIDA, '1'));
+  $('#btn-notificaciones').addEventListener('click', () => dialogo.showModal());
+
+  $('#btn-copiar').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(CONFIG.temaNotificaciones);
+      avisar('Nombre del canal copiado');
+    } catch {
+      const r = document.createRange();
+      r.selectNodeContents($('#nombre-canal'));
+      getSelection().removeAllRanges();
+      getSelection().addRange(r);
+      avisar('Mantené apretado el nombre para copiarlo');
+    }
   });
 
-  function textoNivel(p) {
-    if (p <= 0) return 'No me interesa';
-    if (p < 1.5) return 'Un poco';
-    if (p < 2.5) return 'Bastante';
-    if (p < 3.5) return 'Mucho';
-    return '¡Me encanta!';
-  }
-
-  $('#btn-gustos').addEventListener('click', () => {
-    const ordenados = [...Generos.lista].sort((a, b) => Perfil.peso(b.id) - Perfil.peso(a.id));
-    $('#lista-gustos').innerHTML = ordenados.map((g) => {
-      const p = Perfil.peso(g.id);
-      return `
-        <li class="fila-gusto${p <= 0 ? ' apagado' : ''}" style="--gen:${g.color}">
-          <span class="gusto-nombre">${g.emoji} ${Vistas.esc(g.nombre)}</span>
-          <span class="gusto-barra"><span style="width:${(p / Perfil.PESO_MAXIMO) * 100}%"></span></span>
-          <span class="gusto-nivel">${textoNivel(p)}</span>
-        </li>`;
-    }).join('');
-    dialogoGustos.showModal();
-  });
-
-  const alTerminarEncuesta = () => {
-    pestana = 'paraVos';
-    filtro = 'todos';
-    cantidad = CONFIG.noticiasPorPagina;
-    render();
-    irArriba();
-    avisar('¡Listo! Armamos tu portada ✨');
-  };
-
-  $('#btn-rehacer').addEventListener('click', () => {
-    dialogoGustos.close();
-    Encuesta.abrir(alTerminarEncuesta);
-  });
-
-  $('#btn-reiniciar').addEventListener('click', () => {
-    if (!window.confirm('¿Borrar tus gustos y tu historial y empezar de cero?')) return;
-    Perfil.reiniciar();
-    dialogoGustos.close();
-    render();
-    Encuesta.abrir(alTerminarEncuesta);
+  $('#btn-probar').addEventListener('click', async () => {
+    try {
+      const r = await fetch('https://ntfy.sh/', {
+        method: 'POST',
+        body: JSON.stringify({
+          topic: CONFIG.temaNotificaciones,
+          title: 'Central',
+          message: '¡Funciona! Así te van a llegar las noticias de Central 💙💛',
+          tags: ['blue_heart', 'yellow_heart'],
+        }),
+      });
+      avisar(r.ok ? 'Enviada. Fijate si te llegó al celular.' : 'No se pudo enviar la prueba');
+    } catch {
+      avisar('No se pudo enviar la prueba. Revisá tu conexión.');
+    }
   });
 
   /* ------------------------------ Arranque ------------------------------ */
-  // Mostrar al instante las últimas noticias guardadas, mientras llegan las nuevas.
   try {
-    const cache = JSON.parse(leerLocal(CLAVE_CACHE));
-    if (cache && Array.isArray(cache.noticias)) datos = cache;
+    const cache = JSON.parse(leer(CLAVE_CACHE));
+    if (esDeCentral(cache)) datos = cache;
   } catch { /* sin cache */ }
 
   render();
-  actualizar();
-  if (!Perfil.encuestaHecha()) Encuesta.abrir(alTerminarEncuesta);
+  revisar();
+  if (!leer(CLAVE_BIENVENIDA)) dialogo.showModal();
 
-  // Buscar noticias nuevas cada pocos minutos, y al volver a la app.
-  setInterval(() => { if (!document.hidden) actualizar(); }, CONFIG.minutosEntreActualizaciones * 60000);
+  setInterval(() => { if (!document.hidden) revisar(); }, CONFIG.segundosEntreRevisiones * 1000);
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && Date.now() - ultimaRevision > 60000) actualizar();
+    if (!document.hidden && Date.now() - ultimaRevision > 30000) revisar();
   });
-  // Refrescar los "hace X min".
   setInterval(() => {
     pintarEstado();
-    document.querySelectorAll('.noticia').forEach((fila) => {
-      const n = noticiaDe(fila);
-      const span = fila.querySelector('.noticia-hora span');
-      if (n && span) span.textContent = Vistas.hace(n.fecha);
-    });
+    document.querySelectorAll('[data-fecha]').forEach((t) => { t.textContent = Vistas.hace(t.dataset.fecha); });
+    document.querySelectorAll('[data-fecha-larga]').forEach((t) => { t.textContent = Vistas.hace(t.dataset.fechaLarga, true); });
   }, 30000);
 })();

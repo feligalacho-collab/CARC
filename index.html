@@ -3,85 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0d0f14">
+  <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="CARC">
-  <meta name="description" content="Tu canal de noticias personalizado, actualizado todo el día.">
-  <title>CARC · Noticias</title>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Central">
+  <meta name="description" content="Todas las noticias de Rosario Central en un solo lugar.">
+  <title>Central · Noticias</title>
   <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icono.png">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header class="barra">
     <div class="barra-interior">
-      <div class="marca">
-        <span class="marca-icono" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5"/></svg>
-        </span>
-        <div class="marca-texto">
-          <strong>CARC Noticias</strong>
-          <span id="estado" class="estado"><span class="punto-vivo"></span><span id="estado-texto">Cargando…</span></span>
-        </div>
+      <img class="logo" src="icono.svg" alt="" width="34" height="34">
+      <div class="titulo">
+        <h1>Central</h1>
+        <span id="estado" class="estado">Cargando…</span>
       </div>
-      <button id="btn-actualizar" class="btn-icono" type="button" aria-label="Buscar noticias nuevas" title="Buscar noticias nuevas">
+      <button id="btn-actualizar" class="icono-btn" type="button" aria-label="Buscar noticias nuevas">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
       </button>
-      <button id="btn-gustos" class="btn-icono" type="button" aria-label="Mis gustos" title="Mis gustos">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+      <button id="btn-notificaciones" class="icono-btn" type="button" aria-label="Notificaciones">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
       </button>
-    </div>
-
-    <div class="barra-interior">
-      <div class="pestanas" role="tablist" aria-label="Orden de las noticias">
-        <button type="button" role="tab" data-pestana="paraVos">✨ Para vos</button>
-        <button type="button" role="tab" data-pestana="ultimo">⚡ Último momento</button>
-      </div>
-    </div>
-
-    <div class="barra-interior">
-      <div id="chips" class="chips" role="toolbar" aria-label="Filtrar por género"></div>
     </div>
   </header>
 
+  <nav id="historias" class="historias" aria-label="Filtrar por medio"></nav>
+
   <button id="pildora-nuevas" class="pildora" type="button" hidden></button>
 
-  <main id="contenido" class="contenido" aria-live="polite"></main>
+  <main id="contenido" class="feed" aria-live="polite"></main>
 
-  <!-- Encuesta de gustos -->
-  <dialog id="dialogo-encuesta" aria-labelledby="titulo-encuesta">
-    <div class="panel-dialogo" id="encuesta"></div>
-  </dialog>
-
-  <!-- Mis gustos: lo que aprendió el algoritmo -->
-  <dialog id="dialogo-gustos" aria-labelledby="titulo-gustos">
-    <div class="panel-dialogo">
-      <h2 id="titulo-gustos" tabindex="-1" autofocus>Mis gustos</h2>
-      <p class="ayuda">
-        Esto es lo que el algoritmo sabe de vos. Cada vez que abrís una noticia, ese género sube un poco;
-        cuando tocás 👎, baja.
-      </p>
-      <ul id="lista-gustos" class="lista-gustos"></ul>
-      <div class="acciones">
-        <button type="button" id="btn-reiniciar" class="btn peligro">Empezar de cero</button>
-        <span class="espacio"></span>
-        <button type="button" id="btn-rehacer" class="btn">Rehacer encuesta</button>
-        <button type="button" class="btn primario" data-cerrar>Listo</button>
-      </div>
+  <!-- Cómo activar las notificaciones -->
+  <dialog id="dialogo-notificaciones" aria-labelledby="titulo-notificaciones">
+    <div class="hoja">
+      <div class="hoja-manija" aria-hidden="true"></div>
+      <h2 id="titulo-notificaciones" tabindex="-1" autofocus>Notificaciones de Central</h2>
+      <p>Cada vez que salga una noticia nueva de Central te llega un aviso al celular, aunque la app esté cerrada.</p>
+      <ol class="pasos">
+        <li>
+          Bajate la app gratis <strong>ntfy</strong>:
+          <span class="tiendas">
+            <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">App Store (iPhone / iPad)</a>
+            <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Google Play (Android)</a>
+          </span>
+        </li>
+        <li>Abrila, tocá <strong>+</strong> y pegá este nombre de canal:
+          <span class="canal">
+            <code id="nombre-canal"></code>
+            <button id="btn-copiar" type="button" class="btn">Copiar</button>
+          </span>
+        </li>
+        <li>Tocá <strong>Subscribe</strong> y aceptá las notificaciones. ¡Listo!</li>
+      </ol>
+      <button id="btn-probar" type="button" class="btn secundario">Mandarme una notificación de prueba</button>
+      <button type="button" class="btn primario" data-cerrar>Entendido</button>
     </div>
   </dialog>
 
   <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
-  <!-- El orden importa: cada archivo usa los anteriores -->
   <script src="js/config.js"></script>
-  <script src="js/generos.js"></script>
-  <script src="js/perfil.js"></script>
-  <script src="js/algoritmo.js"></script>
   <script src="js/vistas.js"></script>
-  <script src="js/encuesta.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
