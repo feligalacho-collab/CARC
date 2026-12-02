@@ -16,7 +16,7 @@ const MAXIMO = 250;
 const TIEMPO_ESPERA_MS = 12000;
 const MAX_PAGINAS_POR_VUELTA = 40; // cuántas notas abrir para buscar su foto
 const TEMA_NTFY = process.env.NTFY_TOPIC || '';
-const ICONO = 'https://feligalacho-collab.github.io/CARC/icono.png';
+const ICONO = 'https://feligalacho-collab.github.io/CARC/icono-180.png';
 
 const bing = (q) => `https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setmkt=es-AR&setlang=es`;
 const google = (q) => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=es-419&gl=AR&ceid=AR:es-419`;

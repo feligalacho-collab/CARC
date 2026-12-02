@@ -191,21 +191,56 @@
     }
   });
 
-  $('#btn-probar').addEventListener('click', async () => {
+  /* ------------------------ Invitar e instalar ------------------------ */
+  const URL_APP = 'https://feligalacho-collab.github.io/CARC/';
+  const TEXTO_INVITACION = 'Bajate Central: todas las noticias del Canalla en un solo lugar, con notificaciones al instante 💙💛';
+  const dialogoInvitar = $('#dialogo-invitar');
+  dialogoInvitar.addEventListener('click', (e) => {
+    if (e.target === dialogoInvitar) dialogoInvitar.close();
+  });
+  $('#btn-invitar').addEventListener('click', () => dialogoInvitar.showModal());
+
+  async function copiarLink() {
     try {
-      const r = await fetch('https://ntfy.sh/', {
-        method: 'POST',
-        body: JSON.stringify({
-          topic: CONFIG.temaNotificaciones,
-          title: 'Central',
-          message: '¡Funciona! Así te van a llegar las noticias de Central 💙💛',
-          tags: ['blue_heart', 'yellow_heart'],
-        }),
-      });
-      avisar(r.ok ? 'Enviada. Fijate si te llegó al celular.' : 'No se pudo enviar la prueba');
+      await navigator.clipboard.writeText(URL_APP);
+      avisar('Link copiado. ¡Pegalo donde quieras!');
     } catch {
-      avisar('No se pudo enviar la prueba. Revisá tu conexión.');
+      avisar(URL_APP);
     }
+  }
+  $('#btn-copiar-link').addEventListener('click', copiarLink);
+  $('#btn-compartir-app').addEventListener('click', async () => {
+    if (!navigator.share) { copiarLink(); return; }
+    try { await navigator.share({ title: 'Central · Noticias', text: TEXTO_INVITACION, url: URL_APP }); } catch { /* cancelado */ }
+  });
+
+  // Cartel "Instalá Central": solo si la app no está instalada todavía.
+  const CLAVE_CARTEL = 'carc.central.cartel';
+  const cartel = $('#cartel-instalar');
+  const instalada = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  let pedidoInstalacion = null; // Android/Chrome: permite instalar con un toque
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    pedidoInstalacion = e;
+  });
+  if (!instalada && !leer(CLAVE_CARTEL)) {
+    setTimeout(() => { if (!dialogo.open) cartel.hidden = false; }, 4000);
+  }
+  $('#btn-cerrar-cartel').addEventListener('click', () => {
+    cartel.hidden = true;
+    escribir(CLAVE_CARTEL, '1');
+  });
+  $('#btn-instalar').addEventListener('click', async () => {
+    if (pedidoInstalacion) {
+      pedidoInstalacion.prompt();
+      const { outcome } = await pedidoInstalacion.userChoice;
+      pedidoInstalacion = null;
+      if (outcome === 'accepted') cartel.hidden = true;
+      return;
+    }
+    dialogoInvitar.showModal();
+    dialogoInvitar.querySelector('.instalar').scrollIntoView({ block: 'nearest' });
   });
 
   /* ------------------------------ Arranque ------------------------------ */

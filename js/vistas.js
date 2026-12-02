@@ -20,13 +20,56 @@ const Vistas = (() => {
     return largo ? `hace ${d} ${d === 1 ? 'día' : 'días'}` : `${d} d`;
   }
 
-  /** Iniciales y color fijo para el "avatar" de cada medio. */
+  /*
+   * Página web de cada medio, para mostrar su logo. Se arma con los links de sus notas;
+   * para los más conocidos ya la sabemos.
+   */
+  const DOMINIOS_CONOCIDOS = {
+    'Olé': 'ole.com.ar', 'TyC Sports': 'tycsports.com', 'ESPN Argentina': 'espn.com.ar', 'ESPN Deportes': 'espn.com',
+    'ESPN': 'espn.com.ar', 'La Capital': 'lacapital.com.ar', 'Rosario3': 'rosario3.com', 'Rosario Central': 'rosariocentral.com',
+    'Infobae': 'infobae.com', 'La Nación': 'lanacion.com.ar', 'Clarín': 'clarin.com', 'Clarin.com': 'clarin.com',
+    'Página|12': 'pagina12.com.ar', 'El Gráfico': 'elgrafico.com.ar', 'Doble Amarilla': 'dobleamarilla.com.ar',
+    'Bolavip Argentina': 'bolavip.com', 'TN': 'tn.com.ar', 'Perfil': 'perfil.com', 'Ambito': 'ambito.com', 'Ámbito': 'ambito.com',
+    'Cadena 3 Argentina': 'cadena3.com', 'El Litoral': 'ellitoral.com', 'Crónica': 'cronica.com.ar', 'C5N': 'c5n.com',
+    'Diario Popular': 'diariopopular.com.ar', 'Filo News': 'filo.news', 'El Ciudadano': 'elciudadanoweb.com',
+  };
+  let dominios = {};
+
+  /** Calcula el dominio más usado por cada medio (se llama cada vez que llegan noticias). */
+  function aprenderDominios(noticias) {
+    const cuenta = {};
+    noticias.forEach((n) => {
+      try {
+        const host = new URL(n.link).hostname.replace(/^(www|m|amp)\./, '');
+        if (host.includes('news.google.com') || host.includes('bing.com')) return;
+        cuenta[n.fuente] ??= {};
+        cuenta[n.fuente][host] = (cuenta[n.fuente][host] || 0) + 1;
+      } catch { /* link raro */ }
+    });
+    dominios = { ...DOMINIOS_CONOCIDOS };
+    Object.entries(cuenta).forEach(([fuente, hosts]) => {
+      if (!dominios[fuente]) dominios[fuente] = Object.entries(hosts).sort((a, b) => b[1] - a[1])[0][0];
+    });
+  }
+
+  /** Iniciales, color fijo y logo para el "avatar" de cada medio. */
   function avatar(fuente) {
     const palabras = fuente.replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean);
     const iniciales = (palabras.length > 1 ? palabras[0][0] + palabras[1][0] : (palabras[0] || '?').slice(0, 2)).toUpperCase();
     let h = 0;
     for (const c of fuente) h = (h * 31 + c.charCodeAt(0)) % 360;
-    return { iniciales, color: `hsl(${h} 45% 38%)` };
+    const dominio = dominios[fuente];
+    const logo = dominio === 'rosariocentral.com'
+      ? 'icono-180.png'
+      : dominio ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(dominio)}&sz=128` : null;
+    return { iniciales, color: `hsl(${h} 45% 38%)`, logo };
+  }
+
+  /** El círculo del medio: su logo, o sus iniciales si no hay logo. */
+  function circuloMedio(a) {
+    return `${esc(a.iniciales)}${a.logo
+      ? `<img class="logo-medio" src="${esc(a.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`
+      : ''}`;
   }
 
   /** El link "lindo" que se muestra en azul. */
@@ -51,7 +94,7 @@ const Vistas = (() => {
     return `
       <article class="post${nueva ? ' nueva' : ''}" data-id="${esc(n.id)}">
         <header class="post-cabecera">
-          <span class="avatar" style="background:${a.color}">${esc(a.iniciales)}</span>
+          <span class="avatar" style="background:${a.color}">${circuloMedio(a)}</span>
           <div class="post-medio">
             <strong>${esc(n.fuente)}</strong>
             ${etiqueta ? `<span>${esc(etiqueta)}</span>` : ''}
@@ -95,6 +138,7 @@ const Vistas = (() => {
 
   /** Fila de círculos con los medios (como las historias de Instagram). */
   function historias(noticias, filtro) {
+    aprenderDominios(noticias);
     const conteo = new Map();
     noticias.forEach((n) => conteo.set(n.fuente, (conteo.get(n.fuente) || 0) + 1));
     const medios = [...conteo.entries()].sort((a, b) => b[1] - a[1]).slice(0, 20).map(([f]) => f);
@@ -103,10 +147,10 @@ const Vistas = (() => {
         <span class="historia-aro"><span class="historia-circulo" style="${estilo}">${contenido}</span></span>
         <span class="historia-nombre">${esc(texto)}</span>
       </button>`;
-    return circulo('', 'Todas', '<img src="icono.svg" alt="">')
+    return circulo('', 'Todas', '<img class="logo-medio" src="icono-180.png" alt="">')
       + medios.map((f) => {
         const a = avatar(f);
-        return circulo(f, f, esc(a.iniciales), `background:${a.color}`);
+        return circulo(f, f, circuloMedio(a), `background:${a.color}`);
       }).join('');
   }
 
