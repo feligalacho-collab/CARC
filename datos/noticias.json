@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T03:16:43.518Z",
+ "actualizado": "2026-12-03T05:29:44.515Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 32
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 22
   },
   {
    "fuente": "Google Noticias",
@@ -230,6 +230,17 @@
    "fecha": "2026-12-02T17:46:24.000Z",
    "etiqueta": "liga",
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "dab621982f52",
+   "titulo": "El Vasco ya piensa en Central: \"Los jugadores deben volver rápido de los festejos\"",
+   "resumen": "Tras la consagración en la Copa Argentina, su tercer título en 25 días, el entrenador de Boca ya está con la cabeza en las semifinales del Clausura frente al Canalla en el Gigante de Arroyito.",
+   "link": "https://www.diariopopular.com.ar/futbol/el-vasco-ya-piensa-central-los-jugadores-deben-volver-rapido-los-festejos-n932281",
+   "fuente": "Diario Popular",
+   "fecha": "2026-12-02T16:00:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.diariopopular.com.ar/p/83541f8acc511149df3b9b9655c1cc7d/adjuntos/143/imagenes/008/267/0008267926/1200x675/smart/image.png",
    "revisada": 2
   },
   {
@@ -792,6 +803,17 @@
    "revisada": 2
   },
   {
+   "id": "31f11a8bc6cf",
+   "titulo": "Boca y Rosario Central mantienen diferencias por la fecha de la semifinal del Clausura",
+   "resumen": "El Xeneize pretende jugar el lunes 7 de diciembre para contar con mayor descanso tras la final de la Copa Argentina. El Canalla quiere disputar el encuentro el domingo",
+   "link": "https://www.puntal.com.ar/boca/boca-y-rosario-central-mantienen-diferencias-la-fecha-la-semifinal-del-clausura-n269177",
+   "fuente": "puntal.com.ar",
+   "fecha": "2026-12-01T13:26:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.puntal.com.ar/p/0c4d9c806794a7a6e90abefaf88c83a1/adjuntos/279/imagenes/001/627/0001627677/1200x675/smart/jfn4udinc_1290x650__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "82f631a01332",
    "titulo": "A falta de confirmación oficial, River-Independiente y Rosario Central-Boca jugarían ambas semifinales el domingo 6/12",
    "resumen": "",
@@ -910,6 +932,17 @@
    "fecha": "2026-12-01T01:47:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.bing.com/th?id=ONUT.-8HfgfpHopZMOM3CriHtMg&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "430ad895aabb",
+   "titulo": "Por qué no se anuncian el día y la hora de las semifinales del Clausura: tironeos entre Boca y Rosario Central, mientras Independiente y River esperan",
+   "resumen": "El Xeneize insiste con jugar el lunes 7 de diciembre para tener un día más de descanso tras la final de la Copa Argentina y el Canalla pretende mantener la fecha original del domingo 6.Las dificultades para garantizar el operativo de seguridad en Rosario y una tercera alternativa que podría modifica",
+   "link": "https://www.clarin.com/deportes/anuncian-dia-hora-semifinales-clausura-tironeos-boca-rosario-central-independiente-river-esperan_0_ydCRPzp47n.html",
+   "fuente": "Clarin.com",
+   "fecha": "2026-12-01T01:31:50.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2026/12/01/i8q0PasTy_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -1317,6 +1350,17 @@
    "fecha": "2026-11-29T23:10:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.diariopopular.com.ar/p/b3592cf93bccdfb9761607c11e363693/adjuntos/143/imagenes/008/267/0008267352/1200x675/smart/image.png",
+   "revisada": 2
+  },
+  {
+   "id": "a99aef6fd031",
+   "titulo": "Así quedó el cuadro de los playoffs del Torneo Clausura 2026: Boca se sumó a River, Independiente y Rosario Central y están definidas las semifinales",
+   "resumen": "El Xeneize derrotó por 1-0 en el alargue a Gimnasia La Plata en la Bombonera y visitará al Canalla en el Gigante de Arroyito.El Millonario recibirá al Rojo en el Monumental en busca del otro boleto para la gran final del sábado 12 de diciembre en La Plata.",
+   "link": "https://www.clarin.com/deportes/quedo-cuadro-playoffs-torneo-clausura-2026-central-sumo-river-independiente-espera-rival-semifinales_0_EeQovIg1hx.html",
+   "fuente": "Clarin.com",
+   "fecha": "2026-11-29T23:08:50.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2026/11/30/G6Uj8WeAM_2000x1500__1.jpg",
    "revisada": 2
   },
   {
