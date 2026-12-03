@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T05:29:44.515Z",
+ "actualizado": "2026-12-03T07:46:51.652Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 84
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -1100,6 +1100,17 @@
    "revisada": 2
   },
   {
+   "id": "a25443a71bde",
+   "titulo": "Rosario Central se plantó con Boca y eligió día para las semifinales del Clausura 2026",
+   "resumen": "Boca busca trasladar el encuentro al lunes 7 de diciembre para sumar descanso tras la final de la Copa Argentina, mientras Central insiste en jugar el domingo.",
+   "link": "https://elintransigente.com/2026/11/30/rosario-central-planto-boca-eligio-dia-semifinales-clausura-2026/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-11-30T13:32:30.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2022/02/rosario-central-boca-bombonera.jpg?fit=1200%2C832&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "381dd1aad375",
    "titulo": "La impresionante cifra goleadora de Gastón Ávila: es el central más goleador de las 10 principales ligas del mundo en 2026",
    "resumen": "Con su tanto ante Barracas, el defensor llegó a los ocho tantos en el año y supera a figuras como Gleison Bremer y Virgil van Dijk.",
@@ -1559,6 +1570,17 @@
    "fecha": "2026-11-29T21:39:00.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "a7ea2eb83a17",
+   "titulo": "En una tarde para el infarto en Arroyito, Central se impuso por penales ante Barracas y avanzó a semis del Clausura",
+   "resumen": "El conjunto canalla igualó 2-2 en los 90 minutos y en tiempo suplementario pero, con Axel Werner como figura, se impuso 3-2 desde los doce pasos y ahora espera por Boca o Gimnasia en la siguiente instancia.",
+   "link": "https://www.rosarionuestro.com/torneo-clausura-central-lo-perdia-en-el-arranque-pero-con-un-gol-de-carambola-de-sandez-igualo-el-partido-en-arroyito",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-11-29T21:21:29.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdnartic.ar/YOo32MuDm-9nP6t5J8MoDzOlIxk=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestrocdn.eleco.com.ar/media/2026/11/sandez.webp",
    "revisada": 2
   },
   {
