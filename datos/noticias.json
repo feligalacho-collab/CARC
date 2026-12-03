@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T20:50:31.436Z",
+ "actualizado": "2026-12-03T22:25:31.522Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "La Nación",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 81
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
@@ -96,10 +96,21 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   }
  ],
  "noticias": [
+  {
+   "id": "ed71b01d4aba",
+   "titulo": "La posible formación de Boca para visitar a Rosario Central por las semifinales del Clausura",
+   "resumen": "Arruabarrena analiza el estado físico de siete futbolistas que arrastran molestias después de la consagración en la Copa Argentina. El Xeneize buscará sostener la base del equipo para el duelo en el Gigante de Arroyito.",
+   "link": "https://www.airedesantafe.com.ar/deportes/la-posible-formacion-boca-visitar-rosario-central-las-semifinales-del-clausura-n679016",
+   "fuente": "Aire de Santa Fe",
+   "fecha": "2026-12-03T22:01:15.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.airedesantafe.com.ar/p/1165ea4eb30f38ad63c9677d57bb77b4/adjuntos/268/imagenes/003/979/0003979769/1200x675/smart/boca-formacino.jpg",
+   "revisada": 2
+  },
   {
    "id": "70a2a04b21e0",
    "titulo": "De debutar con Boca en un superclásico a buscar eliminarlo con Central: la historia de Axel Werner",
@@ -200,6 +211,17 @@
    "revisada": 2
   },
   {
+   "id": "03e31f31a31d",
+   "titulo": "Rosario Central vs. Boca: A qué hora juegan, dónde ver y formaciones",
+   "resumen": "Rosario Central y Boca se juegan el pase a la final del Torneo Clausura 2026. Se enfrentan en el Estadio Gigante de Arroyito.",
+   "link": "https://urgente24.com/golazo24/rosario-central-vs-boca-que-hora-juegan-donde-ver-y-formaciones-n638021",
+   "fuente": "Urgente24",
+   "fecha": "2026-12-03T12:37:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.urgente24.com/p/e8865e15d789a94dbd81265011f9509d/adjuntos/319/imagenes/003/521/0003521022/1200x675/smart/rosario-central-boca.png",
+   "revisada": 2
+  },
+  {
    "id": "58f83da8bbbb",
    "titulo": "Con siete titulares tocados, Arruabarrena prepara el XI de Boca para visitar a Rosario Central en las semifinales del Clausura",
    "resumen": "Boca se prepara para visitar el Gigante de Arroyito por las semifinales del Torneo Clausura, con un plantel que siente el desgaste.",
@@ -255,6 +277,17 @@
    "revisada": 2
   },
   {
+   "id": "27d0e6a8752b",
+   "titulo": "Sufre Arruabarrena: siete jugadores de Boca en duda para jugar vs. Rosario Central",
+   "resumen": "Las dudas alcanzan a Tomás Aranda, Milton Delgado, Santiago Ascacíbar, Miguel Merentiel, Sebastián Villa, Lautaro Blanco y Facundo Herrera antes del cruce en el Gigante de Arroyito.",
+   "link": "https://elintransigente.com/2026/12/03/sufre-arruabarrena-siete-jugadores-boca-duda-jugar-vs-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-03T10:36:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rodolfo20Arruabarrena202.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "5aa990546cf5",
    "titulo": "¿Cómo le fue a Central cada vez que jugó partidos de eliminación directa ante Boca?",
    "resumen": "Será el decimotercer mano a mano entre ambos. Los auriazules tienen un registro muy negativo frente al Xeneize, pero las pocas victorias fueron en los últimos años. Todos los antecedentes",
@@ -263,6 +296,17 @@
    "fecha": "2026-12-03T10:30:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.rosario3.com/__export/1796216832274/sites/rosario3/img/2026/12/02/campi-2026.jpg_784194878.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "2ce6187d20cd",
+   "titulo": "Jorge Almirón mantiene dos dudas en Rosario Central para la semifinal con Boca",
+   "resumen": "Los estudios médicos comprometen la presencia de ambos zagueros el domingo 6 de diciembre en el Gigante de Arroyito, aunque Central todavía no emitió un parte oficial.",
+   "link": "https://elintransigente.com/2026/12/03/jorge-almiron-mantiene-dos-dudas-rosario-central-semifinal-boca/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-03T09:39:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Jorge20AlmirC3B3n.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -406,6 +450,17 @@
    "fecha": "2026-12-02T22:51:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.lacapital.com.ar/p/668268fe8fde83f7cacf1d2e8faf6d52/adjuntos/203/imagenes/103/567/0103567494/1200x675/smart/zaga.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "107cf1888ae8",
+   "titulo": "Belloso dio más detalles del predio de Rosario Central en Funes: buscan sumar pileta y una nueva sede social",
+   "resumen": "El presidente canalla ratificó el acuerdo por 30 años y explicó que el principal objetivo será captar jóvenes talentos, sin descartar espacios para los socios.",
+   "link": "https://infofunes.com.ar/deportes/belloso-dio-mas-detalles-del-predio-de-rosario-central-en-funes--buscan-sumar-pileta-y-una-nueva-sede-social_a6b10298c59d8ba7b5a317c7f",
+   "fuente": "InfoFunes",
+   "fecha": "2026-12-02T20:45:58.000Z",
+   "etiqueta": null,
+   "imagen": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b10298c59d8ba7b5a317c7f/facebook?v=889dc81c3f2d312d11811ee70525d7b6&s=ec06d638e6ef64c8ccd00ca3da69e6ae",
    "revisada": 2
   },
   {
@@ -1762,12 +1817,12 @@
   {
    "id": "6cd4190774b1",
    "titulo": "Rosario Central superó a Barracas por penales y sueña con el título",
-   "resumen": "",
+   "resumen": "Werner, el arquero del equipo canalla fue la gran figura de la tanda con dos atajadas. La serie culminó 3-2 . En el partido habían empatado 2-2.",
    "link": "https://www.ellitoral.com/deportes/rosario-central-barracas-penales-paso-supero-titulo-suena_0_2COK2TlAra.html",
    "fuente": "El Litoral",
    "fecha": "2026-11-29T22:52:38.000Z",
    "etiqueta": null,
-   "imagen": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.PjbNFbldj36BJKklZC5Q4Q&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
