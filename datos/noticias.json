@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T10:25:08.650Z",
+ "actualizado": "2026-12-03T12:42:26.812Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 7
   },
   {
    "fuente": "El Ciudadano",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
@@ -101,6 +101,50 @@
  ],
  "noticias": [
   {
+   "id": "bd3b6edd0b9a",
+   "titulo": "Tras la consagración de Boca, Central tiene todo listo para la Recopa de Campeones 2027",
+   "resumen": "El Xeneize completó el triangular tras ganar la Copa Argentina. Cuándo se jugará y el formato del nuevo torneo que estrenará la AFA para la próxima temporada",
+   "link": "https://www.lacapital.com.ar/ovacion/tras-la-consagracion-boca-central-tiene-todo-listo-la-recopa-campeones-2027-n10295509.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-03T12:09:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/a31fcd9ace027642a34bfd9f0ad3909f/adjuntos/203/imagenes/103/568/0103568196/1200x675/smart/recopa-campeones-2027.png",
+   "revisada": 2
+  },
+  {
+   "id": "a23383536376",
+   "titulo": "\"Ahora vamos a Rosario a tratar de imponernos ante Central\", dijo el técnico de Boca",
+   "resumen": "Rodolfo Arruabarrena confesó que busca quedar en la historia del Xeneize tras la conquista de la Copa Argentina ante Platense y, de cara al choque con el Canalla, aseguró: \"Estamos en el baile y nos toca seguir bailando\"",
+   "link": "https://www.lacapital.com.ar/ovacion/ahora-vamos-rosario-tratar-imponernos-central-dijo-el-tecnico-boca-n10295500.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-03T11:49:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/83dde2c055e9a24120218cd93df3f525/adjuntos/203/imagenes/103/568/0103568020/1200x675/smart/vasco-arruabarrena.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5aa990546cf5",
+   "titulo": "¿Cómo le fue a Central cada vez que jugó partidos de eliminación directa ante Boca?",
+   "resumen": "Será el decimotercer mano a mano entre ambos. Los auriazules tienen un registro muy negativo frente al Xeneize, pero las pocas victorias fueron en los últimos años. Todos los antecedentes",
+   "link": "https://www.rosario3.com/deportes/como-le-fue-a-central-cada-vez-que-jugo-partidos-de-eliminacion-directa-ante-boca-20261202-0018.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-03T10:30:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1796216832274/sites/rosario3/img/2026/12/02/campi-2026.jpg_784194878.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e2e18d5d8e1c",
+   "titulo": "¿Cuándo juega Boca de nuevo? Fecha, horario y canales para ver la semifinal con Rosario Central",
+   "resumen": "Tras consagrarse campeón de la Copa Argentina, el equipo de Rodolfo Arruabarrena visita este domingo 6 de diciembre a Rosario Central por el pase a la final del Torneo Clausura.",
+   "link": "https://www.lagaceta.com.ar/nota/1165437/deportes/cuando-juega-boca-nuevo-fecha-horario-canales-para-ver-semifinal-rosario-central.html",
+   "fuente": "LA GACETA",
+   "fecha": "2026-12-03T04:28:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/03/boca-festejo-copa-argentina-ante-platense-ya-piensa-semifinal-clausura-1165437-092520.png",
+   "revisada": 2
+  },
+  {
    "id": "0a9a09cd666a",
    "titulo": "La ambición no lo deja festejar: la contundente bajada de línea de Paredes al plantel de Boca tras la conquista de la Copa Argentina",
    "resumen": "El capitán brindó una asistencia en el segundo tanto en el triunfo frente a Platense. Y avisó que el equipo irá por más ante Rosario Central por la semifinal del Clausura",
@@ -120,6 +164,17 @@
    "fecha": "2026-12-03T02:18:10.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/03/HMKE4Y0pG_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4e0e5d0faa71",
+   "titulo": "Boca va por su cuarto título del 2026: cuándo juega la semifinal del Torneo Clausura ante Rosario Central",
+   "resumen": "Tras conquistar la Copa Argentina, el equipo que dirige Rodolfo “El Vasco” Arruabarrena tendrá apenas cuatro días de descanso antes de afrontar otro partido decisivo.",
+   "link": "https://www.canal26.com/deportes/2026/12/03/boca-va-por-su-cuarto-titulo-del-2026-cuando-juega-la-semifinal-del-torneo-clausura-ante-rosario-central/",
+   "fuente": "Canal26",
+   "fecha": "2026-12-03T01:28:38.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.canal26.com/resizer/v2/RB2VVDWQX5B6JKDARQIEQV6JIQ.jpeg?auth=7413b51aea93432fa2a55d6dcb8dac42c3fa8a3b720b311b3787b32da49f1944&height=630&width=1200&quality=70&smart=true",
    "revisada": 2
   },
   {
@@ -2002,6 +2057,17 @@
    "revisada": 2
   },
   {
+   "id": "5465936a8070",
+   "titulo": "Este jueves comienza la Semana del Fútbol rosarino: entrenamientos abiertos en Newell's y Central, congreso...",
+   "resumen": "La iniciativa busca posicionar a la ciudad como el principal polo de conocimiento, formación e innovación futbolística del país. Comenzará la semana que viene con actividades gratuitas y aranceladas en distintas sedes de la región. Cómo anotarse para participar",
+   "link": "https://www.rosario3.com/deportes/se-viene-la-semana-del-futbol-rosarino-entrenamientos-abiertos-en-newells-y-central-congreso-internacional-y-torneo-juvenil-20261127-0011.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-11-27T12:16:06.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.rosario3.com/__export/1795778338258/sites/rosario3/img/2026/11/27/grupoekipo-1793907584-4023910922435575877-3265692129_-1-.jpg_928314580.jpg",
+   "revisada": 2
+  },
+  {
    "id": "619d3f08bc38",
    "titulo": "Se viene la Semana del Fútbol rosarino: entrenamientos abiertos en Newell's y Central, congreso internacion...",
    "resumen": "La iniciativa busca posicionar a la ciudad como el principal polo de conocimiento, formación e innovación futbolística del país. Comenzará la semana que viene con actividades gratuitas y aranceladas en distintas sedes de la región",
@@ -2032,28 +2098,6 @@
    "fecha": "2026-11-26T19:11:17.000Z",
    "etiqueta": null,
    "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "a18318005fd6",
-   "titulo": "Finalmente, la AFA confirmó el horario de Central ante Barracas y los demás partidos por los cuartos de fin...",
-   "resumen": "Tras el ida y vuelta con la publicación inicial, la Liga Profesional oficializó el cronograma completo de la próxima instancia. El Canalla recibirá al Guapo este domingo desde las 17 en el Gigante de Arroyito, con arbitraje de Pablo Dóvalo",
-   "link": "https://www.rosario3.com/deportes/finalmente-la-afa-confirmo-el-horario-de-central-ante-barracas-y-los-demas-partidos-por-los-cuartos-de-final-20261126-0014.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-26T11:27:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1794087251751/sites/rosario3/img/2026/11/07/tercera_bandeja_central.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "19a00a15aae0",
-   "titulo": "La Liga Profesional publicó el horario de Central para los cuartos de final y lo borró minutos después: ¿qu...",
-   "resumen": "La organización dio marcha atrás con todo el cronograma, pero, según pudo saber Rosario3 desde temprano, el horario de las 17 para el Canalla no se modifica y el encuentro con Barracas se jugará el próximo domingo. La eliminación del posteo respondería a un pedido especial de Boca —que enfrenta a Gi",
-   "link": "https://www.rosario3.com/deportes/la-liga-profesional-publico-el-horario-de-central-para-los-cuartos-de-final-y-lo-borro-minutos-despues-que-paso-20261126-0002.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-26T10:47:37.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.rosario3.com/__export/1792443158187/sites/rosario3/img/2026/10/11/fideeeeeeee.jpg_1381182483.jpg",
    "revisada": 2
   }
  ]
