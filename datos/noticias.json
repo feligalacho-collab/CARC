@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T07:46:51.652Z",
+ "actualizado": "2026-12-03T10:25:08.650Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 32
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   }
  ],
  "noticias": [
@@ -1188,6 +1188,17 @@
    "revisada": 2
   },
   {
+   "id": "35116b0c4eec",
+   "titulo": "Central tuvo menos cotillón futbolístico, pero igual sigue de fiesta y se le viene Boca",
+   "resumen": "El Canalla tuvo que atravesar un partido complicado ante Barracas, que lo pudo definir recién en los penales. El objetivo fue cumplido: clasificó a semifinales",
+   "link": "https://www.lacapital.com.ar/ovacion/central-tuvo-menos-cotillon-futbolistico-pero-igual-sigue-fiesta-y-se-le-viene-boca-n10294901.html",
+   "fuente": "La Capital",
+   "fecha": "2026-11-30T02:32:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/066f6f2936f45762761987265786b11e/adjuntos/203/imagenes/103/561/0103561455/c5.jpeg",
+   "revisada": 2
+  },
+  {
    "id": "480fda7430b2",
    "titulo": "Acreditaciones eventuales Rosario Central vs Boca Juniors (Semifinales – Clausura 2026)",
    "resumen": "",
@@ -1469,6 +1480,17 @@
    "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17580188/video-definicion-penales-werner-figura-rosario-central-vs-barracas-torneo-clausura-cuartos-de-final",
    "fuente": "ESPN Argentina",
    "fecha": "2026-11-29T22:54:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "ae5925c6defe",
+   "titulo": "Demartini erró el penal y Rosario Central festejó el pase a semifinales",
+   "resumen": "",
+   "link": "https://espndeportes.espn.com/video/clip/_/id/17580250/demartini-erro-el-penal-y-rosario-central-festejo-el-pase-a-semifinales",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-11-29T22:53:34.000Z",
    "etiqueta": null,
    "imagen": null,
    "revisada": 2
@@ -1914,6 +1936,17 @@
    "revisada": 2
   },
   {
+   "id": "fcf49fdb68ba",
+   "titulo": "Central y su fiesta de local: el cotillón que más cotiza en cada partido en el Gigante",
+   "resumen": "El Canalla logró la diferencia jugando en Arroyito y tiene una nueva chance de demostrarlo, nada menos que en la búsqueda del pase a la semifinal",
+   "link": "https://www.lacapital.com.ar/ovacion/central-y-su-fiesta-local-el-cotillon-que-mas-cotiza-cada-partido-el-gigante-n10294683.html",
+   "fuente": "La Capital",
+   "fecha": "2026-11-28T18:18:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/41e51a885b0ec3415ab6864086872f25/adjuntos/203/imagenes/103/559/0103559110/cenrtalomb.jpg",
+   "revisada": 2
+  },
+  {
    "id": "4638b5526c91",
    "titulo": "Qué canal de TV transmite Rosario Central vs. Barracas, por el Torneo Clausura 2026",
    "resumen": "El Canalla de Ángel Di María, uno de los equipos más goleadores del campeonato, recibe al Guapo en Arroyito por los cuartos de final.",
@@ -2021,17 +2054,6 @@
    "fecha": "2026-11-26T10:47:37.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.rosario3.com/__export/1792443158187/sites/rosario3/img/2026/10/11/fideeeeeeee.jpg_1381182483.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f85a0cdffcce",
-   "titulo": "Tras la igualdad 2-2 en el tiempo reglamentario, Rosario Central venció en los penales a Barracas Central y avanzó a semifinales",
-   "resumen": "",
-   "link": "https://www.afa.com.ar/es/posts/barracas-central-visita-a-rosario-central",
-   "fuente": "AFA",
-   "fecha": "2026-11-26T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.afa.com.ar/es/media/manager/512/512/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9MYXUvMDAwMjUwMjQtMDUuSlBH",
    "revisada": 2
   }
  ]
