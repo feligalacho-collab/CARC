@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T18:48:59.061Z",
+ "actualizado": "2026-12-03T20:50:31.436Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 91
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 33
+   "cantidad": 32
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
@@ -200,6 +200,17 @@
    "revisada": 2
   },
   {
+   "id": "58f83da8bbbb",
+   "titulo": "Con siete titulares tocados, Arruabarrena prepara el XI de Boca para visitar a Rosario Central en las semifinales del Clausura",
+   "resumen": "Boca se prepara para visitar el Gigante de Arroyito por las semifinales del Torneo Clausura, con un plantel que siente el desgaste.",
+   "link": "https://bolavip.com/ar/boca/con-siete-titulares-tocados-arruabarrena-prepara-el-xi-de-boca-para-visitar-a-rosario-central-en-las-semifinales-del-clausura",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-03T12:18:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03163026/arruabarrena-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "bd3b6edd0b9a",
    "titulo": "Tras la consagración de Boca, Central tiene todo listo para la Recopa de Campeones 2027",
    "resumen": "El Xeneize completó el triangular tras ganar la Copa Argentina. Cuándo se jugará y el formato del nuevo torneo que estrenará la AFA para la próxima temporada",
@@ -233,6 +244,17 @@
    "revisada": 2
   },
   {
+   "id": "f577f2a0ea34",
+   "titulo": "Los 7 titulares \"tocados\" de Boca que no estarían ante Rosario Central: la decisión de Arruabarrena",
+   "resumen": "Boca Juniors tiene varios titulares \"tocados\" que podrían perderse la semifinal del Torneo Clausura ante Rosario Central y Arruabarrena tomó una decisión.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/7-titulares-tocados-boca-no-estarian-rosario-central-decision-arruabarrena-2026123163729",
+   "fuente": "El Destape",
+   "fecha": "2026-12-03T11:37:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796323303241.jpeg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
    "id": "5aa990546cf5",
    "titulo": "¿Cómo le fue a Central cada vez que jugó partidos de eliminación directa ante Boca?",
    "resumen": "Será el decimotercer mano a mano entre ambos. Los auriazules tienen un registro muy negativo frente al Xeneize, pero las pocas victorias fueron en los últimos años. Todos los antecedentes",
@@ -252,6 +274,17 @@
    "fecha": "2026-12-03T06:55:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "d198d03e9df0",
+   "titulo": "Watch CA Rosario Central vs Argentinos Juniors",
+   "resumen": "",
+   "link": "https://www.fubo.tv/welcome/matches/EP015987116089?irad=366904&irmp=3160064&sharedid=USA-FN-NewWidget-CFL-FOOTBALL-Tiger-Cats_vs_Blue%20Bombers",
+   "fuente": "Fubo",
+   "fecha": "2026-12-03T05:02:21.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2296,17 +2329,6 @@
    "fecha": "2026-11-27T08:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/ad/41/ad41ae185d01ebfcede4f72583e1311bdf4fe02b.JPG",
-   "revisada": 2
-  },
-  {
-   "id": "ba96a3c0ee87",
-   "titulo": "Watch CA Rosario Central vs Barracas Central",
-   "resumen": "",
-   "link": "https://www.fubo.tv/welcome/matches/EP015987116209",
-   "fuente": "Fubo",
-   "fecha": "2026-11-26T19:11:17.000Z",
-   "etiqueta": null,
-   "imagen": null,
    "revisada": 2
   }
  ]
