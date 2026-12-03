@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T00:43:21.562Z",
+ "actualizado": "2026-12-03T03:16:43.518Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
@@ -84,13 +84,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 33
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 20
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,83 @@
   }
  ],
  "noticias": [
+  {
+   "id": "0a9a09cd666a",
+   "titulo": "La ambición no lo deja festejar: la contundente bajada de línea de Paredes al plantel de Boca tras la conquista de la Copa Argentina",
+   "resumen": "El capitán brindó una asistencia en el segundo tanto en el triunfo frente a Platense. Y avisó que el equipo irá por más ante Rosario Central por la semifinal del Clausura",
+   "link": "https://www.infobae.com/deportes/2026/12/03/la-ambicion-no-lo-deja-festejar-la-contundente-bajada-de-linea-de-paredes-al-plantel-de-boca-tras-la-conquista-de-la-copa-argentina/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-03T02:47:07.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.infobae.com/resizer/v2/4EHZXB5N6BFSBOAB7XEI2GYI6E.jfif?auth=4fd11f73fb299df8f47c82266282c5030e815f9573c9130e32d685507eb7c80e&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "9e2c618f633b",
+   "titulo": "Arruabarrena, el DT del tricampeón: \"Boca se trata de ganar\"",
+   "resumen": "El técnico destacó el apetito de su equipo, pero fue prudente y en conferencia ya pidió pensar en Central. \"Quiero que los jugadores hagan historia. La están haciendo\", expresó.",
+   "link": "https://www.ole.com.ar/futbol-primera/boca-copa-argentina-arruabarrena_0_YzXyuR5TVc.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-03T02:18:10.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/03/HMKE4Y0pG_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d087c74c57fa",
+   "titulo": "Arranca la Semana del Fútbol Rosarino 2026 con la presencia de grandes profesionales",
+   "resumen": "El evento de fútbol se realiza desde este jueves al martes feriado en las instalaciones de Newell’s, Rosario Central y Club del Gran Rosario",
+   "link": "https://www.lacapital.com.ar/ovacion/arranca-la-semana-del-futbol-rosarino-2026-la-presencia-grandes-profesionales-n10295483.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-03T01:20:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/e3ce693d152f8a32514f9fc1e2223d30/adjuntos/203/imagenes/103/567/0103567784/1200x675/smart/image-2026-12-02t213132771.png",
+   "revisada": 2
+  },
+  {
+   "id": "8b7b9b38ecea",
+   "titulo": "Tras ganarle a Platense, Boca Juniors sacó boleto para la Recopa de Campeones, el triangular que tendrá un llamativo sistema de puntos",
+   "resumen": "Esta nueva copa nacional tiene clasificados a Rosario Central y Estudiantes de La Plata",
+   "link": "https://www.infobae.com/deportes/2026/12/03/tras-ganarle-a-platense-boca-juniors-saco-boleto-para-la-recopa-de-campeones-el-triangular-que-tendra-un-llamativo-sistema-de-puntos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-03T01:16:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/GR4PAZV6DJHPDH3UQV7UTSPQ6E.JPG?auth=04f7cd208fb7d67ea699b45d152da0bc5b7a0283b054d327e9bc1b23dacbbb03&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "6a068e2b6837",
+   "titulo": "Boca indomable: alzó la Copa Argentina y ahora enfrentará a Central por la semifinal del Clausura",
+   "resumen": "El Xeneize goleó 3 a 0 a Platense en la final jugada en Santiago del Estero y el domingo visitará a Central en un partidazo que promete muchísimo",
+   "link": "https://www.lacapital.com.ar/ovacion/boca-indomable-alzo-la-copa-argentina-y-ahora-enfrentara-central-la-semifinal-del-clausura-n10295485.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-03T01:16:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/66418a45dde882f95d4480678a0b83c7/adjuntos/203/imagenes/103/567/0103567796/bbcc.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "76ed922191a2",
+   "titulo": "Recopa de Campeones: con Boca, cuándo se juega y los tres clasificados confirmados",
+   "resumen": "El Xeneize derrotó a Platense, se consagró campeón de la Copa Argentina y aseguró su lugar en este nuevo certamen, en el que enfrentará a Estudiantes y Rosario Central.",
+   "link": "https://www.ole.com.ar/futbol-primera/recopa-campeones-boca-estudiantes-central-juega-clasificados_0_7bWDr6agyP.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-03T01:05:57.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.ole.com.ar/images/2026/12/03/_k3GEpEM7_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "0c4b82fb8143",
+   "titulo": "Antes de enfrentar a Central, Boca le ganó a Platense en Santiago del Estero y es el campeón de la Copa Arg...",
+   "resumen": "El equipo de Rodolfo Arruabarrena se impuso 3 a 0 ante el de Martín Palermo gracias a los goles de Sebastián Villa, Alan Velasco y Adam Bareiro. Así consiguió su segundo título en menos de dos semanas, tras la coronación en la Copa Sudamericana. Mientras celebra, el Xeneize quiere más y va por el Ca",
+   "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-03T00:44:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1796256919491/sites/rosario3/img/2026/12/02/boca.jpg_928314586.jpg",
+   "revisada": 2
+  },
   {
    "id": "c1556423e334",
    "titulo": "Palermo: del emotivo reencuentro con el Vasco Arruabarrena al beso a Paredes",
@@ -178,6 +255,17 @@
    "revisada": 2
   },
   {
+   "id": "433f2aaf8e01",
+   "titulo": "Los Menores y camisetas de Central: el rapero Yamir Antiman mostró cómo filmó en Rosario",
+   "resumen": "Después del rodaje del videoclip se realizó un operativo policial con 14 detenidos. \"No busco polémicas\", dijo el artista sobre la grabación",
+   "link": "https://www.lacapital.com.ar/la-ciudad/los-menores-y-camisetas-central-el-rapero-yamir-antiman-mostro-como-filmo-rosario-n10295312.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-02T11:27:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/522a5b3f0812fb6dc0dc3b8678be40b1/adjuntos/203/imagenes/103/565/0103565837/yamir-antiman-1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "d47788d97cfa",
    "titulo": "Boca hoy: quiénes juegan contra Platense, cuándo se juega ante Rosario Central y qué dicen en Palmeiras de la Recopa",
    "resumen": "Las novedades más importantes del Mundo Boca en este martes 1 de diciembre.",
@@ -233,6 +321,17 @@
    "revisada": 2
   },
   {
+   "id": "4ae286c8982e",
+   "titulo": "Atento Central: los once de Boca en la final de la Copa Argentina , antes de la semi en Arroyito",
+   "resumen": "El Xeneize quiere dar otra vuelta olímpica este miércoles ante el Calamar, en la antesala de la semi del Clausura con Central en Arroyito",
+   "link": "https://www.lacapital.com.ar/ovacion/atento-central-los-once-boca-la-final-la-copa-argentina-antes-la-semi-arroyito-n10295288.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-02T09:10:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/3726a4c9a46359e07e381ad6d9c9b3d7/adjuntos/203/imagenes/103/565/0103565563/ooo.jpg",
+   "revisada": 2
+  },
+  {
    "id": "2a3d348cb71f",
    "titulo": "Boca no pudo torcerle el brazo a Rosario Central",
    "resumen": "El Millonario recibe al Rojo con arbitraje de Mastrángelo y el Canalla hará lo propio con el Xeneize y Tello como juez",
@@ -263,6 +362,17 @@
    "fecha": "2026-12-02T03:17:34.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://media.tycsports.com/files/2026/12/01/1008889/con-paredes-la-definicion-por-penales-de-boca-vs-rosario-central-por-la-copa-argentina-2012_267x150.webp",
+   "revisada": 2
+  },
+  {
+   "id": "908d722d993f",
+   "titulo": "River-Independiente y Rosario Central-Boca: confirmaron horarios y árbitros de las semifinales",
+   "resumen": "",
+   "link": "https://www.tiempofueguino.com/river-independiente-y-rosario-central-boca-confirmaron-horarios-y-arbitros-de-las-semifinales/",
+   "fuente": "Tiempo Fueguino",
+   "fecha": "2026-12-02T03:00:38.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -330,6 +440,28 @@
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/0a7fa61e45425211f30a1cc12f007360/adjuntos/203/imagenes/103/564/0103564706/1200x675/smart/whatsapp-image-2026-12-01-at-125149-1.jpeg",
    "revisada": true
+  },
+  {
+   "id": "fe9d4a3ba94e",
+   "titulo": "Belloso asumió un nuevo mandato como presidente de Rosario Central",
+   "resumen": "El dirigente fue proclamado para un segundo período de cuatro años, luego de que su agrupación fuera la única en cumplir con los requisitos electorales. En su asunción, habló de la continuidad del proyecto, los objetivos institucionales y la semifinal ante Boca.",
+   "link": "https://www.rosarionuestro.com/belloso-asumio-un-nuevo-mandato-como-presidente-de-rosario-central",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-12-01T21:22:45.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdnartic.ar/1_LQ92deWtNLtmLi2TNZcAgkV5A=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestrocdn.eleco.com.ar/media/2026/12/central_belloso_nuevo_mandato.webp",
+   "revisada": 2
+  },
+  {
+   "id": "94deff291ecb",
+   "titulo": "El defensor argentino que juega en México, es hincha de Rosario Central y podría volver por US$ 300.000",
+   "resumen": "Lucas Abascia despertó el interés de varios clubes del país, prioriza al Canalla y Querétaro está dispuesto a negociar su salida.",
+   "link": "https://www.minutouno.com/deportes/el-defensor-argentino-que-juega-mexico-es-hincha-rosario-central-y-podria-volver-us-300000-n6351439",
+   "fuente": "Minutouno",
+   "fecha": "2026-12-01T21:13:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/fc7891318731f8c8fa7d77248302dcd7/adjuntos/150/imagenes/043/809/0043809043/1200x675/smart/lucas2.jpeg",
+   "revisada": 2
   },
   {
    "id": "ce4aaf06ef94",
@@ -646,6 +778,17 @@
    "fecha": "2026-12-01T15:08:00.000Z",
    "etiqueta": null,
    "imagen": "https://pxcdn.0223.com.ar/f/122026/1796134381651.jpeg?&cw=600&ch=365",
+   "revisada": 2
+  },
+  {
+   "id": "fd51947704e4",
+   "titulo": "Rosario Central confirmó los precios de las entradas para el partido ante Boca",
+   "resumen": "El Canalla anunció el cronograma de venta de localidades para la semifinal del Torneo Clausura 2026 frente a Boca Juniors. Los valores varían según la condición de socio y los abonados tendrán prioridad para comprar.",
+   "link": "https://www.infocielo.com/santa-fe/rosario-central-confirmo-los-precios-de-las-entradas-para-el-partido-ante-boca",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-01T13:39:38.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261201-WA0004.jpg",
    "revisada": 2
   },
   {
@@ -1353,6 +1496,17 @@
    "revisada": 2
   },
   {
+   "id": "2daf13400308",
+   "titulo": "¡Empató Barracas! Con un poco de fortuna, Tapia puso el 2-2 ante Rosario Central",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/video/clip/_/id/17579992/empato-barracas-con-un-poco-de-fortuna-tapia-puso-el-2-2-ante-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-11-29T21:53:41.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "8efcba3e1503",
    "titulo": "¡El defensor goleador! Gastón Ávila ganó de cabeza y puso en ventaja a Central ante Barracas",
    "resumen": "",
@@ -1559,6 +1713,17 @@
    "fecha": "2026-11-29T15:05:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.diariouno.com.ar/p/1bf361031b0c56b3710706f23df60a56/adjuntos/298/imagenes/009/855/0009855887/1200x675/smart/rosario-central-barracas-central.webp",
+   "revisada": 2
+  },
+  {
+   "id": "43818e94dfe2",
+   "titulo": "Werner fue figura en los penales y Rosario Central avanzó a las semifinales del Clausura",
+   "resumen": "Rosario Central venció a Barracas por 3-2 en los penales tras igualar 2-2. Axel Werner atajó dos remates y el Canalla avanzó a semifinales del Clausura.",
+   "link": "https://www.elonce.com/deportes/werner-fue-figura-en-los-penales-y-rosario-central-avanzo-a-las-semifinales-del-clausura.htm",
+   "fuente": "Elonce.com",
+   "fecha": "2026-11-29T15:01:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://elonce-media.elonce.com/fotos/2026/11/29/m_1795993766_75527.webp",
    "revisada": 2
   },
   {
