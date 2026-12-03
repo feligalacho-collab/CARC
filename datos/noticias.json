@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T15:03:02.553Z",
+ "actualizado": "2026-12-03T16:58:24.236Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 90
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "9bb8a321261b",
+   "titulo": "Arruabarrena reveló cómo llegarán los jugadores de Boca al partido ante Rosario Central: \"En 4 días...\"",
+   "resumen": "El entrenador dio detalles de la preparación para el duelo del domingo en el Gigante de Arroyito.",
+   "link": "https://planetabj.com/noticias/arruabarrena-revelo-como-llegaran-los-jugadores-de-boca-al-partido-ante-rosario-central-en-4-dias...-aAnDa0M9RuM1/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-03T15:23:41.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.planetabj.com/prod/images/original/c67a7aa08c35-arruabarrena.jpg",
+   "revisada": 2
+  },
   {
    "id": "2375f2d42ae5",
    "titulo": "Quiénes juegan contra Rosario Central: el panorama de Boca tras el título en la Copa Argentina",
@@ -497,6 +508,17 @@
    "revisada": 2
   },
   {
+   "id": "d9ce00c9739b",
+   "titulo": "Boca ya tiene día, hora y árbitro para la semifinal ante Rosario Central",
+   "resumen": "Boca visitará a Rosario Central el domingo 6 de diciembre y Facundo Tello será el encargado de impartir justicia, confirmó la Liga Profesional.",
+   "link": "https://www.vavel.com/ar/futbol-argentino/2026/12/01/bocajuniors/1281707-boca-ya-tiene-dia-hora-y-arbitro-para-la-semifinal-ante-rosario-central.html",
+   "fuente": "VAVEL.com",
+   "fecha": "2026-12-01T22:32:50.000Z",
+   "etiqueta": null,
+   "imagen": "https://img.vavel.com/c169_images-19-1796160649478-gsfdfw.jpg",
+   "revisada": 2
+  },
+  {
    "id": "a2f59a5337d6",
    "titulo": "La IA predijo cómo saldrá Rosario Central – Boca y quién será el finalista del Torneo Clausura",
    "resumen": "Según la inteligencia artificial, el equipo de Rodolfo Arruabarrena se meterá en la gran final del Clausura con un triunfo ajustado en Arroyito.",
@@ -866,6 +888,17 @@
    "fecha": "2026-12-01T15:08:00.000Z",
    "etiqueta": null,
    "imagen": "https://pxcdn.0223.com.ar/f/122026/1796134381651.jpeg?&cw=600&ch=365",
+   "revisada": 2
+  },
+  {
+   "id": "d21fb79151b9",
+   "titulo": "Rosario Central y Boca irá el domingo a las 22 horas en el Gigante de Arroyito",
+   "resumen": "Una de las semifinales del Clausura es tema de debate. La que definen el Canalla y el Xeneize. El día de la disputa todavía no está establecido. Surgieron versiones que podría ir el lunes pero se ...",
+   "link": "https://es-us.noticias.yahoo.com/deportes/rosario-central-boca-ir%C3%A1-domingo-140400067.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-01T14:04:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.yimg.com/lo/mysterio/api/6ae13e818ced7657004204314de94296dc68012a996ce96049337e1153a836b3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F159d1043cc2522d78fe92167f034cb4a",
    "revisada": 2
   },
   {
@@ -1617,6 +1650,17 @@
    "revisada": 2
   },
   {
+   "id": "589e696196c1",
+   "titulo": "Rosario Central eliminó a Barracas por penales y se metió en las semifinales del Torneo Clausura 2026",
+   "resumen": "Luego de un partido realmente dramático que culminó 2-2 en el tiempo suplementario, el Canalla avanzó desde los doce pasos.",
+   "link": "https://bolavip.com/ar/futbolargentino/rosario-central-elimino-a-barracas-por-penales-y-se-metio-en-las-semifinales-del-torneo-clausura-2026",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-11-29T22:51:30.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/11/29195104/central_barracas-1-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "861c2c31ab5a",
    "titulo": "En un partidazo, Rosario Central eliminó por penales a Barracas y se metió en semifinales",
    "resumen": "En el anteúltimo cruce de cuartos de final, el Canalla se ve las caras con el Guapo en el Gigante de Arroyito.",
@@ -1768,6 +1812,17 @@
    "fecha": "2026-11-29T20:17:23.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lavoz.com.ar/2026/11/29/ngsSDnEgij_1300x867.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1c88bf44820c",
+   "titulo": "Rosario Central vs. Barracas Central: qué canales transmiten en vivo el partido del Torneo Clausura 2026",
+   "resumen": "El encuentro de cuartos de final entre el Canalla y el Guapo está programado para este domingo a las 17 en el Gigante de Arroyito, con arbitraje de Pablo Dóvalo",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-barracas-central-que-canales-transmiten-en-vivo-el-partido-del-torneo-clausura-nid29112026/",
+   "fuente": "La Nación",
+   "fecha": "2026-11-29T20:08:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-sera-titular-en-el-partido-de-este-FLN744D2V5BPFGUQMC7VNLRXGU.JPG?auth=060c33972937c365afa7b0fd5eb383ce19b92485aef3c399ee6aebe2ef7668a9&width=1200&height=800&quality=70&smart=true",
    "revisada": 2
   },
   {
@@ -2010,6 +2065,17 @@
    "fecha": "2026-11-29T08:15:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/11/29/obEROVbyH_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ba8bd2932de0",
+   "titulo": "Rosario Central - Barracas Central 2-2, Pen: 3-2",
+   "resumen": "ARGENTINA: Liga Profesional - Clausura - Playoffs - Cuartos de final",
+   "link": "https://www.flashscore.es/partido/futbol/barracas-ctral-hW08cP6J/rosario-central-4QmJ2LNc/",
+   "fuente": "Flashscore.es",
+   "fecha": "2026-11-29T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://static.flashscore.com/res/image/data/hKqVGwgl-hrtZDxQQ-tKzMrM58.png",
    "revisada": 2
   },
   {
