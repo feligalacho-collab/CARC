@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T12:42:26.812Z",
+ "actualizado": "2026-12-03T15:03:02.553Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 33
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2375f2d42ae5",
+   "titulo": "Quiénes juegan contra Rosario Central: el panorama de Boca tras el título en la Copa Argentina",
+   "resumen": "Rodolfo Arruabarrena ya piensa en el próximo duelo.",
+   "link": "https://planetabj.com/noticias/quienes-juegan-contra-rosario-central-el-panorama-de-boca-tras-el-titulo-en-la-copa-argentina-aTC7B7I7rxj0/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-03T14:24:08.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.planetabj.com/prod/images/original/75486382a790-vasco.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "aae0d9edbce7",
+   "titulo": "Rosario Central vs. Boca Juniors, todo lo que tenés que saber del duelo del Clausura",
+   "resumen": "",
+   "link": "https://www.directvsports.com/futbol/rosario-central-vs.-boca-juniors-todo-lo-que-tenes-que-saber-del-duelo-del-clausura-20261203-0023.html",
+   "fuente": "DSports",
+   "fecha": "2026-12-03T13:16:52.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "bd3b6edd0b9a",
    "titulo": "Tras la consagración de Boca, Central tiene todo listo para la Recopa de Campeones 2027",
@@ -902,6 +924,17 @@
    "revisada": 2
   },
   {
+   "id": "9437f3f8b340",
+   "titulo": "River Plate e Independiente, ante Rosario Central y Boca: así van las semifinales",
+   "resumen": "Boca visitará a Rosario Central y River recibirá a Independiente en las semifinales, previstas para el 5 y 6 de diciembre, con horarios aún pendientes de confirmación.",
+   "link": "https://elintransigente.com/2026/12/01/torneo-clausura-river-plate-independiente-rosario-central-boca-asi-van-semifinales/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-01T11:27:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/Torneo20Clausura-6.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "4898396226ef",
    "titulo": "Belloso plantó bandera y Rosario Central no cambió el día de la semifinal ante Boca: \"Que nos respeten\"",
    "resumen": "La Liga Profesional confirmó el cronograma y el Canalla consiguió que se respete el día que pretendía. El Xeneize deberá afrontar una exigente agenda.",
@@ -976,6 +1009,17 @@
    "fecha": "2026-12-01T05:35:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://viapais.com.ar/images/2026/12/01/8n2VHiqjdN_1200x675.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ef7b30200475",
+   "titulo": "Rosario Central se plantó con la AFA y Boca y definió cuándo se juega la semifinal",
+   "resumen": "La semifinal ante Boca se disputaría el domingo 6 de diciembre a las 22, mientras que River e Independiente jugarían ese día desde las 19, según Doble Amarilla.",
+   "link": "https://elintransigente.com/2026/12/01/rosario-central-planto-afa-boca-definio-cuando-juega-semifinal/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-01T03:46:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2022/02/rosario-central-boca-bombonera.jpg?fit=1200%2C832&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -1575,12 +1619,12 @@
   {
    "id": "861c2c31ab5a",
    "titulo": "En un partidazo, Rosario Central eliminó por penales a Barracas y se metió en semifinales",
-   "resumen": "",
+   "resumen": "En el anteúltimo cruce de cuartos de final, el Canalla se ve las caras con el Guapo en el Gigante de Arroyito.",
    "link": "https://www.mdzol.com/deportes/2026/11/29/en-vivo-rosario-central-recibe-a-barracas-en-busca-de-las-semifinales-del-clausura-1998623.html",
    "fuente": "MDZ Online",
    "fecha": "2026-11-29T22:51:00.000Z",
    "etiqueta": null,
-   "imagen": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.fIQ8i88WNKXM3WuNsMZCkw&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
