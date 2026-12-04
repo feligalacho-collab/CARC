@@ -261,7 +261,24 @@
     aviso.classList.add('visible');
     temporizador = setTimeout(() => aviso.classList.remove('visible'), 3500);
   }
-  window.Central = { avisar };
+  /* ----------------------------- Bienvenida ----------------------------- */
+  const CLAVE_MISION = 'carc.central.mision';
+  const dialogoBienvenida = $('#dialogo-bienvenida');
+  function bienvenida(mostrar) {
+    if (!mostrar || leer(CLAVE_MISION) || dialogoBienvenida.open) return;
+    dialogoBienvenida.classList.toggle('sin-cuentas', !window.FIREBASE_CONFIG);
+    if (document.querySelector('dialog[open]')) return;
+    dialogoBienvenida.showModal();
+  }
+  dialogoBienvenida.addEventListener('close', () => escribir(CLAVE_MISION, '1'));
+  dialogoBienvenida.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-bienvenida]');
+    if (!b) return;
+    dialogoBienvenida.close();
+    if (b.dataset.bienvenida === 'crear') window.Social?.crearCuenta();
+    if (b.dataset.bienvenida === 'entrar') window.Social?.entrar();
+  });
+  window.Central = { avisar, bienvenida };
 
   /* ------------------------------ Eventos ------------------------------ */
   historias.addEventListener('click', (e) => {
@@ -377,7 +394,7 @@
     pedidoInstalacion = e;
   });
   if (!instalada && !leer(CLAVE_CARTEL)) {
-    setTimeout(() => { if (!dialogo.open) cartel.hidden = false; }, 4000);
+    setTimeout(() => { if (!document.querySelector('dialog[open]')) cartel.hidden = false; }, 4000);
   }
   $('#btn-cerrar-cartel').addEventListener('click', () => {
     cartel.hidden = true;
@@ -418,7 +435,9 @@
   render();
   revisar();
   revisarVersion();
-  if (!leer(CLAVE_BIENVENIDA)) dialogo.showModal();
+  // Bienvenida (misión + crear cuenta): la pide social.js cuando sabe si hay sesión.
+  // Si no hay chat configurado, se muestra igual pero sin los botones de cuenta.
+  if (!window.FIREBASE_CONFIG) setTimeout(() => window.Central.bienvenida(true), 300);
 
   setInterval(() => { if (!document.hidden) revisar(); }, CONFIG.segundosEntreRevisiones * 1000);
   document.addEventListener('visibilitychange', () => {

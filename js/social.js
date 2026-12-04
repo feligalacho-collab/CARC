@@ -98,7 +98,11 @@ async function iniciar() {
   hojaEnviar.addEventListener('input', (e) => { if (e.target.matches('[data-buscar-usuario]')) buscarParaEnviar(e.target.value); });
 
   F.onAuthStateChanged(auth, cambioDeCuenta);
-  window.Social = { enviarNoticia };
+  window.Social = {
+    enviarNoticia,
+    crearCuenta: () => { abrir(); if (!yo) mostrarEntrar('crear'); },
+    entrar: () => { abrir(); if (!yo) mostrarEntrar('entrar'); },
+  };
 }
 
 async function cambioDeCuenta(usuario) {
@@ -117,8 +121,10 @@ async function cambioDeCuenta(usuario) {
     pintarGlobo();
     if (pantalla.open) mostrarEntrar();
     else if (pendienteUsuario) abrir();
+    else window.Central?.bienvenida(true); // primera vez: misión + crear cuenta
     return;
   }
+  window.Central?.bienvenida(false); // ya tiene cuenta: no hace falta la bienvenida
   const s = await F.getDoc(F.doc(db, 'usuarios', usuario.uid)).catch(() => null);
   if (!s?.exists()) {
     // Creó la cuenta pero no llegó a elegir su @usuario.
