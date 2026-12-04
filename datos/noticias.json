@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T21:14:54.809Z",
+ "actualizado": "2026-12-04T21:34:48.606Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
@@ -90,16 +90,33 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
    "cantidad": 8
+  },
+  {
+   "fuente": "Rosario Central",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
+  {
+   "id": "3de7330bb94e",
+   "titulo": "LPF. Rosario Central vs Boca: hora, TV y todo lo que se juega en la semifinal del Clausura 2026",
+   "resumen": "El Canalla recibirá este domingo al Xeneize en la segunda semifinal del Clausura 2026. Los rosarinos buscan revancha tras perder el Campeonato de Liga, mientras que Boca sueña con seguir agrandando una temporada histórica.",
+   "link": "https://www.lavoz.com.ar/deportes/rosario-central-vs-boca-hora-tv-juega-semifinal-clausura-2026_0_HjWl4d6dHZ.html",
+   "fuente": "La Voz del Interior",
+   "fecha": "2026-12-04T21:19:39.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lavoz.com.ar/2026/03/01/RmNlwmjj0w_1300x867.jpg",
+   "revisada": 2
+  },
   {
    "id": "c23937b2a0e5",
    "titulo": "Semifinales River-Independiente y Rosario Central-Boca: hora, TV y cuándo se juega la final del Clausura 2026",
@@ -219,6 +236,30 @@
    "fecha": "2026-12-04T18:48:19.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/10/30/aDSBUoQeS_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "def69b02c8c7",
+   "titulo": "Juveniles AFA 2026 | Rosario Central vs Quilmes 7ma - 8va - 9na División",
+   "resumen": "Juveniles AFA 2026 | Fecha 35 - Última Jornada 2026",
+   "link": "https://www.youtube.com/watch?v=mK3m7uGuyOI",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-04T18:41:43.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i.ytimg.com/vi/mK3m7uGuyOI/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
+   "id": "d4147d12bc92",
+   "titulo": "La Previa desde el Gigante | Rosario Central vs Boca Juniors | Semifinales - Clausura 2026",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=VauvkSWMYTQ",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-04T18:32:32.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i.ytimg.com/vi/VauvkSWMYTQ/hqdefault.jpg",
+   "tipo": "video",
    "revisada": 2
   },
   {
@@ -1586,6 +1627,18 @@
    "revisada": 2
   },
   {
+   "id": "8b01ac46019d",
+   "titulo": "VLOG CANALLA | Rosario Central 2 (3) - Barracas Central 2 (2)",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=67N3yw4h9Oc",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-02T19:03:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://i.ytimg.com/vi/67N3yw4h9Oc/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
    "id": "0d493589c2d7",
    "titulo": "Rosario Central vs. Boca",
    "resumen": "Evento deportivo en Olé.",
@@ -2012,6 +2065,18 @@
    "fecha": "2026-12-01T18:33:00.000Z",
    "etiqueta": null,
    "imagen": "https://statics.launion.digital/2026/12/6b0f136e59ab1.png",
+   "revisada": 2
+  },
+  {
+   "id": "d23ef317ab43",
+   "titulo": "Asunción de autoridades 2026-2030 de Rosario Central",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=4-GuUrncb5g",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-01T18:25:33.000Z",
+   "etiqueta": null,
+   "imagen": "https://i.ytimg.com/vi/4-GuUrncb5g/hqdefault.jpg",
+   "tipo": "video",
    "revisada": 2
   },
   {
@@ -2574,6 +2639,18 @@
    "revisada": 2
   },
   {
+   "id": "838c63ea836b",
+   "titulo": "La tanda de penales ante Barracas, en la que Rosario Central se clasificó a semis del Clausura",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=LLDcHk77BNc",
+   "fuente": "Rosario Central",
+   "fecha": "2026-11-30T17:07:13.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i.ytimg.com/vi/LLDcHk77BNc/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
    "id": "c186638127cf",
    "titulo": "Cómo salieron los últimos 10 partidos entre Rosario Central y Boca",
    "resumen": "Ambos equipos se enfrentarán este fin de semana en busca de un lugar en la final del Torneo Clausura 2026",
@@ -2673,6 +2750,18 @@
    "revisada": 2
   },
   {
+   "id": "5204a8d9f96b",
+   "titulo": "La Previa desde el Gigante | Rosario Central vs Barracas Central | Cuartos de Final - Clausura 2026",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=Vlw_IKniTCo",
+   "fuente": "Rosario Central",
+   "fecha": "2026-11-30T07:13:44.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i.ytimg.com/vi/Vlw_IKniTCo/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
    "id": "dc6244785b2d",
    "titulo": "Tras los triunfos de Boca Juniors y Rosario Central, así quedó el cuadro de semifinales del Torneo Clausura",
    "resumen": "El Xeneize se impuso a Gimnasia (LP) y el Canalla hizo lo propio ante Barracas. Ambos se enfrentarán en las semifinales. El otro cruce lo componen River Plate-Independiente. La agenda completa",
@@ -2692,6 +2781,18 @@
    "fecha": "2026-11-30T03:05:32.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "92d4ae143185",
+   "titulo": "Conferencia de Almirón tras la clasificación a la Semifinal del Clausura",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=J6z54tPgWGw",
+   "fuente": "Rosario Central",
+   "fecha": "2026-11-30T03:04:50.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i.ytimg.com/vi/J6z54tPgWGw/hqdefault.jpg",
+   "tipo": "video",
    "revisada": 2
   },
   {
@@ -2758,94 +2859,6 @@
    "fecha": "2026-11-30T02:10:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/d3490f7c46f66935493d6d77b2fd05ec/adjuntos/203/imagenes/103/561/0103561235/bocarrr.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "3653792ea412",
-   "titulo": "Rosario Central vs. Boca: cuándo y dónde se juega la semifinal del Torneo Clausura 2026",
-   "resumen": "El Canalla superó a Barracas Central por penales y el Xeneize venció a Gimnasia en el alargue. Ahora, ambos se enfrentarán en busca de un lugar en la gran final.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-boca-juega-semifinal-torneo-clausura_0_aTEqKWYltY.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-30T02:04:37.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/11/30/JfN4udInc_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "785caae5c031",
-   "titulo": "Boca y Rosario Central disputarán el partido que se debían en la definición del Clausura",
-   "resumen": "El Xeneize y el Canalla se enfrentarán en semifinales, luego de que el conjunto del Vasco Arruabarrena le arrebatara el título de campeón de Liga en el último minuto.",
-   "link": "https://www.tycsports.com/boca-juniors/boca-juniors-rosario-central-semifinales-clausura-2026-partido-que-se-debian-id773522.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-11-30T00:58:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/11/30/1008469/angel-di-maria-y-leandro-paredes_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "9954861e6f22",
-   "titulo": "Otro festejo anticipado de Rosario Central, suspenso y desahogo de Ángel Di María",
-   "resumen": "Juan Gim&eacute;nez encaraba para un festejo &eacute;pico tras convertir su penal cuando not&oacute; que nadie celebraba a&uacute;n, la serie se complic&oacute; y al final se desat&oacute; la alegr&iacute;a canalla ante Barracas Central.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/otro-festejo-anticipado-rosario-central-suspenso-y-desahogo-angel-di-maria-id773502.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-11-30T00:40:50.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/11/29/1008398/angel-di-maria_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "2798d8da5028",
-   "titulo": "Rosario Central venció a Barracas Central: el video de la tanda de penales",
-   "resumen": "El Canaya le ganó a Barracas Central y lo eliminó del Torneo Clausura. Ahora espera su próximo rival en semifinales.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/rosario-central-vencio-barracas-central-video-tanda-penales-20261129211116",
-   "fuente": "El Destape",
-   "fecha": "2026-11-30T00:14:04.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/112026/1795997420720.jpg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "fb052ee591d2",
-   "titulo": "Argentina: Rosario Central eliminó a Barracas por penales y avanzó a semifinales",
-   "resumen": "El Canalla igualó 2-2 en el Gigante de Arroyito y se impuso 3-2 en la definición, con dos atajadas de Axel Werner.",
-   "link": "https://www.montevideo.com.uy/Deportes/Argentina-Rosario-Central-elimino-a-Barracas-por-penales-y-avanzo-a-semifinales-uc983891",
-   "fuente": "Montevideo Portal",
-   "fecha": "2026-11-29T23:36:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://imagenes.montevideo.com.uy/imgnoticias/202611/_W1200/981019.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "143f63652b47",
-   "titulo": "Central, a la semifinal con poco fútbol, un mínimo de mérito y el desahogo final en los penales",
-   "resumen": "El Canalla no tuvo un buen partido, lo arrancó perdiendo, lo pasó a ganar y se lo empataron en el final. Tras el alargue, la alegría llegó desde los doce pasos",
-   "link": "https://www.lacapital.com.ar/ovacion/central-la-semifinal-poco-futbol-un-minimo-merito-y-el-desahogo-final-los-penales-n10294887.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-29T23:30:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/1c2b7e159fe64706f8e541c6bba119ca/adjuntos/203/imagenes/103/561/0103561146/dimm.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9ab1339fd732",
-   "titulo": "El héroe de la clasificación de Central fue la gran apuesta de Jorge Almirón: el arquero Axel Werner",
-   "resumen": "Central pasó en los penales y las atajadas de Axel Werner fueron en un momento clave porque la definición había empezado mal",
-   "link": "https://www.lacapital.com.ar/ovacion/el-heroe-la-clasificacion-central-fue-la-gran-apuesta-jorge-almiron-el-arquero-axel-werner-n10294883.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-29T23:25:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/68ef889fcf0ddb39baddfe681cd5b013/adjuntos/203/imagenes/103/561/0103561499/image-19.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a29844d9614b",
-   "titulo": "Watch CA Rosario Central vs Boca Juniors",
-   "resumen": "Watch the CA Rosario Central vs Boca Juniors game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks. Strea...",
-   "link": "https://www.fubo.tv/welcome/matches/EP015987116211",
-   "fuente": "Fubo",
-   "fecha": "2026-11-29T23:25:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=5A4A27&bg=636F56&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OW5jbUZqWlc1dmRHVXZZWE56WlhSekwwZE9URnBhUjBjd01ERkZNelpMVUM1d2JtY19kejA1TmpBbWFEMHhNRGd3Sm5CaFpEMHhNVGttY0dGa0xYUnZjRDB5T0RZbWNHRmtMV0p2ZEhSdmJUMHlPRFltZEhKcGJUMWhiSEJvWVNabWFYUTlabWxzYkNabWFXeHNRMjlzYjNJOU1EQXdNREF3TURBJm1hcmsteD0wJm1hcmstcGFkPTAmbWFyazY0PWFIUjBjSE02THk5cGJXZHpMbVoxWW04dWRIWXZjeTlyWjNKaGNHZ3ZkR1ZoYlY5c2IyZHZjeTlTYjNOaGNtbHZYME5sYm5SeVlXd3VjRzVuUDNjOU9UWXdKbWc5TVRBNE1DWndZV1E5TVRFNUpuQmhaQzEwYjNBOU1qZzJKbkJoWkMxaWIzUjBiMjA5TWpnMkpuUnlhVzA5WVd4d2FHRW1abWwwUFdacGJHd21abWxzYkVOdmJHOXlQVEF3TURBd01EQXc&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
    "revisada": 2
   }
  ]
