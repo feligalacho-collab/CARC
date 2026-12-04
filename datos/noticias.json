@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T22:00:22.331Z",
+ "actualizado": "2026-12-04T22:49:29.592Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 0
   },
   {
    "fuente": "Google Noticias",
@@ -582,6 +582,17 @@
    "revisada": 2
   },
   {
+   "id": "a8a1255bc73e",
+   "titulo": "Rosario Central, en alerta antes de Boca: Almirón espera por dos titulares y sigue de cerca a Di María",
+   "resumen": "Ignacio Ovando y Gastón Ávila arrastran problemas físicos y todavía no tienen asegurado su lugar en el equipo. Ángel Di María también es seguido de cerca, aunque sería titular en el Gigante de Arroyit ...",
+   "link": "https://www.losandes.com.ar/deportes/rosario-central-alerta-antes-boca-almiron-espera-dos-titulares-y-sigue-cerca-di-maria-n6016787",
+   "fuente": "Los Andes",
+   "fecha": "2026-12-04T13:49:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.losandes.com.ar/p/c1a473b3ad4fbbdcdc1bffb87c1b738a/adjuntos/368/imagenes/100/773/0100773335/1200x675/smart/angel-di-maria.png",
+   "revisada": 2
+  },
+  {
    "id": "ce9f76b29cae",
    "titulo": "Rosario Central vs. Boca por las semifinales del Clausura: hora, canal y posibles formaciones",
    "resumen": "El Canalla enfrentará al Xeneize este domingo en el Gigante de Arroyito por un lugar en la final del campeonato. Detalles y estadísticas del partido",
@@ -612,6 +623,17 @@
    "fecha": "2026-12-04T13:28:59.000Z",
    "etiqueta": null,
    "imagen": "https://media.planetabj.com/prod/images/original/2da9a4add758-foto-dividida.png",
+   "revisada": 2
+  },
+  {
+   "id": "f6d21cbcd2b8",
+   "titulo": "Boca visita a Rosario Central: qué pasará con el posible pasillo de campeón en el Gigante de Arroyito",
+   "resumen": "El Xeneize jugará este domingo por las semifinales del Torneo Clausura y llegará a Rosario después de conquistar la Copa Argentina.",
+   "link": "https://www.minutouno.com/deportes/boca-visita-rosario-central-que-pasara-el-posible-pasillo-campeon-el-gigante-arroyito-n6352804",
+   "fuente": "minutouno.com",
+   "fecha": "2026-12-04T13:26:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.minutouno.com/p/dc76df4c0054d76fa3ca06c9a5617138/adjuntos/150/imagenes/043/817/0043817335/di-maria-paredes.jpg",
    "revisada": 2
   },
   {
@@ -865,6 +887,17 @@
    "fecha": "2026-12-04T09:25:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/04/como-le-fue-a-angel-di-maria-frente-a-boca-juniors-1368969.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "30bb4f7d7df1",
+   "titulo": "Central le hará el pasillo de campeón a Boca",
+   "resumen": "El Canalla le hará el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Será el primer partido del equipo del Vasco Arruabarrena tras su coronación en la Copa Argentin ...",
+   "link": "https://www.catamarcactual.com.ar/deportes/2026/12/4/central-le-hara-el-pasillo-de-campeon-a-boca-298313.html",
+   "fuente": "Catamarca Actual",
+   "fecha": "2026-12-04T09:25:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.ZpAyO0pd23guhJMlIlIuSg&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -2825,40 +2858,6 @@
    "fecha": "2026-11-30T03:05:32.000Z",
    "etiqueta": null,
    "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "92d4ae143185",
-   "titulo": "Conferencia de Almirón tras la clasificación a la Semifinal del Clausura",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=J6z54tPgWGw",
-   "fuente": "Rosario Central",
-   "fecha": "2026-11-30T03:04:50.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i.ytimg.com/vi/J6z54tPgWGw/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "50ff5fd7d875",
-   "titulo": "Liga Profesional: Boca eliminó a Gimnasia y enfrentará a Rosario Central",
-   "resumen": "El equipo del Vasco Arruabarrena tuvo que trabajar más de la cuenta para meterse en las semifinales del torneo. Enner Valencia marcó el único gol del encuentro en el primer tiempo del alargue. ",
-   "link": "https://www.elterritorio.com.ar/noticias/2026/11/29/930324-liga-profesional-boca-elimino-a-gimnasia-y-enfrentara-a-rosario-central",
-   "fuente": "El Territorio",
-   "fecha": "2026-11-30T02:59:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/11/elterritorio/images/02/88/22/2882285_f586d8f51a598443deb3cf14ae0b16b1285fb42cb5e295f9249b7819417b3b77/lg.webp?_v=v3-610",
-   "revisada": 2
-  },
-  {
-   "id": "35116b0c4eec",
-   "titulo": "Central tuvo menos cotillón futbolístico, pero igual sigue de fiesta y se le viene Boca",
-   "resumen": "El Canalla tuvo que atravesar un partido complicado ante Barracas, que lo pudo definir recién en los penales. El objetivo fue cumplido: clasificó a semifinales",
-   "link": "https://www.lacapital.com.ar/ovacion/central-tuvo-menos-cotillon-futbolistico-pero-igual-sigue-fiesta-y-se-le-viene-boca-n10294901.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-30T02:32:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/066f6f2936f45762761987265786b11e/adjuntos/203/imagenes/103/561/0103561455/c5.jpeg",
    "revisada": 2
   }
  ]
