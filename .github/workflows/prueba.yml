@@ -1,0 +1,15 @@
+name: Prueba de fuentes (temporal)
+on: workflow_dispatch
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          B=https://site.api.espn.com/apis/site/v2/sports/soccer
+          echo "== equipos"; curl -s "$B/arg.1/teams" | python3 -c "import json,sys; d=json.load(sys.stdin); [print(t['team']['id'], t['team']['displayName']) for t in d['sports'][0]['leagues'][0]['teams'] if 'Rosario' in t['team']['displayName'] or 'Central' in t['team']['displayName']]"
+          echo "== cors"; curl -sI -H "Origin: https://feligalacho-collab.github.io" "$B/arg.1/teams" | grep -i "access-control"
+          echo "== schedule"; curl -s "$B/arg.1/teams/9/schedule" | head -c 1500; echo
+          echo "== standings"; curl -s "https://site.api.espn.com/apis/v2/sports/soccer/arg.1/standings" | head -c 800; echo
+          echo "== youtube"; curl -sL "https://www.youtube.com/@RosarioCentralOficial" -H "Accept-Language: es" | grep -o '"channelId":"[^"]*"' | head -2
+          curl -sL "https://www.youtube.com/@rosariocentral" | grep -o '"channelId":"[^"]*"' | head -2
