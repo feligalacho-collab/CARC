@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T11:24:14.230Z",
+ "actualizado": "2026-12-04T12:26:45.814Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Infobae",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 37
+   "cantidad": 35
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   }
  ],
  "noticias": [
@@ -156,6 +156,17 @@
    "revisada": 2
   },
   {
+   "id": "d7f8c74a6cb3",
+   "titulo": "Boca y Rosario Central se juegan el pase a la final del Clausura el domingo en Arroyito",
+   "resumen": "",
+   "link": "https://rafaelainforma.com/contenido/34566/boca-y-rosario-central-se-juegan-el-pase-a-la-final-del-clausura-el-domingo-en-arroyito",
+   "fuente": "Rafaela Informa",
+   "fecha": "2026-12-04T10:33:00.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "4d0a6599ea38",
    "titulo": "Rosario Central podría perder a dos piezas clave para enfrentar a Boca",
    "resumen": "Rosario Central encendió las alarmas en la previa de la semifinal del Torneo Clausura frente a Boca. El entrenador Jorge Almirón sigue de cerca la evolución física de Gastón Ávila e Ignacio Ovando,…",
@@ -200,6 +211,17 @@
    "revisada": 2
   },
   {
+   "id": "29d636199b2e",
+   "titulo": "Rosario Central recibe a Boca con dos titulares habituales en duda por molestias físicas",
+   "resumen": "El entrenador Jorge Almirón prepara el partido ante el Xeneize con la posibilidad latente de tener que realizar cambios importantes en el equipo por molestias físicas.",
+   "link": "https://www.losprimeros.tv/deportes/rosario-central-recibe-a-boca-con-dos-titulares-habituales-en-duda-por-molestias-fisicas_a6b12923d21b373160b46b263",
+   "fuente": "Los Primeros TV",
+   "fecha": "2026-12-04T02:16:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.losprimeros.tv/api/v1/image/article/6b12923d21b373160b46b263/facebook?v=e40a9ddd7f0bd450b6bd3e8ad0841f47&s=9f4f70c1ecb24bcc6db19b10d2f811a8",
+   "revisada": 2
+  },
+  {
    "id": "a1ed63d20368",
    "titulo": "Alarma en Rosario Central: los 2 futbolistas que son duda para enfrentar a Boca por las semifinales del Torneo Clausura",
    "resumen": "Rosario Central l lega a la semifinal de l Torneo Clausura frente a Boca con dos dudas importantes en la defensa: Gastón Ávila e Ignacio Ovando terminaron con molestias físicas el partido ante ...",
@@ -219,6 +241,17 @@
    "fecha": "2026-12-04T02:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "cdfe9eca6350",
+   "titulo": "Es defensor central, suma seis goles en el Clausura y está en duda para enfrentar a Boca",
+   "resumen": "Gastón Ávila convirtió ante Barracas Central en los cuartos de final y alcanzó a Ángel Di María como máximo goleador de Rosario Central en el torneo.",
+   "link": "https://elintransigente.com/2026/12/04/es-defensor-central-suma-seis-goles-clausura-esta-duda-enfrentar-boca/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T01:07:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Gemini_Generated_Image_8xrggf8xrggf8xrg.webp",
    "revisada": 2
   },
   {
@@ -2802,28 +2835,6 @@
    "fecha": "2026-11-27T18:17:27.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/11/27/FvW_hFO0H_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "5465936a8070",
-   "titulo": "Este jueves comienza la Semana del Fútbol rosarino: entrenamientos abiertos en Newell's y Central, congreso...",
-   "resumen": "La iniciativa busca posicionar a la ciudad como el principal polo de conocimiento, formación e innovación futbolística del país. Comenzará la semana que viene con actividades gratuitas y aranceladas en distintas sedes de la región. Cómo anotarse para participar",
-   "link": "https://www.rosario3.com/deportes/se-viene-la-semana-del-futbol-rosarino-entrenamientos-abiertos-en-newells-y-central-congreso-internacional-y-torneo-juvenil-20261127-0011.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-27T12:16:06.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.rosario3.com/__export/1795778338258/sites/rosario3/img/2026/11/27/grupoekipo-1793907584-4023910922435575877-3265692129_-1-.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "619d3f08bc38",
-   "titulo": "Se viene la Semana del Fútbol rosarino: entrenamientos abiertos en Newell's y Central, congreso internacion...",
-   "resumen": "La iniciativa busca posicionar a la ciudad como el principal polo de conocimiento, formación e innovación futbolística del país. Comenzará la semana que viene con actividades gratuitas y aranceladas en distintas sedes de la región",
-   "link": "https://www.rosario3.com/deportes/se-viene-la-semana-del-futbol-rosarino-entrenamientos-abiertos-en-newells-y-central-congreso-internacional-y-torneo-juvenil-20261127-0011.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-27T12:15:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.rosario3.com/__export/1795778338258/sites/rosario3/img/2026/11/27/grupoekipo-1793907584-4023910922435575877-3265692129_-1-.jpg_928314580.jpg",
    "revisada": 2
   }
  ]
