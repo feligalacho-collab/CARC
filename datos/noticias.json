@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T15:46:06.275Z",
+ "actualizado": "2026-12-04T16:40:45.537Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -77,20 +77,20 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 36
+   "cantidad": 43
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 27
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,61 @@
   }
  ],
  "noticias": [
+  {
+   "id": "14bab4f5a8b2",
+   "titulo": "Prolongaron las detenciones del jefe de la barra brava de Rosario Central y de un cabecilla de Los Menores",
+   "resumen": "Lautaro “Laucha” Ghiselli y Lisandro “Limón” Contreras continuarán presos por formar parte de la presunta banda dedicada a la venta minorista de droga, juego clandestino, balaceras y estafas",
+   "link": "https://www.rosario3.com/policiales/prolongaron-las-detenciones-del-jefe-de-la-barra-brava-de-rosario-central-y-de-un-cabecilla-de-los-menores-20261204-0037.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-04T16:23:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1796401221631/sites/rosario3/img/2026/12/04/limon_y_laucha.jpg_928314580.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "67937c0c4bbe",
+   "titulo": "Doble problema para Jorge Almirón en Rosario Central en la previa a la semifinal del Clausura contra Boca Juniors",
+   "resumen": "Dos futbolistas claves del Canalla están en duda por diversas molestias físicas: Ignacio Ovando y Gastón Ávila",
+   "link": "https://www.infobae.com/deportes/2026/12/04/doble-problema-para-jorge-almiron-en-rosario-central-en-la-previa-a-la-semifinal-del-clausura-contra-boca-juniors/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04T16:11:15.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/ZEMZBL4BKZDFLDXYAOM6CR43LE.JPG?auth=a764a9667377c61def456922828d74d6a3d862681908d54ad7292103f8145466&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "f9b654973982",
+   "titulo": "Del pasillo de espaldas al pasillo para Boca, la decisión de Rosario Central para la semifinal",
+   "resumen": "El Xeneize llega como tricampeón al Gigante de Arroyito para buscar la clasificación a la final del Torneo Clausura.",
+   "link": "https://www.ole.com.ar/boca-juniors/pasillo-boca-rosario-central-torneo-clausura_0_KfId5I8hyJ.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-04T16:06:42.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/11/26/4qVodzieT_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "995f15af25d7",
+   "titulo": "La decisión de Arruabarrena para el partido entre Boca y Rosario Central por las semifinales del Torneo Clausura",
+   "resumen": "El Xeneize viene de conquistar la Copa Argentina y tendrá apenas unos días para preparar el próximo desafío. El entrenador no piensa en cambios y apostará por la misma formación que le ganó a Platense.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/04/pese-al-cansancio-arruabarrena-planea-repetir-el-equipo-de-boca-para-enfrentar-a-rosario-central-en-la-semifinal-del-clausura/",
+   "fuente": "TN",
+   "fecha": "2026-12-04T15:51:32.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://tn.com.ar/resizer/v2/la-decision-de-arruabarrena-para-el-partido-entre-boca-y-rosario-central-por-las-semifinales-del-torneo-clausura-foto-fotobaires-MXSOBRO6GVEAJH2ZVTP2JMPCXU.jpg?auth=c5e6e6ac4597f1955cd49ff992c77e0e47414112a1b6f2f2dff82cc242a3dd3a&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "5adda338b4a6",
+   "titulo": "¿Habrá pasillo de campeón? Se confirmó cómo recibirá Rosario Central a Boca en el Gigante de Arroyito",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17600267/rosario-central-vs-boca-pasillo-de-campeon-homenaje",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-04T15:50:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "a809417a5968",
    "titulo": "Cuidacoches en Rosario: qué hará la Policía ante un llamado al 911 y cómo será el operativo para Central-Bo...",
@@ -340,6 +395,17 @@
    "fecha": "2026-12-04T09:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/fbf9804e086f69d550e5369ddad723d3/adjuntos/203/imagenes/103/567/0103567643/centra.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "18affe714510",
+   "titulo": "Boca visita a Rosario Central: la racha negativa de cinco años sin ganar en el Gigante de Arroyito",
+   "resumen": "El Xeneize no vence a Rosario Central en su estadio desde 2021 y se volverán a medir este domingo desde las 22 en un cruce decisivo por ...",
+   "link": "https://gnnoticias.com.ar/deportes/boca-visita-a-rosario-central-la-racha-negativa-de-cinco-anos-sin-ganar-en-el-gigante-de-arroyito",
+   "fuente": "gnnoticias",
+   "fecha": "2026-12-04T08:06:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.sMiew-0JMRt7MmXEba39Vg&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -2780,72 +2846,6 @@
    "fecha": "2026-11-29T18:12:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.minutouno.com/p/2b32a7685c3a82c7eb616a202f6b0a74/adjuntos/150/imagenes/040/080/0040080693/rosario-central-bocajpg.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cbf6e2ccb0f2",
-   "titulo": "Qué canal transmite Rosario Central vs. Barracas Central por el Torneo Clausura: hora, TV y cómo verlo en vivo",
-   "resumen": "El Canalla de Ángel Di María recibe al Guapo por los cuartos de final del campeonato. Los rosarinos quieren hacer valer la localía, mientras que el equipo de Damián Ayude buscará dar otro golpe.",
-   "link": "https://deportv.gob.ar/futbol/canal-transmite-rosario-central-vs-barracas-central-torneo-clausura-hora-tv-verlo-vivo-nid:19327",
-   "fuente": "DeporTV",
-   "fecha": "2026-11-29T15:44:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://deportv.gob.ar/thumbs/advf/imagenes/2026/11/6b0c499a5823a_450.webp",
-   "revisada": 2
-  },
-  {
-   "id": "ae9dc54c5db5",
-   "titulo": "Rosario Central sufrió, pero eliminó a Barracas Central por penales y jugará las semifinales del Torneo Cla...",
-   "resumen": "",
-   "link": "https://www.directvsports.com/futbol/rosario-central-vs-barracas-central-hoy-por-la-liga-profesional-todo-lo-que-tenes-que-saber-20261129-0019.html",
-   "fuente": "DSports",
-   "fecha": "2026-11-29T15:11:02.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "7121fa30ce7b",
-   "titulo": "Rosario Central se clasificó a las semifinales tras vencer a Barracas desde el punto de penal",
-   "resumen": "Cuando todo indicaba que Rosario Central se quedaba con la llave en los 90 minutos, se lo empataron y después tuvieron que ir a los penales ...",
-   "link": "https://www.diariouno.com.ar/ovacion/futbol/rosario-central-se-clasifico-las-semifinales-vencer-barracas-el-punto-penal-n1621015",
-   "fuente": "Diario UNO",
-   "fecha": "2026-11-29T15:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.diariouno.com.ar/p/1bf361031b0c56b3710706f23df60a56/adjuntos/298/imagenes/009/855/0009855887/1200x675/smart/rosario-central-barracas-central.webp",
-   "revisada": 2
-  },
-  {
-   "id": "43818e94dfe2",
-   "titulo": "Werner fue figura en los penales y Rosario Central avanzó a las semifinales del Clausura",
-   "resumen": "Rosario Central venció a Barracas por 3-2 en los penales tras igualar 2-2. Axel Werner atajó dos remates y el Canalla avanzó a semifinales del Clausura.",
-   "link": "https://www.elonce.com/deportes/werner-fue-figura-en-los-penales-y-rosario-central-avanzo-a-las-semifinales-del-clausura.htm",
-   "fuente": "Elonce.com",
-   "fecha": "2026-11-29T15:01:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elonce-media.elonce.com/fotos/2026/11/29/m_1795993766_75527.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d9bbebec11e0",
-   "titulo": "Todos los goles de Rosario Central 2-2 Barracas Central: VIDEO",
-   "resumen": "Rosario Central y Barracas Central igualaron 2-2 en un partido con muchas emociones. El partido se fue al tiempo extra.",
-   "link": "https://urgente24.com/golazo24/todos-los-goles-rosario-central-2-2-barracas-central-video-n637689",
-   "fuente": "Urgente24",
-   "fecha": "2026-11-29T14:03:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.urgente24.com/p/8951e2f1bf45be2898ac4b1723a86156/adjuntos/319/imagenes/003/518/0003518930/1200x675/511x89:531x109/rosario-central-barracas-central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ded183f817d0",
-   "titulo": "Rosario Central sufrió ante Barracas Central y recién lo destrabó en los penales, con Werner como héroe, para llegar a las semifinales",
-   "resumen": "Empataron 2-2 en los 120 minutos y el arquero atajó dos remates en la definición que terminó 3-2.Ahora, ya instalado entre los cuatro mejores, se topará en Arroyito contra Boca, que dejó en el camino a Gimnasia.",
-   "link": "https://www.clarin.com/deportes/rosario-central-vs-barracas-central-vivo-hora-formaciones-ver-cuartos-final-torneo-clausura_0_PhSSNQ0ija.html",
-   "fuente": "Clarin.com",
-   "fecha": "2026-11-29T14:02:02.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/11/29/9HfOjDthf_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
