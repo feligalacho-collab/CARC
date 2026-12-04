@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T12:26:45.814Z",
+ "actualizado": "2026-12-04T13:46:54.946Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "El Ciudadano",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
@@ -78,28 +78,105 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 35
+   "cantidad": 33
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 22
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
+  {
+   "id": "ce9f76b29cae",
+   "titulo": "Rosario Central vs. Boca por las semifinales del Clausura: hora, canal y posibles formaciones",
+   "resumen": "El Canalla enfrentará al Xeneize este domingo en el Gigante de Arroyito por un lugar en la final del campeonato. Detalles y estadísticas del partido",
+   "link": "https://www.lacapital.com.ar/ovacion/rosario-central-vs-boca-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295789.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-04T13:44:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.lacapital.com.ar/p/368abe20ef740878ec2cbdc328ee89e0/adjuntos/203/imagenes/103/571/0103571542/1200x675/smart/central-boca-1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "82c0895f52a7",
+   "titulo": "Oscar Víctor Trossero, el 9 de River que se murió en un vestuario",
+   "resumen": "Excompañeros y su hermano recuerdan aquella triste jornada de 1983, en la que el delantero perdió la vida luego de un partido en la cancha de Rosario Central",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate/oscar-victor-trossero-el-9-de-river-que-se-murio-en-un-vestuario-nid04122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-04T13:29:24.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/oscar-victor-trossero-murio-en-el-vestuario-del-RGV3NE7ZXRBR7OJIKUKC62H7NM.jpg?auth=6576fe1beb496292a2ba70268c5b53babffe34dc0288535cfd71049bd401a134&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "270838fbf0ef",
+   "titulo": "Boca hoy: el equipo ante Rosario Central, se filtró la nueva camiseta y ¿tres finales contra Belgrano?",
+   "resumen": "Las novedades más importantes del Xeneize en este viernes.",
+   "link": "https://planetabj.com/noticias/boca-hoy-el-equipo-ante-rosario-central-se-filtro-la-nueva-camiseta-y-tres-finales-contra-belgrano-a0LKQ4x19mst/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-04T13:28:59.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.planetabj.com/prod/images/original/2da9a4add758-foto-dividida.png",
+   "revisada": 2
+  },
+  {
+   "id": "01bed2a1443d",
+   "titulo": "Rosario Central enciende las alarmas: Almirón espera por dos titulares para la semifinal ante Boca",
+   "resumen": "Gastón Ávila e Ignacio Ovando arrastran molestias musculares y su presencia en el Gigante de Arroyito todavía es una incógnita. Ambos se entrenaron junto al plantel, mientras que Ángel Di María y Franco Ibarra también presentan inconvenientes físicos. El entrenador analiza alternativas para rearmar ",
+   "link": "https://www.ambito.com/deportes/rosario-central-enciende-las-alarmas-almiron-espera-dos-titulares-la-semifinal-boca-n6352506",
+   "fuente": "Ambito",
+   "fecha": "2026-12-04T12:56:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.ambito.com/p/34e7f15208223eb653f7215b0e9485c6/adjuntos/239/imagenes/043/815/0043815583/1200x675/smart/avila-gaston.webp",
+   "revisada": 2
+  },
+  {
+   "id": "0dc6c67153ed",
+   "titulo": "El plan de Rodolfo Arruabarrena para la semifinal ante Rosario Central por el Torneo Clausura",
+   "resumen": "El entrenador del Xeneize definió su postura respecto de la formación que utilizará en la semifinal del Torneo Clausura, pese al desgaste físico acumulado por sus jugadores",
+   "link": "https://la100.cienradios.com/deportes/el-plan-de-rodolfo-arruabarrena-para-la-semifinal-ante-rosario-central-por-el-torneo-clausura/",
+   "fuente": "La 100",
+   "fecha": "2026-12-04T12:47:32.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://la100.cienradios.com/resizer/v2/PXOHB4YPXNGHVM2GH4OZSEUV5U.png?smart=true&auth=12bca93bf9cae2b423a34a28df4c357e7513abae10defc75d06a8778a830b1d7&width=1200&height=630",
+   "revisada": 2
+  },
+  {
+   "id": "4de0d779676d",
+   "titulo": "River e Independiente y Rosario Central ante Boca: días, horarios y árbitros de las semifinales del Clausura",
+   "resumen": "Ambos encuentros se disputarán el domingo 6 de diciembre, en el Monumental y el Gigante de Arroyito. Los ganadores definirán el campeonato en La Plata",
+   "link": "https://www.puntal.com.ar/boca/river-e-independiente-y-rosario-central-boca-dias-horarios-y-arbitros-las-semifinales-del-clausura-n269383",
+   "fuente": "puntal.com.ar",
+   "fecha": "2026-12-04T12:44:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.puntal.com.ar/p/90cd889c23a575a607778f14991639da/adjuntos/279/imagenes/001/627/0001627978/1200x675/smart/1796391048603-ow22zfom1_970x660__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "48173efb92f7",
+   "titulo": "Rosario Central y Boca definirán en Arroyito quién llega a la final del Clausura",
+   "resumen": "El Canalla recibir&aacute; al Xeneize este 6 de diciembre, desde las 22, por una de las semifinales del Torneo Clausura 2026. Facundo Tello ser&aacute; el &aacute;rbitro principal del encuentro.",
+   "link": "https://rosario.mitelefe.com/deportes/rosario-central-y-boca-definiran-en-arroyito-quien-llega-a-la-final-del-clausura-pid2573799",
+   "fuente": "Telefe Rosario",
+   "fecha": "2026-12-04T12:33:43.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/paredes-6b12b3274c453.jpg",
+   "revisada": 2
+  },
   {
    "id": "ec563e47ca09",
    "titulo": "Los rayos X de las semifinales del Clausura: si hay penales, cómo patean Paredes, Montiel, Maxi Meza y Di María, con el machete para los arqueros",
@@ -197,6 +274,17 @@
    "fecha": "2026-12-04T09:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/fbf9804e086f69d550e5369ddad723d3/adjuntos/203/imagenes/103/567/0103567643/centra.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "549bb00f7b31",
+   "titulo": "¿Festeja Boca? Las dos figuras de Central que podrían perderse las semifinales contra el Xeneize",
+   "resumen": "A dos días de la semifinal en el Gigante de Arroyito, el Canalla podría no contar con dos de sus grandes figuras para el choque contra el Xeneize.",
+   "link": "https://www.mdzol.com/deportes/2026/12/4/festeja-boca-las-dos-figuras-de-central-que-podrian-perderse-las-semifinales-contra-el-xeneize-1999899.html",
+   "fuente": "MDZ Online",
+   "fecha": "2026-12-04T05:09:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.EvcHG3BVK_Yihk7Lk-tXAQ&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -2758,83 +2846,6 @@
    "fecha": "2026-11-28T22:04:55.000Z",
    "etiqueta": null,
    "imagen": "https://www.barracascentral.com/wp-content/uploads/2026/11/Placas-Youtube-49.png",
-   "revisada": 2
-  },
-  {
-   "id": "fcf49fdb68ba",
-   "titulo": "Central y su fiesta de local: el cotillón que más cotiza en cada partido en el Gigante",
-   "resumen": "El Canalla logró la diferencia jugando en Arroyito y tiene una nueva chance de demostrarlo, nada menos que en la búsqueda del pase a la semifinal",
-   "link": "https://www.lacapital.com.ar/ovacion/central-y-su-fiesta-local-el-cotillon-que-mas-cotiza-cada-partido-el-gigante-n10294683.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-28T18:18:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/41e51a885b0ec3415ab6864086872f25/adjuntos/203/imagenes/103/559/0103559110/cenrtalomb.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4638b5526c91",
-   "titulo": "Qué canal de TV transmite Rosario Central vs. Barracas, por el Torneo Clausura 2026",
-   "resumen": "El Canalla de Ángel Di María, uno de los equipos más goleadores del campeonato, recibe al Guapo en Arroyito por los cuartos de final.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-barracas-torneo-clausura-hora-ver-tv-online-formaciones_0_MBjH969OOH.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-28T17:34:07.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/11/28/Y3s8fvAjD_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "42784b367013",
-   "titulo": "Rosario Central eliminó a Barracas por penales y está en semis del Clausura",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17565868/rosario-central-vs-barracas-torneo-clausura-cuartos-de-final-equipo-fecha-hora-tv-en-vivo",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-11-28T17:18:44.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "4cac31dfbe12",
-   "titulo": "Rosario Central vs. Barracas Central por los playoffs del Clausura: hora, canal y posibles formaciones",
-   "resumen": "El Canalla chocará este domingo ante el Guapo por los cuartos de final en el Gigante de Arroyito. Detalles y estadísticas del partido",
-   "link": "https://www.lacapital.com.ar/ovacion/rosario-central-vs-barracas-central-los-playoffs-del-clausura-hora-canal-y-posibles-formaciones-n10294499.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-28T11:21:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/fca7d74c3b3e878ca56e69ce051c26d4/adjuntos/203/imagenes/103/556/0103556648/1200x675/smart/central-barracas-central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f7d8d0c90680",
-   "titulo": "Rosario Central ante Barracas: la mejor delantera del Clausura se enfrenta a un muro defensivo",
-   "resumen": "El Canalla llega como el equipo más goleador del campeonato, mientras que el Guapo se destaca por su solidez defensiva. Un cruce de estilos que pondrá a prueba las fortalezas de ambos.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosariocentral-barracascentral-gigantedearroyito-torneoclausura-angeldimaria-jorgealmiron-gastonavila-fideo_0_czMiPhLCIc.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-27T23:11:58.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/11/27/CYE329V___2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a0ac6e351f72",
-   "titulo": "Rosario Central enfrenta a Barracas Central: sus números como local en el Clausura",
-   "resumen": "El equipo de Jorge Almirón suma 11 partidos invicto, con nueve victorias y dos empates, y buscará el pase a semifinales en el Gigante de Arroyito.",
-   "link": "https://elintransigente.com/2026/11/27/rosario-central-enfrenta-barracas-central-numeros-como-local-clausura/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-11-27T20:41:26.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/C381ngel20Di20MarC3ADa-1.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "e9f05b1db698",
-   "titulo": "Noche Canalla: la foto de Di María con Marco Ruben y un actor antes de los cuartos del Clausura :: Olé - ole.com.ar",
-   "resumen": "La imagen que compartió Jorgelina Cardoso, esposa del Fideo, en sus redes sociales. Bajo la frase \"Noche de lujo\".",
-   "link": "https://www.ole.com.ar/rosario-central/angeldimaria-marcoruben-rodrigodelaserna-jorgelinacardoso-rosariocentral-torneoclausura-barracascentral_0_fEc0tk5hmA.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-27T18:17:27.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/11/27/FvW_hFO0H_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
