@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T08:12:41.731Z",
+ "actualizado": "2026-12-04T09:19:46.945Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 80
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
@@ -120,6 +120,17 @@
    "fecha": "2026-12-04T02:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "cc363c53a159",
+   "titulo": "Rosario Central, entre la ilusión que despierta Di María y una racha que incomoda a Boca",
+   "resumen": "Mientras Jorge Almirón busca soluciones para una defensa diezmada, el Canalla se aferra a la jerarquía del Fideo y a la fortaleza del Gigante de Arroyito.El Xeneize apenas ganó uno de sus últimos diez ...",
+   "link": "https://www.clarin.com/deportes/rosario-central-ilusion-despierta-di-maria-racha-incomoda-boca_0_DTQlpexiqg.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-04T01:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/04/IGY6IVH41_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -1438,6 +1449,17 @@
    "fecha": "2026-12-01T09:54:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.bing.com/th?id=ONUT.hPqLFmQhbHqwrkZFQojjfQ&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "8a64c8fbf4db",
+   "titulo": "Rosario Central se plantó ante el pedido de Boca y le exigió a AFA respetar el día de partido",
+   "resumen": "Las autoridades de seguridad de Santa Fe desaconsejaron jugar el lunes 7 por otros eventos en Rosario y dejaron abierta la opción del martes 8 de diciembre.",
+   "link": "https://elintransigente.com/2026/12/01/rosario-central-planto-pedido-boca-le-exigio-afa-respetar-dia-partido/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-01T09:17:02.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/10/Gaston20Avila.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
