@@ -42,6 +42,8 @@ const FUENTES = [
   { nombre: 'Google Noticias', url: google('"Rosario Central" (site:ole.com.ar OR site:espn.com.ar OR site:tycsports.com) when:7d') },
   { nombre: 'Google Noticias', url: google('"Rosario Central" (site:lacapital.com.ar OR site:rosario3.com OR site:rosariocentral.com) when:7d') },
   { nombre: 'Google Noticias', url: google('"No hay guerreros sin heridas" OR "canallas" Central when:7d') },
+  // Videos del canal oficial del club en YouTube.
+  { nombre: 'Rosario Central', url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q', video: true },
 ];
 
 /* ------------------------ ¿Es una noticia de Central? ------------------------ */
@@ -156,10 +158,34 @@ async function pedir(url, ms = TIEMPO_ESPERA_MS) {
   });
 }
 
+/** Videos de YouTube (formato Atom). Todos son del club, así que no se filtran. */
+function leerVideos(xml, fuente) {
+  const entradas = xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
+  return entradas.map((e) => {
+    const titulo = textoPlano(etiqueta(e, 'title'));
+    const video = textoPlano(etiqueta(e, 'yt:videoId'));
+    const resumen = textoPlano(etiqueta(e, 'media:description')).split('\n')[0].slice(0, 280);
+    return {
+      id: idDe(`video ${video}`),
+      titulo,
+      resumen,
+      link: `https://www.youtube.com/watch?v=${video}`,
+      fuente: fuente.nombre,
+      fecha: new Date(textoPlano(etiqueta(e, 'published')) || Date.now()).toISOString(),
+      etiqueta: etiquetar(`${titulo} ${resumen}`),
+      imagen: `https://i.ytimg.com/vi/${video}/hqdefault.jpg`,
+      tipo: 'video',
+      revisada: 2,
+      _central: true,
+    };
+  }).filter((v) => v.titulo && v.link.length > 32);
+}
+
 async function descargar(fuente) {
   const r = await pedir(fuente.url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return leerItems(await r.text(), fuente);
+  const xml = await r.text();
+  return fuente.video ? leerVideos(xml, fuente) : leerItems(xml, fuente);
 }
 
 /* ------------- Abrir la nota para conseguir su foto (og:image) ------------- */
@@ -323,6 +349,10 @@ async function principal() {
     : [];
   console.log(`Noticias nuevas para avisar: ${nuevas.length}`);
   await notificar(nuevas);
+  // El robot de notificaciones (scripts/robot.mjs) lee este archivo para avisar al celu.
+  if (process.env.NUEVAS_ARCHIVO) {
+    await writeFile(process.env.NUEVAS_ARCHIVO, JSON.stringify(nuevas.slice(0, 5).map(({ titulo, fuente, link, imagen, tipo }) => ({ titulo, fuente, link, imagen, tipo }))));
+  }
 
   await mkdir(new URL('.', ARCHIVO), { recursive: true });
   await writeFile(ARCHIVO, `${JSON.stringify({

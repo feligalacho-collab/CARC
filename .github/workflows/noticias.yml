@@ -1,5 +1,6 @@
-# Busca noticias de Rosario Central cada 5 minutos, las guarda en datos/noticias.json
-# y manda notificaciones al celular (app ntfy) cuando hay noticias nuevas.
+# Cada 5 minutos: busca noticias y videos de Rosario Central (datos/noticias.json),
+# trae los partidos y la tabla de ESPN (datos/partidos.json) y corre el robot que manda
+# las notificaciones al celu, calcula el prode y abre la encuesta de la figura.
 # También se puede correr a mano: pestaña "Actions" → "Actualizar noticias" → "Run workflow".
 name: Actualizar noticias
 
@@ -18,10 +19,11 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     env:
       # Canal de notificaciones (app ntfy). Tiene que coincidir con js/config.js.
       NTFY_TOPIC: carc-central-bffd6cd220ad
+      NUEVAS_ARCHIVO: /tmp/nuevas.json
     steps:
       - uses: actions/checkout@v4
 
@@ -32,16 +34,26 @@ jobs:
       - name: Buscar noticias de Central
         run: node scripts/actualizar-noticias.mjs
 
+      - name: Partidos y tabla
+        run: node scripts/partidos.mjs
+
+      - name: Robot (notificaciones, prode, encuesta, insignias)
+        env:
+          ROBOT_CLAVE: ${{ secrets.ROBOT_CLAVE }}
+        run: |
+          npm install --no-save --no-audit --no-fund web-push@3.6.7 >/dev/null
+          node scripts/robot.mjs
+
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos/noticias.json
+          git add datos/
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0
           fi
-          git commit -m "Noticias de Central"
+          git commit -m "Noticias y partidos de Central"
           for intento in 1 2 3; do
             git pull --rebase --quiet && git push && exit 0
             sleep 5

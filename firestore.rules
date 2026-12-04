@@ -1,20 +1,28 @@
 rules_version = '2';
 
 // Reglas de seguridad de Central al Día (se pegan en Firebase → Firestore → Reglas).
-// Garantizan que cada uno solo lea SUS chats, que nadie escriba haciéndose pasar por otro
-// y que un usuario bloqueado no pueda mandarte mensajes.
+// Garantizan que cada uno solo lea SUS chats, que nadie escriba haciéndose pasar por otro,
+// que un usuario bloqueado no pueda mandarte mensajes y que solo el robot de la app
+// (el que carga partidos, calcula el prode y manda notificaciones) toque lo "oficial".
 service cloud.firestore {
   match /databases/{db}/documents {
 
     function logueado() { return request.auth != null; }
     function yo() { return request.auth.uid; }
+    function esRobot() { return logueado() && request.auth.uid == 'FmBYlSz1xGNHL70TcjrgxeSxEJk1'; }
     function texto(t, max) { return t is string && t.size() > 0 && t.size() <= max; }
+    function doc(ruta) { return /databases/$(db)/documents/$(ruta); }
     function meBloqueo(uid) {
       return exists(/databases/$(db)/documents/usuarios/$(uid)/bloqueados/$(yo()));
     }
     function nadieMeBloqueo(miembros) { return !meBloqueo(miembros[0]) && !meBloqueo(miembros[1]); }
+    function noBaneado() { return !exists(/databases/$(db)/documents/baneados/$(yo())); }
+    function miPerfil() { return get(/databases/$(db)/documents/usuarios/$(yo())).data; }
+    function fotoValida(f) { return f is string && f.size() < 60000 && f.matches('^data:image/jpeg;base64,.+'); }
+    function firmaValida(d) { return d.nombre == miPerfil().nombre && d.usuario == miPerfil().usuario; }
+    function gol(n) { return n is int && n >= 0 && n <= 20; }
 
-    // Perfil público: nombre y @usuario (el mail nunca se guarda acá).
+    // Perfil público: nombre, @usuario, foto e insignias (el mail nunca se guarda acá).
     match /usuarios/{uid} {
       allow read: if logueado();
       allow create: if logueado() && uid == yo()
@@ -22,9 +30,11 @@ service cloud.firestore {
         && texto(request.resource.data.nombre, 40)
         && request.resource.data.creado == request.time
         && getAfter(/databases/$(db)/documents/nombres/$(request.resource.data.usuario)).data.uid == yo();
-      allow update: if logueado() && uid == yo()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nombre'])
-        && texto(request.resource.data.nombre, 40);
+      allow update: if (logueado() && uid == yo()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nombre', 'foto'])
+          && texto(request.resource.data.nombre, 40)
+          && (!('foto' in request.resource.data) || fotoValida(request.resource.data.foto)))
+        || (esRobot() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['numero', 'insignias']));
       allow delete: if logueado() && uid == yo();
 
       // A quién bloqueé. Solo lo veo y lo cambio yo.
@@ -45,9 +55,10 @@ service cloud.firestore {
     }
 
     // Chats de a dos. El id es "uidA_uidB" (ordenados), así se sabe quiénes están.
+    // El robot solo lee los datos del chat (no los mensajes) para avisar que te escribieron.
     match /chats/{chatId} {
       allow get: if logueado() && yo() in chatId.split('_');
-      allow list: if logueado() && yo() in resource.data.miembros;
+      allow list: if (logueado() && yo() in resource.data.miembros) || esRobot();
       allow create: if logueado()
         && request.resource.data.keys().hasOnly(['miembros', 'actualizado', 'ultimo', 'leido'])
         && request.resource.data.miembros == chatId.split('_')
@@ -79,10 +90,113 @@ service cloud.firestore {
       }
     }
 
+    // Reacciones (💙) y comentarios de cada noticia.
+    match /noticias/{noticia} {
+      match /reacciones/{uid} {
+        allow read: if true;
+        allow create: if logueado() && uid == yo() && noBaneado()
+          && request.resource.data.keys().hasOnly(['creado'])
+          && request.resource.data.creado == request.time;
+        allow delete: if logueado() && uid == yo();
+      }
+      match /comentarios/{comentario} {
+        allow read: if true;
+        allow create: if logueado() && noBaneado()
+          && request.resource.data.keys().hasOnly(['de', 'nombre', 'usuario', 'texto', 'creado'])
+          && request.resource.data.de == yo()
+          && firmaValida(request.resource.data)
+          && texto(request.resource.data.texto, 500)
+          && request.resource.data.creado == request.time;
+        allow delete: if (logueado() && resource.data.de == yo()) || esRobot();
+      }
+    }
+
+    // La Tribuna: chat general de hinchas.
+    match /salas/{sala}/mensajes/{mensaje} {
+      allow read: if logueado();
+      allow create: if logueado() && noBaneado()
+        && sala == 'tribuna'
+        && request.resource.data.keys().hasOnly(['de', 'nombre', 'usuario', 'texto', 'creado'])
+        && request.resource.data.de == yo()
+        && firmaValida(request.resource.data)
+        && texto(request.resource.data.texto, 300)
+        && request.resource.data.creado == request.time;
+      allow delete: if (logueado() && resource.data.de == yo()) || esRobot();
+    }
+
+    // Partidos de Central (los carga el robot desde ESPN).
+    match /partidos/{partido} {
+      allow read: if true;
+      allow write: if esRobot();
+    }
+
+    // Prode: cada uno pone su resultado hasta que empieza el partido.
+    match /prode/{partido}/pronosticos/{uid} {
+      allow get: if (logueado() && uid == yo()) || esRobot();
+      allow list: if esRobot() || request.time >= get(/databases/$(db)/documents/partidos/$(partido)).data.fecha;
+      allow create, update: if logueado() && uid == yo() && noBaneado()
+        && request.resource.data.keys().hasOnly(['local', 'visitante', 'actualizado'])
+        && gol(request.resource.data.local) && gol(request.resource.data.visitante)
+        && request.resource.data.actualizado == request.time
+        && request.time < get(/databases/$(db)/documents/partidos/$(partido)).data.fecha;
+    }
+    match /ranking/{uid} {
+      allow read: if true;
+      allow write: if esRobot();
+    }
+
+    // Encuesta "¿Quién fue la figura?" después de cada partido.
+    match /encuestas/{encuesta} {
+      allow read: if true;
+      allow write: if esRobot();
+      match /votos/{uid} {
+        allow get: if (logueado() && uid == yo()) || esRobot();
+        allow list: if esRobot();
+        allow create: if logueado() && uid == yo() && noBaneado()
+          && request.resource.data.keys().hasOnly(['opcion', 'creado'])
+          && request.resource.data.opcion in get(/databases/$(db)/documents/encuestas/$(encuesta)).data.opciones
+          && request.time < get(/databases/$(db)/documents/encuestas/$(encuesta)).data.cierra
+          && request.resource.data.creado == request.time;
+      }
+    }
+
+    // Notificaciones al celu. Cualquiera puede anotarse (aunque no tenga cuenta);
+    // solo el robot las lee para mandar los avisos.
+    match /suscripciones/{id} {
+      allow read: if esRobot();
+      allow create: if request.resource.data.keys().hasOnly(['endpoint', 'p256dh', 'auth', 'uid', 'temas', 'actualizado'])
+        && request.resource.data.endpoint is string && request.resource.data.endpoint.size() < 1000
+        && request.resource.data.endpoint.matches('^https://.+')
+        && texto(request.resource.data.p256dh, 200) && texto(request.resource.data.auth, 100)
+        && request.resource.data.temas is map
+        && (request.resource.data.uid == null || (logueado() && request.resource.data.uid == yo()))
+        && request.resource.data.actualizado == request.time;
+      allow update: if request.resource.data.endpoint == resource.data.endpoint
+        && request.resource.data.keys().hasOnly(['endpoint', 'p256dh', 'auth', 'uid', 'temas', 'actualizado'])
+        && request.resource.data.temas is map
+        && (request.resource.data.uid == null || (logueado() && request.resource.data.uid == yo()))
+        && request.resource.data.actualizado == request.time;
+      allow delete: if esRobot();
+    }
+
+    // Datos públicos de la app (clave pública de notificaciones) y privados del robot.
+    match /config/{id} {
+      allow read: if true;
+      allow write: if esRobot();
+    }
+    match /privado/{id} {
+      allow read, write: if esRobot();
+    }
+    // Usuarios suspendidos (se agregan a mano desde la consola).
+    match /baneados/{uid} {
+      allow read: if esRobot() || (logueado() && uid == yo());
+      allow write: if esRobot();
+    }
+
     // Denuncias: cualquiera puede mandar una, solo el dueño de la app las lee (desde la consola).
     match /denuncias/{id} {
       allow create: if logueado()
-        && request.resource.data.keys().hasOnly(['de', 'contra', 'chat', 'motivo', 'creado'])
+        && request.resource.data.keys().hasOnly(['de', 'contra', 'chat', 'motivo', 'creado', 'tipo', 'ref'])
         && request.resource.data.de == yo()
         && texto(request.resource.data.motivo, 200);
     }
