@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T21:34:48.606Z",
+ "actualizado": "2026-12-04T22:00:22.331Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 26
   },
   {
    "fuente": "Google Noticias",
@@ -181,6 +181,17 @@
    "fecha": "2026-12-04T19:13:39.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "af1e76eca52d",
+   "titulo": "Insólito premio para Matías Tapia, el hijo de Chiqui: recibió una distinción en los Alumni como dirigente destacado de la Liga Profesional",
+   "resumen": "El presidente de Barracas Central fue galardonado en la ceremonia que se celebró en el predio de la AFA. Venció en la terna a Sebastián Ordóñez, de Platense, y a Daniel Vila, de Independiente Rivadavia.",
+   "link": "https://www.clarin.com/deportes/insolito-premio-matias-tapia-hijo-chiqui-recibio-distincion-alumni-dirigente-destacado-liga-profesional_0_DO41CR7lso.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-04T19:08:28.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2026/12/04/MotxCOQwF_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -604,6 +615,17 @@
    "revisada": 2
   },
   {
+   "id": "66ced7f7d2e9",
+   "titulo": "¿Rosario Central le hará el pasillo de campeón a Boca? La postura del Canalla y qué dice el reglamento",
+   "resumen": "Tras la consagración del Xeneize en la Copa Argentina en Santiago del Estero, todas las miradas estarán puestas en el Gigante de Arroyito, donde ambos equipos disputarán la semifinal del Torneo Clausu ...",
+   "link": "https://www.diariopanorama.com/noticia/575155/rosario-central-le-hara-pasillo-campeon-boca-postura-canalla-dice-reglamento",
+   "fuente": "Diario Panorama",
+   "fecha": "2026-12-04T13:02:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/04/boca-pasillo-575155-180457.jpg",
+   "revisada": 2
+  },
+  {
    "id": "01bed2a1443d",
    "titulo": "Rosario Central enciende las alarmas: Almirón espera por dos titulares para la semifinal ante Boca",
    "resumen": "Gastón Ávila e Ignacio Ovando arrastran molestias musculares y su presencia en el Gigante de Arroyito todavía es una incógnita. Ambos se entrenaron junto al plantel, mientras que Ángel Di María y Franco Ibarra también presentan inconvenientes físicos. El entrenador analiza alternativas para rearmar ",
@@ -832,6 +854,17 @@
    "fecha": "2026-12-04T09:34:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://media.diariopopular.com.ar/p/cc117183725ffc1890f901102e06a988/adjuntos/143/imagenes/008/268/0008268167/1200x675/458x147:478x167/pasillo.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "04d8e95d8b3f",
+   "titulo": "Rosario Central se enfrentará a Boca en la semifinal del Torneo Clausura, en lo que será la cuarta vez que Ángel Di María se enfrente al Xeneize.",
+   "resumen": "Rosario Central se enfrentará a Boca en la semifinal del Torneo Clausura, en lo que será la cuarta vez que Ángel Di María se enfrente al Xeneize.",
+   "link": "https://www.futbolargentino.com/primera-division/noticias/como-le-fue-a-angel-di-maria-frente-a-boca-juniors-615441",
+   "fuente": "Futbolargentino.com",
+   "fecha": "2026-12-04T09:25:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/04/como-le-fue-a-angel-di-maria-frente-a-boca-juniors-1368969.jpg",
    "revisada": 2
   },
   {
@@ -2728,6 +2761,17 @@
    "revisada": 2
   },
   {
+   "id": "785caae5c031",
+   "titulo": "Boca y Rosario Central disputarán el partido que se debían en la definición del Clausura",
+   "resumen": "El Xeneize y el Canalla se enfrentar&aacute;n en semifinales, luego de que el conjunto del Vasco Arruabarrena le arrebatara el t&iacute;tulo de campe&oacute;n de Liga en el &uacute;ltimo minuto.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-juniors-rosario-central-semifinales-clausura-2026-partido-que-se-debian-id773522.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-11-30T11:54:38.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/11/30/1008469/angel-di-maria-y-leandro-paredes_1440x810.webp",
+   "revisada": 2
+  },
+  {
    "id": "51c138ab183c",
    "titulo": "Rosario Central tuvo en los penales la clasificación a las semifinales del torneo",
    "resumen": "El Canalla venci&oacute; 3 a 2 a Barracas Central desde los 12 pasos despu&eacute;s despu&eacute;s del entretenido apasionante 2 a 2 en el tiempo reglamentario y adicional. El equipo de Almir&oacute;n tuvo que luchar bastante para eliminar al Guapo.",
@@ -2815,50 +2859,6 @@
    "fecha": "2026-11-30T02:32:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/066f6f2936f45762761987265786b11e/adjuntos/203/imagenes/103/561/0103561455/c5.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "480fda7430b2",
-   "titulo": "Acreditaciones eventuales Rosario Central vs Boca Juniors (Semifinales – Clausura 2026)",
-   "resumen": "",
-   "link": "https://rosariocentral.com/noticia/acreditaciones-eventuales-rosario-central-vs-boca-juniors-semifinales-clausura-2026/",
-   "fuente": "Rosario Central",
-   "fecha": "2026-11-30T02:27:35.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://rosariocentral.com/wp-content/uploads/2021/03/CARC-DORADO.png",
-   "revisada": 2
-  },
-  {
-   "id": "d6ac3b8f5c01",
-   "titulo": "Boca no afloja y está en las semifinales del Clausura: Rosario Central será su rival",
-   "resumen": "En un partido extenuante, le ganó a Gimnasia 1-0 con gol de Valencia a los 7 minutos de la prórroga. Con varios jugadores al límite, ahora se viene la final de la Copa Argentina.",
-   "link": "https://www.rionegro.com.ar/deportes/boca-no-afloja-y-esta-en-las-semifinales-del-clausura-rosario-central-sera-su-rival-4819022/",
-   "fuente": "Diario Río Negro",
-   "fecha": "2026-11-30T02:17:03.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/00025026-00.jpg?w=1200&h=630&crop=1&resize=1200,630",
-   "revisada": 2
-  },
-  {
-   "id": "7074551ba9e8",
-   "titulo": "Así quedó el cuadro de semifinales: cuándo juega Central ante Boca en el Gigante de Arroyito",
-   "resumen": "River venció 1-0 a Instituto en Córdoba e Independiente hizo lo propio por penales ante Vélez en Liniers. Este domingo el Canalla eliminó por penales a Barracas Central. Por la noche, el Xeneize se impuso frente a Gimnasia de La Plata y completó el cuarteto de clasificados",
-   "link": "https://www.rosario3.com/deportes/con-una-semifinal-confirmada-como-quedo-el-cuadro-de-los-playoffs-del-torneo-clausura-2026-20261129-0021.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-30T02:15:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796004396612/sites/rosario3/img/2026/11/29/cuadro_semifinales.jpg_649320875.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "1525af529858",
-   "titulo": "Central ya tiene rival en la semifinal: jugará ante Boca en el Gigante de Arroyito",
-   "resumen": "Boca venció en tiempo suplementario a Gimnasia La Plata con gol de Enner Valencia",
-   "link": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-rival-la-semifinal-jugara-boca-el-gigante-arroyito-n10294895.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-30T02:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/d3490f7c46f66935493d6d77b2fd05ec/adjuntos/203/imagenes/103/561/0103561235/bocarrr.jpeg",
    "revisada": 2
   }
  ]
