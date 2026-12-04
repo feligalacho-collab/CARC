@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T10:26:42.305Z",
+ "actualizado": "2026-12-04T11:24:14.230Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 37
   },
   {
    "fuente": "Google Noticias",
@@ -96,10 +96,76 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
+  {
+   "id": "ec563e47ca09",
+   "titulo": "Los rayos X de las semifinales del Clausura: si hay penales, cómo patean Paredes, Montiel, Maxi Meza y Di María, con el machete para los arqueros",
+   "resumen": "Una infografía interactiva con todos los datos de los pateadores y los arqueros. Y qué esconden los números de Boca, River, Independiente y Central en las tandas de penales de la última década.",
+   "link": "https://www.ole.com.ar/futbol-primera/penales-clausura-boca-river-independiente-central-angeldimaria-leandroparedes-gonzalomontiel-maximeza-santiagobeltran-werner-montero-mele_0_8hLhnaG4JJ.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-04T11:13:23.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/03/Nrvvz6D-3_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "9e7976db4ceb",
+   "titulo": "Boca y Rosario Central: el historial de sus cruces eliminatorios antes de la semifinal del Clausura 2026",
+   "resumen": "Conoce en Boca y Rosario Central: el historial de sus cruces eliminatorios, las 7 finales jugadas y los datos previos a la semifinal del Clausura 2026.",
+   "link": "https://www.365scores.com/es/news/boca-central-historial-cruces-fase/",
+   "fuente": "365Scores",
+   "fecha": "2026-12-04T11:10:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2025/09/GettyImages-2235430673-1024x683.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "6c8275066d40",
+   "titulo": "Un exjugador de Central se ilusionó con un partido despedida en River: \"Un último baile\"",
+   "resumen": "El delantero Teo Guiterrez, que tendrá su partido homenaje en Barranquilla, deslizó la idea de replicar el adiós en el Estadio Monumental",
+   "link": "https://www.rosario3.com/deportes/un-exjugador-de-central-se-ilusiono-con-un-partido-despedida-en-river-un-ultimo-baile-20261204-0009.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-04T11:07:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1796381043463/sites/rosario3/img/2026/12/04/image_-_2026-12-04t074341_313.jpg_928314580.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "67f6a1756081",
+   "titulo": "El golazo olímpico de Di María para Rosario Central ante Boca",
+   "resumen": "Torneo Clausura",
+   "link": "https://www.tycsports.com/video/boca-juniors/el-golazo-olimpico-de-di-maria-para-rosario-central-ante-boca-id1009446.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T11:01:50.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009446/el-golazo-olimpico-de-di-maria-para-rosario-central-ante-boca_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "6678ea0499ef",
+   "titulo": "El día que Di María bailó al Negro Ibarra en un Boca vs. Rosario Central",
+   "resumen": "Por el Torneo Clausura 2007, el Xeneize y el Canalla igualaron 1-1 en La Bombonera en un partido que se recuera por el regreso de Juan Rom&aacute;n Riquelme de Europa y por un Fideo imparable que se luci&oacute; frente al Negro.",
+   "link": "https://www.tycsports.com/video/boca-juniors/el-dia-que-di-maria-bailo-al-negro-ibarra-en-un-boca-vs-rosario-central-id1009460.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T11:01:50.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009460/el-dia-que-di-maria-bailo-al-negro-ibarra-en-un-boca-vs-rosario-central_862x485.webp",
+   "revisada": 2
+  },
+  {
+   "id": "4d0a6599ea38",
+   "titulo": "Rosario Central podría perder a dos piezas clave para enfrentar a Boca",
+   "resumen": "Rosario Central encendió las alarmas en la previa de la semifinal del Torneo Clausura frente a Boca. El entrenador Jorge Almirón sigue de cerca la evolución física de Gastón Ávila e Ignacio Ovando,…",
+   "link": "https://www.elsol.com.ar/deportes/rosario-central-podria-perder-a-dos-piezas-clave-para-enfrentar-a-boca/",
+   "fuente": "Diario El Sol Mendoza",
+   "fecha": "2026-12-04T10:29:40.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/12/gaston_avila_central.jpg_506286608.jpg?fit=1200%2C630&ssl=1",
+   "revisada": 2
+  },
   {
    "id": "4004dc2d5794",
    "titulo": "La figura de Rosario Central que está en duda para la semi contra Boca",
