@@ -254,9 +254,14 @@
   function avisar(texto) {
     clearTimeout(temporizador);
     aviso.textContent = texto;
+    // Como "popover" se ve por encima de las ventanas abiertas (chat, etc.).
+    if (aviso.showPopover) {
+      try { if (aviso.matches(':popover-open')) aviso.hidePopover(); aviso.showPopover(); } catch { /* viejo */ }
+    }
     aviso.classList.add('visible');
     temporizador = setTimeout(() => aviso.classList.remove('visible'), 3500);
   }
+  window.Central = { avisar };
 
   /* ------------------------------ Eventos ------------------------------ */
   historias.addEventListener('click', (e) => {
@@ -287,6 +292,7 @@
       const id = compartir.closest('[data-id]').dataset.id;
       const n = datos.noticias.find((x) => x.id === id);
       if (!n) return;
+      if (window.Social) { window.Social.enviarNoticia(n); return; } // mandar a un chat
       try {
         if (navigator.share) await navigator.share({ title: n.titulo, url: n.link });
         else {

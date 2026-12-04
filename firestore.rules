@@ -1,0 +1,90 @@
+rules_version = '2';
+
+// Reglas de seguridad de Central al Día (se pegan en Firebase → Firestore → Reglas).
+// Garantizan que cada uno solo lea SUS chats, que nadie escriba haciéndose pasar por otro
+// y que un usuario bloqueado no pueda mandarte mensajes.
+service cloud.firestore {
+  match /databases/{db}/documents {
+
+    function logueado() { return request.auth != null; }
+    function yo() { return request.auth.uid; }
+    function texto(t, max) { return t is string && t.size() > 0 && t.size() <= max; }
+    function meBloqueo(uid) {
+      return exists(/databases/$(db)/documents/usuarios/$(uid)/bloqueados/$(yo()));
+    }
+    function nadieMeBloqueo(miembros) { return !meBloqueo(miembros[0]) && !meBloqueo(miembros[1]); }
+
+    // Perfil público: nombre y @usuario (el mail nunca se guarda acá).
+    match /usuarios/{uid} {
+      allow read: if logueado();
+      allow create: if logueado() && uid == yo()
+        && request.resource.data.keys().hasOnly(['nombre', 'usuario', 'creado'])
+        && texto(request.resource.data.nombre, 40)
+        && request.resource.data.creado == request.time
+        && getAfter(/databases/$(db)/documents/nombres/$(request.resource.data.usuario)).data.uid == yo();
+      allow update: if logueado() && uid == yo()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nombre'])
+        && texto(request.resource.data.nombre, 40);
+      allow delete: if logueado() && uid == yo();
+
+      // A quién bloqueé. Solo lo veo y lo cambio yo.
+      match /bloqueados/{otro} {
+        allow read, write: if logueado() && uid == yo();
+      }
+    }
+
+    // Reserva de cada @usuario, para que no haya dos iguales.
+    match /nombres/{usuario} {
+      allow read: if true;
+      allow create: if logueado()
+        && usuario.matches('^[a-z0-9_.]{3,20}$')
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == yo()
+        && getAfter(/databases/$(db)/documents/usuarios/$(yo())).data.usuario == usuario;
+      allow delete: if logueado() && resource.data.uid == yo();
+    }
+
+    // Chats de a dos. El id es "uidA_uidB" (ordenados), así se sabe quiénes están.
+    match /chats/{chatId} {
+      allow get: if logueado() && yo() in chatId.split('_');
+      allow list: if logueado() && yo() in resource.data.miembros;
+      allow create: if logueado()
+        && request.resource.data.keys().hasOnly(['miembros', 'actualizado', 'ultimo', 'leido'])
+        && request.resource.data.miembros == chatId.split('_')
+        && request.resource.data.miembros.size() == 2
+        && request.resource.data.miembros[0] < request.resource.data.miembros[1]
+        && yo() in request.resource.data.miembros
+        && request.resource.data.ultimo.de == yo()
+        && request.resource.data.leido.keys().hasOnly([yo()])
+        && nadieMeBloqueo(request.resource.data.miembros);
+      allow update: if logueado() && yo() in resource.data.miembros
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['actualizado', 'ultimo', 'leido'])
+        && (!('ultimo' in request.resource.data.diff(resource.data).affectedKeys())
+            || (request.resource.data.ultimo.de == yo() && nadieMeBloqueo(resource.data.miembros)))
+        && request.resource.data.leido.diff(resource.data.leido).affectedKeys().hasOnly([yo()]);
+
+      match /mensajes/{mensaje} {
+        allow read: if logueado() && yo() in chatId.split('_');
+        allow create: if logueado() && yo() in chatId.split('_')
+          && request.resource.data.keys().hasOnly(['de', 'texto', 'noticia', 'creado'])
+          && request.resource.data.de == yo()
+          && request.resource.data.creado == request.time
+          && (texto(request.resource.data.get('texto', ''), 1000)
+              || (request.resource.data.noticia is map
+                  && texto(request.resource.data.noticia.titulo, 300)
+                  && request.resource.data.noticia.link is string && request.resource.data.noticia.link.size() <= 2000
+                  && request.resource.data.noticia.link.matches('^https?://.+$')))
+          && nadieMeBloqueo(chatId.split('_'));
+        allow delete: if logueado() && resource.data.de == yo();
+      }
+    }
+
+    // Denuncias: cualquiera puede mandar una, solo el dueño de la app las lee (desde la consola).
+    match /denuncias/{id} {
+      allow create: if logueado()
+        && request.resource.data.keys().hasOnly(['de', 'contra', 'chat', 'motivo', 'creado'])
+        && request.resource.data.de == yo()
+        && texto(request.resource.data.motivo, 200);
+    }
+  }
+}

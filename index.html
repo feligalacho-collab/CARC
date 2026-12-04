@@ -26,7 +26,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icono.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="icono-180.png?v=2">
-  <link rel="stylesheet" href="css/estilos.css?v=202612042027">
+  <link rel="stylesheet" href="css/estilos.css?v=202612042042">
 </head>
 <body>
   <header class="barra">
@@ -44,6 +44,10 @@
       </button>
       <button id="btn-invitar" class="icono-btn" type="button" aria-label="Invitar amigos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
+      </button>
+      <button id="btn-mensajes" class="icono-btn" type="button" aria-label="Mensajes" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="m7.5 13.5 3-3 2.5 2 3.5-3.5"/></svg>
+        <span class="globo" hidden>0</span>
       </button>
       <button id="btn-notificaciones" class="icono-btn" type="button" aria-label="Notificaciones">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
@@ -166,10 +170,18 @@
     </button>
   </div>
 
-  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+  <!-- Mensajes: cuenta, chats y conversación (lo arma js/social.js) -->
+  <dialog id="social" class="pantalla-social" aria-label="Mensajes"></dialog>
 
-  <script src="js/config.js?v=202612042027"></script>
-  <script src="js/vistas.js?v=202612042027"></script>
-  <script src="js/app.js?v=202612042027"></script>
+  <!-- Enviar una noticia a un amigo -->
+  <dialog id="enviar" aria-label="Enviar noticia"><div class="hoja"></div></dialog>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite" popover="manual"></div>
+
+  <script src="js/config.js?v=202612042042"></script>
+  <script src="js/vistas.js?v=202612042042"></script>
+  <script src="js/app.js?v=202612042042"></script>
+  <script src="js/firebase-config.js?v=202612042042"></script>
+  <script type="module" src="js/social.js?v=202612042042"></script>
 </body>
 </html>

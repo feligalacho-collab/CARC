@@ -25,6 +25,16 @@ publicaciones grandes con foto, titular, resumen y el link a la nota en azul.
 Usa la app gratis **ntfy** (App Store y Google Play). En la app de noticias tocá la campanita
 y seguí los pasos: te suscribís al canal `carc-central-bffd6cd220ad` y listo.
 
+## Usuarios y chat
+
+Cada persona puede crear su cuenta con un **@usuario** (su name tag), buscar a otros,
+chatear en tiempo real y mandar noticias a un chat con el botón ✈️ de cada publicación.
+Se puede bloquear y denunciar. Funciona con **Firebase** (gratis):
+
+- `js/firebase-config.js`: los datos del proyecto de Firebase (si está en `null`, no aparece el chat).
+- `firestore.rules`: las reglas de seguridad. Se pegan en Firebase → Firestore → Reglas.
+- Las denuncias se ven en Firebase → Firestore → colección `denuncias`.
+
 ## Cómo está organizado el código
 
 ```
@@ -34,6 +44,8 @@ icono.svg / icono.png           El escudo (ícono de la app)
 js/config.js                    Ajustes: repositorio, canal de notificaciones, etiquetas
 js/vistas.js                    Arma el HTML de las publicaciones y las "historias"
 js/app.js                       Descarga noticias, revisa cada minuto, botones
+js/social.js                    Cuentas, chats y enviar noticias (Firebase)
+firestore.rules                 Reglas de seguridad del chat
 scripts/actualizar-noticias.mjs El robot que junta las noticias y manda las notificaciones
 .github/workflows/noticias.yml  Le dice a GitHub que corra el robot cada 5 minutos
 datos/noticias.json             Las noticias (se actualiza solo)
