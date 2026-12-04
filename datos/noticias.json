@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T03:50:00.349Z",
+ "actualizado": "2026-12-04T04:56:32.667Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 79
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
@@ -158,6 +158,17 @@
   {
    "id": "94b651bb43e6",
    "titulo": "Boca viaja sin respiro: suma 14.000 kilómetros en tres semanas y va por otro paso clave en Rosario",
+   "resumen": "El equipo de Arruabarrena sigue sumando millas en un cierre de año muy exigente. Con la visita a Rosario Central, el equipo habrá recorrido una multitud de destinos. Un itinerario que, sumado a los partidos disputados, profundiza el desgaste del plantel.",
+   "link": "https://www.clarin.com/deportes/boca-viaja-respiro-suma-14000-kilometros-semanas-va-paso-clave-rosario_0_d8HAfKg7up.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-03T23:53:58.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/03/oh5TeZHxA_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "33a986477dc4",
+   "titulo": "Boca viaja sin respiro: suma 14.000 kilómetros en dos semanas y va por otro paso clave en Rosario",
    "resumen": "El equipo de Arruabarrena sigue sumando millas en un cierre de año muy exigente. Con la visita a Rosario Central, el equipo habrá recorrido una multitud de destinos. Un itinerario que, sumado a los partidos disputados, profundiza el desgaste del plantel.",
    "link": "https://www.clarin.com/deportes/boca-viaja-respiro-suma-14000-kilometros-semanas-va-paso-clave-rosario_0_d8HAfKg7up.html",
    "fuente": "Clarín",
@@ -255,6 +266,17 @@
    "revisada": 2
   },
   {
+   "id": "b69943fe20a6",
+   "titulo": "Boca evalúa a sus jugadores pensando en la semifinal con Rosario Central",
+   "resumen": "Después de la consagración en la Copa Argentina 2026, Boca cambió rápidamente el foco y empezó a preparar el compromiso ante el Canalla. El equipo de Rodolfo Arruabarrena llegó a Ezeiza alrededor de l ...",
+   "link": "https://nuevodiariodesalta.com.ar/boca-evalua-a-sus-jugadores-pensando-en-la-semifinal-con-rosario-central/",
+   "fuente": "Nuevo Diario de Salta",
+   "fecha": "2026-12-03T16:00:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.bing.com/th?id=ONUT.D1oh7BdlEy9lAFkiRC17Iw&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "4a7d349b7cde",
    "titulo": "Alarma en Rosario Central: uno de sus goleadores podría perderse la semifinal ante Boca",
    "resumen": "Jorge Almirón sigue de cerca la evolución de uno de los futbolistas más determinantes del Torneo Clausura. El entrenador también podría verse obligado a modificar toda la zaga central para el encuentr ...",
@@ -263,6 +285,17 @@
    "fecha": "2026-12-03T15:54:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://viapais.com.ar/images/2026/05/13/Rtpuvl3v6X_1200x675.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ff7f6f9b7883",
+   "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal contra Central",
+   "resumen": "El Xeneize, que viene de celebrar la coronación en la Copa Argentina, no se conforma: el Vasco piensa poner lo mejor frente al Canalla el domingo. Sueñan con conquistar también el Clausura.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-va-por-todo-el-plan-de-arruabarrena-para-la-semifinal-contra-central-id774109.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-03T15:30:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.tycsports.com/files/2026/12/01/1008741/rodolfo-arruabarrena_1440x810.webp?v=1",
    "revisada": 2
   },
   {
@@ -1099,6 +1132,17 @@
    "fecha": "2026-12-01T17:40:00.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "1e3a5fd1d45b",
+   "titulo": "¿Cuándo juega Boca? Antes de enfrentar a Rosario Central, define la Copa Argentina ante Platense",
+   "resumen": " El equipo de Rodolfo Arruabarrena tendrá una semana de definiciones: este miércoles disputará la final de la Copa Argentina frente a Platense y el domingo 6 de diciembre visitará a Rosario Central por las semifinales del torneo. Horarios, posibles formaciones y árbitros.",
+   "link": "https://laopinionaustral.com.ar/argentina/cuando-juega-boca-antes-de-enfrentar-a-rosario-central-define-la-copa-argentina-ante-platense-738677.html",
+   "fuente": "La Opinión Austral",
+   "fecha": "2026-12-01T17:23:40.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://laopinionaustral.com.ar/media/uploads/2026/12/rodolfo-arruabarrena-buscara-su-tercer-titulo-OG.jpg",
    "revisada": 2
   },
   {
