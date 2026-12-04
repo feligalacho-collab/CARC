@@ -113,7 +113,7 @@
     pintarTorneos();
     const palabras = Vistas.normalizar(busqueda).split(/\s+/).filter(Boolean);
     const lista = datos.noticias.filter((n) => {
-      if (filtro && n.fuente !== filtro) return false;
+      if (filtro === '__videos') { if (n.tipo !== 'video') return false; } else if (filtro && n.fuente !== filtro) return false;
       if (etiqueta && n.etiqueta !== etiqueta) return false;
       if (!palabras.length) return true;
       const texto = Vistas.normalizar(`${n.titulo} ${n.resumen} ${n.fuente} ${ETIQUETAS[n.etiqueta] || ''}`);
@@ -122,6 +122,7 @@
     pintarResultados(lista.length);
     if (lista.length) {
       contenido.innerHTML = Vistas.feed(lista, { cantidad, nuevas, palabras });
+      document.dispatchEvent(new CustomEvent('central:feed'));
     } else if (busqueda || etiqueta || filtro) {
       contenido.innerHTML = Vistas.vacio('No encontramos noticias',
         'Probá con otra palabra o sacá los filtros.',
@@ -154,7 +155,7 @@
     const partes = [];
     if (busqueda) partes.push(`“${Vistas.esc(busqueda)}”`);
     if (etiqueta) partes.push(Vistas.esc(ETIQUETAS[etiqueta]));
-    if (filtro) partes.push(Vistas.esc(filtro));
+    if (filtro) partes.push(filtro === '__videos' ? 'Videos' : Vistas.esc(filtro));
     resultados.hidden = !partes.length;
     if (!partes.length) return;
     resultados.innerHTML = `<span><strong>${total}</strong> ${total === 1 ? 'noticia' : 'noticias'} · ${partes.join(' · ')}</span>
@@ -335,7 +336,7 @@
   });
 
   btnActualizar.addEventListener('click', () => revisar({ manual: true }));
-  $('.logo').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  $('.logo').addEventListener('click', () => { if (location.hash) location.hash = ''; window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
   /* -------------------------- Notificaciones -------------------------- */
   const dialogo = $('#dialogo-notificaciones');
@@ -411,6 +412,50 @@
     dialogoInvitar.showModal();
     dialogoInvitar.querySelector('.instalar').scrollIntoView({ block: 'nearest' });
   });
+
+  /* --------------------------- Secciones (tabs) --------------------------- */
+  const VISTAS = ['inicio', 'partidos', 'tribuna', 'perfil'];
+  let vistaActual = 'inicio';
+  function irA() {
+    const v = location.hash.replace('#', '');
+    const vista = VISTAS.includes(v) ? v : 'inicio';
+    const cambio = vista !== vistaActual;
+    vistaActual = vista;
+    document.querySelectorAll('.vista').forEach((s) => { s.hidden = s.dataset.vista !== vista; });
+    document.querySelectorAll('.tabbar [data-tab]').forEach((t) => {
+      if (t.dataset.tab === vista) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+    });
+    document.documentElement.dataset.vista = vista;
+    if (vista !== 'inicio') pildora.hidden = true;
+    if (cambio) window.scrollTo({ top: 0 });
+    document.dispatchEvent(new CustomEvent('central:vista', { detail: vista }));
+  }
+  window.addEventListener('hashchange', irA);
+  document.querySelector('.tabbar').addEventListener('click', (e) => {
+    const t = e.target.closest('a.tab');
+    if (t && t.dataset.tab === vistaActual) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' }); // tocar la misma pestaña: volver arriba
+    } else if (t && t.dataset.tab === 'inicio') {
+      e.preventDefault();
+      history.pushState(null, '', location.pathname + location.search);
+      irA();
+    }
+  });
+  window.Central.vista = () => vistaActual;
+  window.Central.noticia = (id) => datos?.noticias.find((x) => x.id === id) || null;
+  window.Central.descargarJSON = async (archivo) => {
+    const urls = [`https://raw.githubusercontent.com/${CONFIG.repo}/refs/heads/${CONFIG.rama}/datos/${archivo}`, `datos/${archivo}`];
+    const r = await Promise.allSettled(urls.map(async (u) => {
+      const x = await fetch(`${u}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!x.ok) throw new Error(x.status);
+      return x.json();
+    }));
+    const ok = r.filter((x) => x.status === 'fulfilled' && x.value).map((x) => x.value);
+    if (!ok.length) throw new Error('sin datos');
+    return ok.sort((a, b) => String(b.actualizado).localeCompare(String(a.actualizado)))[0];
+  };
+  irA();
 
   /* ------------------------- Actualizar la app ------------------------- */
   // La app instalada en el inicio guarda su propia copia; así se entera si hay una versión nueva.

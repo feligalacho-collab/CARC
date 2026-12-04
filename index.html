@@ -26,7 +26,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icono-192.png?v=3" type="image/png">
   <link rel="apple-touch-icon" sizes="180x180" href="icono-180.png?v=3">
-  <link rel="stylesheet" href="css/estilos.css?v=202612042123">
+  <link rel="stylesheet" href="css/estilos.css?v=202612042148">
 </head>
 <body>
   <header class="barra">
@@ -45,16 +45,13 @@
       <button id="btn-invitar" class="icono-btn" type="button" aria-label="Invitar amigos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
       </button>
-      <button id="btn-mensajes" class="icono-btn" type="button" aria-label="Mensajes" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="m7.5 13.5 3-3 2.5 2 3.5-3.5"/></svg>
-        <span class="globo" hidden>0</span>
-      </button>
       <button id="btn-notificaciones" class="icono-btn" type="button" aria-label="Notificaciones">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
       </button>
     </div>
   </header>
 
+  <section id="vista-inicio" class="vista" data-vista="inicio">
   <div class="pagina">
     <!-- Izquierda: buscador e historial (en el celu se abre con la lupa) -->
     <aside id="panel-buscar" class="panel panel-izq" aria-label="Buscar noticias">
@@ -104,31 +101,70 @@
     </aside>
   </div>
 
+  </section>
+
+  <!-- Partidos: próximo partido, en vivo, prode, encuesta, ranking, fixture y tabla -->
+  <section id="vista-partidos" class="vista vista-ancha" data-vista="partidos" hidden aria-label="Partidos"></section>
+
+  <!-- La Tribuna: chat de todos los hinchas -->
+  <section id="vista-tribuna" class="vista vista-ancha" data-vista="tribuna" hidden aria-label="La Tribuna"></section>
+
+  <!-- Perfil -->
+  <section id="vista-perfil" class="vista vista-ancha" data-vista="perfil" hidden aria-label="Perfil"></section>
+
+  <!-- Barra de abajo (como Instagram) -->
+  <nav class="tabbar" aria-label="Secciones">
+    <a href="#" class="tab" data-tab="inicio" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Inicio</span>
+    </a>
+    <a href="#partidos" class="tab" data-tab="partidos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10zM12 3v4M21 10l-5 0M3 10h5M7 20l2.5-5M17 20l-2.5-5"/></svg>
+      <span>Partidos</span>
+      <span class="punto-vivo" id="tab-vivo" hidden></span>
+    </a>
+    <a href="#tribuna" class="tab" data-tab="tribuna">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4.5 4.5 0 0 1 8 0"/></svg>
+      <span>Tribuna</span>
+    </a>
+    <button type="button" class="tab" id="btn-mensajes" data-tab="mensajes" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="m7.5 13.5 3-3 2.5 2 3.5-3.5"/></svg>
+      <span>Mensajes</span>
+      <span class="globo" hidden>0</span>
+    </button>
+    <a href="#perfil" class="tab" data-tab="perfil">
+      <span class="tab-avatar" id="tab-avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+      <span>Perfil</span>
+    </a>
+  </nav>
+
   <button id="pildora-nuevas" class="pildora" type="button" hidden></button>
 
-  <!-- Cómo activar las notificaciones -->
+  <!-- Comentarios de una noticia -->
+  <dialog id="comentarios" class="dialogo-comentarios" aria-label="Comentarios"></dialog>
+
+  <!-- Notificaciones al celu -->
   <dialog id="dialogo-notificaciones" aria-labelledby="titulo-notificaciones">
     <div class="hoja">
       <div class="hoja-manija" aria-hidden="true"></div>
-      <h2 id="titulo-notificaciones" tabindex="-1" autofocus>Notificaciones de Central</h2>
-      <p>Cada vez que salga una noticia nueva de Central te llega un aviso al celular, aunque la app esté cerrada.</p>
-      <ol class="pasos">
-        <li>
-          Bajate la app gratis <strong>ntfy</strong>:
-          <span class="tiendas">
-            <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">App Store (iPhone / iPad)</a>
-            <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Google Play (Android)</a>
-          </span>
-        </li>
-        <li>Abrila, tocá <strong>+</strong> y pegá este nombre de canal:
-          <span class="canal">
-            <code id="nombre-canal"></code>
-            <button id="btn-copiar" type="button" class="btn">Copiar</button>
-          </span>
-        </li>
-        <li>Tocá <strong>Subscribe</strong> y aceptá las notificaciones. ¡Listo!</li>
-      </ol>
-      <button type="button" class="btn primario" data-cerrar>Entendido</button>
+      <h2 id="titulo-notificaciones" tabindex="-1" autofocus>Notificaciones 🔔</h2>
+      <div id="push-estado"></div>
+      <details class="ntfy">
+        <summary>Otra opción: con la app ntfy</summary>
+        <ol class="pasos">
+          <li>Bajate la app gratis <strong>ntfy</strong>:
+            <span class="tiendas">
+              <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">App Store (iPhone / iPad)</a>
+              <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Google Play (Android)</a>
+            </span>
+          </li>
+          <li>Abrila, tocá <strong>+</strong> y pegá este nombre de canal:
+            <span class="canal"><code id="nombre-canal"></code><button id="btn-copiar" type="button" class="btn">Copiar</button></span>
+          </li>
+          <li>Tocá <strong>Subscribe</strong>. Te llegan solo las noticias.</li>
+        </ol>
+      </details>
+      <button type="button" class="btn secundario" data-cerrar>Cerrar</button>
     </div>
   </dialog>
 
@@ -198,10 +234,13 @@
 
   <div id="aviso" class="aviso" role="status" aria-live="polite" popover="manual"></div>
 
-  <script src="js/config.js?v=202612042123"></script>
-  <script src="js/vistas.js?v=202612042123"></script>
-  <script src="js/app.js?v=202612042123"></script>
-  <script src="js/firebase-config.js?v=202612042123"></script>
-  <script type="module" src="js/social.js?v=202612042123"></script>
+  <script src="js/config.js?v=202612042148"></script>
+  <script src="js/vistas.js?v=202612042148"></script>
+  <script src="js/app.js?v=202612042148"></script>
+  <script src="js/firebase-config.js?v=202612042148"></script>
+  <script type="module" src="js/social.js?v=202612042148"></script>
+  <script type="module" src="js/push.js?v=202612042148"></script>
+  <script type="module" src="js/partidos.js?v=202612042148"></script>
+  <script type="module" src="js/comunidad.js?v=202612042148"></script>
 </body>
 </html>

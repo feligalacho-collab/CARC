@@ -63,3 +63,12 @@ datos/noticias.json             Las noticias (se actualiza solo)
   La app es de hinchas: no es la app oficial del club.
 - **Al cambiar la app:** poner el mismo número nuevo en `version.txt`, en `version` de `js/config.js`
   y en los `?v=` de `index.html`. Así la app instalada en el inicio se actualiza sola.
+
+## Partidos, prode, Tribuna y notificaciones
+
+- **Barra de abajo**: Inicio · Partidos · Tribuna · Mensajes · Perfil.
+- **Partidos** (`js/partidos.js`): próximo partido con cuenta regresiva o resultado en vivo con los goles, prode (3 puntos por resultado exacto, 1 por acertar ganador o empate), ranking global y de amigos, encuesta "¿Quién fue la figura?", fixture, últimos resultados y tabla. Los datos los trae `scripts/partidos.mjs` de ESPN cada 5 minutos (`datos/partidos.json`).
+- **Comunidad** (`js/comunidad.js`): 💙 y comentarios en cada noticia, La Tribuna (chat de toda la hinchada) y el perfil con foto, número de hincha e insignias.
+- **Notificaciones al celu** (`js/push.js` + `sw.js`): noticias, partidos (arranque, goles, final) y mensajes. En iPhone/iPad hace falta tener la app agregada a la pantalla de inicio.
+- **Robot** (`scripts/robot.mjs`): manda las notificaciones, calcula el prode, abre la encuesta y reparte las insignias. Necesita el secreto `ROBOT_CLAVE` en GitHub (Settings → Secrets and variables → Actions).
+- Si cambiás `firestore.rules`, hay que pegarlas de nuevo en Firebase → Firestore → Reglas → Publicar.

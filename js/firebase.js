@@ -11,5 +11,5 @@ export {
 export {
   getFirestore, connectFirestoreEmulator, doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc,
   addDoc, writeBatch, collection, query, where, orderBy, limit, limitToLast, onSnapshot,
-  serverTimestamp,
+  serverTimestamp, getCountFromServer,
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';

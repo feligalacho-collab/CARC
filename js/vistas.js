@@ -101,6 +101,7 @@ const Vistas = (() => {
 
   function publicacion(n, nueva, palabras) {
     const a = avatar(n.fuente);
+    const video = n.tipo === 'video';
     const etiqueta = n.etiqueta && ETIQUETAS[n.etiqueta];
     const imagen = n.imagen
       ? `<img src="${urlSegura(n.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer"
@@ -111,25 +112,35 @@ const Vistas = (() => {
         <header class="post-cabecera">
           <span class="avatar" style="background:${a.color}">${circuloMedio(a)}</span>
           <div class="post-medio">
-            <strong>${esc(n.fuente)}</strong>
+            <strong>${esc(n.fuente)}${video ? ' <span class="chip-video">VIDEO</span>' : ''}</strong>
             ${etiqueta ? `<span>${esc(etiqueta)}</span>` : ''}
           </div>
           ${nueva ? '<span class="punto-nueva" title="Nueva">Nueva</span>' : ''}
           <time datetime="${esc(n.fecha)}" data-fecha="${esc(n.fecha)}">${hace(n.fecha)}</time>
         </header>
 
-        <a class="foto${n.imagen ? '' : ' sin-foto'}" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+        <a class="foto${n.imagen ? '' : ' sin-foto'}${video ? ' es-video' : ''}" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
           ${imagen}
           <span class="foto-texto">${esc(n.titulo)}</span>
+          ${video ? '<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>' : ''}
+          <span class="corazon-grande" aria-hidden="true">💙</span>
         </a>
 
         <div class="post-acciones">
-          <a class="icono-btn" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir la nota">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-          </a>
-          <button class="icono-btn" type="button" data-compartir aria-label="Compartir">
+          <button class="icono-btn accion-reaccion" type="button" data-reaccionar aria-label="Me gusta" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8.1 3.6 4.5 7.2 4.5c2 0 3.6 1.1 4.8 2.8 1.2-1.7 2.8-2.8 4.8-2.8 3.6 0 5.7 3.6 4.5 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>
+            <span class="cuenta" data-cuenta-reacciones></span>
+          </button>
+          <button class="icono-btn accion-comentar" type="button" data-comentar aria-label="Comentarios">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.1-4.6A8.5 8.5 0 1 1 20.5 12z"/></svg>
+            <span class="cuenta" data-cuenta-comentarios></span>
+          </button>
+          <button class="icono-btn" type="button" data-compartir aria-label="Enviar">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 11 14M22 3l-7 19-4-8-8-4z"/></svg>
           </button>
+          <a class="icono-btn accion-abrir" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer" aria-label="${video ? 'Ver el video' : 'Abrir la nota'}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          </a>
         </div>
 
         <div class="post-texto">
@@ -162,7 +173,9 @@ const Vistas = (() => {
         <span class="historia-aro"><span class="historia-circulo" style="${estilo}">${contenido}</span></span>
         <span class="historia-nombre">${esc(texto)}</span>
       </button>`;
+    const hayVideos = noticias.some((n) => n.tipo === 'video');
     return circulo('', 'Todas', '<img class="logo-medio" src="icono-180.png" alt="">')
+      + (hayVideos ? circulo('__videos', 'Videos', '<span class="circulo-video">▶</span>', 'background:#c4302b') : '')
       + medios.map((f) => {
         const a = avatar(f);
         return circulo(f, f, circuloMedio(a), `background:${a.color}`);

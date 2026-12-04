@@ -21,6 +21,8 @@ let abierto = null;           // uid de la persona con la que estoy chateando
 let paraEnviar = null;        // noticia elegida para mandar
 let yaEnviados = new Set();   // a quiénes ya se la mandé
 let pendienteUsuario = null;  // @usuario que vino en el link (?u=...)
+let pendienteChat = null;     // uid del chat a abrir (al tocar una notificación)
+let avisarCambio = () => {};
 let cortes = [];              // listeners activos de la cuenta
 let corteMensajes = null;
 let reservaPendiente = null;  // nombre y @usuario de una cuenta recién creada
@@ -32,12 +34,21 @@ const avisar = (t) => window.Central?.avisar(t);
 
 /* ------------------------------ Utilidades ------------------------------ */
 function avatar(p, tam = 44) {
+  if (p?.foto && /^data:image\/jpeg;base64,/.test(p.foto)) {
+    return `<img class="avatar-usuario" src="${esc(p.foto)}" alt="" style="width:${tam}px;height:${tam}px">`;
+  }
   const nombre = p?.nombre || p?.usuario || '?';
   const letras = nombre.replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean)
     .slice(0, 2).map((x) => x[0]).join('').toUpperCase() || '?';
   let h = 0;
   for (const c of p?.usuario || nombre) h = (h * 31 + c.charCodeAt(0)) % 360;
   return `<span class="avatar-usuario" style="width:${tam}px;height:${tam}px;font-size:${Math.round(tam * 0.38)}px;background:hsl(${h} 50% 40%)">${esc(letras)}</span>`;
+}
+/** Insignias chiquitas al lado del nombre. */
+const INSIGNIAS = { fundador: ['🏅', 'Hincha fundador'], prode: ['🎯', 'Top 3 del prode'] };
+function insignias(p) {
+  return (p?.insignias || []).filter((i) => INSIGNIAS[i])
+    .map((i) => `<span class="insignia" title="${INSIGNIAS[i][1]}">${INSIGNIAS[i][0]}</span>`).join('');
 }
 const idChat = (a, b) => [a, b].sort().join('_');
 const otroDe = (c) => c.miembros.find((m) => m !== yo.uid);
@@ -85,24 +96,48 @@ async function iniciar() {
   if (params.get('u')) {
     pendienteUsuario = params.get('u').replace(/^@/, '').toLowerCase();
     params.delete('u');
-    history.replaceState(null, '', location.pathname + (params.toString() ? `?${params}` : ''));
   }
+  if (params.get('chat')) {
+    pendienteChat = params.get('chat');
+    params.delete('chat');
+  }
+  history.replaceState(null, '', location.pathname + (params.toString() ? `?${params}` : '') + location.hash);
 
   btnMensajes.hidden = false;
   btnMensajes.addEventListener('click', () => abrir());
   pantalla.addEventListener('click', clicPantalla);
   pantalla.addEventListener('submit', enviarFormulario);
   pantalla.addEventListener('input', escribiendo);
-  pantalla.addEventListener('close', () => { abierto = null; cortarMensajes(); });
+  pantalla.addEventListener('close', () => { abierto = null; motivoCuenta = ''; cortarMensajes(); });
   hojaEnviar.addEventListener('click', clicEnviar);
   hojaEnviar.addEventListener('input', (e) => { if (e.target.matches('[data-buscar-usuario]')) buscarParaEnviar(e.target.value); });
 
-  F.onAuthStateChanged(auth, cambioDeCuenta);
   window.Social = {
+    F, auth, db,
     enviarNoticia,
-    crearCuenta: () => { abrir(); if (!yo) mostrarEntrar('crear'); },
+    crearCuenta: (motivo) => { abrir(); if (!yo) mostrarEntrar('crear', motivo); },
     entrar: () => { abrir(); if (!yo) mostrarEntrar('entrar'); },
+    abrirMensajes: () => abrir(),
+    abrirChat: (uid) => abrirChatCon(uid, true),
+    salir: () => F.signOut(auth),
+    yo: () => (yo?.usuario ? yo : null),
+    perfil, avatar, insignias, esc,
+    contactos: () => chats.map(otroDe),
+    bloqueados: () => bloqueados,
+    accion: (a) => { if (!pantalla.open) pantalla.showModal(); mostrarBandeja(); clicPantalla({ target: Object.assign(document.createElement('button'), { dataset: { accion: a } }) }); },
+    denunciar: async (contra, tipo, ref, motivo) => F.addDoc(F.collection(db, 'denuncias'), {
+      de: yo.uid, contra, chat: '', motivo, tipo, ref, creado: F.serverTimestamp(),
+    }),
+    actualizarPerfil: async (cambios) => {
+      await F.updateDoc(F.doc(db, 'usuarios', yo.uid), cambios);
+      Object.assign(yo, cambios);
+      perfiles.set(yo.uid, { ...perfiles.get(yo.uid), ...cambios });
+      avisarCambio();
+    },
   };
+  avisarCambio = () => document.dispatchEvent(new CustomEvent('central:usuario', { detail: window.Social.yo() }));
+  F.onAuthStateChanged(auth, cambioDeCuenta);
+  document.dispatchEvent(new CustomEvent('central:listo'));
 }
 
 async function cambioDeCuenta(usuario) {
@@ -118,6 +153,7 @@ async function cambioDeCuenta(usuario) {
   chats = [];
   yo = null;
   if (!usuario) {
+    avisarCambio();
     pintarGlobo();
     if (pantalla.open) mostrarEntrar();
     else if (pendienteUsuario) abrir();
@@ -136,7 +172,12 @@ async function cambioDeCuenta(usuario) {
   yo = { uid: usuario.uid, ...s.data() };
   perfiles.set(yo.uid, s.data());
   escucharCuenta();
-  if (pendienteUsuario) {
+  avisarCambio();
+  if (pendienteChat) {
+    const u = pendienteChat;
+    pendienteChat = null;
+    abrirChatCon(u, true);
+  } else if (pendienteUsuario) {
     const u = pendienteUsuario;
     pendienteUsuario = null;
     abrirChatCon(u);
@@ -149,6 +190,14 @@ async function cambioDeCuenta(usuario) {
 }
 
 function escucharCuenta() {
+  // Mi perfil en vivo (el robot me pone el número de hincha y las insignias).
+  cortes.push(F.onSnapshot(F.doc(db, 'usuarios', yo.uid), (d) => {
+    if (!d.exists() || !yo) return;
+    const antes = JSON.stringify([yo.nombre, yo.foto, yo.numero, yo.insignias]);
+    Object.assign(yo, d.data());
+    perfiles.set(yo.uid, d.data());
+    if (JSON.stringify([yo.nombre, yo.foto, yo.numero, yo.insignias]) !== antes) avisarCambio();
+  }, () => {}));
   const q = F.query(F.collection(db, 'chats'), F.where('miembros', 'array-contains', yo.uid));
   cortes.push(F.onSnapshot(q, { includeMetadataChanges: false }, async (snap) => {
     chats = snap.docs.map((d) => ({ id: d.id, ...d.data({ serverTimestamps: 'estimate' }) }))
@@ -194,15 +243,17 @@ function barra(titulo, { atras = false, menu = false, sub = '' } = {}) {
     </header>`;
 }
 
-function mostrarEntrar(modo = 'entrar') {
+let motivoCuenta = '';
+function mostrarEntrar(modo = 'entrar', motivo) {
   pantalla.dataset.vista = 'entrar';
+  if (motivo !== undefined) motivoCuenta = motivo;
   const crear = modo === 'crear';
   pantalla.innerHTML = `
-    ${barra('Mensajes')}
+    ${barra('Tu cuenta')}
     <div class="social-cuerpo social-form">
-      <img src="icono-512.png" alt="" width="72" height="72" class="social-logo">
+      <img src="escudo.png" alt="" width="44" height="82" class="social-logo">
       <h3>${crear ? 'Creá tu cuenta canalla' : 'Entrá a tu cuenta'}</h3>
-      <p class="social-ayuda">${pendienteUsuario
+      <p class="social-ayuda">${motivoCuenta ? esc(motivoCuenta) : pendienteUsuario
         ? `Entrá o creá tu cuenta para chatear con <strong>@${esc(pendienteUsuario)}</strong>.`
         : paraEnviar ? 'Entrá para mandarle la noticia a un amigo.'
         : 'Tené tu @usuario, chateá con otros hinchas y mandales noticias.'}</p>
@@ -283,7 +334,7 @@ function pintarListaChats() {
     return `
       <li><button type="button" class="fila-chat${nuevo ? ' sin-leer' : ''}" data-abrir-chat="${esc(otroDe(c))}">
         ${avatar(p, 52)}
-        <span class="fila-texto"><strong>${esc(p.nombre)}</strong><span>${esc(vista)}${c.actualizado ? ` · ${cuando(c.actualizado)}` : ''}</span></span>
+        <span class="fila-texto"><strong>${esc(p.nombre)}${insignias(p)}</strong><span>${esc(vista)}${c.actualizado ? ` · ${cuando(c.actualizado)}` : ''}</span></span>
         ${nuevo ? '<span class="punto-azul" aria-label="Sin leer"></span>' : ''}
       </button></li>`;
   }).join('') : `
