@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T02:19:16.266Z",
+ "actualizado": "2026-12-04T03:50:00.349Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 1
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "Infobae",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 79
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 35
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "446d59d8f073",
+   "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal del Clausura contra Rosario Central",
+   "resumen": "El Xeneize, que viene de celebrar la coronaci&oacute;n en la Copa Argentina, no se conforma: el Vasco piensa poner lo mejor frente al Canalla el domingo. Sue&ntilde;an con conquistar tambi&eacute;n el Clausura.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-va-por-todo-el-plan-de-arruabarrena-para-la-semifinal-contra-central-id774109.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T02:23:04.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/01/1008741/rodolfo-arruabarrena_1440x810.webp?v=1",
+   "revisada": 2
+  },
   {
    "id": "8cd8364a576c",
    "titulo": "Preocupación en Rosario Central: el goleador que podría perderse la semifinal del Torneo Clausura ante Boca",
@@ -131,6 +142,28 @@
    "fecha": "2026-12-04T00:24:08.000Z",
    "etiqueta": null,
    "imagen": "https://cdn1.eldia.com/122026/1796343446788.webp?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "19da0bebfb6a",
+   "titulo": "El sueño del pibe de Facundo Herrera: tres títulos en 100 días y una racha demoledora en la defensa de Boca",
+   "resumen": "El zaguero de 20 años conquistó tres trofeos y sufrió una sola caída en sus primeros 20 partidos en la Primera del club. Consolidado como titular indiscutido por Rodolfo Arruabarrena, desplazó a futbolistas con más trayectoria en la zaga central.",
+   "link": "https://www.clarin.com/deportes/sueno-pibe-facundo-herrera-titulos-100-dias-racha-demoledora-defensa-boca_0_u5ZfuRIgNV.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-04T00:01:33.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/03/SS8zHO8_A_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "94b651bb43e6",
+   "titulo": "Boca viaja sin respiro: suma 14.000 kilómetros en tres semanas y va por otro paso clave en Rosario",
+   "resumen": "El equipo de Arruabarrena sigue sumando millas en un cierre de año muy exigente. Con la visita a Rosario Central, el equipo habrá recorrido una multitud de destinos. Un itinerario que, sumado a los partidos disputados, profundiza el desgaste del plantel.",
+   "link": "https://www.clarin.com/deportes/boca-viaja-respiro-suma-14000-kilometros-semanas-va-paso-clave-rosario_0_d8HAfKg7up.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-03T23:53:58.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/03/oh5TeZHxA_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -637,6 +670,17 @@
    "fecha": "2026-12-02T16:00:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://media.diariopopular.com.ar/p/83541f8acc511149df3b9b9655c1cc7d/adjuntos/143/imagenes/008/267/0008267926/1200x675/smart/image.png",
+   "revisada": 2
+  },
+  {
+   "id": "9fdf5878d668",
+   "titulo": "Preocupación en Rosario Central: dos futbolistas importantes podrían perderse la semifinal ante Boca por lesión",
+   "resumen": "El entrenador Jorge Almirón prepara el partido ante el Xeneize con la posibilidad latente de tener que realizar cambios importantes en el equipo por molestias físicas.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/03/preocupacion-en-rosario-central-dos-futbolistas-importantes-podrian-perderse-la-semifinal-ante-boca-por-lesion/",
+   "fuente": "Todo Noticias",
+   "fecha": "2026-12-02T16:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
    "revisada": 2
   },
   {
