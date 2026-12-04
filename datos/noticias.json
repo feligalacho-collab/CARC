@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-03T22:25:31.522Z",
+ "actualizado": "2026-12-04T00:08:23.551Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 32
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "33c741a175d7",
+   "titulo": "Boca desafía al cansancio: las claves del trabajo físico que sostiene al equipo que más jugó y viajó en el semestre",
+   "resumen": "Tras la conquista de la Copa Argentina, el cuerpo técnico ya piensa en cómo recuperar al plantel para la semifinal ante Rosario Central",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/boca-desafia-al-cansancio-las-claves-del-trabajo-fisico-que-sostiene-al-equipo-que-mas-jugo-y-viajo-nid03122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-03T23:36:34.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/el-poster-del-campeon-se-repite-titulo-tras-PAUO7R5OVZBGZPKCJR3JFENMEU.JPG?auth=e53909444dd50635d09167d4e0bbefb11ef769b6c8197f6b79b5bf6e2b44faf6&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
   {
    "id": "ed71b01d4aba",
    "titulo": "La posible formación de Boca para visitar a Rosario Central por las semifinales del Clausura",
@@ -167,6 +178,17 @@
    "revisada": 2
   },
   {
+   "id": "4a7d349b7cde",
+   "titulo": "Alarma en Rosario Central: uno de sus goleadores podría perderse la semifinal ante Boca",
+   "resumen": "Jorge Almirón sigue de cerca la evolución de uno de los futbolistas más determinantes del Torneo Clausura. El entrenador también podría verse obligado a modificar toda la zaga central para el encuentr ...",
+   "link": "https://viapais.com.ar/rosario/alarma-rosario-central-goleadores-podria-perderse-semifinal-boca_0_Nx4gOOYgRH.html",
+   "fuente": "Vía País",
+   "fecha": "2026-12-03T15:54:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://viapais.com.ar/images/2026/05/13/Rtpuvl3v6X_1200x675.jpg",
+   "revisada": 2
+  },
+  {
    "id": "9bb8a321261b",
    "titulo": "Arruabarrena reveló cómo llegarán los jugadores de Boca al partido ante Rosario Central: \"En 4 días...\"",
    "resumen": "El entrenador dio detalles de la preparación para el duelo del domingo en el Gigante de Arroyito.",
@@ -175,6 +197,17 @@
    "fecha": "2026-12-03T15:23:41.000Z",
    "etiqueta": null,
    "imagen": "https://media.planetabj.com/prod/images/original/c67a7aa08c35-arruabarrena.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "913a63b41694",
+   "titulo": "Preocupación en Rosario Central por Gastón Ávila en la previa de la semifinal ante Boca por el Torneo Clausura",
+   "resumen": "El Canalla podría estar sin una de sus grandes figuras ante Boca por las semifinales del Torneo Clausura. Mientras el Vasco Arruabarrena prepara el once de Boca Juniors con siete titulares tocados , e ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/preocupaci%C3%B3n-en-rosario-central-por-gast%C3%B3n-%C3%A1vila-en-la-previa-de-la-semifinal-ante-boca-por-el-torneo-clausura/ar-AA2iP1Vk",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-03T15:07:40.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.57oa_CAi4sACVw4xE1WgXQ&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -266,6 +299,28 @@
    "revisada": 2
   },
   {
+   "id": "6e8af3cf570b",
+   "titulo": "Rosario Central recibe a Boca con dudas físicas y espera por Ovando y Ávila",
+   "resumen": "Ovando y Ávila arrastran problemas musculares y serán evaluados por Jorge Almirón hasta el domingo, mientras Di María e Ibarra también generan atención por sus condiciones físicas.",
+   "link": "https://elintransigente.com/2026/12/03/rosario-central-recibe-boca-dudas-fisicas-espera-ovando-avila/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-03T11:45:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2021/09/gaston-avila-central.jpg?fit=1250%2C703&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "8a016afa2159",
+   "titulo": "Boca prepara la semifinal ante Rosario Central con siete futbolistas en duda",
+   "resumen": "El partido se jugará a las 22, hora argentina, y siete futbolistas de Boca quedaron bajo seguimiento físico antes de la semifinal en Rosario.",
+   "link": "https://elintransigente.com/2026/12/03/boca-prepara-semifinal-rosario-central-siete-futbolistas-duda/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-03T11:45:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca.jpg?fit=1600%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "f577f2a0ea34",
    "titulo": "Los 7 titulares \"tocados\" de Boca que no estarían ante Rosario Central: la decisión de Arruabarrena",
    "resumen": "Boca Juniors tiene varios titulares \"tocados\" que podrían perderse la semifinal del Torneo Clausura ante Rosario Central y Arruabarrena tomó una decisión.",
@@ -274,6 +329,17 @@
    "fecha": "2026-12-03T11:37:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796323303241.jpeg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
+   "id": "8b62074af5b8",
+   "titulo": "Boca Juniors de Enner Valencia visitará a Rosario Central por semifinales del Clausura",
+   "resumen": "Boca visitará a Rosario Central este domingo 6 de diciembre a las 20:00 en el estadio Gigante de Arroyito, en duelo único por las semifinales del Torneo Clausura 2026.",
+   "link": "https://www.teleamazonas.com/deportes/futbol/legionarios/boca-juniors-rosario-central-semifinal-clausura-enner-valencia-134964/",
+   "fuente": "Teleamazonas",
+   "fecha": "2026-12-03T10:56:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11fcb4de03a.r_d.684-104-10000.jpeg",
    "revisada": 2
   },
   {
@@ -307,6 +373,17 @@
    "fecha": "2026-12-03T09:39:00.000Z",
    "etiqueta": null,
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Jorge20AlmirC3B3n.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "43d1a515d518",
+   "titulo": "Werner se gana su lugar en Central y se prepara para enfrentar a Boca",
+   "resumen": "Axel Werner está aprovechando sus oportunidades en Rosario Central. Pese a la escasa continuidad que tuvo durante el segundo semestre del año, el arquero surgido de Atlético de Rafaela respondió en mo ...",
+   "link": "https://diariocastellanos.com.ar/deportes/2026/12/03/werner-se-gana-su-lugar-en-central-y-se-prepara-para-enfrentar-a-boca.htm",
+   "fuente": "Diario Castellanos",
+   "fecha": "2026-12-03T08:18:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://diariocastellanos.com.ar/wp-content/uploads/2026/12/Werner.jpg",
    "revisada": 2
   },
   {
@@ -1867,6 +1944,17 @@
    "fecha": "2026-11-29T22:50:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/11/29/alta/2233389.webp",
+   "revisada": 2
+  },
+  {
+   "id": "6595a3616d19",
+   "titulo": "Barrios jugó con un dedo fracturado en Rosario Central – Barracas",
+   "resumen": "Los cuartos de final del Clausura 2026 tuvieron tiempo extra en Arroyito. Y en una verdadera batalla, Rafael Barrios jugó con un dedo fracturado en Rosario Central – Barracas.El 2 a 2 en los 90 min...",
+   "link": "https://es-us.noticias.yahoo.com/deportes/barrios-jug%C3%B3-dedo-fracturado-rosario-223500412.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-11-29T22:35:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.yimg.com/lo/mysterio/api/2e5688d955e58343c0988e16ead3016f80dc149d3cc6ee9076ff7ed42b28b27e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F7ce614186d35bcbccd78717025b13ee4_up.jpg",
    "revisada": 2
   },
   {
