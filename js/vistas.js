@@ -205,7 +205,7 @@ const Vistas = (() => {
   }
 
   function vacio(titulo, texto, boton = '') {
-    return `<div class="vacio"><img src="icono.svg" alt="" width="64" height="64"><h2>${titulo}</h2><p>${texto}</p>${boton}</div>`;
+    return `<div class="vacio"><img src="escudo.png" alt="" width="40" height="74"><h2>${titulo}</h2><p>${texto}</p>${boton}</div>`;
   }
 
   return { feed, historias, historial, chips, torneos, cargando, vacio, hace, esc, normalizar };

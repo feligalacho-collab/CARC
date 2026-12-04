@@ -40,7 +40,7 @@ Se puede bloquear y denunciar. Funciona con **Firebase** (gratis):
 ```
 index.html                      La página
 css/estilos.css                 Estilos (colores en :root)
-icono.svg / icono.png           El escudo (ícono de la app)
+escudo.png / icono-*.png        El escudo y los íconos de la app
 js/config.js                    Ajustes: repositorio, canal de notificaciones, etiquetas
 js/vistas.js                    Arma el HTML de las publicaciones y las "historias"
 js/app.js                       Descarga noticias, revisa cada minuto, botones
@@ -59,7 +59,7 @@ datos/noticias.json             Las noticias (se actualiza solo)
 - **Agregar medios:** se edita la lista `FUENTES` en `scripts/actualizar-noticias.mjs`.
 - **Actualizar ya mismo:** en GitHub, pestaña **Actions** → **Actualizar noticias** → **Run workflow**.
 - Si el repositorio pasa 60 días sin cambios, GitHub pausa el robot. Se reactiva desde **Actions**.
-- El escudo es un diseño propio con los colores del club. Para usar el escudo oficial,
-  reemplazá `icono.svg` y `icono.png` por la imagen del escudo con esos mismos nombres.
+- El escudo (`escudo.png` y los `icono-*.png`) es el de Wikipedia, de dominio público por ser geometría simple.
+  La app es de hinchas: no es la app oficial del club.
 - **Al cambiar la app:** poner el mismo número nuevo en `version.txt`, en `version` de `js/config.js`
   y en los `?v=` de `index.html`. Así la app instalada en el inicio se actualiza sola.

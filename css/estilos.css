@@ -852,3 +852,8 @@ body.buscando #btn-buscar { color: var(--amarillo-central); }
 .bienvenida-lista { gap: 6px; }
 .bienvenida-lista li { align-items: center; padding: 9px 12px; font-size: 14.5px; color: var(--texto); }
 .bienvenida-lista li > span { font-size: 19px; }
+
+/* Escudo de Central (imagen con fondo transparente) */
+.logo.logo-escudo { width: auto; height: 38px; border-radius: 0; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px rgba(255, 255, 255, .8)); }
+.bienvenida-escudo { width: auto; height: 96px; border-radius: 0 !important; box-shadow: none !important; filter: drop-shadow(0 0 2px #fff) drop-shadow(0 10px 26px rgba(21, 84, 184, .7)); }
+.vacio img { width: auto; height: 74px; border-radius: 0; }
