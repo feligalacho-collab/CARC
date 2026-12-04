@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T09:19:46.945Z",
+ "actualizado": "2026-12-04T10:26:42.305Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "El Ciudadano",
@@ -90,16 +90,38 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   }
  ],
  "noticias": [
+  {
+   "id": "4004dc2d5794",
+   "titulo": "La figura de Rosario Central que está en duda para la semi contra Boca",
+   "resumen": "Gastón Ávila, máximo goleador del Canalla en el Torneo Clausura, sufrió una sobrecarga muscular ante Barracas en cuartos. ¿Llega al duelo frente al Xeneize?",
+   "link": "https://www.ole.com.ar/rosario-central/gaston-avila-rosario-central-baja-boca-semi-clausura_0_GJ48aOQy7y.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-04T10:14:12.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/10/31/qKg_5snQe_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "3d7e04156895",
+   "titulo": "Central y una nueva semifinal, otra vez frente a un grande, aunque ahora en Arroyito",
+   "resumen": "Las otras dos que disputó bajo este formato de torneo fueron contra River, una en cancha neutral y la otra en Núñez. Todo un aprendizaje",
+   "link": "https://www.lacapital.com.ar/ovacion/central-y-una-nueva-semifinal-otra-vez-frente-un-grande-aunque-ahora-arroyito-n10295434.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-04T09:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/fbf9804e086f69d550e5369ddad723d3/adjuntos/203/imagenes/103/567/0103567643/centra.jpeg",
+   "revisada": 2
+  },
   {
    "id": "446d59d8f073",
    "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal del Clausura contra Rosario Central",
@@ -109,6 +131,17 @@
    "fecha": "2026-12-04T02:23:04.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.tycsports.com/files/2026/12/01/1008741/rodolfo-arruabarrena_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "a1ed63d20368",
+   "titulo": "Alarma en Rosario Central: los 2 futbolistas que son duda para enfrentar a Boca por las semifinales del Torneo Clausura",
+   "resumen": "Rosario Central l lega a la semifinal de l Torneo Clausura frente a Boca con dos dudas importantes en la defensa: Gastón Ávila e Ignacio Ovando terminaron con molestias físicas el partido ante ...",
+   "link": "https://la100.cienradios.com/deportes/alarma-en-rosario-central-los-2-futbolistas-que-son-duda-para-enfrentar-a-boca-por-las-semifinales-del-torneo-clausura/",
+   "fuente": "La 100",
+   "fecha": "2026-12-04T02:08:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://la100.cienradios.com/resizer/v2/HCEQJHMTFZCGNN2IQ67JGMIXAA.png?smart=true&auth=bda5ac10ee549fb306c0b22a04dcde00d46a351a082c05f6aa3e9d5107dc76c7&width=1200&height=630",
    "revisada": 2
   },
   {
@@ -2615,6 +2648,17 @@
    "fecha": "2026-11-28T23:48:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/93d810e971d80a805b9d75d21102bf23/adjuntos/203/imagenes/103/559/0103559232/concentra.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "e0374e8fde92",
+   "titulo": "4TOS. DE FINAL – PREVIA VS. ROSARIO CENTRAL",
+   "resumen": "Liga Profesional – Clausura 2026 – 4tos. de FinalRosario Central vs. Barracas – Domingo 29/11 – 17.00Árbitro: Pablo DóvaloEstadio: Gigante de Arroyito, Rosario Partido N° 605 en Primera División (203 G / 156 E / 245 P)Partido N° 10 ante Rosario Central (4 G / 2 E / 3 P)Partido N° 8 en el Gigante de ",
+   "link": "https://www.barracascentral.com/2026/11/28/4tos-de-final-previa-vs-rosario-central/",
+   "fuente": "https://www.barracascentral.com/",
+   "fecha": "2026-11-28T22:04:55.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.barracascentral.com/wp-content/uploads/2026/11/Placas-Youtube-49.png",
    "revisada": 2
   },
   {
