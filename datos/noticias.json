@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T14:50:18.610Z",
+ "actualizado": "2026-12-04T15:46:06.275Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -54,19 +54,19 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
@@ -77,20 +77,20 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 82
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 37
+   "cantidad": 36
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,61 @@
   }
  ],
  "noticias": [
+  {
+   "id": "a809417a5968",
+   "titulo": "Cuidacoches en Rosario: qué hará la Policía ante un llamado al 911 y cómo será el operativo para Central-Bo...",
+   "resumen": "Con la prohibición ya vigente, el secretario de Gestión Institucional del Ministerio de Seguridad, Federico Angelini, explicó cómo se actuará ante un pedido de dinero por estacionar. El domingo habrá controles en los alrededores del Gigante de Arroyito, donde se jugará la semifinal del Clausura",
+   "link": "https://www.rosario3.com/informaciongeneral/cuidacoches-en-rosario-que-hara-la-policia-ante-un-llamado-al-911-y-como-sera-el-operativo-para-central-boca-20261204-0033.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-04T15:38:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1770038924619/sites/rosario3/img/2026/02/02/cuidacoches_rosario.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "80441e2eca5d",
+   "titulo": "Pasillo de Rosario Central a Boca: qué dice el reglamento y qué puede pasar",
+   "resumen": "El Canalla le har&iacute;a el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Ser&aacute; el primer partido del equipo del Vasco Arruabarrena tras su coronaci&oacute;n en la Copa Argentina.  ",
+   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T15:36:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "a3ac43d787fd",
+   "titulo": "Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y cómo ver online",
+   "resumen": "El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-por-las-semifinales-del-torneo-clausura-2026-dia-horario-tv-y-como-ver-nid04122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-04T15:29:31.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-y-leandro-paredes-intimos-amigos-y-VRGDNZX5LBFEHL77TW2JC6TZOQ.JPEG?auth=fcac43576fcea7bd74e86463399a8349e643cf5a9a9858f92cf3148f69b1421e&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "b5f6b03b0abf",
+   "titulo": "Un amor que lleva en la piel: la historia de Lautaro Blanco con Rosario Central",
+   "resumen": "El escudo que lleva tatuado, los sueños que cumplió en Arroyito y el recuerdo de su papá, el gran responsable de ese amor. Con toda esa mochila, el rosarino saldrá a vivir una semifinal especial. Volverá a su casa, pero esta vez, como rival.",
+   "link": "https://www.ole.com.ar/boca-juniors/lautaro-blanco-rosario-central-boca-semifinal-torneo-clausura_0_WmB0o0MIxy.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-04T15:22:12.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/04/m1nXfT8D-_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "705839e193cc",
+   "titulo": "Rosario Central, con lesionados y algunas dudas en la previa a la semi ante Boca",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/video/clip/_/id/17600073/rosario-central-con-lesionados-y-algunas-dudas-en-la-previa-a-la-semi-ante-boca",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-04T14:42:52.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "fe6c59dc42c7",
    "titulo": "Los titulares de Boca que están observación para la semi ante Rosario Central",
@@ -428,6 +483,17 @@
    "fecha": "2026-12-04T00:24:08.000Z",
    "etiqueta": null,
    "imagen": "https://cdn1.eldia.com/122026/1796343446788.webp?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "2ddf2ab20407",
+   "titulo": "El plan de Arruabarrena para llegar sano al duelo clave ante Rosario Central",
+   "resumen": "El equipo visitará a Rosario Central el domingo 6 de diciembre a las 22, en el Gigante de Arroyito, tras vencer a Platense en la final de la Copa Argentina.",
+   "link": "https://elintransigente.com/2026/12/04/plan-arruabarrena-llegar-sano-duelo-clave-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T00:18:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Arruabarrena201001-2.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2780,72 +2846,6 @@
    "fecha": "2026-11-29T14:02:02.000Z",
    "etiqueta": null,
    "imagen": "https://www.clarin.com/img/2026/11/29/9HfOjDthf_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "fc95e7974dd7",
-   "titulo": "Rosario Central derrotó por penales a Barracas y avanzó a las semifinales del Clausura",
-   "resumen": "El Canalla remontó el partido en el Gigante de Arroyito, pero el Guapo igualó sobre el final. En el suplementario no hubo goles y Central se impuso 3-2 en la definición desde los doce pasos.",
-   "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-derroto-por-penales-a-barracas-y-avanzo-a-las-semifinales-del-clausura_617387",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-11-29T11:57:47.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://images-tools.cadena3.com/tools/r/148ab038-9b10-4eb6-a1e7-2018b4d09334.jpg?width=1200&height=740",
-   "revisada": 2
-  },
-  {
-   "id": "44423f155e18",
-   "titulo": "Fútbol libre de riesgos para ver EN VIVO Rosario Central vs. Barracas por Internet",
-   "resumen": "Rosario Central y Barracas juegan desde las 17 en Gigante de Arroyito por los cuartos de final del Torneo Clausura 2026. Cómo ver fútbol libre de riesgos.",
-   "link": "https://www.minutouno.com/deportes/futbol-libre-riesgos-ver-vivo-rosario-central-vs-barracas-internet-n6350509",
-   "fuente": "minutouno.com",
-   "fecha": "2026-11-29T11:57:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.minutouno.com/p/43c8ee1f8a890a5d73fccd2d8af05b6b/adjuntos/150/imagenes/043/664/0043664323/1200x675/smart/gigante-arroyito.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "1acdcfdc7eca",
-   "titulo": "Rosario Central eliminó por penales a Barracas Central y es semifinalista del Torneo Clausura",
-   "resumen": "El \"Canalla\" y el \"Guapo\" igualaron 2-2 en los 90 y no se sacaron ventajas en el alargue, pero el conjunto rosarino se impuso en los penales.",
-   "link": "https://www.minutouno.com/deportes/rosario-central-elimino-penales-barracas-central-y-es-semifinalista-del-torneo-clausura-n6350485",
-   "fuente": "minutouno.com",
-   "fecha": "2026-11-29T11:03:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.minutouno.com/p/2cd66c2ed42f1d176cea69aa2688f89a/adjuntos/150/imagenes/043/803/0043803539/rosario-central-y-barracas-central.png",
-   "revisada": 2
-  },
-  {
-   "id": "af820d72e01c",
-   "titulo": "Todos los datos en la previa al choque entre Rosario Central y Barracas por 4º de final",
-   "resumen": "Los auriazules enfrentan a un rival que siempre los complicó pero al que le ganaron en los útlimos duelos; Pablo Dóvalo dirigirá por 4º vez este encuentro",
-   "link": "https://www.rosario3.com/deportes/todos-los-datos-en-la-previa-al-choque-entre-rosario-central-y-barracas-por-4-de-final-20261127-0025.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-29T11:03:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1795786519141/sites/rosario3/img/2026/11/22/di_maria_central_gimnasia.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9a0ffd63c574",
-   "titulo": "Rosario Central vs. Barracas Central resultados en vivo, H2H y alineaciones",
-   "resumen": "",
-   "link": "https://www.sofascore.com/es-la/football/match/barracas-central-rosario-central/robstnB",
-   "fuente": "Sofascore",
-   "fecha": "2026-11-29T11:00:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "2b83e1df7557",
-   "titulo": "Rosario Central busca las semifinales ante Barracas: hora y TV",
-   "resumen": "El Canalla recibir� al Guapo este domingo desde las 17 en el Gigante de Arroyito. El ganador se medir� en semifinales del Clausura con Boca o Gimnasia de La Plata.",
-   "link": "https://www.mendozapost.com/deportes/rosario-busca-las-semifinales-ante-barracas-central-hora-y-tv/",
-   "fuente": "Mendoza Post",
-   "fecha": "2026-11-29T09:57:49.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.mendozapost.com/files/image/762/762715/6b0bfc29164e4_600_315!.jpg?s=4a5126e7079903fb3743684cb9b69f8f&d=1795948526",
    "revisada": 2
   }
  ]
