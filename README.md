@@ -17,6 +17,8 @@ publicaciones grandes con foto, titular, resumen y el link a la nota en azul.
   5. Guarda todo en `datos/noticias.json` y **manda una notificación** por cada noticia nueva.
 - **La app** revisa cada minuto si hay noticias nuevas. Arriba, los círculos (como las historias
   de Instagram) sirven para ver solo las noticias de un medio.
+- **Buscador:** a la izquierda (en el celu, con la lupa) se busca por palabra, sin importar
+  tildes. Guarda las últimas 8 búsquedas en el dispositivo. A la derecha se filtra por torneo.
 
 ## Notificaciones
 

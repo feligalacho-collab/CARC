@@ -35,6 +35,9 @@
         <h1>Central al Día</h1>
         <span id="estado" class="estado">Cargando…</span>
       </div>
+      <button id="btn-buscar" class="icono-btn solo-movil" type="button" aria-label="Buscar noticias" aria-expanded="false" aria-controls="panel-buscar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      </button>
       <button id="btn-actualizar" class="icono-btn" type="button" aria-label="Buscar noticias nuevas">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
       </button>
@@ -47,11 +50,56 @@
     </div>
   </header>
 
-  <nav id="historias" class="historias" aria-label="Filtrar por medio"></nav>
+  <div class="pagina">
+    <!-- Izquierda: buscador e historial (en el celu se abre con la lupa) -->
+    <aside id="panel-buscar" class="panel panel-izq" aria-label="Buscar noticias">
+      <form id="form-buscar" class="buscador" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="campo-buscar" type="search" placeholder="Buscar noticias de Central" autocomplete="off" enterkeyhint="search" aria-label="Buscar noticias de Central">
+        <button id="btn-limpiar-busqueda" type="button" class="limpiar" aria-label="Borrar búsqueda" hidden>✕</button>
+      </form>
+
+      <section class="tarjeta-panel">
+        <div class="panel-titulo">
+          <h3>Búsquedas recientes</h3>
+          <button id="btn-borrar-historial" type="button" class="link-btn" hidden>Borrar todo</button>
+        </div>
+        <ul id="historial" class="historial"></ul>
+      </section>
+
+      <section class="tarjeta-panel">
+        <h3>Probá buscar</h3>
+        <div id="sugerencias" class="chips"></div>
+      </section>
+
+      <section class="tarjeta-panel solo-movil">
+        <h3>Torneos</h3>
+        <div id="torneos-movil" class="chips"></div>
+      </section>
+    </aside>
+
+    <div class="centro">
+      <nav id="historias" class="historias" aria-label="Filtrar por medio"></nav>
+      <div id="resultados" class="resultados" hidden></div>
+      <main id="contenido" class="feed" aria-live="polite"></main>
+    </div>
+
+    <!-- Derecha: torneos e invitar (solo en pantallas grandes) -->
+    <aside class="panel panel-der" aria-label="Torneos">
+      <section class="tarjeta-panel">
+        <h3>Torneos</h3>
+        <ul id="torneos" class="lista-torneos"></ul>
+      </section>
+      <section class="tarjeta-panel invitar-panel">
+        <img src="qr.svg" alt="Código QR para abrir la app" width="120" height="120">
+        <h3>Sumá canallas 💙💛</h3>
+        <p>Escaneá el código o compartí la app con tus amigos.</p>
+        <button id="btn-invitar-panel" type="button" class="btn primario">Compartir la app</button>
+      </section>
+    </aside>
+  </div>
 
   <button id="pildora-nuevas" class="pildora" type="button" hidden></button>
-
-  <main id="contenido" class="feed" aria-live="polite"></main>
 
   <!-- Cómo activar las notificaciones -->
   <dialog id="dialogo-notificaciones" aria-labelledby="titulo-notificaciones">

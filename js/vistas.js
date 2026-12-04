@@ -84,7 +84,22 @@ const Vistas = (() => {
     }
   }
 
-  function publicacion(n, nueva) {
+  /** Saca tildes y mayúsculas, para buscar "pase" y encontrar "PASÉ". */
+  const normalizar = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+  /** Pinta en amarillo las palabras buscadas (sin importar tildes). */
+  const VARIANTES = { a: '[aáàä]', e: '[eéèë]', i: '[iíìï]', o: '[oóòö]', u: '[uúùü]', n: '[nñ]' };
+  function resaltar(texto, palabras) {
+    const html = esc(texto);
+    const limpias = (palabras || []).filter((p) => p.length > 1 && !/[&<>"';#]/.test(p));
+    if (!limpias.length) return html;
+    const patron = limpias
+      .map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[aeioun]/g, (c) => VARIANTES[c]))
+      .join('|');
+    return html.replace(new RegExp(`(${patron})`, 'gi'), '<mark>$1</mark>');
+  }
+
+  function publicacion(n, nueva, palabras) {
     const a = avatar(n.fuente);
     const etiqueta = n.etiqueta && ETIQUETAS[n.etiqueta];
     const imagen = n.imagen
@@ -118,16 +133,16 @@ const Vistas = (() => {
         </div>
 
         <div class="post-texto">
-          <h2><a href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.titulo)}</a></h2>
-          ${n.resumen ? `<p>${esc(n.resumen)}</p>` : ''}
+          <h2><a href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer">${resaltar(n.titulo, palabras)}</a></h2>
+          ${n.resumen ? `<p>${resaltar(n.resumen, palabras)}</p>` : ''}
           <a class="post-link" href="${urlSegura(n.link)}" target="_blank" rel="noopener noreferrer">${esc(linkVisible(n))}</a>
           <time class="post-fecha" data-fecha-larga="${esc(n.fecha)}">${hace(n.fecha, true)}</time>
         </div>
       </article>`;
   }
 
-  function feed(noticias, { cantidad, nuevas }) {
-    let html = noticias.slice(0, cantidad).map((n) => publicacion(n, nuevas.has(n.id))).join('');
+  function feed(noticias, { cantidad, nuevas, palabras }) {
+    let html = noticias.slice(0, cantidad).map((n) => publicacion(n, nuevas.has(n.id), palabras)).join('');
     if (noticias.length > cantidad) {
       html += `<button type="button" class="btn ver-mas" data-ver-mas>Ver más publicaciones</button>`;
     } else {
@@ -154,6 +169,37 @@ const Vistas = (() => {
       }).join('');
   }
 
+  /** Lista de búsquedas recientes. */
+  function historial(busquedas) {
+    if (!busquedas.length) return '<li class="historial-vacio">Todavía no buscaste nada.</li>';
+    return busquedas.map((b) => `
+      <li>
+        <button type="button" class="historial-item" data-buscar="${esc(b)}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>${esc(b)}</span>
+        </button>
+        <button type="button" class="historial-quitar" data-quitar="${esc(b)}" aria-label="Quitar ${esc(b)}">✕</button>
+      </li>`).join('');
+  }
+
+  /** Chips para tocar y buscar. */
+  function chips(lista, activo, atributo) {
+    return lista.map(([valor, texto]) => `
+      <button type="button" class="chip" ${atributo}="${esc(valor)}" aria-pressed="${activo === valor}">${esc(texto)}</button>`).join('');
+  }
+
+  /** Torneos con la cantidad de noticias de cada uno. */
+  function torneos(noticias, activo) {
+    const conteo = {};
+    noticias.forEach((n) => { if (n.etiqueta) conteo[n.etiqueta] = (conteo[n.etiqueta] || 0) + 1; });
+    const lista = Object.keys(ETIQUETAS).filter((k) => conteo[k]);
+    if (!lista.length) return '<li class="historial-vacio">Sin noticias de torneos esta semana.</li>';
+    return lista.map((k) => `
+      <li><button type="button" class="torneo" data-etiqueta="${esc(k)}" aria-pressed="${activo === k}">
+        <span>${esc(ETIQUETAS[k])}</span><span class="cuenta">${conteo[k]}</span>
+      </button></li>`).join('');
+  }
+
   function cargando() {
     return '<div class="post esqueleto"><div></div><div></div><div></div></div>'.repeat(2);
   }
@@ -162,5 +208,5 @@ const Vistas = (() => {
     return `<div class="vacio"><img src="icono.svg" alt="" width="64" height="64"><h2>${titulo}</h2><p>${texto}</p>${boton}</div>`;
   }
 
-  return { feed, historias, cargando, vacio, hace, esc };
+  return { feed, historias, historial, chips, torneos, cargando, vacio, hace, esc, normalizar };
 })();

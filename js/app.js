@@ -21,7 +21,9 @@
   let datos = null;
   let pendientes = null;
   let nuevas = new Set();
-  let filtro = '';
+  let filtro = '';       // medio elegido en las "historias"
+  let etiqueta = '';     // torneo elegido
+  let busqueda = '';     // lo que se escribió en el buscador
   let cantidad = CONFIG.porPagina;
   let error = false;
   let ultimaRevision = 0;
@@ -108,11 +110,143 @@
       return;
     }
     historias.innerHTML = Vistas.historias(datos.noticias, filtro);
-    const lista = filtro ? datos.noticias.filter((n) => n.fuente === filtro) : datos.noticias;
-    contenido.innerHTML = lista.length
-      ? Vistas.feed(lista, { cantidad, nuevas })
-      : Vistas.vacio('Todavía no hay noticias', 'El robot está buscando. Volvé en unos minutos.');
+    pintarTorneos();
+    const palabras = Vistas.normalizar(busqueda).split(/\s+/).filter(Boolean);
+    const lista = datos.noticias.filter((n) => {
+      if (filtro && n.fuente !== filtro) return false;
+      if (etiqueta && n.etiqueta !== etiqueta) return false;
+      if (!palabras.length) return true;
+      const texto = Vistas.normalizar(`${n.titulo} ${n.resumen} ${n.fuente} ${ETIQUETAS[n.etiqueta] || ''}`);
+      return palabras.every((p) => texto.includes(p));
+    });
+    pintarResultados(lista.length);
+    if (lista.length) {
+      contenido.innerHTML = Vistas.feed(lista, { cantidad, nuevas, palabras });
+    } else if (busqueda || etiqueta || filtro) {
+      contenido.innerHTML = Vistas.vacio('No encontramos noticias',
+        'Probá con otra palabra o sacá los filtros.',
+        '<button type="button" class="btn primario" data-limpiar-filtros>Ver todas las noticias</button>');
+    } else {
+      contenido.innerHTML = Vistas.vacio('Todavía no hay noticias', 'El robot está buscando. Volvé en unos minutos.');
+    }
   }
+
+  /* ---------------------- Buscador, historial y torneos ---------------------- */
+  const CLAVE_HISTORIAL = 'carc.central.busquedas';
+  const SUGERENCIAS = ['Clásico', 'Gigante de Arroyito', 'Refuerzos', 'Lesión', 'Entrenador', 'Hinchas', 'Reserva', 'Copa'];
+  const campo = $('#campo-buscar');
+  const panelBuscar = $('#panel-buscar');
+  const btnBuscar = $('#btn-buscar');
+  const resultados = $('#resultados');
+  let busquedas = [];
+  try { busquedas = JSON.parse(leer(CLAVE_HISTORIAL)) || []; } catch { busquedas = []; }
+
+  function pintarHistorial() {
+    $('#historial').innerHTML = Vistas.historial(busquedas);
+    $('#btn-borrar-historial').hidden = !busquedas.length;
+  }
+  function pintarTorneos() {
+    $('#torneos').innerHTML = Vistas.torneos(datos.noticias, etiqueta);
+    const conNoticias = Object.keys(ETIQUETAS).filter((k) => datos.noticias.some((n) => n.etiqueta === k));
+    $('#torneos-movil').innerHTML = Vistas.chips(conNoticias.map((k) => [k, ETIQUETAS[k]]), etiqueta, 'data-etiqueta');
+  }
+  function pintarResultados(total) {
+    const partes = [];
+    if (busqueda) partes.push(`“${Vistas.esc(busqueda)}”`);
+    if (etiqueta) partes.push(Vistas.esc(ETIQUETAS[etiqueta]));
+    if (filtro) partes.push(Vistas.esc(filtro));
+    resultados.hidden = !partes.length;
+    if (!partes.length) return;
+    resultados.innerHTML = `<span><strong>${total}</strong> ${total === 1 ? 'noticia' : 'noticias'} · ${partes.join(' · ')}</span>
+      <button type="button" class="link-btn" data-limpiar-filtros>Limpiar</button>`;
+  }
+
+  function guardarBusqueda(texto) {
+    const t = texto.trim();
+    if (t.length < 2) return;
+    busquedas = [t, ...busquedas.filter((b) => Vistas.normalizar(b) !== Vistas.normalizar(t))].slice(0, 8);
+    escribir(CLAVE_HISTORIAL, JSON.stringify(busquedas));
+    pintarHistorial();
+  }
+
+  function buscar(texto, { guardar = false, subir = true } = {}) {
+    busqueda = texto.trim();
+    if (campo.value !== texto) campo.value = texto;
+    $('#btn-limpiar-busqueda').hidden = !campo.value;
+    cantidad = CONFIG.porPagina;
+    panelBuscar.classList.toggle('con-texto', !!busqueda);
+    if (guardar) guardarBusqueda(busqueda);
+    if (datos) render();
+    // En el celu, al buscar se esconde el teclado y el historial para ver los resultados.
+    if (guardar && window.matchMedia('(max-width: 999px)').matches) document.activeElement?.blur();
+    if (subir) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  let esperaBusqueda = null;
+  campo.addEventListener('input', () => {
+    clearTimeout(esperaBusqueda);
+    $('#btn-limpiar-busqueda').hidden = !campo.value;
+    esperaBusqueda = setTimeout(() => buscar(campo.value, { subir: false }), 180);
+  });
+  campo.addEventListener('change', () => guardarBusqueda(campo.value));
+  campo.addEventListener('keydown', (e) => { if (e.key === 'Escape') buscar(''); });
+  $('#form-buscar').addEventListener('submit', (e) => {
+    e.preventDefault();
+    clearTimeout(esperaBusqueda);
+    buscar(campo.value, { guardar: true });
+  });
+  $('#btn-limpiar-busqueda').addEventListener('click', () => { buscar(''); campo.focus(); });
+
+  panelBuscar.addEventListener('click', (e) => {
+    const quitar = e.target.closest('[data-quitar]');
+    if (quitar) {
+      busquedas = busquedas.filter((b) => b !== quitar.dataset.quitar);
+      escribir(CLAVE_HISTORIAL, JSON.stringify(busquedas));
+      pintarHistorial();
+      return;
+    }
+    const item = e.target.closest('[data-buscar]');
+    if (item) { buscar(item.dataset.buscar, { guardar: true }); return; }
+    const chip = e.target.closest('[data-etiqueta]');
+    if (chip) elegirTorneo(chip.dataset.etiqueta);
+  });
+  $('#btn-borrar-historial').addEventListener('click', () => {
+    busquedas = [];
+    escribir(CLAVE_HISTORIAL, '[]');
+    pintarHistorial();
+  });
+  $('#torneos').addEventListener('click', (e) => {
+    const t = e.target.closest('[data-etiqueta]');
+    if (t) elegirTorneo(t.dataset.etiqueta);
+  });
+  function elegirTorneo(k) {
+    etiqueta = etiqueta === k ? '' : k;
+    cantidad = CONFIG.porPagina;
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // En el celu y el iPad parado, la lupa abre y cierra el buscador.
+  btnBuscar.addEventListener('click', () => {
+    const abrir = !document.body.classList.contains('buscando');
+    document.body.classList.toggle('buscando', abrir);
+    btnBuscar.setAttribute('aria-expanded', abrir);
+    if (abrir) {
+      window.scrollTo({ top: 0 });
+      campo.focus();
+    }
+  });
+  // En la compu: tecla "/" para ir directo al buscador.
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !/input|textarea/i.test(document.activeElement.tagName) && !document.querySelector('dialog[open]')) {
+      e.preventDefault();
+      if (!document.body.classList.contains('buscando')) btnBuscar.click();
+      campo.focus();
+    }
+  });
+
+  $('#sugerencias').innerHTML = Vistas.chips(SUGERENCIAS.map((s) => [s, s]), null, 'data-buscar');
+  pintarHistorial();
 
   /* ------------------------------ Avisos ------------------------------ */
   const aviso = $('#aviso');
@@ -140,6 +274,10 @@
       render();
       return;
     }
+    if (e.target.closest('[data-limpiar-filtros]')) {
+      limpiarFiltros();
+      return;
+    }
     if (e.target.closest('[data-reintentar]')) {
       revisar({ manual: true });
       return;
@@ -158,6 +296,13 @@
       } catch { /* cancelado */ }
     }
   });
+
+  function limpiarFiltros() {
+    filtro = '';
+    etiqueta = '';
+    buscar('');
+  }
+  resultados.addEventListener('click', (e) => { if (e.target.closest('[data-limpiar-filtros]')) limpiarFiltros(); });
 
   pildora.addEventListener('click', () => {
     if (!pendientes) return;
@@ -199,6 +344,7 @@
     if (e.target === dialogoInvitar) dialogoInvitar.close();
   });
   $('#btn-invitar').addEventListener('click', () => dialogoInvitar.showModal());
+  $('#btn-invitar-panel').addEventListener('click', () => dialogoInvitar.showModal());
 
   async function copiarLink() {
     try {
