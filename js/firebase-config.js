@@ -8,4 +8,11 @@
  *
  * Mientras esté en null, la app funciona igual pero sin usuarios ni chat.
  */
-window.FIREBASE_CONFIG = null;
+window.FIREBASE_CONFIG = {
+  apiKey: 'AIzaSyD4TBpuzmUOtbuebhpUSw55I3x3aqwzxLc',
+  authDomain: 'central-al-dia.firebaseapp.com',
+  projectId: 'central-al-dia',
+  storageBucket: 'central-al-dia.firebasestorage.app',
+  messagingSenderId: '356655912620',
+  appId: '1:356655912620:web:b71b4908cee9e31d69b109',
+};
