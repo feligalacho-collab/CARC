@@ -3,6 +3,9 @@
  * config.js — Ajustes generales de la app.
  */
 const CONFIG = {
+  // Versión de la app. Si en version.txt hay otra, la app se recarga sola con lo nuevo.
+  version: '202612042027',
+
   // De dónde se leen las noticias. El robot de GitHub (scripts/actualizar-noticias.mjs)
   // las guarda en datos/noticias.json de este repositorio y rama.
   repo: 'feligalacho-collab/CARC',

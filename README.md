@@ -49,3 +49,5 @@ datos/noticias.json             Las noticias (se actualiza solo)
 - Si el repositorio pasa 60 días sin cambios, GitHub pausa el robot. Se reactiva desde **Actions**.
 - El escudo es un diseño propio con los colores del club. Para usar el escudo oficial,
   reemplazá `icono.svg` y `icono.png` por la imagen del escudo con esos mismos nombres.
+- **Al cambiar la app:** poner el mismo número nuevo en `version.txt`, en `version` de `js/config.js`
+  y en los `?v=` de `index.html`. Así la app instalada en el inicio se actualiza sola.

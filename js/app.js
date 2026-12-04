@@ -389,6 +389,20 @@
     dialogoInvitar.querySelector('.instalar').scrollIntoView({ block: 'nearest' });
   });
 
+  /* ------------------------- Actualizar la app ------------------------- */
+  // La app instalada en el inicio guarda su propia copia; así se entera si hay una versión nueva.
+  async function revisarVersion() {
+    try {
+      const r = await fetch(`version.txt?t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok) return;
+      const nueva = (await r.text()).trim();
+      if (!/^\d+$/.test(nueva) || nueva === CONFIG.version) return;
+      if (sessionStorage.getItem('carc.central.recargada') === nueva) return; // no recargar en bucle
+      sessionStorage.setItem('carc.central.recargada', nueva);
+      location.replace(`${location.pathname}?v=${nueva}`);
+    } catch { /* sin conexión */ }
+  }
+
   /* ------------------------------ Arranque ------------------------------ */
   try {
     const cache = JSON.parse(leer(CLAVE_CACHE));
@@ -397,10 +411,12 @@
 
   render();
   revisar();
+  revisarVersion();
   if (!leer(CLAVE_BIENVENIDA)) dialogo.showModal();
 
   setInterval(() => { if (!document.hidden) revisar(); }, CONFIG.segundosEntreRevisiones * 1000);
   document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) revisarVersion();
     if (!document.hidden && Date.now() - ultimaRevision > 30000) revisar();
   });
   setInterval(() => {
