@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T13:46:54.946Z",
+ "actualizado": "2026-12-04T14:50:18.610Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 33
+   "cantidad": 37
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
@@ -100,6 +100,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "fe6c59dc42c7",
+   "titulo": "Los titulares de Boca que están observación para la semi ante Rosario Central",
+   "resumen": "La seguidilla de partidos dejó secuelas que Arruabarrena debe analizar para buscar el pase a la final del Torneo Clausura.",
+   "link": "https://www.ole.com.ar/boca-juniors/titulares-boca-observacion-semi-rosario-central_0_q2kKWf82UR.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-04T14:20:41.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/04/qgtVffWN6_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "ce9f76b29cae",
    "titulo": "Rosario Central vs. Boca por las semifinales del Clausura: hora, canal y posibles formaciones",
@@ -277,6 +288,39 @@
    "revisada": 2
   },
   {
+   "id": "951ffc175308",
+   "titulo": "Rosario Central: Ovando y Ávila sufrieron lesiones y están en duda para recibir a Boca",
+   "resumen": "De cara al trascendental cruce frente al equipo xeneize en el Gigante de Arroyito, el cuerpo técnico de Rosario Central evalúa la evolución ...",
+   "link": "https://gnnoticias.com.ar/deportes/rosario-central-ovando-y-avila-sufrieron-lesiones-y-estan-en-duda-para-recibir-a-boca",
+   "fuente": "gnnoticias",
+   "fecha": "2026-12-04T05:49:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.Tes9sGgA7Zw1TJqDDhwbiw&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "4945cbb209e0",
+   "titulo": "Di María vs. Paredes, el duelo de campeones del mundo que engalana la semifinal entre Rosario Central y Boca",
+   "resumen": "El Canalla y el Xeneize se enfrentan en el Gigante de Arroyito por las semifinales del Torneo Clausura 2026. El cruce tendrá el atractivo especial del reencuentro entre Ángel Di María y Leandro Parede ...",
+   "link": "https://www.losprimeros.tv/deportes/di-maria-vs--paredes--el-duelo-de-campeones-del-mundo-que-engalana-la-semifinal-entre-rosario-central-y-boca_a6b12c21921b373160b4ba88d",
+   "fuente": "Los Primeros TV",
+   "fecha": "2026-12-04T05:39:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.losprimeros.tv/api/v1/image/article/6b12c21921b373160b4ba88d/facebook?v=154b5399cbbe835f812420832dc3e27f&s=79ec148acc8cce4209283e09966d94ba",
+   "revisada": 2
+  },
+  {
+   "id": "20276e64bee1",
+   "titulo": "Rosario Central-Boca Juniors: qué dijo la IA sobre la semifinal, cuáles son las claves del partido y en qué momentos podría haber goles",
+   "resumen": "Las predicciones digitales ponen en alerta a los hinchas ante un desenlace dramático que nadie esperaba para este fin de semana.",
+   "link": "https://viapais.com.ar/deportes/boca-bocajuniors-central-rosariocentral-comosaldracentralboca_0_6gKdlJAQIQ.html",
+   "fuente": "Vía País",
+   "fecha": "2026-12-04T05:36:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://viapais.com.ar/images/2026/12/04/J8U8mIh1K4_1200x675.jpg",
+   "revisada": 2
+  },
+  {
    "id": "549bb00f7b31",
    "titulo": "¿Festeja Boca? Las dos figuras de Central que podrían perderse las semifinales contra el Xeneize",
    "resumen": "A dos días de la semifinal en el Gigante de Arroyito, el Canalla podría no contar con dos de sus grandes figuras para el choque contra el Xeneize.",
@@ -332,6 +376,17 @@
    "revisada": 2
   },
   {
+   "id": "3283133d5019",
+   "titulo": "Arruabarrena evalúa preservar a siete titulares de Boca ante Rosario Central",
+   "resumen": "El cuerpo técnico revisará la condición de Facundo Herrera, Lautaro Blanco, Milton Delgado, Santiago Ascacíbar, Tomás Aranda, Miguel Merentiel y Sebastián Villa antes del domingo.",
+   "link": "https://elintransigente.com/2026/12/04/arruabarrena-evalua-preservar-siete-titulares-boca-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T01:40:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rodolfo20Arruabarrena.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "cdfe9eca6350",
    "titulo": "Es defensor central, suma seis goles en el Clausura y está en duda para enfrentar a Boca",
    "resumen": "Gastón Ávila convirtió ante Barracas Central en los cuartos de final y alcanzó a Ángel Di María como máximo goleador de Rosario Central en el torneo.",
@@ -373,6 +428,17 @@
    "fecha": "2026-12-04T00:24:08.000Z",
    "etiqueta": null,
    "imagen": "https://cdn1.eldia.com/122026/1796343446788.webp?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "8769abf5ab1f",
+   "titulo": "Qué variantes tiene Almirón en Rosario Central ante las dudas de Ávila y Ovando",
+   "resumen": "El defensor salió ante Barracas a los 69 minutos por una sobrecarga muscular, mientras Ovando dejó la cancha a los 12 del segundo tiempo por una dolencia en el posterior.",
+   "link": "https://elintransigente.com/2026/12/04/variantes-tiene-almiron-rosario-central-dudas-avila-ovando/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T00:13:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2780,72 +2846,6 @@
    "fecha": "2026-11-29T09:57:49.000Z",
    "etiqueta": null,
    "imagen": "https://www.mendozapost.com/files/image/762/762715/6b0bfc29164e4_600_315!.jpg?s=4a5126e7079903fb3743684cb9b69f8f&d=1795948526",
-   "revisada": 2
-  },
-  {
-   "id": "cad369d92c08",
-   "titulo": "Rosario Central eliminó por penales a Barracas y se metió en las semis del Clausura",
-   "resumen": "El equipo de Jorge Almirón busca dar otro paso hacia el título ante un Guapo que quiere dar el golpe en Arroyito. Seguilo en Olé.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-barracas-partido-cuartos-final-torneo-clausura-2026_0_n0BY7DZvB9.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-29T08:15:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/11/29/obEROVbyH_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ba8bd2932de0",
-   "titulo": "Rosario Central - Barracas Central 2-2, Pen: 3-2",
-   "resumen": "ARGENTINA: Liga Profesional - Clausura - Playoffs - Cuartos de final",
-   "link": "https://www.flashscore.es/partido/futbol/barracas-ctral-hW08cP6J/rosario-central-4QmJ2LNc/",
-   "fuente": "Flashscore.es",
-   "fecha": "2026-11-29T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://static.flashscore.com/res/image/data/hKqVGwgl-hrtZDxQQ-tKzMrM58.png",
-   "revisada": 2
-  },
-  {
-   "id": "6ab805a41fd4",
-   "titulo": "En los penales, Rosario Central venció a Barracas y jugará las semifinales del Clausura",
-   "resumen": "El Canalla empató 2 a 2 en los 120 minutos ante el Guapo y desde los 12 pasos se impuso 3 a 2 en Arroyito. Enfrentará al ganador de Boca y Gimnasia de La Plata.",
-   "link": "https://www.diariopanorama.com/noticia/574534/penales-rosario-central-vencio-barracas-jugara-semifinales-clausura",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-11-29T04:25:53.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/11/29/rosario-central-festejo-574534-204015.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "070d1fffccf5",
-   "titulo": "Rosario Central venció a Barracas Central por penales y se clasificó a las semifinales del Torneo Clausura",
-   "resumen": "El Canalla se medirá ante el Guapo en el Gigante de Arroyito por los cuartos de final. Desde las 17:00, por ESPN Premium ...",
-   "link": "https://www.infobae.com/deportes/2026/11/29/rosario-central-buscara-avanzar-a-las-semifinales-del-torneo-clausura-ante-barracas-hora-tv-y-formaciones/",
-   "fuente": "Infobae",
-   "fecha": "2026-11-29T02:51:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/IPBZG3RUC5EHXEPIAMEOGFSHP4.JPG?auth=3637e856a4cd4fc04e735c4727ad7e8813c3ade8ac8ebf38838fda3a3b172d00&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "9b17631aa3fe",
-   "titulo": "En Central están concentrados, con el regreso de un futbolista después de un largo tiempo",
-   "resumen": "El técnico canalla no les confirmó el equipo a los jugadores. Entre los citados apareció Ávila y también Cantizano, ya recuperado de una lesión de rodilla",
-   "link": "https://www.lacapital.com.ar/ovacion/en-central-estan-concentrados-el-regreso-un-futbolista-despues-un-largo-tiempo-n10294722.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-28T23:48:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/93d810e971d80a805b9d75d21102bf23/adjuntos/203/imagenes/103/559/0103559232/concentra.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "e0374e8fde92",
-   "titulo": "4TOS. DE FINAL – PREVIA VS. ROSARIO CENTRAL",
-   "resumen": "Liga Profesional – Clausura 2026 – 4tos. de FinalRosario Central vs. Barracas – Domingo 29/11 – 17.00Árbitro: Pablo DóvaloEstadio: Gigante de Arroyito, Rosario Partido N° 605 en Primera División (203 G / 156 E / 245 P)Partido N° 10 ante Rosario Central (4 G / 2 E / 3 P)Partido N° 8 en el Gigante de ",
-   "link": "https://www.barracascentral.com/2026/11/28/4tos-de-final-previa-vs-rosario-central/",
-   "fuente": "https://www.barracascentral.com/",
-   "fecha": "2026-11-28T22:04:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.barracascentral.com/wp-content/uploads/2026/11/Placas-Youtube-49.png",
    "revisada": 2
   }
  ]
