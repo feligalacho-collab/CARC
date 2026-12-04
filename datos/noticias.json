@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T06:46:58.056Z",
+ "actualizado": "2026-12-04T08:12:41.731Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 81
+   "cantidad": 80
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   }
  ],
  "noticias": [
@@ -1102,6 +1102,17 @@
    "revisada": 2
   },
   {
+   "id": "aa39cc43454f",
+   "titulo": "River, Independiente, Rosario Central y Boca ya tienen fecha, horario y árbitros para las semis",
+   "resumen": "La Liga Profesional oficializ� la programaci�n de los dos encuentros que se disputar�n el domingo 6 de diciembre y definir�n a los protagonistas de la final. River recibir� a Independiente desde las 19, mientras que Rosario Central enfrentar� a Boca a las 22.",
+   "link": "https://www.launion.digital/deportes/river-independiente-rosario-central-boca-ya-tienen-fecha-horario-arbitros-semis-n247282",
+   "fuente": "La Unión Digital",
+   "fecha": "2026-12-01T18:33:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.launion.digital/2026/12/6b0f136e59ab1.png",
+   "revisada": 2
+  },
+  {
    "id": "bed41529e3bd",
    "titulo": "Asumieron las autoridades de Rosario Central para el período 2026-2030",
    "resumen": "El acto tuvo lugar en la Sede Fundacional.",
@@ -1197,6 +1208,17 @@
    "fecha": "2026-12-01T16:58:23.000Z",
    "etiqueta": null,
    "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gonzalo-Belloso.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "cdd485d1c706",
+   "titulo": "Cuándo se jugarán River vs. Independiente y Rosario Central vs. Boca: días y horarios",
+   "resumen": "Cuándo se jugarán River vs. Independiente y Rosario Central vs. Boca: días y horarios oficiales por las semifinales del Torneo Clausura 2026 en Argentina.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/cuando-jugaran-river-vs-independiente-rosario-central-vs-boca-dias-horarios-2026121135431?outputType=amp",
+   "fuente": "El Destape",
+   "fecha": "2026-12-01T16:57:20.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/112026/1796052992472/dias-horarios-semifinales-boca-river-jpg..jpg?&cw=1600&ch=900&ma=4",
    "revisada": 2
   },
   {
@@ -2670,17 +2692,6 @@
    "fecha": "2026-11-27T12:15:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.rosario3.com/__export/1795778338258/sites/rosario3/img/2026/11/27/grupoekipo-1793907584-4023910922435575877-3265692129_-1-.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "94b7e0cf82d3",
-   "titulo": "La racha perfecta de Central en el Gigante de Arroyito y otros diez datos de la previa de Rosario Central-Barracas Central",
-   "resumen": "El encuentro por los cuartos de final del Torneo Clausura contará con el arbitraje de Pablo Dóvalo, mientras que Silvio Trucco estará en el VAR",
-   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104214/la-racha-perfecta-de-central-en-el-gigante-de-arroyito-y-otros-diez-datos-de-la-previa-de-rosario-central-barracas-central",
-   "fuente": "El Gráfico",
-   "fecha": "2026-11-27T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/ad/41/ad41ae185d01ebfcede4f72583e1311bdf4fe02b.JPG",
    "revisada": 2
   }
  ]
