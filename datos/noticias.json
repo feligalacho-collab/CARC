@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T20:26:40.035Z",
+ "actualizado": "2026-12-04T21:14:54.809Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,28 +78,39 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 92
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 40
+   "cantidad": 42
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 26
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
+  {
+   "id": "c23937b2a0e5",
+   "titulo": "Semifinales River-Independiente y Rosario Central-Boca: hora, TV y cuándo se juega la final del Clausura 2026",
+   "resumen": "El Clausura 2026 entra en su etapa decisiva. Este domingo se conocerán los dos finalistas del torneo en una jornada que tendrá al Monumental y al Gigante de Arroyito como escenarios.",
+   "link": "https://www.lavoz.com.ar/deportes/semifinales-river-independiente-rosario-central-boca-hora-tv-juega-final-clausura-2026_0_iq3vz0e19G.html",
+   "fuente": "La Voz del Interior",
+   "fecha": "2026-12-04T21:08:44.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lavoz.com.ar/2026/11/01/4pXEdEINHy_1300x867.jpg",
+   "revisada": 2
+  },
   {
    "id": "e6d043bdc095",
    "titulo": "Nueva obra de Santiago Garat: “Mi sueño era publicar un libro de cuentos canallas”",
@@ -222,6 +233,17 @@
    "revisada": 2
   },
   {
+   "id": "571f1337030c",
+   "titulo": "Rosario Central podría perder a dos de sus titulares para la semifinal ante Boca",
+   "resumen": "Gastón Ávila terminó con problemas físicos el partido ante Barracas Central y no llegaría al encuentro del domingo.",
+   "link": "https://relatores.com.ar/rosario-central-podria-perder-a-dos-de-sus-titulares-para-la-semifinal-ante-boca.html",
+   "fuente": "Relatores -",
+   "fecha": "2026-12-04T18:22:30.000Z",
+   "etiqueta": null,
+   "imagen": "https://relatores.com.ar/datos/fotos/archivo/2026/12/04/28196/dest.webp",
+   "revisada": 2
+  },
+  {
    "id": "8c45137da4df",
    "titulo": "Milei desembarca en Rosario para mostrar poder territorial libertario rumbo a las elecciones",
    "resumen": "La secretaria general será la figura central del congreso juvenil, en una etapa marcada por los acuerdos provinciales y las conversaciones todavía sin fecha con el macrismo La entrada Milei desembarca en Rosario para mostrar poder territorial libertario rumbo a las elecciones se publicó primero…",
@@ -252,6 +274,17 @@
    "fecha": "2026-12-04T18:17:53.000Z",
    "etiqueta": null,
    "imagen": "https://statics.eleconomista.com.ar/2026/11/6b0d8ac53a0f5.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "37bce1d42950",
+   "titulo": "Boca y su probable formación: Arruabarrena planea repetir el equipo para enfrentar a Rosario Central",
+   "resumen": "Arruabarrena planea repetir el equipo de Boca ante Rosario Central por la semifinal del Clausura. La probable formación, el horario y el árbitro.",
+   "link": "https://www.elonce.com/deportes/arruabarrena-planea-repetir-el-equipo-de-boca-para-enfrentar-a-rosario-central.htm",
+   "fuente": "Elonce.com",
+   "fecha": "2026-12-04T18:09:42.000Z",
+   "etiqueta": null,
+   "imagen": "https://elonce-media.elonce.com/fotos/2026/11/25/m_1795653310_74143.webp",
    "revisada": 2
   },
   {
@@ -442,6 +475,17 @@
    "revisada": 2
   },
   {
+   "id": "692503fcf6f4",
+   "titulo": "Rosario Central pierde dos piezas importantes para el clásico ante Boca Juniors",
+   "resumen": "",
+   "link": "https://lu17.com/contenido/160418/rosario-central-pierde-dos-piezas-importantes-para-el-clasico-ante-boca-juniors",
+   "fuente": "LA17",
+   "fecha": "2026-12-04T15:00:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "705839e193cc",
    "titulo": "Rosario Central, con lesionados y algunas dudas en la previa a la semi ante Boca",
    "resumen": "",
@@ -549,6 +593,28 @@
    "fecha": "2026-12-04T12:44:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.puntal.com.ar/p/90cd889c23a575a607778f14991639da/adjuntos/279/imagenes/001/627/0001627978/1200x675/smart/1796391048603-ow22zfom1_970x660__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "803a388e6b30",
+   "titulo": "Las dos dudas de Almirón en Rosario Central para enfrentar a Boca por las semifinales",
+   "resumen": "El Canalla tiene dos interrogantes en su defensa para recibir al Xeneize este domingo a las 22, ya que Ignacio Ovando y Gastón Ávila arrastran molestias y serán evaluados hasta último momento.",
+   "link": "https://www.diariopopular.com.ar/futbol/las-dos-dudas-almiron-rosario-central-enfrentar-boca-las-semifinales-n932540",
+   "fuente": "Diario Popular",
+   "fecha": "2026-12-04T12:44:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.diariopopular.com.ar/p/2529cb7bbffeea8121c1d5191002accd/adjuntos/143/imagenes/008/268/0008268194/1200x675/smart/rosario-central_3.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a6693b67069a",
+   "titulo": "Boca busca repetir el equipo campeón ante Rosario Central, pero Arruabarrena tiene tres jugadores bajo la lupa",
+   "resumen": "El “Vasco” pretende mantener la formación que conquistó la Copa Argentina frente a Platense. Sin embargo, el desgaste físico de algunos futbolistas podría obligarlo a realizar modificaciones para la s ...",
+   "link": "https://www.lagaceta.com.ar/nota/1165668/deportes/boca-busca-repetir-equipo-campeon-ante-rosario-central-pero-arruabarrena-tiene-tres-jugadores-bajo-lupa.html",
+   "fuente": "LA GACETA",
+   "fecha": "2026-12-04T12:44:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/01/busca-variantes-arruabarrena-podria-ubicar-alan-velasco-como-titular-este-miercoles-copa-argentina-1165144-122440.jpg",
    "revisada": 2
   },
   {
@@ -703,6 +769,17 @@
    "fecha": "2026-12-04T10:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.bing.com/th?id=ONUT.IWF82ba-ZojlKdy8y5KDpA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "d74da3e517ff",
+   "titulo": "La historia de Lautaro Blanco, entre su momento en Boca y su amor por Rosario Central",
+   "resumen": "El lateral se formó en Rosario Central, fue alcanzapelotas en el Gigante de Arroyito durante la Copa Sudamericana 2014 y lleva tatuado el escudo del club.",
+   "link": "https://elintransigente.com/2026/12/04/historia-lautaro-blanco-momento-boca-amor-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T09:44:00.000Z",
+   "etiqueta": "sudamericana",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Lautaro20Blanco.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2769,83 +2846,6 @@
    "fecha": "2026-11-29T23:25:00.000Z",
    "etiqueta": null,
    "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=5A4A27&bg=636F56&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OW5jbUZqWlc1dmRHVXZZWE56WlhSekwwZE9URnBhUjBjd01ERkZNelpMVUM1d2JtY19kejA1TmpBbWFEMHhNRGd3Sm5CaFpEMHhNVGttY0dGa0xYUnZjRDB5T0RZbWNHRmtMV0p2ZEhSdmJUMHlPRFltZEhKcGJUMWhiSEJvWVNabWFYUTlabWxzYkNabWFXeHNRMjlzYjNJOU1EQXdNREF3TURBJm1hcmsteD0wJm1hcmstcGFkPTAmbWFyazY0PWFIUjBjSE02THk5cGJXZHpMbVoxWW04dWRIWXZjeTlyWjNKaGNHZ3ZkR1ZoYlY5c2IyZHZjeTlTYjNOaGNtbHZYME5sYm5SeVlXd3VjRzVuUDNjOU9UWXdKbWc5TVRBNE1DWndZV1E5TVRFNUpuQmhaQzEwYjNBOU1qZzJKbkJoWkMxaWIzUjBiMjA5TWpnMkpuUnlhVzA5WVd4d2FHRW1abWwwUFdacGJHd21abWxzYkVOdmJHOXlQVEF3TURBd01EQXc&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
-   "revisada": 2
-  },
-  {
-   "id": "97b34fd97513",
-   "titulo": "Rosario Central sufrió más de la cuenta pero eliminó a Barracas por penales y se clasificó a las semifinales del Clausura",
-   "resumen": "En el Gigante de Arroyito se impuso desde los doce pasos por 3-2 luego del empate 2-2 en los 120 minutos; el arquero Werner, una de las figuras, atajó los remates de Candia y Porra ",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-sufrio-mas-de-la-cuenta-pero-elimino-a-barracas-por-penales-y-se-clasifico-a-las-nid29112026/",
-   "fuente": "La Nación",
-   "fecha": "2026-11-29T23:23:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/el-festejo-de-axel-werner-luego-de-atajar-uno-de-K3C65EICYRDTJB7CUQR2S4HNSU.JPG?auth=c1aa47c2a74a63e8f93b58355e9711d39370675e0617b25af593394e5a29f35d&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "d10c7caa8050",
-   "titulo": "Vicente Pizarro marcó su penal: Rosario Central logró sufrida clasificación a semis del Clausura de Argentina",
-   "resumen": "Por los cuartos de final del Clausura de Argentina, Vicente Pizarro fue titular y anotó su penal en la tanda en Rosario Central para avanzar a semis.",
-   "link": "https://www.prensafutbol.cl/rosario-central-vicente-pizarro-a-cuartos/",
-   "fuente": "PrensaFútbol",
-   "fecha": "2026-11-29T23:21:10.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdn.prensafutbol.cl/wp-content/uploads/2026/11/rosario-central_clausura_2026_x.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "7be06d85ff04",
-   "titulo": "Seguimiento individual canalla: Werner fue la gran figura en los penales",
-   "resumen": "El rendimiento de los jugadores de Central que eliminaron por penales a Barracas, por los cuartos de final del torneo Clausura",
-   "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-werner-fue-la-gran-figura-en-los-penales-20261129-0030.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-29T23:15:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1795994063096/sites/rosario3/img/2026/11/29/werner_central_barracas.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "673035e68b14",
-   "titulo": "Rosario Central eliminó a Barracas por penales y es semifinalista del Clausura",
-   "resumen": "En un durísimo cruce en Arroyito, el Canalla igualó 2 a 2 con el Guapo en los 90', se mantuvo el resultado en el alargue y logró imponerse en los doce pasos para avanzar de ronda en el certamen.",
-   "link": "https://www.diariopopular.com.ar/futbol/rosario-central-elimino-barracas-penales-y-es-semifinalista-del-clausura-n931695",
-   "fuente": "Diario Popular",
-   "fecha": "2026-11-29T23:10:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.diariopopular.com.ar/p/b3592cf93bccdfb9761607c11e363693/adjuntos/143/imagenes/008/267/0008267352/1200x675/smart/image.png",
-   "revisada": 2
-  },
-  {
-   "id": "a99aef6fd031",
-   "titulo": "Así quedó el cuadro de los playoffs del Torneo Clausura 2026: Boca se sumó a River, Independiente y Rosario Central y están definidas las semifinales",
-   "resumen": "El Xeneize derrotó por 1-0 en el alargue a Gimnasia La Plata en la Bombonera y visitará al Canalla en el Gigante de Arroyito.El Millonario recibirá al Rojo en el Monumental en busca del otro boleto para la gran final del sábado 12 de diciembre en La Plata.",
-   "link": "https://www.clarin.com/deportes/quedo-cuadro-playoffs-torneo-clausura-2026-central-sumo-river-independiente-espera-rival-semifinales_0_EeQovIg1hx.html",
-   "fuente": "Clarin.com",
-   "fecha": "2026-11-29T23:08:50.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/img/2026/11/30/G6Uj8WeAM_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9c182733bbb6",
-   "titulo": "Rosario Central venció por penales a Barracas Central y va con Boca en semifinales",
-   "resumen": "El equipo de Ángel Di María empató 2-2 con Barracas Central, con tiempo suplementario incluido, y se impuso 3-2 en la definición por penales para quedar entre los cuatro mejores del torneo Clausura, instancia en la que se cruzará con Boca Juniors como local.",
-   "link": "https://deportv.gob.ar/futbol/rosario-central-vencio-penales-barracas-central-boca-semifinales-nid:19341",
-   "fuente": "DeporTV",
-   "fecha": "2026-11-29T23:08:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://deportv.gob.ar/thumbs/advf/imagenes/2026/11/6b0d722e9a288_450.webp",
-   "revisada": 2
-  },
-  {
-   "id": "916422b235bc",
-   "titulo": "La tanda de penales completa entre Rosario Central y Barracas",
-   "resumen": "<p>Créditos: ESPN.</p>",
-   "link": "https://www.ole.com.ar/futbol-primera/tanda-penales-completa-rosario-central-barracas_3_WoIFZGzDlV.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-29T23:06:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/KFRpgfuM/poster.jpg?width=1920",
    "revisada": 2
   }
  ]
