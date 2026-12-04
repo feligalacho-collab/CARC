@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T04:56:32.667Z",
+ "actualizado": "2026-12-04T05:50:37.775Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 35
+   "cantidad": 33
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
@@ -1047,6 +1047,17 @@
    "revisada": 2
   },
   {
+   "id": "6d34c4779b03",
+   "titulo": "Facundo Tello dirigirá por tercera vez a Boca ante Rosario Central: el historial",
+   "resumen": "Los dos antecedentes entre Boca y Rosario Central con Tello terminaron igualados: 0-0 en la Bombonera, en 2018, y 1-1 en Rosario, en 2025.",
+   "link": "https://elintransigente.com/2026/12/01/facundo-tello-dirigira-tercera-vez-boca-rosario-central-historial/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-01T19:26:13.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2021/05/1576259014_151200_1576259072_noticia_normal.jpg?fit=1200%2C675&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "dac84ef4688c",
    "titulo": "La reacción de Boca luego de que le rechazaran el pedido para postergar un día el partido contra Central",
    "resumen": "La AFA finalmente confirmó que el choque entre Canallas y Xeneizes será el domingo a las 22.",
@@ -1175,6 +1186,17 @@
    "fecha": "2026-12-01T16:58:23.000Z",
    "etiqueta": null,
    "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gonzalo-Belloso.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "667d334e97dc",
+   "titulo": "Boca, perjudicado: Día y hora confirmados la semi vs. Rosario Central por el Clausura",
+   "resumen": "La Liga Profesional fijó el partido para las 22 en el Gigante de Arroyito, cuatro días después de la final de la Copa Argentina ante Platense.",
+   "link": "https://elintransigente.com/2026/12/01/boca-perjudicado-dia-hora-confirmados-semi-vs-rosario-central-clausura/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-01T16:57:06.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca20vs.20Central201.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2530,6 +2552,17 @@
    "revisada": 2
   },
   {
+   "id": "9b17631aa3fe",
+   "titulo": "En Central están concentrados, con el regreso de un futbolista después de un largo tiempo",
+   "resumen": "El técnico canalla no les confirmó el equipo a los jugadores. Entre los citados apareció Ávila y también Cantizano, ya recuperado de una lesión de rodilla",
+   "link": "https://www.lacapital.com.ar/ovacion/en-central-estan-concentrados-el-regreso-un-futbolista-despues-un-largo-tiempo-n10294722.html",
+   "fuente": "La Capital",
+   "fecha": "2026-11-28T23:48:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/93d810e971d80a805b9d75d21102bf23/adjuntos/203/imagenes/103/559/0103559232/concentra.jpeg",
+   "revisada": 2
+  },
+  {
    "id": "fcf49fdb68ba",
    "titulo": "Central y su fiesta de local: el cotillón que más cotiza en cada partido en el Gigante",
    "resumen": "El Canalla logró la diferencia jugando en Arroyito y tiene una nueva chance de demostrarlo, nada menos que en la búsqueda del pase a la semifinal",
@@ -2582,6 +2615,17 @@
    "fecha": "2026-11-27T23:11:58.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/11/27/CYE329V___2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a0ac6e351f72",
+   "titulo": "Rosario Central enfrenta a Barracas Central: sus números como local en el Clausura",
+   "resumen": "El equipo de Jorge Almirón suma 11 partidos invicto, con nueve victorias y dos empates, y buscará el pase a semifinales en el Gigante de Arroyito.",
+   "link": "https://elintransigente.com/2026/11/27/rosario-central-enfrenta-barracas-central-numeros-como-local-clausura/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-11-27T20:41:26.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/C381ngel20Di20MarC3ADa-1.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
