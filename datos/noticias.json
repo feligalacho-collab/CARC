@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T05:50:37.775Z",
+ "actualizado": "2026-12-04T06:46:58.056Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 33
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "noticias": [
@@ -274,6 +274,17 @@
    "fecha": "2026-12-03T16:00:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://www.bing.com/th?id=ONUT.D1oh7BdlEy9lAFkiRC17Iw&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "e1bb1688525c",
+   "titulo": "Central espera por dos piezas claves para recibir a Boca",
+   "resumen": "Rosario Central ultima detalles para recibir a Boca el domingo por la noche en el Gigante de Arroyito. Con la zaga central al límite desde lo físico, Jorge Almirón analiza distintas alternativas y esp ...",
+   "link": "https://www.eldia.com/deportes/central-espera-por-dos-piezas-claves-para-recibir-a-boca-deportes_1796364052",
+   "fuente": "El Día",
+   "fecha": "2026-12-03T16:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn1.eldia.com/122026/1796364806460.jpg?&cw=1200&ch=630",
    "revisada": 2
   },
   {
