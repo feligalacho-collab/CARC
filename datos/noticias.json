@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T17:05:34.168Z",
+ "actualizado": "2026-12-05T17:49:32.135Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "aa195ff18b63",
+   "titulo": "El 11 de Boca con una pieza clave en duda para la semifinal ante Rosario Central",
+   "resumen": "Arruabarrena terminará de definir el equipo el mismo domingo. La idea es repetir, pero sin arriesgar a ninguno.",
+   "link": "https://www.ole.com.ar/boca-juniors/boca-formacion-semifinal-rosario-central_0_oFeQe6JhKL.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T17:07:58.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/11/18/zxoz677jY_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "219145d155f9",
+   "titulo": "Una sola duda: el probable equipo de Boca vs. Rosario Central",
+   "resumen": "El DT empieza a delinear el equipo para buscar una nueva definición.",
+   "link": "https://planetabj.com/noticias/una-sola-duda-el-probable-equipo-de-boca-vs.-rosario-central-aincx0w97Mvb/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-05T17:03:45.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.planetabj.com/prod/images/original/2a7d92762fb9-vasco-41.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "32b1117cdcf0",
+   "titulo": "Santiago Garat presenta su nueva obra: “Mi sueño era publicar un libro de cuentos canallas”",
+   "resumen": "El periodista y escritor rosarino lanza “De mi vida vos sos la alegría” compilado de textos atravesados por su pasión por Rosario Central Se presenta el martes 8 en la Sede Fundacional del club",
+   "link": "https://www.conclusion.com.ar/la-ciudad/santiago-garat-presenta-su-nueva-obra-mi-sueno-era-publicar-un-libro-de-cuentos-canallas/12/2026/",
+   "fuente": "Diario Digital Conclusión",
+   "fecha": "2026-12-05T16:51:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/santiago-garat.jpg",
+   "revisada": 2
+  },
   {
    "id": "5ddc10aa834a",
    "titulo": "Arruabarrena repetiría la formación ante Rosario Central por las semifinales del Torneo Clausura",
@@ -283,6 +316,39 @@
    "revisada": 2
   },
   {
+   "id": "a9a1edc726c5",
+   "titulo": "La única duda de Arruabarrena en Boca para enfrentar a Rosario Central",
+   "resumen": "El Xeneize buscará otro boleto decisivo este domingo, aunque Lautaro Blanco arrastra una sobrecarga muscular y será evaluado.",
+   "link": "https://www.lmneuquen.com/deportes/la-unica-duda-arruabarrena-boca-enfrentar-rosario-central-n1263912",
+   "fuente": "LMNeuquén",
+   "fecha": "2026-12-05T09:25:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lmneuquen.com/p/3571ecef9c5c152741828bb9895f47e0/adjuntos/195/imagenes/008/453/0008453680/1200x675/smart/arruabarrena-herrera-portada.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "cfba851b05a4",
+   "titulo": "¿Hay o no hay pasillo para Boca en el Gigante de Arroyito?: la postura de Rosario Central",
+   "resumen": "Boca visitará a Rosario Central por una de las semifinales del torneo Clausura de la Liga Profesional. ¿El Canalla le hará el pasillo de campeón?",
+   "link": "https://www.diariouno.com.ar/ovacion/futbol/hay-o-no-hay-pasillo-boca-el-gigante-arroyito-la-postura-rosario-central-n1623071",
+   "fuente": "Diario UNO",
+   "fecha": "2026-12-05T09:05:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.diariouno.com.ar/p/7981630ddbf2ade9b54cc6c87e12277f/adjuntos/298/imagenes/009/857/0009857997/1200x675/smart/boca-campeon.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e1957544a3dd",
+   "titulo": "Boca vs. Rosario Central por el Torneo Clausura 2026: hora, formaciones y cómo ver",
+   "resumen": "El Xeneize visita al Canalla en busca de una nueva final.",
+   "link": "https://planetabj.com/noticias/boca-vs.-rosario-central-por-el-torneo-clausura-2026-hora-formaciones-y-como-ver-aoahZ6M8gFAY/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-05T09:05:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.planetabj.com/prod/images/original/05deb4732b61-boca-central.jpg",
+   "revisada": 2
+  },
+  {
    "id": "5b7fd16ef728",
    "titulo": "Leandro Paredes y Ángel Di María, una amistad que se pondrá en pausa porque ambos buscan un lugar en la final",
    "resumen": "Los campeones del mundo en Qatar comparten una gran amistad y hasta proyectan formar una dupla técnica cuando se retiren. Este domingo, sin embargo, estarán enfrentados en el Gigante de Arroyito: serán los líderes de Boca y Rosario Central en la pelea por el título del Clausura.",
@@ -291,6 +357,17 @@
    "fecha": "2026-12-05T09:00:05.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.clarin.com/img/2025/09/14/TiZF1XPws_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "07be3ae9b454",
+   "titulo": "Lautaro Blanco se sinceró por el partido ante Rosario Central: \"En lo personal, es duro\"",
+   "resumen": "Lautaro Blanco es uno de los pilares de Boca en este segundo semestre del 2026. El lateral izquierdo lleva tres temporadas en el club y conquistó los primeros tres títulos de su carrera en el último ...",
+   "link": "https://planetabj.com/noticias/lautaro-blanco-se-sincero-por-el-partido-ante-rosario-central-en-lo-personal-es-duro-anTtt2j9xV93/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-05T08:47:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.planetabj.com/prod/images/original/e791eae44552-blanco.jpg",
    "revisada": 2
   },
   {
@@ -2780,84 +2857,6 @@
    "fecha": "2026-12-01T18:33:00.000Z",
    "etiqueta": null,
    "imagen": "https://statics.launion.digital/2026/12/6b0f136e59ab1.png",
-   "revisada": 2
-  },
-  {
-   "id": "d23ef317ab43",
-   "titulo": "Asunción de autoridades 2026-2030 de Rosario Central",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=4-GuUrncb5g",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-01T18:25:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://i.ytimg.com/vi/4-GuUrncb5g/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "bed41529e3bd",
-   "titulo": "Asumieron las autoridades de Rosario Central para el período 2026-2030",
-   "resumen": "El acto tuvo lugar en la Sede Fundacional.",
-   "link": "https://rosariocentral.com/noticia/asumieron-las-autoridades-de-rosario-central-para-el-periodo-2026-2030/",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-01T18:15:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/IMG_1258.jpg-scaled.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "bf83ce4d5c42",
-   "titulo": "El bahiense Tello dirigirá la semifinal entre Rosario Central y Boca",
-   "resumen": "La AFA confirmó las designaciones arbitrales para los dos encuentros que definirán a los finalistas del Torneo Clausura. Hernán Mastrángelo estará a cargo del duelo entre River e Independiente.",
-   "link": "https://www.labrujula24.com/notas/2026/12/01/el-bahiense-facundo-tello-dirigira-la-semifinal-entre-rosario-central-y-boca-n533627/",
-   "fuente": "La Brújula 24",
-   "fecha": "2026-12-01T18:06:29.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.labrujula24.com/wp-content/uploads/2026/12/f399b119-5613-4683-92b2-8b76dc01c72d-1000x600.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "33ee8b937ade",
-   "titulo": "River, Independiente, Rosario Central y Boca ya tienen horarios confirmados para las semifinales del Clausura",
-   "resumen": "La Liga Profesional programó ambos encuentros para el domingo 6 de diciembre, tras las diferencias surgidas por el calendario deportivo. La Liga Profesional de Fútbol confirmó los días, horarios y árbitros de las semifinales del Torneo Clausura 2026. River enfrentará a Independiente en el Monumental",
-   "link": "https://diarioneuquino.com.ar/river-independiente-rosario-central-y-boca-ya-tienen-horarios-confirmados-para-las-semifinales-del-clausura/",
-   "fuente": "Diario Neuquino",
-   "fecha": "2026-12-01T17:45:42.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://diarioneuquino.com.ar/wp-content/uploads/2026/12/semi.png",
-   "revisada": 2
-  },
-  {
-   "id": "5f7f6d8399b4",
-   "titulo": "Árbitros confirmados para River-Independiente y Rosario Central-Boca",
-   "resumen": "River vs. Independiente y Rosario Central vs. Boca ya tienen designadas las ternas para ambos partidos que se jugar&aacute;n el domingo 6.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/arbitros-confirmados-para-las-semifinales-del-torneo-clausura-id773719.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-01T17:44:42.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/01/1008792/arbitros-confirmados-para-las-semifinales_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "96912ecffbd6",
-   "titulo": "River-Independiente y Rosario Central-Boca: confirmaron los horarios de las semifinales",
-   "resumen": "",
-   "link": "https://www.radiopopularsanluis.com.ar/pasion-deportiva/river-independiente-y-rosario-central-boca-confirmaron-los-horarios-de-las-semifinales.htm",
-   "fuente": "Radio Popular San Luis",
-   "fecha": "2026-12-01T17:40:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "1e3a5fd1d45b",
-   "titulo": "¿Cuándo juega Boca? Antes de enfrentar a Rosario Central, define la Copa Argentina ante Platense",
-   "resumen": " El equipo de Rodolfo Arruabarrena tendrá una semana de definiciones: este miércoles disputará la final de la Copa Argentina frente a Platense y el domingo 6 de diciembre visitará a Rosario Central por las semifinales del torneo. Horarios, posibles formaciones y árbitros.",
-   "link": "https://laopinionaustral.com.ar/argentina/cuando-juega-boca-antes-de-enfrentar-a-rosario-central-define-la-copa-argentina-ante-platense-738677.html",
-   "fuente": "La Opinión Austral",
-   "fecha": "2026-12-01T17:23:40.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://laopinionaustral.com.ar/media/uploads/2026/12/rodolfo-arruabarrena-buscara-su-tercer-titulo-OG.jpg",
    "revisada": 2
   }
  ]
