@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T23:09:25.763Z",
+ "actualizado": "2026-12-05T23:47:36.244Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "ESPN",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 7
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 47
+   "cantidad": 46
   },
   {
    "fuente": "Google Noticias",
@@ -107,6 +107,39 @@
  ],
  "noticias": [
   {
+   "id": "0631caef5370",
+   "titulo": "La TV y streaming del domingo: River vs. Independiente y Rosario Central vs. Boca, corre Colapinto y polo en Palermo",
+   "resumen": "Fútbol internacional, rugby, voleibol y NFL completan la actividad deportiva del cierre del fin de semana disponible a través de las pantallas",
+   "link": "https://www.lanacion.com.ar/deportes/la-tv-y-streaming-del-domingo-river-vs-independiente-y-rosario-central-vs-boca-corre-colapinto-y-nid05122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-05T23:19:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/river-plate-independiente-rosario-central-y-boca-RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "4e57f07e9cdd",
+   "titulo": "Las semifinales del Clausura, con algo de lógica",
+   "resumen": "Tras muchas sorpresas en el fútbol argentino, en este final de 2026 llegaron Boca, River y Central, los tres mejores planteles. Y el Rojo con su historia.",
+   "link": "https://www.ole.com.ar/opinion/lassemifinalesdelclausuraconalgodelogica_0_W1uYFhO8AX.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T23:17:14.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/p1bWI4-3G_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "bd811b4f29bf",
+   "titulo": "Franco Ibarra: el motor en la mitad de cancha y líder silencioso de Rosario Central",
+   "resumen": "Lejos de los grandes flashes, el volante de 25 años es una pieza clave y fundamental en el equipo de Almirón que chocará ante Boca.",
+   "link": "https://www.ole.com.ar/rosario-central/franco-ibarra-rosario-central-lider-silencioso-canalla-boca-torneo-clausura_0_cGkwPSWuhq.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T23:09:55.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/SnmuxCxth_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "8fed495bb374",
    "titulo": "La ley del ex: los nueve protagonistas de la semi Boca - Central que tienen pasado en el rival",
    "resumen": "Tanto en el Canalla como en el Xeneize hay varios personajes con antecedes en la vereda de enfrente.",
@@ -115,6 +148,28 @@
    "fecha": "2026-12-05T22:40:18.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/05/JbJvhlB6M_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "c5f2b3a39728",
+   "titulo": "Panorama auriazul: Central contra Boca, a todo o nada",
+   "resumen": "Este domingo desde las 22 se cruzan los dos mejores equipos del año. El ganador irá la semana que viene a La Plata en busca del título. El Canalla jugará la segunda semifinal de manera consecutiva. Televisan Espn Premium y TNT Sports Premium La entrada Panorama auriazul: Central contra Boca, a…",
+   "link": "https://elciudadanoweb.com/panorama-auriazul-central-contra-boca-a-todo-o-nada/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-05T22:24:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc4-scaled.webp",
+   "revisada": 2
+  },
+  {
+   "id": "f4f39b283a2a",
+   "titulo": "Panorama auriazul: Central, la mejor cantera del año",
+   "resumen": "Las inferiores de AFA lograron quedarse con el primer puesto, además el Canalla logró el título en quinta división (2008). Es el primer gran éxito de la coordinación Ferrari-Falaschi La entrada Panorama auriazul: Central, la mejor cantera del año se publicó primero en El Ciudadano .",
+   "link": "https://elciudadanoweb.com/panorama-auriazul-central-la-mejor-cantera-del-ano/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-05T22:19:08.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/juvenilesrc.webp",
    "revisada": 2
   },
   {
@@ -415,6 +470,17 @@
    "revisada": 2
   },
   {
+   "id": "f42d861687be",
+   "titulo": "Boca confirmó los convocados ante Rosario Central: la duda de Arruabarrena para la semifinal y quiénes quedaron afuera de la lista",
+   "resumen": "El Xeneize visitará al Canalla este domingo a las 22 por un lugar en la final del Torneo Clausura 2026. Se define el campeonato del fútbol argentino.",
+   "link": "https://www.canal26.com/deportes/2026/12/05/boca-confirmo-los-convocados-ante-rosario-central-la-duda-de-arruabarrena-para-la-semifinal-y-quienes-quedaron-afuera-de-la-lista/",
+   "fuente": "Canal 26",
+   "fecha": "2026-12-05T15:42:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.canal26.com/resizer/v2/E2AIIZWW4FASHOJXAUE4NLQUUE.webp?auth=a8d1eabb27e59b43410296896b27bbf4fa6f8177332c62643109058daa28313d&height=630&width=1200&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
    "id": "e1dd7491b050",
    "titulo": "Rosario Central vs Boca Juniors: pronóstico, consejos y cuotas | Liga Profesional Argentina",
    "resumen": "Pronósticos RápidosFecha y hora:domingo, 6 de diciembre de 2026, 22:00 (hora argentina)Competición:Liga Profesional, Clausura 2026, semifinal a partido únicoEstadio:Gigante de Arroyito, RosarioTV:ESPN Premium y TNT SportsÁrbitro:Facundo TelloCuotas 1X2 en Jugabet:Rosario Central 3.04 | Empate 3.11 |",
@@ -423,6 +489,17 @@
    "fecha": "2026-12-05T15:33:09.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.mundodeportivo.com/us/apuestas-latam/arg/thumbor/jHpu0wFHFeNf7Q9NUoGGzOuQC-Q=/1200x630/smart/filters:format(jpeg)/https%3A%2F%2Fmundodeportivo-media.n10.xyz%2Fapuestas-arg%2F2026%2F12%2FRosario-Central-vs-Boca-Juniors.png",
+   "revisada": 2
+  },
+  {
+   "id": "5ab591852d91",
+   "titulo": "Boca y Central, una final anticipada que promete tensión, fútbol y un Gigante de Arroyito que será una caldera",
+   "resumen": "Boca y Rosario protagonizarán un duelo decisivo en Arroyito. El Xeneize llega con favoritismo mediático, pero el Canalla tiene argumentos para dar el golpe.",
+   "link": "https://www.losandes.com.ar/deportes/boca-y-central-una-final-anticipada-que-promete-tension-futbol-y-un-gigante-arroyito-que-sera-una-caldera-n6016861",
+   "fuente": "Los Andes",
+   "fecha": "2026-12-05T15:10:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.losandes.com.ar/p/8bf80343c424a7fb4506ffe01ccd412a/adjuntos/368/imagenes/100/773/0100773475/1200x675/smart/rosario.jpg",
    "revisada": 2
   },
   {
@@ -2779,83 +2856,6 @@
    "fecha": "2026-12-03T04:28:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/03/boca-festejo-copa-argentina-ante-platense-ya-piensa-semifinal-clausura-1165437-092520.png",
-   "revisada": 2
-  },
-  {
-   "id": "0a9a09cd666a",
-   "titulo": "La ambición no lo deja festejar: la contundente bajada de línea de Paredes al plantel de Boca tras la conquista de la Copa Argentina",
-   "resumen": "El capitán brindó una asistencia en el segundo tanto en el triunfo frente a Platense. Y avisó que el equipo irá por más ante Rosario Central por la semifinal del Clausura",
-   "link": "https://www.infobae.com/deportes/2026/12/03/la-ambicion-no-lo-deja-festejar-la-contundente-bajada-de-linea-de-paredes-al-plantel-de-boca-tras-la-conquista-de-la-copa-argentina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-03T02:47:07.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.infobae.com/resizer/v2/4EHZXB5N6BFSBOAB7XEI2GYI6E.jfif?auth=4fd11f73fb299df8f47c82266282c5030e815f9573c9130e32d685507eb7c80e&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "9e2c618f633b",
-   "titulo": "Arruabarrena, el DT del tricampeón: \"Boca se trata de ganar\"",
-   "resumen": "El técnico destacó el apetito de su equipo, pero fue prudente y en conferencia ya pidió pensar en Central. \"Quiero que los jugadores hagan historia. La están haciendo\", expresó.",
-   "link": "https://www.ole.com.ar/futbol-primera/boca-copa-argentina-arruabarrena_0_YzXyuR5TVc.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-03T02:18:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/03/HMKE4Y0pG_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4e0e5d0faa71",
-   "titulo": "Boca va por su cuarto título del 2026: cuándo juega la semifinal del Torneo Clausura ante Rosario Central",
-   "resumen": "Tras conquistar la Copa Argentina, el equipo que dirige Rodolfo “El Vasco” Arruabarrena tendrá apenas cuatro días de descanso antes de afrontar otro partido decisivo.",
-   "link": "https://www.canal26.com/deportes/2026/12/03/boca-va-por-su-cuarto-titulo-del-2026-cuando-juega-la-semifinal-del-torneo-clausura-ante-rosario-central/",
-   "fuente": "Canal26",
-   "fecha": "2026-12-03T01:28:38.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.canal26.com/resizer/v2/RB2VVDWQX5B6JKDARQIEQV6JIQ.jpeg?auth=7413b51aea93432fa2a55d6dcb8dac42c3fa8a3b720b311b3787b32da49f1944&height=630&width=1200&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "d087c74c57fa",
-   "titulo": "Arranca la Semana del Fútbol Rosarino 2026 con la presencia de grandes profesionales",
-   "resumen": "El evento de fútbol se realiza desde este jueves al martes feriado en las instalaciones de Newell’s, Rosario Central y Club del Gran Rosario",
-   "link": "https://www.lacapital.com.ar/ovacion/arranca-la-semana-del-futbol-rosarino-2026-la-presencia-grandes-profesionales-n10295483.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-03T01:20:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/e3ce693d152f8a32514f9fc1e2223d30/adjuntos/203/imagenes/103/567/0103567784/1200x675/smart/image-2026-12-02t213132771.png",
-   "revisada": 2
-  },
-  {
-   "id": "8b7b9b38ecea",
-   "titulo": "Tras ganarle a Platense, Boca Juniors sacó boleto para la Recopa de Campeones, el triangular que tendrá un llamativo sistema de puntos",
-   "resumen": "Esta nueva copa nacional tiene clasificados a Rosario Central y Estudiantes de La Plata",
-   "link": "https://www.infobae.com/deportes/2026/12/03/tras-ganarle-a-platense-boca-juniors-saco-boleto-para-la-recopa-de-campeones-el-triangular-que-tendra-un-llamativo-sistema-de-puntos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-03T01:16:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/GR4PAZV6DJHPDH3UQV7UTSPQ6E.JPG?auth=04f7cd208fb7d67ea699b45d152da0bc5b7a0283b054d327e9bc1b23dacbbb03&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "6a068e2b6837",
-   "titulo": "Boca indomable: alzó la Copa Argentina y ahora enfrentará a Central por la semifinal del Clausura",
-   "resumen": "El Xeneize goleó 3 a 0 a Platense en la final jugada en Santiago del Estero y el domingo visitará a Central en un partidazo que promete muchísimo",
-   "link": "https://www.lacapital.com.ar/ovacion/boca-indomable-alzo-la-copa-argentina-y-ahora-enfrentara-central-la-semifinal-del-clausura-n10295485.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-03T01:16:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.lacapital.com.ar/p/66418a45dde882f95d4480678a0b83c7/adjuntos/203/imagenes/103/567/0103567796/bbcc.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "76ed922191a2",
-   "titulo": "Recopa de Campeones: con Boca, cuándo se juega y los tres clasificados confirmados",
-   "resumen": "El Xeneize derrotó a Platense, se consagró campeón de la Copa Argentina y aseguró su lugar en este nuevo certamen, en el que enfrentará a Estudiantes y Rosario Central.",
-   "link": "https://www.ole.com.ar/futbol-primera/recopa-campeones-boca-estudiantes-central-juega-clasificados_0_7bWDr6agyP.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-03T01:05:57.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.ole.com.ar/images/2026/12/03/_k3GEpEM7_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
