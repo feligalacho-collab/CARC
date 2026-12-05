@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T14:53:56.125Z",
+ "actualizado": "2026-12-05T15:30:32.657Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 41
+   "cantidad": 42
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "dccf4e4b8862",
+   "titulo": "El Vasco espera y no desespera en Boca: la duda que debe resolver para visitar a Rosario Central",
+   "resumen": "El DT definir&aacute; en el entrenamiento de esta tarde si arriesga a Lautaro Blanco, al l&iacute;mite en lo fisico. Si no juega, las posibilidades para su reemplazo se reparten entre Ayrton Costa y Malcom Braida. ",
+   "link": "https://www.tycsports.com/boca-juniors/boca-duda-rodolfo-arruabarrena-lautaro-blanco-ayrton-costa-malcom-braida-semifinal-rosario-central-id774275.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-05T15:06:48.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/05/1009696/rodolfo-arruabarrena_862x485.webp?v=1",
+   "revisada": 2
+  },
   {
    "id": "16ddc4551114",
    "titulo": "Horario del partido River vs. Independiente por las semifinales del Torneo Clausura 2026",
@@ -250,6 +261,17 @@
    "revisada": 2
   },
   {
+   "id": "4eed79b1ab4a",
+   "titulo": "Boca hoy: se acerca Francisco Álvarez y la formación para visitar a Rosario Central",
+   "resumen": "Todas las novedades del Xeneize de este sábado 5 de diciembre, el día previo a enfrentar al Canalla por la semifinal del Clausura. Todo lo que el hincha de Boca tiene que saber este sábado 5 de diciem ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/boca-hoy-se-acerca-francisco-%C3%A1lvarez-y-la-formaci%C3%B3n-para-visitar-a-rosario-central/ar-AA2iVlt3",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-05T06:50:32.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.ZAnUjjAh9ukiXlHk5vA7FA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "b89255837e0a",
    "titulo": "Las dos dudas del Vasco Arruabarrena en Boca para la semifinal contra Rosario Central",
    "resumen": "Rodolfo \"Vasco\" Arruabarrena cuenta con dos dudas para el once titular de Boca ante Rosario Central para la semifinal del Clausura en el Gigante Arroyito.",
@@ -261,6 +283,28 @@
    "revisada": 2
   },
   {
+   "id": "0b63e03aaac4",
+   "titulo": "La única duda del Vasco en Boca para visitar a Rosario Central",
+   "resumen": "El DT definirá en el entrenamiento de esta tarde si arriesga a Lautaro Blanco, al límite en lo fisico. Si no juega, las posibilidades para su reemplazo se reparten entre Ayrton Costa y Malcom Braida.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-duda-rodolfo-arruabarrena-lautaro-blanco-ayrton-costa-malcom-braida-semifinal-rosario-central-id774275.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-05T04:22:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/05/1009696/rodolfo-arruabarrena_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "fefd3a83344e",
+   "titulo": "Rosario Central y Boca definen en Arroyito el segundo pasaje a la final del Clausura",
+   "resumen": "El antecedente inmediato entre ambos equipos tuvo lugar el 14 de septiembre de 2025, en el marco de la octava fecha del Torneo Clausura de esa temporada. Aquel duelo, también disputado en Rosario, ...",
+   "link": "https://weblavoz.com.ar/secciones/deportes/159684-rosario-central-y-boca-definen-en-arroyito-el-segundo-pasaje-a-la-final-del-clausura",
+   "fuente": "La Voz del Neuquén",
+   "fecha": "2026-12-05T04:16:00.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "bc836937c1c9",
    "titulo": "Boca hoy: dos jugadores llegan con lo justo ante Rosario Central, las nuevas camisetas 2027 y River llamó a Cristian Medina",
    "resumen": "El Vasco quiere poner lo mejor que tiene contra el Canalla y hay dos futbolistas que llegan con lo justo desde lo físico. Se trata de Lautaro Blanco y Milton Delgado, que fueron titulares en la final ...",
@@ -269,6 +313,17 @@
    "fecha": "2026-12-05T04:11:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.planetabj.com/prod/images/original/ae2307dd7023-foto-dividida.png",
+   "revisada": 2
+  },
+  {
+   "id": "83ddc8a8870e",
+   "titulo": "Atención River: Se reveló cuánto pide Rosario Central por Franco Ibarra",
+   "resumen": "La dirigencia de River aún no consultó por el mediocampista, mientras el club rosarino mantiene su postura y no prevé modificar el precio de salida.",
+   "link": "https://elintransigente.com/2026/12/05/atencion-river-revelo-cuanto-pide-rosario-central-franco-ibarra/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T04:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/image-108.webp?fit=1200%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2801,61 +2856,6 @@
    "fecha": "2026-12-01T16:44:16.000Z",
    "etiqueta": "liga",
    "imagen": "https://lanumero12.com.ar/storage/2026/12/Boca-vs-Rosario-Central-11226.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8f6020888433",
-   "titulo": "Gonzalo Belloso asumió su segundo mandato como presidente de Rosario Central hasta 2030",
-   "resumen": "La asunci&oacute;n de las autoridades se realiz&oacute; este martes 1 de diciembre ",
-   "link": "https://rosario.mitelefe.com/deportes/gonzalo-belloso-asumio-su-segundo-mandato-como-presidente-de-rosario-central-hasta-2030-pid2573568",
-   "fuente": "Telefe Rosario",
-   "fecha": "2026-12-01T16:33:12.000Z",
-   "etiqueta": null,
-   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-01-133141-6b0ef6c889ed0.png",
-   "revisada": 2
-  },
-  {
-   "id": "702f063292dd",
-   "titulo": "Boca está en semifinales: cuándo juega contra Rosario Central y dónde será el partido",
-   "resumen": "Tras eliminar a Gimnasia en el alargue, el Xeneize ya tiene d�a, horario y sede confirmados para visitar al Canalla en un partido �nico que definir� a uno de los finalistas del certamen. En la jornada que tambi�n se jugar� River-Independiente.",
-   "link": "https://www.quepasasalta.com.ar/tiro-libre/boca-esta-en-semifinales-cuando-juega-contra-rosario-central-y-donde-sera-el-partido/",
-   "fuente": "Que Pasa Salta",
-   "fecha": "2026-12-01T16:24:46.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.quepasasalta.com.ar/files/image/306/306380/6b0ef3d79a03b_600_315!.jpg?s=b223bf3ef290a4e98d11c87b37df820b&d=1796142322",
-   "revisada": 2
-  },
-  {
-   "id": "235379873abd",
-   "titulo": "Belloso: \"Nos comprometemos a seguir haciendo a Central todos los días un poco más grande\"",
-   "resumen": "El presidente canalla inició su segundo mandato junto a Carolina Cristinziano y remarcó: \"Tuvimos tan buena gestión que no tuvimos oposición\"",
-   "link": "https://www.lacapital.com.ar/ovacion/belloso-nos-comprometemos-seguir-haciendo-central-todos-los-dias-un-poco-mas-grande-n10295197.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-01T16:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/2f432cd32c226c2ac0657a35b158a5e9/adjuntos/203/imagenes/103/564/0103564752/belloso-central-presidente.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8adec60cf797",
-   "titulo": "Gonzalo Belloso reasumió como presidente de Rosario Central hasta 2030",
-   "resumen": "El dirigente continuará al frente del club junto a la lista Raza Canalla, que fue proclamada sin oposición. Durante el acto en la sede fundacional, agradeció el acompañamiento recibido y repasó los…",
-   "link": "https://rtsmedios.com.ar/gonzalo-belloso-reasumio-como-presidente-de-rosario-central-hasta-2030/",
-   "fuente": "RTS Medios",
-   "fecha": "2026-12-01T16:08:03.000Z",
-   "etiqueta": null,
-   "imagen": "https://rtsmedios.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-01-130621.png",
-   "revisada": 2
-  },
-  {
-   "id": "2dd35dc34eda",
-   "titulo": "Alarma en Rosario Central antes del cruce con Boca: los centrales titulares serán evaluados hasta último minuto",
-   "resumen": "Ignacio Ovando y Gastón Ávila salieron reemplazados en el partido frente a Barracas Central y la continuidad desde el arranque de ambos hoy es un interrogante.",
-   "link": "https://www.ole.com.ar/previews-mode/1796168137/CTbYrBftMZ.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-01T15:36:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.pPDkSXqToMD5geCKniNznw&pid=News&w=800&h=800&c=7",
    "revisada": 2
   }
  ]
