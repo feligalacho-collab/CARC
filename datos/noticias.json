@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T22:27:44.608Z",
+ "actualizado": "2026-12-05T23:09:25.763Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Olé",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8fed495bb374",
+   "titulo": "La ley del ex: los nueve protagonistas de la semi Boca - Central que tienen pasado en el rival",
+   "resumen": "Tanto en el Canalla como en el Xeneize hay varios personajes con antecedes en la vereda de enfrente.",
+   "link": "https://www.ole.com.ar/boca-juniors/boca-juniors-rosario-central-torneo-clausura-semifinal_0_mBNaVtnrzZ.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T22:40:18.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/JbJvhlB6M_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "7cdf99f17afa",
    "titulo": "Problemas para Almirón: la lluvia de tocados en Rosario Central para recibir a Boca",
@@ -434,6 +445,39 @@
    "fecha": "2026-12-05T14:47:17.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-correa-seria-titular-en-las-semifinales-del-L5RGGCAY5FGHNDGEVDKTESMPOY.jpg?auth=6ddab7857513f2c3de6fd9cf2ec07616d0cdad6b684e98acbe2a253f469c09c0&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "2678eb768a64",
+   "titulo": "Boca confirmó la lista de convocados para el partido ante Rosario Central",
+   "resumen": "El equipo de Rodolfo Arruabarrena visita este domingo a Rosario Central desde las 22 en el Gigante de Arroyito. Lautaro Blanco es duda por una sobrecarga muscular.",
+   "link": "https://eltribunodejujuy.com/deportes/2026-12-5-19-19-0-boca-confirmo-la-lista-de-convocados-para-el-partido-ante-rosario-central",
+   "fuente": "El Tribuno de Jujuy",
+   "fecha": "2026-12-05T14:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://uscdn.eltribunodejujuy.com/122026/1796510234247.jpg?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "298be0bbc060",
+   "titulo": "Rosario Central vs. Boca por las semifinales del Torneo Clausura: horario, TV y posibles formaciones",
+   "resumen": "El Canalla recibirá al Xeneize este domingo, con un lugar en la final en juego. El equipo de Arruabarrena llega tras conquistar la Copa Argentina.",
+   "link": "https://www.ambito.com/deportes/rosario-central-vs-boca-las-semifinales-del-torneo-clausura-horario-tv-y-posibles-formaciones-n6352972",
+   "fuente": "Ámbito Financiero",
+   "fecha": "2026-12-05T14:41:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.ambito.com/p/de457ef8d08825378817b0006f4d602a/adjuntos/239/imagenes/043/818/0043818296/1200x675/smart/rosario-central-boca.png",
+   "revisada": 2
+  },
+  {
+   "id": "9a437ec42cf4",
+   "titulo": "Arruabarrena definió la lista de convocados de Boca Juniors para la semifinal ante Rosario Central",
+   "resumen": "El entrenador del “Xeneize” decidió convocar a 25 futbolistas para visitar al elenco “canalla” este domingo en el Gigante de Arroyito, donde buscará acceder a una nueva final por otro título en el sem ...",
+   "link": "https://www.directvsports.com/futbol/arruabarrena-definio-la-lista-de-convocados-de-boca-juniors-para-la-semifinal-ante-rosario-central-20261205-0026.html",
+   "fuente": "DSPORTS",
+   "fecha": "2026-12-05T14:39:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.9hO3k3MOEr9kXIdesd6NJQ&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -2812,50 +2856,6 @@
    "fecha": "2026-12-03T01:05:57.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://www.ole.com.ar/images/2026/12/03/_k3GEpEM7_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0c4b82fb8143",
-   "titulo": "Antes de enfrentar a Central, Boca le ganó a Platense en Santiago del Estero y es el campeón de la Copa Arg...",
-   "resumen": "El equipo de Rodolfo Arruabarrena se impuso 3 a 0 ante el de Martín Palermo gracias a los goles de Sebastián Villa, Alan Velasco y Adam Bareiro. Así consiguió su segundo título en menos de dos semanas, tras la coronación en la Copa Sudamericana. Mientras celebra, el Xeneize quiere más y va por el Ca",
-   "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-03T00:44:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796256919491/sites/rosario3/img/2026/12/02/boca.jpg_928314586.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c1556423e334",
-   "titulo": "Palermo: del emotivo reencuentro con el Vasco Arruabarrena al beso a Paredes",
-   "resumen": "El entrenador de Boca y su par de Platense protagonizaron un sentido momento. También se saludó con el volante central. Mirá los videos.",
-   "link": "https://www.ole.com.ar/copa-argentina/vasco-arruabarrena-boca-platense-martin-palermo_0_3E6b1DzZW8.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-02T23:07:50.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/03/h4pEbeNdA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9bd18f228fa5",
-   "titulo": "Central: Ovando y Ávila están bajo análisis permanente, con chances de quedarse afuera",
-   "resumen": "Los integrantes de la zaga central titular canalla son las grandes dudas que tiene Almirón de cara al partido ante Boca por la semi del torneo Clausura",
-   "link": "https://www.lacapital.com.ar/ovacion/central-ovando-y-avila-estan-analisis-permanente-chances-quedarse-afuera-n10295465.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-02T22:51:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/668268fe8fde83f7cacf1d2e8faf6d52/adjuntos/203/imagenes/103/567/0103567494/1200x675/smart/zaga.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "107cf1888ae8",
-   "titulo": "Belloso dio más detalles del predio de Rosario Central en Funes: buscan sumar pileta y una nueva sede social",
-   "resumen": "El presidente canalla ratificó el acuerdo por 30 años y explicó que el principal objetivo será captar jóvenes talentos, sin descartar espacios para los socios.",
-   "link": "https://infofunes.com.ar/deportes/belloso-dio-mas-detalles-del-predio-de-rosario-central-en-funes--buscan-sumar-pileta-y-una-nueva-sede-social_a6b10298c59d8ba7b5a317c7f",
-   "fuente": "InfoFunes",
-   "fecha": "2026-12-02T20:45:58.000Z",
-   "etiqueta": null,
-   "imagen": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b10298c59d8ba7b5a317c7f/facebook?v=889dc81c3f2d312d11811ee70525d7b6&s=ec06d638e6ef64c8ccd00ca3da69e6ae",
    "revisada": 2
   }
  ]
