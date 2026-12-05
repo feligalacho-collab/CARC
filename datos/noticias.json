@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T15:30:32.657Z",
+ "actualizado": "2026-12-05T16:17:22.125Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 42
+   "cantidad": 43
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "e1dd7491b050",
+   "titulo": "Rosario Central vs Boca Juniors: pronóstico, consejos y cuotas | Liga Profesional Argentina",
+   "resumen": "Pronósticos RápidosFecha y hora:domingo, 6 de diciembre de 2026, 22:00 (hora argentina)Competición:Liga Profesional, Clausura 2026, semifinal a partido únicoEstadio:Gigante de Arroyito, RosarioTV:ESPN Premium y TNT SportsÁrbitro:Facundo TelloCuotas 1X2 en Jugabet:Rosario Central 3.04 | Empate 3.11 |",
+   "link": "https://www.mundodeportivo.com/us/apuestas-latam/arg/los-pronosticos/rosario-central-vs-boca-juniors-pronostico-consejos-y-cuotas-liga-profesional-argentina-06-12-26/",
+   "fuente": "Mundo Deportivo",
+   "fecha": "2026-12-05T15:33:09.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.mundodeportivo.com/us/apuestas-latam/arg/thumbor/jHpu0wFHFeNf7Q9NUoGGzOuQC-Q=/1200x630/smart/filters:format(jpeg)/https%3A%2F%2Fmundodeportivo-media.n10.xyz%2Fapuestas-arg%2F2026%2F12%2FRosario-Central-vs-Boca-Juniors.png",
+   "revisada": 2
+  },
   {
    "id": "dccf4e4b8862",
    "titulo": "El Vasco espera y no desespera en Boca: la duda que debe resolver para visitar a Rosario Central",
@@ -261,6 +272,28 @@
    "revisada": 2
   },
   {
+   "id": "3f6f9caf7415",
+   "titulo": "La probable alineación de Boca para enfrentar a Rosario Central por la semifinal del Torneo Clausura",
+   "resumen": "Tras coronarse campeón de la Copa Argentina, el Xeneize visitará al Canalla con la misión de llegar a una nueva final.",
+   "link": "https://bolavip.com/ar/boca/la-probable-alineacion-de-boca-para-enfrentar-a-rosario-central-por-la-semifinal-del-torneo-clausura",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-05T07:55:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/05124606/Rodolfo-Arruabarrena-1200x740.webp",
+   "revisada": 2
+  },
+  {
+   "id": "d4e442ea6d1e",
+   "titulo": "La duda de último momento que tiene Arruabarrena en Boca para la semifinal ante Rosario Central",
+   "resumen": "El entrenador espera por la evolución física de Lautaro Blanco, quien llega con una sobrecarga muscular y podría perderse el partido en el Gigante de Arroyito.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/05/la-duda-de-ultimo-momento-que-tiene-arruabarrena-en-boca-para-la-semifinal-ante-rosario-central/",
+   "fuente": "Todo Noticias",
+   "fecha": "2026-12-05T07:49:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://tn.com.ar/resizer/v2/rodolfo-arruabarrena-ultima-detalles-para-la-semifinal-ante-rosario-central-foto-igbocajrs-FERV6W3GCVEHLNALPKSVJ3W6K4.jpg?auth=1dc2fc58f547055685205b7216bbc936ed04f2fa0afff424e127dce20e88f7ce&width=1023",
+   "revisada": 2
+  },
+  {
    "id": "4eed79b1ab4a",
    "titulo": "Boca hoy: se acerca Francisco Álvarez y la formación para visitar a Rosario Central",
    "resumen": "Todas las novedades del Xeneize de este sábado 5 de diciembre, el día previo a enfrentar al Canalla por la semifinal del Clausura. Todo lo que el hincha de Boca tiene que saber este sábado 5 de diciem ...",
@@ -280,6 +313,28 @@
    "fecha": "2026-12-05T06:41:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796479792783/540-jpg..jpg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
+   "id": "85ad183cac21",
+   "titulo": "Boca visita a Rosario Central: las dudas en la defensa que pueden cambiar el partido",
+   "resumen": "Gastón Ávila y Ignacio Ovando arrastran molestias y Jorge Almirón esperará hasta último momento para definir la zaga de Rosario Central ante Boca, el domingo 6 de diciembre.",
+   "link": "https://elintransigente.com/2026/12/05/boca-visita-rosario-central-dudas-defensa-pueden-cambiar-partido/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T04:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2023/04/Boca-Central-4.jpg?fit=1210%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "9ab2ab3832e2",
+   "titulo": "Los 11 del Vasco: La formación titular de Boca vs. Rosario Central con una duda",
+   "resumen": "El entrenador planea repetir el equipo que venció a Platense en la Copa Argentina, aunque Lautaro Blanco está al límite y será evaluado antes del partido.",
+   "link": "https://elintransigente.com/2026/12/05/11-vasco-formacion-titular-boca-vs-rosario-central-duda/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T04:45:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/02/web-4-1.png?fit=1200%2C680&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -533,6 +588,17 @@
    "fecha": "2026-12-04T22:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/05/alta/2234711.webp",
+   "revisada": 2
+  },
+  {
+   "id": "c05c3eab72e4",
+   "titulo": "Dónde y a qué hora ver Rosario Central vs. Boca Juniors de Carlos Palacios por la Liga de Argentina",
+   "resumen": "El equipo de Palacios y Williams Alarcón se miden este domingo en las semifinales del Clausura.",
+   "link": "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-rosario-central-vs-boca-juniors-de-carlos-palacios-por-la-liga-de-argentina/",
+   "fuente": "La Tercera",
+   "fecha": "2026-12-04T21:46:46.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.latercera.com/resizer/v2/WENTSK4REZE3VK3QPVRZMH4K7E.jpg?auth=461e1e29430bb5232f6a86327e42bdb93cea23e47b72f6453b0b9fc50b461f2b&height=630&width=1200&smart=true",
    "revisada": 2
   },
   {
@@ -2453,6 +2519,17 @@
    "revisada": 2
   },
   {
+   "id": "2dd35dc34eda",
+   "titulo": "Alarma en Rosario Central antes del cruce con Boca: los centrales titulares serán evaluados hasta último minuto",
+   "resumen": "Ignacio Ovando y Gastón Ávila salieron reemplazados en el partido frente a Barracas Central y la continuidad desde el arranque de ambos hoy es un interrogante.",
+   "link": "https://www.ole.com.ar/futbol-primera/rosario-central-ovando-di-maria-avila-boca-semi-finales_0_CTbYrBftMZ.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-01T23:36:26.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/09/26/uU6-muAHa_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "0541302f8118",
    "titulo": "Cómo ve la IA el cruce entre Rosario Central y Boca por las semis del Clausura 2026",
    "resumen": "La predicción asignó a Boca un 37% de probabilidades de ganar y señaló a Leandro Paredes como figura del partido, antes del cruce en Arroyito.",
@@ -2780,82 +2857,6 @@
    "fecha": "2026-12-01T17:03:08.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/11/12/RVJsgP2CD_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "63cc7a9d76e6",
-   "titulo": "Gonzalo Belloso asumió su segundo mandato como presidente de Rosario Central",
-   "resumen": "El líder de la agrupación Raza acanalla continuará al frente del club por cuatro años más luego de que no se presentará oposición a dicha lista La nueva comisión brindó una conferencia en la Sede Fundacional en donde agradecieron el acompañamiento recibido y repasó los resultados de su gestión",
-   "link": "https://www.conclusion.com.ar/deportes/gonzalo-belloso-asumio-su-segundo-mandato-como-presidente-de-rosario-central/12/2026/",
-   "fuente": "Diario Digital Conclusión",
-   "fecha": "2026-12-01T16:58:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gonzalo-Belloso.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cdd485d1c706",
-   "titulo": "Cuándo se jugarán River vs. Independiente y Rosario Central vs. Boca: días y horarios",
-   "resumen": "Cuándo se jugarán River vs. Independiente y Rosario Central vs. Boca: días y horarios oficiales por las semifinales del Torneo Clausura 2026 en Argentina.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/cuando-jugaran-river-vs-independiente-rosario-central-vs-boca-dias-horarios-2026121135431?outputType=amp",
-   "fuente": "El Destape",
-   "fecha": "2026-12-01T16:57:20.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/112026/1796052992472/dias-horarios-semifinales-boca-river-jpg..jpg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "667d334e97dc",
-   "titulo": "Boca, perjudicado: Día y hora confirmados la semi vs. Rosario Central por el Clausura",
-   "resumen": "La Liga Profesional fijó el partido para las 22 en el Gigante de Arroyito, cuatro días después de la final de la Copa Argentina ante Platense.",
-   "link": "https://elintransigente.com/2026/12/01/boca-perjudicado-dia-hora-confirmados-semi-vs-rosario-central-clausura/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-01T16:57:06.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca20vs.20Central201.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "7fbfac8e08e3",
-   "titulo": "Ahora sí, Central y Boca tienen semifinal confirmada en Arroyito, en medio de un tironeo por la fecha y el ...",
-   "resumen": "El partido finalmente se jugará el domingo a partir de las 22. El Canalla será local en el Gigante por mejor clasificación. También fue oficializado el árbitro. Ese mismo día, pero a las 19, chocarán River e Independiente en el Monumental para definir al primer finalista",
-   "link": "https://www.rosario3.com/deportes/ahora-si-central-y-boca-tienen-semifinal-confirmada-en-arroyito-en-medio-de-un-tironeo-por-el-dia-y-el-descanso-20261201-0001.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-01T16:50:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796117649176/sites/rosario3/img/2026/12/01/image_-_2026-12-01t063338_299.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f46d120a3504",
-   "titulo": "Gonzalo Belloso asumió un nuevo mandato en Rosario Central y adelantó su objetivo: “Entregar el club totalmente saneado”",
-   "resumen": "El presidente de Rosario Central inició un nuevo período de cuatro años al frente de la institución. Tras ser proclamada la lista oficialista Raza Canalla, sin oposición electoral, habló sobre la continuidad de su gestión, las obras en el Gigante de Arroyito y el futuro económico del club.",
-   "link": "https://www.infocielo.com/santa-fe/gonzalo-belloso-asumio-un-nuevo-mandato-en-rosario-central-y-adelanto-su-objetivo-entregar-el-club-totalmente-saneado",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-01T16:45:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261201-WA0007.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ad6be780a613",
-   "titulo": "Cuándo se juegan las semifinales del Torneo Clausura: River vs. Independiente y Rosario Central vs. Boca",
-   "resumen": "La Asociación del Fútbol Argentino (AFA) anunció que los partidos se disputarán el próximo fin de semana en el mismo día, pero en horarios diferentes",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-se-juegan-las-semifinales-del-torneo-clausura-river-vs-independiente-y-rosario-central-vs-nid01122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-01T16:45:08.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://resizer.glanacion.com/resizer/v2/RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&smart=true&width=2000&height=1333"
-  },
-  {
-   "id": "d3ec8903e363",
-   "titulo": "Oficial: día y horario para Boca vs. Rosario Central por la semifinal del Clausura",
-   "resumen": "La Liga Profesional definió la programación de la semifinal entre Boca y Rosario Central tras el pedido de postergación del Xeneize.",
-   "link": "https://lanumero12.com.ar/oficial-dia-horario-boca-vs-rosario-central/",
-   "fuente": "La Número 12",
-   "fecha": "2026-12-01T16:44:16.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://lanumero12.com.ar/storage/2026/12/Boca-vs-Rosario-Central-11226.jpg",
    "revisada": 2
   }
  ]
