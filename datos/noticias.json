@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T06:33:22.293Z",
+ "actualizado": "2026-12-05T07:49:08.480Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -136,7 +136,7 @@
    "fuente": "ESPN Argentina",
    "fecha": "2026-12-04T23:53:00.000Z",
    "etiqueta": "liga",
-   "imagen": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.VBw8dr4iH-Bk3IZHWyCkFA&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -184,6 +184,17 @@
    "revisada": 2
   },
   {
+   "id": "e2c04ef5c02c",
+   "titulo": "Confirmado: Rosario Central le hará el pasillo a Boca en la semifinal del Clausura",
+   "resumen": "El “Canalla” recibirá al equipo de Rodolfo Arruabarrena este domingo desde las 22, en su primera presentación después de conquistar la Copa Argentina. Pese a que no está obligado por reglamento, el conjunto rosarino decidió homenajear al “Xeneize”, que consiguió su tercer título de la temporada.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/confirmado--rosario-central-le-hara-el-pasillo-a-boca-en-la-semifinal-del-clausura_a6b1343bb4654c51ef3000143",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-04T23:03:10.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b1343bb4654c51ef3000143/facebook?v=07bf2a717453e7d007ed01ed86df198b&s=78da363ec18e21ec93b814e661b4bee9",
+   "revisada": 2
+  },
+  {
    "id": "4c830c1da53b",
    "titulo": "Rosario Central vs. Boca: historial, quién ganó más veces y cómo salieron los últimos enfrentamientos",
    "resumen": "El Xeneize y el Canalla se enfrentan por las semifinales del Torneo Clausura 2026. Cómo está el historial entre ambos equipos y cuáles son los antecedentes más recientes.",
@@ -192,6 +203,17 @@
    "fecha": "2026-12-04T23:01:58.000Z",
    "etiqueta": null,
    "imagen": "https://www.clarin.com/img/2026/12/04/IGY6IVH41_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5da2ba2b0eca",
+   "titulo": "Rosario Central sobre hacerle el pasillo de campeón a Boca: qué establece el reglamento",
+   "resumen": "El Canalla recibiría al Xeneize este domingo en el Gigante de Arroyito, por las semifinales del Torneo Clausura. Aunque no está obligado por la normativa al jugar como local, existe predisposición para reconocer al equipo de Rodolfo Arruabarrena tras su consagración en la Copa Argentina.",
+   "link": "https://misionesonline.net/2026/12/04/rosario-central-pasillo-de-campeon-a-boca/",
+   "fuente": "MisionesOnline",
+   "fecha": "2026-12-04T22:46:14.000Z",
+   "etiqueta": null,
+   "imagen": "https://static.misionesonline.news/wp-content/uploads/2026/12/Boca-Central.png",
    "revisada": 2
   },
   {
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-01T00:13:39.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/11/30/JfN4udInc_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "115a89e0aa27",
-   "titulo": "Boca y Rosario Central definen el día de sus semifinales en el Torneo Clausura 2026",
-   "resumen": "Boca desea jugar el lunes para tener más descanso tras la final de la Copa Argentina, mientras Rosario Central prefiere el domingo.",
-   "link": "https://www.cadena3.com/noticia/deportes/boca-y-rosario-central-definen-el-dia-de-sus-semifinales-en-el-torneo-clausura-2026_618040",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-11-30T21:35:59.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://images-tools.cadena3.com/tools/r/a1ae3dea-377b-4060-b89e-7c7e82f32330.jpg?width=1200&height=592",
-   "revisada": 2
-  },
-  {
-   "id": "11d2a0f4a3fc",
-   "titulo": "Semifinales definidas: River recibirá a Independiente y Rosario Central chocará con Boca",
-   "resumen": "Tras cerrarse los cuartos de final este domingo, la Liga Profesional definió los duelos a partido único para el fin de semana del 5 y 6 de diciembre en el Monumental y el Gigante de Arroyito. La gran final se jugará el sábado 12 en el Estadio Único de La Plata",
-   "link": "https://www.alertadigital.ar/noticias/2026/11/30/183993-semifinales-definidas-river-recibira-a-independiente-y-rosario-central-chocara-con-boca",
-   "fuente": "Alerta Digital",
-   "fecha": "2026-11-30T21:00:02.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn4.alertadigital.ar/s4/2026/11/30/alertadigital/images/29/82/298293_4d9da7011f0ce3b697787adeea161e60852506c105575d2d4234bc1c8e0a218c/lg.webp?_v=v3-22",
    "revisada": 2
   }
  ]
