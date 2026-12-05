@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T16:17:22.125Z",
+ "actualizado": "2026-12-05T17:05:34.168Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "5ddc10aa834a",
+   "titulo": "Arruabarrena repetiría la formación ante Rosario Central por las semifinales del Torneo Clausura",
+   "resumen": "La única duda es Lautaro Blanco, con sobrecarga muscular aunque será evaluado en Ezeiza.",
+   "link": "https://noticiasargentinas.com/deportes/arruabarrena-repetiria-la-formacion-ante-rosario-central-por-las-semifinales-del-torneo-clausura_a6b1435d5201e707c671519b1",
+   "fuente": "Agencia Noticias Argentinas",
+   "fecha": "2026-12-05T16:31:58.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b1435d5201e707c671519b1/facebook?v=5751a1c4b0db16e9bc764bb6c304afbb&s=d63827c2690b150a1c704ddc9519f502",
+   "revisada": 2
+  },
   {
    "id": "e1dd7491b050",
    "titulo": "Rosario Central vs Boca Juniors: pronóstico, consejos y cuotas | Liga Profesional Argentina",
@@ -236,6 +247,17 @@
    "fecha": "2026-12-05T13:05:48.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/04/ylNBP33ZJ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "19beb5da515f",
+   "titulo": "Torneo Clausura: Boca, que va por la quíntuple corona, visita a Rosario Central por un lugar en la final",
+   "resumen": "El encuentro será este domingo a partir de las 22 en el Gigante de Arroyito.",
+   "link": "https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89",
+   "fuente": "Agencia Noticias Argentinas",
+   "fecha": "2026-12-05T13:01:03.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b13fed0201e707c67136b89/facebook?v=bf70c457986364f6cbd0bc11ac874ffa&s=fcb90f5c692c17ba62595768d22c50a4",
    "revisada": 2
   },
   {
@@ -2836,27 +2858,6 @@
    "fecha": "2026-12-01T17:23:40.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://laopinionaustral.com.ar/media/uploads/2026/12/rodolfo-arruabarrena-buscara-su-tercer-titulo-OG.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "922d3355627a",
-   "titulo": "Se confirmó el cronograma de las semifinales del Torneo Clausura entre River Plate-Independiente y Rosario Central-Boca Juniors: días, horarios y árbitros",
-   "resumen": "La Liga Profesional de Fútbol anunció que las llaves se disputarán el domingo 6 de diciembre. El Millonario recibirá al Rojo desde las 19 en el Monumental y el Xeneize visitará al Canalla a partir de las 22",
-   "link": "https://www.infobae.com/deportes/2026/12/01/se-confirmo-el-cronograma-de-las-semifinales-del-torneo-clausura-entre-river-plate-independiente-y-rosario-central-boca-juniors-dias-horarios-y-arbitros/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-01T17:20:08.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/TJJPRGOKONAFVBKVEVW5JZ7M6E.jpg?auth=8b7132458b54ac0d3bc76f5c631f2501f8dfb11b99bd048ddc37a0a21c9be930&smart=true&width=1920&height=1080"
-  },
-  {
-   "id": "7fe4ad90d293",
-   "titulo": "La reacción de Boca ante la negativa para jugar un día después vs. Rosario Central",
-   "resumen": "La LPF confirmó la semifinal para el domingo a las 22 en el Gigante de Arroyito.",
-   "link": "https://www.ole.com.ar/boca-juniors/reaccion-boca-negativa-afa-pedido-jugar-dia-despues-rosario-central_0_cy8nDCsym4.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-01T17:03:08.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/11/12/RVJsgP2CD_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
