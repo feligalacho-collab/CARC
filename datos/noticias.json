@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T00:38:06.794Z",
+ "actualizado": "2026-12-05T02:05:54.747Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 26
   },
   {
    "fuente": "Google Noticias",
@@ -115,6 +115,17 @@
    "fecha": "2026-12-04T23:53:00.000Z",
    "etiqueta": "liga",
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "b96c3e8ba2af",
+   "titulo": "La decisión de Rosario Central que puede marcar la previa del duelo ante Boca en Arroyito",
+   "resumen": "El Canalla recibiría al Xeneize este domingo en el Gigante de Arroyito, en un partido decisivo por el torneo Clausura. Desde Rosario aseguran que existe predisposición para reconocer al equipo de Rodolfo Arruabarrena por su reciente consagración en la Copa Argentina.",
+   "link": "https://www.infocielo.com/santa-fe/la-decision-de-rosario-central-que-puede-marcar-la-previa-del-duelo-ante-boca-en-arroyito",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-04T23:25:55.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261204-WA0028.jpg",
    "revisada": 2
   },
   {
@@ -582,6 +593,17 @@
    "revisada": 2
   },
   {
+   "id": "47c1280538cb",
+   "titulo": "Rosario Central le haría un pasillo de honor a Boca tras su consagración en la Copa Argentina",
+   "resumen": "Rosario Central recibiría a Boca con un pasillo de reconocimiento tras su consagración en la Copa Argentina, pese a que el reglamento no lo obliga.",
+   "link": "https://www.futbolparatodos.com.ar/noticias/2026/12/05/rosario-central-le-haria-un-pasillo-de-honor-a-boca-tras-su-consagracion-en-la-copa-argentina/",
+   "fuente": "Fútbol para Todos",
+   "fecha": "2026-12-04T15:33:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.futbolparatodos.com.ar/noticias/wp-content/uploads/2026/12/pasillo-de-ind-rivadavia-tras-consagracion-de-boca.jpg",
+   "revisada": 2
+  },
+  {
    "id": "a3ac43d787fd",
    "titulo": "Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y cómo ver online",
    "resumen": "El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports",
@@ -637,6 +659,17 @@
    "revisada": 2
   },
   {
+   "id": "7c81b4840199",
+   "titulo": "Rosario Central vs. Boca, por la semifinal del Torneo Clausura: hora, TV, formaciones y más",
+   "resumen": "Este domingo, desde las 22.00, el Canalla recibe al Xeneize en busca de un lugar en la final del certamen. Todo lo que tenés que saber del partido.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-rosario-central-vs-boca-juniors-semifinal-2-id774238.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T14:22:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009663/rosario-central-y-boca-jugaran-la-semifinal-en-el-gigante-de-arroyito_1440x810.webp",
+   "revisada": 2
+  },
+  {
    "id": "fe6c59dc42c7",
    "titulo": "Los titulares de Boca que están observación para la semi ante Rosario Central",
    "resumen": "La seguidilla de partidos dejó secuelas que Arruabarrena debe analizar para buscar el pase a la final del Torneo Clausura.",
@@ -645,6 +678,17 @@
    "fecha": "2026-12-04T14:20:41.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/04/qgtVffWN6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "6a6f1cdb5ced",
+   "titulo": "Rosario Central y algunas dudas en defensa para las semifinales del Clausura ante Boca",
+   "resumen": "Pensando en las semifinales con Boca, el Canalla tiene algunas dudas en defensa por inconvenientes físicos de Ignacio Ovando y Gastón Avila.",
+   "link": "https://www.vermouth-deportivo.com.ar/rosario-central-y-algunas-dudas-en-defensa-para-las-semifinales-del-clausura-ante-boca/",
+   "fuente": "Vermouth Deportivo",
+   "fecha": "2026-12-04T14:11:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/Gaston-Avila.webp",
    "revisada": 2
   },
   {
@@ -2813,50 +2857,6 @@
    "etiqueta": "liga",
    "imagen": "https://i.ytimg.com/vi/LLDcHk77BNc/hqdefault.jpg",
    "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "c186638127cf",
-   "titulo": "Cómo salieron los últimos 10 partidos entre Rosario Central y Boca",
-   "resumen": "Ambos equipos se enfrentarán este fin de semana en busca de un lugar en la final del Torneo Clausura 2026",
-   "link": "https://eleconomista.com.ar/deportes/como-salieron-ultimos-10-partidos-rosario-central-boca-historial-n100041",
-   "fuente": "El Economista - Últimas noticias económicas y financieras",
-   "fecha": "2026-11-30T16:29:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.eleconomista.com.ar/2026/11/6b0d965e7e3d3.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e3ed65964641",
-   "titulo": "Confirmado: cuándo jugará Boca ante Rosario Central la semifinal del Torneo Clausura 2026",
-   "resumen": "El Xeneize visitará al Canalla buscando meterse en la definición del campeonato.",
-   "link": "https://planetabj.com/noticias/confirmado-cuando-jugara-boca-ante-rosario-central-la-semifinal-del-torneo-clausura-2026-ayAkQ9f9LWbl/",
-   "fuente": "Planeta Boca Juniors",
-   "fecha": "2026-11-30T16:09:05.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.planetabj.com/prod/images/original/4d1e5868472e-boca-central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c389826475cc",
-   "titulo": "Cuándo juega Rosario Central vs. Boca por las semifinales del Torneo Clausura 2026",
-   "resumen": "El \"Canalla\" y el \"Xeneize\" volverán a cruzarse después de una agónica definición del campeonato",
-   "link": "https://eleconomista.com.ar/deportes/cuando-juega-rosario-central-boca-semifinal-torneo-clausura-2026-n100039",
-   "fuente": "El Economista - Últimas noticias económicas y financieras",
-   "fecha": "2026-11-30T15:23:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://statics.eleconomista.com.ar/2026/11/6b0d8ac53a0f5.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ac4c58d32490",
-   "titulo": "Se definieron las semifinales del Torneo Clausura: cuándo se juega River vs. Independiente y Rosario Central vs. Boca",
-   "resumen": "La programación todavía genera diferencias entre los clubes y hay un partido que mantiene la incertidumbre. Boca quiere más descanso, Rosario Central se opone al cambio y la Liga Profesional debe resolver cuándo se juega cada semifinal.",
-   "link": "https://deportv.gob.ar/futbol/cuando-juegan-semifinales-clausura-diferencias-boca-rosario-central-fecha-nid:19357",
-   "fuente": "DeporTV",
-   "fecha": "2026-11-30T14:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://deportv.gob.ar/thumbs/advf/imagenes/2026/11/6b0d84589006b_450.webp",
    "revisada": 2
   }
  ]
