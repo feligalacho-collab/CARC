@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T19:28:01.919Z",
+ "actualizado": "2026-12-05T20:17:11.757Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 47
+   "cantidad": 48
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8ed29aad55f1",
+   "titulo": "¿Con o sin Blanco? El probable equipo de Boca para la semifinal ante Rosario Central",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17596536/formacion-boca-vs-rosario-central-semifinal-torneo-clausura",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-05T19:30:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "8df88cc59823",
    "titulo": "Central y otro desafío gigante: cómo le fue la última vez que recibió a los cinco grandes",
@@ -2846,17 +2857,6 @@
    "fecha": "2026-12-01T22:32:50.000Z",
    "etiqueta": null,
    "imagen": "https://img.vavel.com/c169_images-19-1796160649478-gsfdfw.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a2f59a5337d6",
-   "titulo": "La IA predijo cómo saldrá Rosario Central – Boca y quién será el finalista del Torneo Clausura",
-   "resumen": "Según la inteligencia artificial, el equipo de Rodolfo Arruabarrena se meterá en la gran final del Clausura con un triunfo ajustado en Arroyito.",
-   "link": "https://bolavip.com/ar/futbolargentino/la-ia-predijo-como-saldra-rosario-central-boca-y-quien-sera-el-finalista-del-torneo-clausura",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-01T21:40:03.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/01181134/Prediccion-IA_-Boca-vs-Rosario-Central-1200x740.webp",
    "revisada": 2
   }
  ]
