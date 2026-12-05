@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T09:31:38.622Z",
+ "actualizado": "2026-12-05T11:20:27.445Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 2
   },
   {
    "fuente": "El Ciudadano",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 85
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 41
+   "cantidad": 39
   },
   {
    "fuente": "Google Noticias",
@@ -95,8 +95,8 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "550d97967bfc",
+   "titulo": "Di María al límite y Ávila casi descartado: la posible alineación de Rosario Central para las semis del Clausura ante Boca",
+   "resumen": "El Canalla tiene varios futbolistas comprometidos de cara al partido frente a Boca de este domingo. Rosario Central ultima detalles para el duelo de semifinales del Clausura de este domingo, donde rec ...",
+   "link": "https://www.msn.com/es-ar/noticias/otras/di-mar%C3%ADa-al-l%C3%ADmite-y-%C3%A1vila-casi-descartado-la-posible-alineaci%C3%B3n-de-rosario-central-para-las-semis-del-clausura-ante-boca/ar-AA2iToMp",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-05T02:43:30.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "108a7498b6d8",
    "titulo": "Boca puede repetir el equipo, pero Blanco está al límite: ¿juega contra Rosario Central?",
@@ -137,6 +148,17 @@
    "fecha": "2026-12-04T23:53:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.bing.com/th?id=ONUT.VBw8dr4iH-Bk3IZHWyCkFA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "f244cffe6970",
+   "titulo": "Rodolfo Arruabarrena vuelve a Rosario Central: el recuerdo de una tarde áspera en Arroyito",
+   "resumen": "En noviembre de 2015, un hincha de Central invadió el campo del Gigante de Arroyito y le arrojó al entrenador una camiseta con el apellido Ceballos.",
+   "link": "https://elintransigente.com/2026/12/05/rodolfo-arruabarrena-vuelve-rosario-central-recuerdo-tarde-aspera-arroyito/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-04T23:51:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Arruabarrena.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-01T01:47:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.bing.com/th?id=ONUT.-8HfgfpHopZMOM3CriHtMg&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "430ad895aabb",
-   "titulo": "Por qué no se anuncian el día y la hora de las semifinales del Clausura: tironeos entre Boca y Rosario Central, mientras Independiente y River esperan",
-   "resumen": "El Xeneize insiste con jugar el lunes 7 de diciembre para tener un día más de descanso tras la final de la Copa Argentina y el Canalla pretende mantener la fecha original del domingo 6.Las dificultades para garantizar el operativo de seguridad en Rosario y una tercera alternativa que podría modifica",
-   "link": "https://www.clarin.com/deportes/anuncian-dia-hora-semifinales-clausura-tironeos-boca-rosario-central-independiente-river-esperan_0_ydCRPzp47n.html",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-01T01:31:50.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/img/2026/12/01/i8q0PasTy_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4ac613b7d79c",
-   "titulo": "Boca y Rosario Central no acuerdan la fecha de semifinal",
-   "resumen": "Boca busca jugar el lunes y Rosario Central quiere mantener el domingo. La organización también debe considerar las condiciones de seguridad en Rosario.",
-   "link": "https://karlobag.eu/es/deportes/boca-y-rosario-central-discrepan-por-la-fecha-de-la-semifinal-del-torneo-clausur-8cxay/",
-   "fuente": "KarloBag.eu",
-   "fecha": "2026-12-01T01:31:12.000Z",
-   "etiqueta": null,
-   "imagen": "https://karlobag.eu/images/upload/fs9fr.jpg",
    "revisada": 2
   }
  ]
