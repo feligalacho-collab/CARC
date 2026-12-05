@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T02:59:36.512Z",
+ "actualizado": "2026-12-05T03:53:27.298Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
@@ -120,7 +120,7 @@
   {
    "id": "f86f8a729b0c",
    "titulo": "Las dos dudas de Rosario Central vs. Boca: ¿pierde titulares en las semifinales del Clausura?",
-   "resumen": "",
+   "resumen": "El Canalla viene de eliminar a Barracas Central en casa y quiere repetir ante el Xeneize del Vasco, que entre semana se consagró en la Copa Argentina.",
    "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17602731/rosario-central-vs-boca-dudas-clave-semifinales-clausura-lesiones-avila-ovando",
    "fuente": "ESPN Argentina",
    "fecha": "2026-12-04T23:53:00.000Z",
@@ -1481,6 +1481,17 @@
    "fecha": "2026-12-03T16:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://cdn1.eldia.com/122026/1796364806460.jpg?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "bd35edea79dd",
+   "titulo": "¿Habrá pasillo para el campeón?: la postura de Rosario Central en la previa del partido frente a Boca",
+   "resumen": "El Canalla habría tomado la decisión en la previa de la semifinal del Clausura, que se juega este domingo en Arroyito.",
+   "link": "https://diariondi.com/habra-pasillo-para-el-campeon-la-postura-de-rosario-central-en-la-previa-del-partido-frente-a-boca/",
+   "fuente": "Diario NDI",
+   "fecha": "2026-12-03T16:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://diariondi.com/wp-content/uploads/2026/12/images.webp",
    "revisada": 2
   },
   {
@@ -2845,17 +2856,6 @@
    "fecha": "2026-11-30T19:38:43.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/11/30/GSL0_nH36_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c4323c6259db",
-   "titulo": "El inesperado pedido de Boca a la AFA por la semifinal del Torneo Clausura contra Rosario Central",
-   "resumen": "En medio de una seguidilla decisiva de partidos, la dirigencia de Boca realizó un pedido clave a la AFA respecto de la semifinal ante Rosario Central.",
-   "link": "https://www.a24.com/deportes/el-inesperado-pedido-boca-la-afa-la-semifinal-del-torneo-clausura-contra-rosario-central-n1621353",
-   "fuente": "A24.com",
-   "fecha": "2026-11-30T19:36:20.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.a24.com/p/066ebcc059e91efecf5115d2b769927c/adjuntos/296/imagenes/009/856/0009856262/1200x675/smart/imagenes-notas-a24-2026-11-30t163522369.png",
    "revisada": 2
   }
  ]
