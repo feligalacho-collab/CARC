@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T21:15:56.814Z",
+ "actualizado": "2026-12-05T21:44:36.076Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "La Capital",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "6c71027f3a45",
+   "titulo": "Con la lista de convocados y una duda, Boca ultima detalles para la semifinal ante Rosario Central",
+   "resumen": "El DT definir&aacute; en el entrenamiento de esta tarde si arriesga a Lautaro Blanco, al l&iacute;mite en lo fisico. Si no juega, las posibilidades para su reemplazo se reparten entre Ayrton Costa y Malcom Braida. ",
+   "link": "https://www.tycsports.com/boca-juniors/boca-duda-rodolfo-arruabarrena-lautaro-blanco-ayrton-costa-malcom-braida-semifinal-rosario-central-id774275.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-05T21:40:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/05/1009696/rodolfo-arruabarrena_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "6ed11071918d",
+   "titulo": "Los convocados de Boca para visitar a Rosario Central",
+   "resumen": "Rodolfo Arruabarrena dejó todo a disposición para la semifinal de este domingo en el Gigante de Arroyito.",
+   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104325/los-convocados-de-boca-para-visitar-a-rosario-central",
+   "fuente": "El Gráfico",
+   "fecha": "2026-12-05T21:39:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/ad/00/ad00373b6381ffbfee7b5d703357b281db1e41bf.png",
+   "revisada": 2
+  },
   {
    "id": "9ef306af0a57",
    "titulo": "Pol Fernández: de debilidad de Riquelme a posible verdugo con la camiseta de Central",
@@ -478,6 +500,17 @@
    "fecha": "2026-12-05T13:26:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.c5n.com/p/095c378bfc99aa9ba0dceb7c4d83f2aa/adjuntos/326/imagenes/000/405/0000405700/1200x675/smart/lautaro-blanco-boca.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1d17dd12f04c",
+   "titulo": "La ventaja que tiene Rosario Central ante Boca en el Gigante de Arroyito: historial, cruces y más",
+   "resumen": "Si solamente se tienen en cuenta los partidos jugados en Rosario, el Canalla domina el historial ante el Xeneize.",
+   "link": "https://bolavip.com/ar/futbolargentino/la-ventaja-que-tiene-rosario-central-ante-boca-en-el-gigante-de-arroyito-historial-cruces-y-mas",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-05T13:12:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/05171308/Estadio-Gigante-de-Arroyito-la-cancha-de-Rosario-Central-1200x740.webp",
    "revisada": 2
   },
   {
@@ -2824,39 +2857,6 @@
    "fecha": "2026-12-02T11:27:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/522a5b3f0812fb6dc0dc3b8678be40b1/adjuntos/203/imagenes/103/565/0103565837/yamir-antiman-1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d47788d97cfa",
-   "titulo": "Boca hoy: quiénes juegan contra Platense, cuándo se juega ante Rosario Central y qué dicen en Palmeiras de la Recopa",
-   "resumen": "Las novedades más importantes del Mundo Boca en este martes 1 de diciembre.",
-   "link": "https://planetabj.com/noticias/boca-hoy-quienes-juegan-contra-platense-cuando-se-juega-ante-rosario-central-y-que-dicen-en-palmeiras-de-la-recopa-atiM71V50VTb/",
-   "fuente": "Planeta Boca Juniors",
-   "fecha": "2026-12-02T11:25:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.planetabj.com/prod/images/original/9e2a60073b91-boca-hoy.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "60edaf228e90",
-   "titulo": "Semifinales del Torneo Clausura 2026: días, horarios, árbitros y cómo llegan River, Independiente, Boca y Rosario Central",
-   "resumen": "La Liga Profesional confirmó el cronograma y las autoridades arbitrales para las semifinales del Torneo Clausura 2026. Los cuatro equipos buscarán el pasaje a la gran final el domingo 6 de diciembre: River recibirá a Independiente en el Monumental, mientras que Rosario Central será local ante Boca e",
-   "link": "https://www.ambito.com/deportes/semifinales-del-torneo-clausura-2026-dias-horarios-arbitros-y-como-llegan-river-independiente-boca-y-rosario-central-n6351529",
-   "fuente": "Ambito",
-   "fecha": "2026-12-02T11:25:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.ambito.com/p/ccfa012b26065ae8fb97698f80de0105/adjuntos/239/imagenes/043/809/0043809444/1200x675/smart/jugadores-semifinales.webp",
-   "revisada": 2
-  },
-  {
-   "id": "60efda0a37fa",
-   "titulo": "Central se hace fuerte en Arroyito, pero Boca manda en los mano a mano: los últimos 10 cruces de un histori...",
-   "resumen": "El Canalla recibirá al Xeneize este domingo en el Gigante, con el objetivo de dar otro paso hacia el título del Clausura 2026. En los últimos diez enfrentamientos como local, el conjunto auriazul ganó ...",
-   "link": "https://www.rosario3.com/deportes/central-se-hace-fuerte-en-arroyito-pero-boca-manda-en-los-mano-a-mano-los-ultimos-10-cruces-de-un-historial-caliente-20261201-0055.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-02T10:38:35.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796153971131/sites/rosario3/img/2026/12/01/marco_ruben_central_boca.jpg_506286608.jpg",
    "revisada": 2
   }
  ]
