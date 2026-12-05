@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Central al Dia//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Partidos de Central 💙💛
+X-WR-TIMEZONE:America/Argentina/Buenos_Aires
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:401841663@central-al-dia
+DTSTAMP:20261107T203000Z
+DTSTART:20261107T203000Z
+DTEND:20261107T223000Z
+SUMMARY:⚽ Central vs Estudiantes RC (2-0)
+LOCATION:Gigante de Arroyito
+DESCRIPTION:Liga Profesional · Clausura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:401933759@central-al-dia
+DTSTAMP:20261122T190000Z
+DTSTART:20261122T190000Z
+DTEND:20261122T210000Z
+SUMMARY:⚽ Central vs Gimnasia (M) (3-1)
+LOCATION:Gigante de Arroyito
+DESCRIPTION:Liga Profesional · Clausura · Octavos de final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:401936373@central-al-dia
+DTSTAMP:20261129T200000Z
+DTSTART:20261129T200000Z
+DTEND:20261129T220000Z
+SUMMARY:⚽ Central vs Barracas (2-2)
+LOCATION:Gigante de Arroyito
+DESCRIPTION:Liga Profesional · Clausura · Cuartos de final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:401937487@central-al-dia
+DTSTAMP:20261207T010000Z
+DTSTART:20261207T010000Z
+DTEND:20261207T030000Z
+SUMMARY:⚽ Central vs Boca
+LOCATION:Gigante de Arroyito
+DESCRIPTION:Liga Profesional · Clausura · Semifinal\n📺 ESPN Premium / TNT Sports Premium\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central · ESPN Premium
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

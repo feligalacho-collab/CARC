@@ -26,7 +26,19 @@
    "goles": null,
    "penales": null
   },
-  "goles": []
+  "goles": [],
+  "tv": {
+   "canales": [
+    "ESPN Premium",
+    "TNT Sports Premium"
+   ],
+   "fuentes": [
+    "La Número 12",
+    "TyC Sports",
+    "Infobae"
+   ],
+   "revisado": "2026-12-05T21:15:58.819Z"
+  }
  },
  "proximos": [
   {
@@ -55,7 +67,19 @@
     "goles": null,
     "penales": null
    },
-   "goles": []
+   "goles": [],
+   "tv": {
+    "canales": [
+     "ESPN Premium",
+     "TNT Sports Premium"
+    ],
+    "fuentes": [
+     "La Número 12",
+     "TyC Sports",
+     "Infobae"
+    ],
+    "revisado": "2026-12-05T21:15:58.819Z"
+   }
   }
  ],
  "ultimos": [
@@ -515,5 +539,5 @@
    }
   ]
  },
- "actualizado": "2026-12-04T21:34:49.878Z"
+ "actualizado": "2026-12-05T21:15:58.848Z"
 }

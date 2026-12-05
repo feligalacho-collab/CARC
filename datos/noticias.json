@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T21:02:05.782Z",
+ "actualizado": "2026-12-05T21:15:56.814Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "9ef306af0a57",
+   "titulo": "Pol Fernández: de debilidad de Riquelme a posible verdugo con la camiseta de Central",
+   "resumen": "El volante de 35 años, catalogado como el \"más inteligente del fútbol argentino\" por el presidente de Boca, ahora viste la camiseta del Canalla y va por el pasaje a la gran final.",
+   "link": "https://www.ole.com.ar/rosario-central/pol-fernandez-rosario-central-canalla-debilidad-juan-roman-riquelme-boca-clausura_0_8wROzf8mNo.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T21:00:31.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/04/C-UL7gCm9_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e566c531d706",
+   "titulo": "Rodolfo Arruabarrena definió la lista de Boca para la semifinal ante Rosario Central y mantiene una incógnita en el equipo",
+   "resumen": "El entrenador planea poner lo mejor a disposición y se mantiene una sola duda en el once titular. En la nómina, aparecen los mismos futbolistas que fueron parte de la final de la Copa Argentina.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/05/rodolfo-arruabarrena-confirmo-la-lista-de-convocados-para-el-partido-entre-boca-y-rosario-central/",
+   "fuente": "TN",
+   "fecha": "2026-12-05T20:59:46.000Z",
+   "etiqueta": null,
+   "imagen": "https://tn.com.ar/resizer/v2/arruabarrena-presento-la-lista-de-convocados-para-el-partido-entre-boca-y-rosario-central-foto-fotobaires-3DQABGSDQNBIVJRRDCCETZAEA4.jpg?auth=4977e59f5806464d1235fe40b4473355d4726755c5781559e77d3f2efa55d7b0&width=1023",
+   "revisada": 2
+  },
   {
    "id": "510bad4ee19b",
    "titulo": "Con todo lo mejor: los convocados de Boca para ir en busca de otra final en Rosario",
@@ -478,6 +500,17 @@
    "fecha": "2026-12-05T13:01:03.000Z",
    "etiqueta": "liga",
    "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b13fed0201e707c67136b89/facebook?v=bf70c457986364f6cbd0bc11ac874ffa&s=fcb90f5c692c17ba62595768d22c50a4",
+   "revisada": 2
+  },
+  {
+   "id": "5378f73120f6",
+   "titulo": "Rodolfo Arruabarrena confirmó la lista de convocados para el partido entre Boca y Rosario Central",
+   "resumen": "El entrenador planea poner lo mejor a disposición y se mantiene una sola duda en el once titular. En la nómina, aparecen los mismos futbolistas que fueron parte de la final de la Copa Argentina.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/05/rodolfo-arruabarrena-confirmo-la-lista-de-convocados-para-el-partido-entre-boca-y-rosario-central/",
+   "fuente": "Todo Noticias",
+   "fecha": "2026-12-05T12:59:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://tn.com.ar/resizer/v2/arruabarrena-presento-la-lista-de-convocados-para-el-partido-entre-boca-y-rosario-central-foto-fotobaires-3DQABGSDQNBIVJRRDCCETZAEA4.jpg?auth=4977e59f5806464d1235fe40b4473355d4726755c5781559e77d3f2efa55d7b0&width=1023",
    "revisada": 2
   },
   {
@@ -1957,6 +1990,17 @@
    "revisada": 2
   },
   {
+   "id": "b48f0842f3b8",
+   "titulo": "Cuándo juegan Rosario Central vs. Boca por el Torneo Clausura: equipo, fecha, hora y TV en vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17588155/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-04T08:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "166d3a51a9b8",
    "titulo": "Almirón prepara el cruce frente a Boca: las dos dudas de Rosario Central para las semis del Clausura",
    "resumen": "El Canalla y el equipo de la Ribera se enfrentarán el domingo en busca de un lugar en la final del campeonato local.",
@@ -2813,50 +2857,6 @@
    "fecha": "2026-12-02T10:38:35.000Z",
    "etiqueta": null,
    "imagen": "https://www.rosario3.com/__export/1796153971131/sites/rosario3/img/2026/12/01/marco_ruben_central_boca.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "7c32d922d13b",
-   "titulo": "Antes de la semifinal con Central, Boca y Platense definen la Copa Argentina en Santiago del Estero",
-   "resumen": "El Xeneize buscará este miércoles una nueva consagración cuando enfrente al Calamar desde las 20 en el estadio Madre de Ciudades. Será su último compromiso antes del cruce con el Canalla, el próximo domingo en el Gigante de Arroyito, por un lugar en la final del torneo Clausura",
-   "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-02T10:27:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.rosario3.com/__export/1796158320668/sites/rosario3/img/2026/12/01/boca_platense.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b1832801e346",
-   "titulo": "Jugó la Copa Libertadores, fue campeón de la Copa Argentina y sueña con vestir la camiseta de Rosario Central",
-   "resumen": "Mientras Rosario Central afronta la definición del Torneo Clausura, comenzaron a circular los primeros nombres vinculados con el próximo mercado de pases. Uno de ellos es Lucas Abascia, un defensor na",
-   "link": "https://www.msn.com/es-ar/deportes/futbol/jug%C3%B3-la-copa-libertadores-fue-campe%C3%B3n-de-la-copa-argentina-y-sue%C3%B1a-con-vestir-la-camiseta-de-rosario-central/ar-AA2iJfep",
-   "fuente": "Vía País on MSN",
-   "fecha": "2026-12-02T09:45:05.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.bing.com/th?id=ONUT.wtxWDrIa5wZm_S4MqXSIdQ&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "4ae286c8982e",
-   "titulo": "Atento Central: los once de Boca en la final de la Copa Argentina , antes de la semi en Arroyito",
-   "resumen": "El Xeneize quiere dar otra vuelta olímpica este miércoles ante el Calamar, en la antesala de la semi del Clausura con Central en Arroyito",
-   "link": "https://www.lacapital.com.ar/ovacion/atento-central-los-once-boca-la-final-la-copa-argentina-antes-la-semi-arroyito-n10295288.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-02T09:10:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.lacapital.com.ar/p/3726a4c9a46359e07e381ad6d9c9b3d7/adjuntos/203/imagenes/103/565/0103565563/ooo.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "2a3d348cb71f",
-   "titulo": "Boca no pudo torcerle el brazo a Rosario Central",
-   "resumen": "El Millonario recibe al Rojo con arbitraje de Mastrángelo y el Canalla hará lo propio con el Xeneize y Tello como juez",
-   "link": "https://www.eldia.com/deportes/boca-no-pudo-torcerle-el-brazo-a-rosario-central-deportes_1796194414/amp",
-   "fuente": "Diario El Día de La Plata",
-   "fecha": "2026-12-02T06:53:34.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn1.eldia.com/122026/1796194475844.jpg?&cw=1200&ch=630",
    "revisada": 2
   }
  ]
