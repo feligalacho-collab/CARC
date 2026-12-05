@@ -6,10 +6,14 @@ const $ = (s, r = document) => r.querySelector(s);
 const caja = $('#push-estado');
 const dialogo = $('#dialogo-notificaciones');
 const TEMAS = [
-  ['noticias', '📰 Noticias y videos'],
   ['partidos', '⚽ Partidos: arranque, goles y final'],
+  ['resumen', '☀️ Central en 1 minuto (cada mañana)'],
+  ['entradas', '🎟️ Cuando salen las entradas'],
+  ['pases', '🚦 Pases confirmados'],
+  ['noticias', '📰 Cada noticia nueva'],
   ['mensajes', '💬 Mensajes de tus amigos'],
 ];
+const TODOS = Object.fromEntries(TEMAS.map(([id]) => [id, true]));
 const soporta = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
 const esIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
@@ -92,7 +96,7 @@ async function pintar() {
   }
   if (!sub || permiso !== 'granted') {
     caja.innerHTML = `
-      <p class="push-texto">Enterate al instante de cada noticia, de los goles de Central y de los mensajes de tus amigos. Sin bajar nada más.</p>
+      <p class="push-texto">Enterate al instante de los goles, de cuándo salen las entradas, de los pases confirmados y recibí cada mañana Central en 1 minuto. Sin bajar nada más.</p>
       <button type="button" class="btn primario btn-grande" data-push="activar">🔔 Activar notificaciones</button>`;
     return;
   }
@@ -115,7 +119,7 @@ async function activar() {
   registro ||= await navigator.serviceWorker.ready;
   const sub = (await registro.pushManager.getSubscription())
     || await registro.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: aBytes(k) });
-  await guardar(sub, { noticias: true, partidos: true, mensajes: true, ...temasGuardados() });
+  await guardar(sub, { ...TODOS, ...temasGuardados() });
   window.Central?.avisar('¡Listo! Te vamos a avisar 🔔');
 }
 
@@ -133,7 +137,7 @@ caja?.addEventListener('click', async (e) => {
     if (b.dataset.push === 'apagar') {
       const sub = await suscripcion();
       if (sub) {
-        await guardar(sub, { noticias: false, partidos: false, mensajes: false }).catch(() => {});
+        await guardar(sub, Object.fromEntries(TEMAS.map(([id]) => [id, false]))).catch(() => {});
         await sub.unsubscribe();
       }
       window.Central?.avisar('Notificaciones desactivadas');
@@ -157,7 +161,7 @@ caja?.addEventListener('change', async (e) => {
 document.addEventListener('central:usuario', async () => {
   if (!soporta || Notification.permission !== 'granted') return;
   const sub = await suscripcion().catch(() => null);
-  if (sub) guardar(sub, { noticias: true, partidos: true, mensajes: true, ...temasGuardados() }).catch(() => {});
+  if (sub) guardar(sub, { ...TODOS, ...temasGuardados() }).catch(() => {});
 });
 
 new MutationObserver(() => { if (dialogo.open) pintar(); }).observe(dialogo, { attributes: true, attributeFilter: ['open'] });

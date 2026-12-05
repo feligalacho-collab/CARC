@@ -72,3 +72,16 @@ datos/noticias.json             Las noticias (se actualiza solo)
 - **Notificaciones al celu** (`js/push.js` + `sw.js`): noticias, partidos (arranque, goles, final) y mensajes. En iPhone/iPad hace falta tener la app agregada a la pantalla de inicio.
 - **Robot** (`scripts/robot.mjs`): manda las notificaciones, calcula el prode, abre la encuesta y reparte las insignias. Necesita el secreto `ROBOT_CLAVE` en GitHub (Settings → Secrets and variables → Actions).
 - Si cambiás `firestore.rules`, hay que pegarlas de nuevo en Firebase → Firestore → Reglas → Publicar.
+
+## Lo que el hincha necesita (versión "hincha")
+
+- **Barra de abajo**: Inicio · Partido · Pases · Historia · Tribuna. Arriba: buscar, avisos, mensajes y tu perfil.
+- **¿A qué hora y dónde lo veo?** `scripts/tv.mjs` lee las notas de "hora y TV" de los diarios y detecta el canal. Se muestra en la franja de Inicio y en Partido ("Según Olé…"). El admin lo puede confirmar a mano.
+- **Fixture en el calendario del celu**: `datos/central.ics` (se suscribe una vez y se actualiza solo, con aviso 1 hora antes).
+- **Entradas**: detecta notas de venta de entradas y avisa (tema "entradas"). El admin carga estado (pronto / a la venta / agotadas), detalle y link.
+- **Cómo llego**: botones a Google Maps (colectivo / auto), Waze y Uber; el admin carga los sectores del Gigante con su acceso y consejos.
+- **Central en 1 minuto** (`js/resumen.js`): historias con lo más importante del día (agrupa las notas por tema), el próximo partido y la efeméride. Aviso cada mañana a las 9.
+- **Pases** (`js/pases.js`): semáforo 🟢🟡🔴 que carga el admin, cantidad de notas automática y votos de los hinchas. Aviso cuando uno pasa a 🟢.
+- **Historia** (`js/historia.js` + `datos/historia.json`): un día como hoy, datos curiosos y calendario canalla. El admin puede sumar más.
+- **Tarjetas para compartir** (`js/tarjetas.js`): imagen tamaño historia para WhatsApp / Instagram (próximo partido, resultado, mi prode, datos, pases).
+- **Admin**: los uid de `config/admins` (los carga el robot) ven botones ✏️ para cargar TV, entradas, sectores, pases e historia desde la app.

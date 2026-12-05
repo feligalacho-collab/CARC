@@ -4,8 +4,12 @@
  * Corre en GitHub Actions junto con el robot de noticias. No necesita claves.
  */
 import { readFile, writeFile } from 'node:fs/promises';
+import { buscarTV } from './tv.mjs';
 
 const ARCHIVO = new URL('../datos/partidos.json', import.meta.url);
+const CALENDARIO = new URL('../datos/central.ics', import.meta.url);
+const NOTICIAS = new URL('../datos/noticias.json', import.meta.url);
+const APP = 'https://feligalacho-collab.github.io/CARC/';
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const CENTRAL = '17';
 const LIGAS = {
@@ -119,6 +123,38 @@ async function tabla() {
   return { nombre: grupos.length > 1 ? `Liga Profesional · ${nombre}` : 'Liga Profesional', filas };
 }
 
+/** Calendario para suscribirse desde el celu (se actualiza solo si cambia un horario). */
+async function escribirCalendario(d) {
+  const lista = [...(d.ultimos || []).slice(0, 3).reverse(), ...(d.actual && d.actual.estado !== 'final' ? [d.actual] : []), ...(d.proximos || [])]
+    .filter((p, i, a) => p && a.findIndex((x) => x.id === p.id) === i);
+  const fecha = (ms) => new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  const txt = (t) => String(t || '').replace(/[\\;,]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
+  const eventos = lista.map((p) => {
+    const ini = Date.parse(p.fecha);
+    const res = p.estado === 'final' ? ` (${p.local.goles}-${p.visitante.goles})` : '';
+    const tv = p.tv?.canales?.length ? `📺 ${p.tv.canales.join(' / ')}\n` : '';
+    return [
+      'BEGIN:VEVENT',
+      `UID:${p.id}@central-al-dia`,
+      `DTSTAMP:${fecha(ini)}`,
+      `DTSTART:${fecha(ini)}`,
+      `DTEND:${fecha(ini + 2 * 3600e3)}`,
+      `SUMMARY:${txt(`⚽ ${p.local.nombre} vs ${p.visitante.nombre}${res}`)}`,
+      `LOCATION:${txt(p.estadio)}`,
+      `DESCRIPTION:${txt(`${p.torneo}${p.fase ? ` · ${p.fase}` : ''}\n${tv}Prode, TV y resultado en vivo: ${APP}#partidos`)}`,
+      `URL:${APP}#partidos`,
+      ...(p.estado === 'final' ? [] : ['BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${txt(`En 1 hora juega Central${tv ? ` · ${p.tv.canales[0]}` : ''}`)}`, 'TRIGGER:-PT1H', 'END:VALARM']),
+      'END:VEVENT',
+    ].join('\r\n');
+  });
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Central al Dia//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'X-WR-CALNAME:Partidos de Central 💙💛', 'X-WR-TIMEZONE:America/Argentina/Buenos_Aires', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H',
+    'X-PUBLISHED-TTL:PT6H', ...eventos, 'END:VCALENDAR', ''].join('\r\n');
+  let viejo = '';
+  try { viejo = await readFile(CALENDARIO, 'utf8'); } catch { /* primera vez */ }
+  if (viejo !== ics) await writeFile(CALENDARIO, ics);
+}
+
 async function main() {
   const porId = new Map();
   for (const liga of Object.keys(LIGAS)) {
@@ -155,10 +191,30 @@ async function main() {
     }
   }
 
-  const nuevo = { tema: 'rosario-central', actual, proximos: proximos.slice(0, 8), ultimos, tabla: await tabla() };
   let anterior = null;
   try { anterior = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch { /* primera vez */ }
-  const sinFecha = (x) => JSON.stringify({ ...x, actualizado: undefined });
+
+  // ¿Dónde lo veo? Se busca en las notas de "hora y TV" del próximo partido (cada 2 horas).
+  const tvViejo = new Map([anterior?.actual, ...(anterior?.proximos || [])].filter((p) => p?.tv).map((p) => [p.id, p.tv]));
+  proximos = proximos.map((p) => (tvViejo.has(p.id) ? { ...p, tv: tvViejo.get(p.id) } : p));
+  if (actual && tvViejo.has(actual.id)) actual = { ...actual, tv: tvViejo.get(actual.id) };
+  const siguiente = [actual, ...proximos].find((p) => p && p.estado !== 'final' && Date.parse(p.fecha) - ahora < 10 * 864e5);
+  if (siguiente && (!siguiente.tv || ahora - Date.parse(siguiente.tv.revisado || 0) > 2 * 3600e3)) {
+    let noticias = [];
+    try { noticias = JSON.parse(await readFile(NOTICIAS, 'utf8')).noticias || []; } catch { /* sin noticias */ }
+    const tv = await buscarTV(siguiente, noticias).catch(() => null);
+    const dato = tv ? { canales: tv.canales, fuentes: tv.fuentes, revisado: new Date().toISOString() }
+      : (siguiente.tv ? { ...siguiente.tv, revisado: new Date().toISOString() } : null);
+    if (dato) {
+      console.log(`TV: ${dato.canales.join(' / ')} (${dato.fuentes.join(', ')})`);
+      if (actual?.id === siguiente.id) actual = { ...actual, tv: dato };
+      proximos = proximos.map((p) => (p.id === siguiente.id ? { ...p, tv: dato } : p));
+    }
+  }
+
+  const nuevo = { tema: 'rosario-central', actual, proximos: proximos.slice(0, 8), ultimos, tabla: await tabla() };
+  await escribirCalendario(nuevo);
+  const sinFecha = (x) => JSON.stringify({ ...x, actualizado: undefined }, (k, v) => (k === 'revisado' ? undefined : v));
   if (anterior && sinFecha(anterior) === sinFecha(nuevo)) {
     console.log('Partidos sin cambios.');
     return;

@@ -21,6 +21,11 @@ service cloud.firestore {
     function fotoValida(f) { return f is string && f.size() < 60000 && f.matches('^data:image/jpeg;base64,.+'); }
     function firmaValida(d) { return d.nombre == miPerfil().nombre && d.usuario == miPerfil().usuario; }
     function gol(n) { return n is int && n >= 0 && n <= 20; }
+    // Los que pueden cargar TV, entradas, pases, cancha e historia (la lista la pone el robot).
+    function esAdmin() {
+      return logueado() && yo() in get(/databases/$(db)/documents/config/admins).data.uids;
+    }
+    function escribeAdmin() { return esRobot() || esAdmin(); }
 
     // Perfil público: nombre, @usuario, foto e insignias (el mail nunca se guarda acá).
     match /usuarios/{uid} {
@@ -177,6 +182,32 @@ service cloud.firestore {
         && (request.resource.data.uid == null || (logueado() && request.resource.data.uid == yo()))
         && request.resource.data.actualizado == request.time;
       allow delete: if esRobot();
+    }
+
+    // Lo que carga a mano el que administra la app.
+    match /extras/{partido} {     // TV y entradas de cada partido
+      allow read: if true;
+      allow write: if escribeAdmin();
+    }
+    match /cancha/{id} {          // cómo llegar y accesos por sector
+      allow read: if true;
+      allow write: if escribeAdmin();
+    }
+    match /historia/{id} {        // un día como hoy y datos curiosos
+      allow read: if true;
+      allow write: if escribeAdmin();
+    }
+    match /pases/{pase} {         // semáforo del mercado de pases
+      allow read: if true;
+      allow write: if escribeAdmin();
+      match /votos/{uid} {
+        allow read: if true;
+        allow create, update: if logueado() && uid == yo() && noBaneado()
+          && request.resource.data.keys().hasOnly(['voto', 'creado'])
+          && request.resource.data.voto in ['si', 'no']
+          && request.resource.data.creado == request.time;
+        allow delete: if logueado() && uid == yo();
+      }
     }
 
     // Datos públicos de la app (clave pública de notificaciones) y privados del robot.

@@ -26,7 +26,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icono-192.png?v=3" type="image/png">
   <link rel="apple-touch-icon" sizes="180x180" href="icono-180.png?v=3">
-  <link rel="stylesheet" href="css/estilos.css?v=202612042148">
+  <link rel="stylesheet" href="css/estilos.css?v=202612052103">
 </head>
 <body>
   <header class="barra">
@@ -39,15 +39,22 @@
       <button id="btn-buscar" class="icono-btn solo-movil" type="button" aria-label="Buscar noticias" aria-expanded="false" aria-controls="panel-buscar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
       </button>
-      <button id="btn-actualizar" class="icono-btn" type="button" aria-label="Buscar noticias nuevas">
+      <button id="btn-actualizar" class="icono-btn" type="button" aria-label="Buscar noticias nuevas" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
       </button>
-      <button id="btn-invitar" class="icono-btn" type="button" aria-label="Invitar amigos">
+      <button id="btn-invitar" class="icono-btn" type="button" aria-label="Invitar amigos" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
       </button>
       <button id="btn-notificaciones" class="icono-btn" type="button" aria-label="Notificaciones">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
       </button>
+      <button type="button" class="icono-btn" id="btn-mensajes" aria-label="Mensajes" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="m7.5 13.5 3-3 2.5 2 3.5-3.5"/></svg>
+        <span class="globo" hidden>0</span>
+      </button>
+      <a href="#perfil" class="icono-btn boton-perfil" aria-label="Mi perfil">
+        <span class="tab-avatar" id="tab-avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+      </a>
     </div>
   </header>
 
@@ -82,6 +89,7 @@
 
     <div class="centro">
       <nav id="historias" class="historias" aria-label="Filtrar por medio"></nav>
+      <a id="franja-partido" class="franja-partido" href="#partidos" hidden></a>
       <div id="resultados" class="resultados" hidden></div>
       <main id="contenido" class="feed" aria-live="polite"></main>
     </div>
@@ -106,6 +114,12 @@
   <!-- Partidos: próximo partido, en vivo, prode, encuesta, ranking, fixture y tabla -->
   <section id="vista-partidos" class="vista vista-ancha" data-vista="partidos" hidden aria-label="Partidos"></section>
 
+  <!-- Mercado de pases: semáforo -->
+  <section id="vista-pases" class="vista vista-ancha" data-vista="pases" hidden aria-label="Mercado de pases"></section>
+
+  <!-- Historia: un día como hoy y datos curiosos -->
+  <section id="vista-historia" class="vista vista-ancha" data-vista="historia" hidden aria-label="Historia"></section>
+
   <!-- La Tribuna: chat de todos los hinchas -->
   <section id="vista-tribuna" class="vista vista-ancha" data-vista="tribuna" hidden aria-label="La Tribuna"></section>
 
@@ -119,26 +133,34 @@
       <span>Inicio</span>
     </a>
     <a href="#partidos" class="tab" data-tab="partidos">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10zM12 3v4M21 10l-5 0M3 10h5M7 20l2.5-5M17 20l-2.5-5"/></svg>
-      <span>Partidos</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10zM12 3v4M21 10h-5M3 10h5M7 20l2.5-5M17 20l-2.5-5"/></svg>
+      <span>Partido</span>
       <span class="punto-vivo" id="tab-vivo" hidden></span>
+    </a>
+    <a href="#pases" class="tab" data-tab="pases">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="3"/><circle cx="12" cy="7" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="17" r="1.6"/></svg>
+      <span>Pases</span>
+    </a>
+    <a href="#historia" class="tab" data-tab="historia">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2"/><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3 4v4h4"/></svg>
+      <span>Historia</span>
     </a>
     <a href="#tribuna" class="tab" data-tab="tribuna">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4.5 4.5 0 0 1 8 0"/></svg>
       <span>Tribuna</span>
     </a>
-    <button type="button" class="tab" id="btn-mensajes" data-tab="mensajes" hidden>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="m7.5 13.5 3-3 2.5 2 3.5-3.5"/></svg>
-      <span>Mensajes</span>
-      <span class="globo" hidden>0</span>
-    </button>
-    <a href="#perfil" class="tab" data-tab="perfil">
-      <span class="tab-avatar" id="tab-avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
-      <span>Perfil</span>
-    </a>
   </nav>
 
   <button id="pildora-nuevas" class="pildora" type="button" hidden></button>
+
+  <!-- Central en 1 minuto (como las historias de Instagram) -->
+  <dialog id="resumen" class="visor-historias" aria-label="Central en 1 minuto"></dialog>
+
+  <!-- Tarjeta para compartir -->
+  <dialog id="tarjeta" class="dialogo-tarjeta" aria-label="Compartir tarjeta"></dialog>
+
+  <!-- Formulario para cargar datos (solo admins) -->
+  <dialog id="editor" aria-label="Editar"></dialog>
 
   <!-- Comentarios de una noticia -->
   <dialog id="comentarios" class="dialogo-comentarios" aria-label="Comentarios"></dialog>
@@ -234,13 +256,18 @@
 
   <div id="aviso" class="aviso" role="status" aria-live="polite" popover="manual"></div>
 
-  <script src="js/config.js?v=202612042148"></script>
-  <script src="js/vistas.js?v=202612042148"></script>
-  <script src="js/app.js?v=202612042148"></script>
-  <script src="js/firebase-config.js?v=202612042148"></script>
-  <script type="module" src="js/social.js?v=202612042148"></script>
-  <script type="module" src="js/push.js?v=202612042148"></script>
-  <script type="module" src="js/partidos.js?v=202612042148"></script>
-  <script type="module" src="js/comunidad.js?v=202612042148"></script>
+  <script src="js/config.js?v=202612052103"></script>
+  <script src="js/vistas.js?v=202612052103"></script>
+  <script src="js/app.js?v=202612052103"></script>
+  <script src="js/firebase-config.js?v=202612052103"></script>
+  <script type="module" src="js/social.js?v=202612052103"></script>
+  <script type="module" src="js/push.js?v=202612052103"></script>
+  <script type="module" src="js/partidos.js?v=202612052103"></script>
+  <script type="module" src="js/admin.js?v=202612052103"></script>
+  <script type="module" src="js/tarjetas.js?v=202612052103"></script>
+  <script type="module" src="js/historia.js?v=202612052103"></script>
+  <script type="module" src="js/pases.js?v=202612052103"></script>
+  <script type="module" src="js/resumen.js?v=202612052103"></script>
+  <script type="module" src="js/comunidad.js?v=202612052103"></script>
 </body>
 </html>

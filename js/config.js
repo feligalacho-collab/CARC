@@ -4,7 +4,7 @@
  */
 const CONFIG = {
   // Versión de la app. Si en version.txt hay otra, la app se recarga sola con lo nuevo.
-  version: '202612042148',
+  version: '202612052103',
 
   // De dónde se leen las noticias. El robot de GitHub (scripts/actualizar-noticias.mjs)
   // las guarda en datos/noticias.json de este repositorio y rama.

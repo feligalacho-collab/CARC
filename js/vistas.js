@@ -174,7 +174,12 @@ const Vistas = (() => {
         <span class="historia-nombre">${esc(texto)}</span>
       </button>`;
     const hayVideos = noticias.some((n) => n.tipo === 'video');
-    return circulo('', 'Todas', '<img class="logo-medio" src="icono-180.png" alt="">')
+    const resumen = `
+      <button type="button" class="historia historia-resumen" data-resumen aria-label="Central en 1 minuto">
+        <span class="historia-aro"><span class="historia-circulo"><img class="logo-medio" src="escudo.png" alt=""><b class="un-minuto">1'</b></span></span>
+        <span class="historia-nombre">En 1 minuto</span>
+      </button>`;
+    return resumen + circulo('', 'Todas', '<img class="logo-medio" src="icono-180.png" alt="">')
       + (hayVideos ? circulo('__videos', 'Videos', '<span class="circulo-video">▶</span>', 'background:#c4302b') : '')
       + medios.map((f) => {
         const a = avatar(f);

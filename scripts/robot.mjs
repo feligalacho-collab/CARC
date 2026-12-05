@@ -150,7 +150,9 @@ async function avisosDelPartido(p, estado) {
 
   if (p.estado === 'programado' && faltan > 0 && faltan < 3 * 3600e3 && !e.recordatorio) {
     e.recordatorio = true;
-    avisos.push({ title: `⏰ Hoy juega Central vs ${rival}`, body: '¿Cómo sale? Cargá tu pronóstico en el prode antes de que arranque.', url, tag: `prode-${p.id}` });
+    const ex = await leer(`extras/${p.id}`).catch(() => null);
+    const tv = ex?.tv || p.tv?.canales?.join(' / ');
+    avisos.push({ title: `⏰ Hoy juega Central vs ${rival}`, body: `${tv ? `📺 ${tv}. ` : ''}¿Cómo sale? Cargá tu pronóstico en el prode antes de que arranque.`, url, tag: `prode-${p.id}` });
   }
   if (p.estado === 'en_vivo' && !e.arranco) {
     e.arranco = true;
@@ -295,7 +297,19 @@ async function avisosDeNoticias() {
   let nuevas = [];
   try { nuevas = JSON.parse(await readFile(process.env.NUEVAS_ARCHIVO || '/tmp/nuevas.json', 'utf8')); } catch { return; }
   if (!nuevas.length) return;
-  const subs = (await todasLasSuscripciones()).filter((s) => quiere(s, 'noticias'));
+  const todas = await todasLasSuscripciones();
+  // Las de entradas van aparte, para los que se anotaron en "Entradas".
+  const deEntradas = nuevas.filter((n) => ENTRADAS.test(n.titulo) && VENTA.test(n.titulo));
+  if (deEntradas.length) {
+    const subsE = todas.filter((s) => quiere(s, 'entradas'));
+    for (const n of deEntradas.slice(0, 2)) {
+      await enviar(subsE, { title: '🎟️ Entradas para ver a Central', body: n.titulo, url: n.link, tag: `entradas-${huella(n.link)}`, urgente: true });
+    }
+    console.log(`Avisos de entradas: ${deEntradas.length}`);
+    nuevas = nuevas.filter((n) => !deEntradas.includes(n));
+    if (!nuevas.length) return;
+  }
+  const subs = todas.filter((s) => quiere(s, 'noticias'));
   if (!subs.length) return;
   for (const n of nuevas.slice(0, 2)) {
     await enviar(subs, {
@@ -310,6 +324,69 @@ async function avisosDeNoticias() {
     await enviar(subs, { title: 'Central al Día', body: `Hay ${nuevas.length - 2} noticias nuevas más de Central`, url: APP, tag: 'noticias' });
   }
   console.log(`Avisos de noticias enviados a ${subs.length} celulares`);
+}
+
+const ENTRADAS = /\bentradas?\b|\bticket/i;
+const VENTA = /venta|socios|precio|valor|c[oó]mo (comprar|conseguir|sacar)|agotad|expendio|ubicaciones|cupos?\b|se (venden|consiguen)/i;
+const hoyAR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+
+/* ----------------------- Entradas cargadas en la app ----------------------- */
+async function avisosDeEntradasCargadas(datos, estado) {
+  const p = [datos.actual, ...(datos.proximos || [])].find((x) => x && x.estado !== 'final');
+  if (!p) return;
+  const ex = await leer(`extras/${p.id}`);
+  const e = ex?.entradas;
+  if (!e || e.estado !== 'venta') return;
+  estado.entradasAvisadas ??= {};
+  const h = huella(e);
+  if (estado.entradasAvisadas[p.id] === h) return;
+  estado.entradasAvisadas = { [p.id]: h };
+  const rival = p.local.id === CENTRAL ? p.visitante.nombre : p.local.nombre;
+  const subs = (await todasLasSuscripciones()).filter((s) => quiere(s, 'entradas'));
+  const n = await enviar(subs, {
+    title: '🎟️ ¡Salieron las entradas!', body: `Central vs ${rival}${e.texto ? `: ${e.texto}` : ''}`.slice(0, 180),
+    url: `${APP}#partidos`, tag: `entradas-${p.id}`, urgente: true,
+  });
+  console.log(`Aviso de entradas cargadas: ${n} enviados`);
+}
+
+/* ---------------------------- Pases confirmados ---------------------------- */
+async function avisosDePases(estado) {
+  const pases = await listar('pases');
+  const verdes = pases.filter((x) => x.estado === 'verde');
+  if (!estado.pasesVerdes) { estado.pasesVerdes = verdes.map((x) => x.id); return; }
+  const nuevos = verdes.filter((x) => !estado.pasesVerdes.includes(x.id));
+  estado.pasesVerdes = verdes.map((x) => x.id).slice(-200);
+  if (!nuevos.length) return;
+  const subs = (await todasLasSuscripciones()).filter((s) => quiere(s, 'pases'));
+  for (const x of nuevos.slice(0, 3)) {
+    const llega = x.tipo !== 'se_va';
+    await enviar(subs, {
+      title: llega ? '🟢 ¡Confirmado! Refuerzo para Central' : '🟢 Confirmado: se va de Central',
+      body: `${x.jugador}${x.club ? (llega ? ` (viene de ${x.club})` : ` (se va a ${x.club})`) : ''}`,
+      url: `${APP}#pases`, tag: `pase-${x.id}`,
+    });
+  }
+  console.log(`Pases confirmados avisados: ${nuevos.length}`);
+}
+
+/* --------------------- Central en 1 minuto (cada mañana) --------------------- */
+async function resumenDiario(datos, estado) {
+  const h = new Date().getUTCHours();
+  if (h < 12 || h > 14 || estado.resumen === hoyAR()) return; // 9 a 11 de la mañana en Argentina
+  estado.resumen = hoyAR();
+  let noticias = [];
+  try { noticias = JSON.parse(await readFile(new URL('../datos/noticias.json', import.meta.url), 'utf8')).noticias || []; } catch { /* nada */ }
+  const recientes = noticias.filter((n) => Date.now() - Date.parse(n.fecha) < 864e5);
+  const p = datos && [datos.actual, ...(datos.proximos || [])].find((x) => x && x.estado === 'programado');
+  const juegaHoy = p && new Date(Date.parse(p.fecha) - 3 * 3600e3).toISOString().slice(0, 10) === hoyAR();
+  const rival = p && (p.local.id === CENTRAL ? p.visitante.nombre : p.local.nombre);
+  const cuerpo = juegaHoy
+    ? `¡Hoy juega Central vs ${rival}! Horario, TV y todo lo que tenés que saber.`
+    : `${recientes.length ? `${recientes.length} noticias en las últimas 24 horas. ` : ''}Lo más importante del Canalla, en 1 minuto.`;
+  const subs = (await todasLasSuscripciones()).filter((s) => quiere(s, 'resumen'));
+  const n = await enviar(subs, { title: '☀️ Central en 1 minuto', body: cuerpo, url: `${APP}?resumen=1`, tag: 'resumen' });
+  console.log(`Resumen diario: ${n} enviados`);
 }
 
 /* --------------------------------- Programa --------------------------------- */
@@ -350,7 +427,10 @@ async function principal() {
     await paso('avisos del partido', () => avisosDelPartido(datos.actual, estado));
     await paso('prode', () => puntuarProde(datos, estado));
     await paso('encuestas', () => encuestas(datos, estado));
+    await paso('entradas', () => avisosDeEntradasCargadas(datos, estado));
   }
+  await paso('pases', () => avisosDePases(estado));
+  await paso('resumen', () => resumenDiario(datos, estado));
   await paso('insignias', () => insignias(estado));
   await paso('mensajes', () => avisosDeMensajes(estado));
   await paso('noticias', () => avisosDeNoticias());

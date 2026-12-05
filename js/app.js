@@ -110,6 +110,7 @@
       return;
     }
     historias.innerHTML = Vistas.historias(datos.noticias, filtro);
+    document.dispatchEvent(new CustomEvent('central:noticias'));
     pintarTorneos();
     const palabras = Vistas.normalizar(busqueda).split(/\s+/).filter(Boolean);
     const lista = datos.noticias.filter((n) => {
@@ -414,7 +415,7 @@
   });
 
   /* --------------------------- Secciones (tabs) --------------------------- */
-  const VISTAS = ['inicio', 'partidos', 'tribuna', 'perfil'];
+  const VISTAS = ['inicio', 'partidos', 'pases', 'historia', 'tribuna', 'perfil'];
   let vistaActual = 'inicio';
   function irA() {
     const v = location.hash.replace('#', '');
@@ -444,6 +445,12 @@
   });
   window.Central.vista = () => vistaActual;
   window.Central.noticia = (id) => datos?.noticias.find((x) => x.id === id) || null;
+  window.Central.noticias = () => datos?.noticias || [];
+  /** Va al inicio y busca un texto (por ejemplo, el nombre de un jugador). */
+  window.Central.buscar = (texto) => {
+    if (location.hash) { history.pushState(null, '', location.pathname + location.search); irA(); }
+    buscar(texto, { guardar: true });
+  };
   window.Central.descargarJSON = async (archivo) => {
     const urls = [`https://raw.githubusercontent.com/${CONFIG.repo}/refs/heads/${CONFIG.rama}/datos/${archivo}`, `datos/${archivo}`];
     const r = await Promise.allSettled(urls.map(async (u) => {

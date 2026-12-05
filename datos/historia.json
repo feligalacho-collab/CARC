@@ -1,0 +1,19 @@
+{
+ "tema": "rosario-central",
+ "actualizado": "2026-12-05T00:00:00Z",
+ "nota": "Efemérides y datos curiosos. Se pueden sumar más desde la app (pestaña Historia, si sos admin).",
+ "items": [
+  { "id": "fundacion", "dia": "12-24", "anio": 1889, "titulo": "Nace Rosario Central", "texto": "Trabajadores del Ferrocarril Central Argentino fundaron el Central Argentine Railway Athletic Club. De ahí viene el nombre: Central." },
+  { "id": "palomita", "dia": "12-19", "anio": 1971, "titulo": "La palomita de Poy", "texto": "En la semifinal del Nacional 1971, Aldo Pedro Poy se tiró de palomita y le hizo el 1-0 a Newell's. Es el gol más festejado de la historia canalla: cada aniversario los hinchas lo vuelven a recrear." },
+  { "id": "nacional-71", "dia": "12-22", "anio": 1971, "titulo": "Campeón del Nacional 1971", "texto": "Tres días después de la palomita, Central le ganó 2-1 a San Lorenzo en la final y dio la vuelta olímpica: su primer título de Primera División de AFA." },
+  { "id": "copa-argentina-18", "dia": "12-06", "anio": 2018, "titulo": "Campeón de la Copa Argentina 2018", "texto": "En Mendoza, Central empató 1-1 con Gimnasia y Esgrima de Mendoza y ganó la Copa Argentina en los penales." },
+  { "id": "copa-liga-23", "dia": "12-16", "anio": 2023, "titulo": "Campeón de la Copa de la Liga 2023", "texto": "En Santiago del Estero, con gol de Ignacio Malcorra, Central le ganó 1-0 a Platense en la final y gritó campeón con Miguel Ángel Russo como DT." },
+  { "id": "canalla", "titulo": "¿Por qué \"Canallas\"?", "texto": "Cuenta la historia que en los años 20 a Central lo invitaron a jugar un partido a beneficio de un hospital para enfermos de lepra y se negó. Desde ahí les dicen \"canallas\" a los de Central y \"leprosos\" a los de Newell's." },
+  { "id": "mundial-78", "titulo": "El Gigante, mundialista", "texto": "El Gigante de Arroyito fue sede del Mundial 1978. Ahí jugó la Selección Argentina partidos de la segunda ronda, camino a su primera Copa del Mundo." },
+  { "id": "kempes", "titulo": "El Matador vistió la azul y oro", "texto": "Mario Alberto Kempes jugó en Central a mediados de los 70 y fue goleador. Después fue campeón y goleador del Mundial 78 con Argentina." },
+  { "id": "fideo", "titulo": "Di María, canalla de cuna", "texto": "Ángel Di María es rosarino y surgió de las inferiores de Central. Después de ganar todo en Europa y con la Selección, volvió a ponerse la camiseta del club." },
+  { "id": "conmebol-95", "titulo": "La remontada de la Conmebol 1995", "texto": "En la final de la Copa Conmebol 1995, Central perdió 4-0 la ida contra Atlético Mineiro. En la vuelta, en el Gigante, ganó 4-0 y se quedó con la copa por penales." },
+  { "id": "recien-ascendido", "titulo": "Campeón recién ascendido", "texto": "Central volvió a Primera en 1985 y en la temporada 1986-87 salió campeón: una de las hazañas más recordadas del fútbol argentino." },
+  { "id": "titulos-nacionales", "titulo": "Los Nacionales canallas", "texto": "Además del de 1971, Central ganó los Campeonatos Nacionales de 1973 y de 1980." }
+ ]
+}
