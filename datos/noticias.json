@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T21:44:36.076Z",
+ "actualizado": "2026-12-05T22:27:44.608Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "7cdf99f17afa",
+   "titulo": "Problemas para Almirón: la lluvia de tocados en Rosario Central para recibir a Boca",
+   "resumen": "El DT canalla arma el rompecabezas para medirse ante el Xeneize con varios jugadores entre algodones.",
+   "link": "https://www.ole.com.ar/boca-juniors/rosario-central-boca-semi-clausura-xeneize-canalla-tocados-lesionados_0_GA7xgPtU5A.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T22:10:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/uU-JE_4I__2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d287ebf8b53b",
+   "titulo": "Boca y Rosario Central se juegan el pase a la final del Clausura",
+   "resumen": "El encuentro se disputará este domingo desde las 22, con transmisión de ESPN Premium y TNT Sports. Boca llega tras conquistar tres títulos en el año, mientras que Central buscará coronar su gran semestre con una nueva consagración.",
+   "link": "https://www.lareforma.com.ar/Boca-y-rosario-central-se-juegan-el-pase-a-la-final-del-clausura.html",
+   "fuente": "La Reforma, General Pico",
+   "fecha": "2026-12-05T21:52:34.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://plataforma.iduo.com.ar/Panelcontenidos/Contenidos/1796507013.png",
+   "revisada": 2
+  },
+  {
+   "id": "40fdfcd20b09",
+   "titulo": "El llamativo apodo que recibió Santi Espíndola en Inglaterra a horas de su primer clásico",
+   "resumen": "El joven volante central de River es buscado desde Europa y hasta recibió un sobrenombre en vísperas de la semifinal del Clausura contra Independiente.",
+   "link": "https://www.ole.com.ar/futbol-primera/espindola-river-apodo-inglaterra-independiente-semifinal-torneo-clausura_0_G9WO9yjexg.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T21:42:48.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.ole.com.ar/images/2026/11/17/vBNrz1zjn_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "6c71027f3a45",
    "titulo": "Con la lista de convocados y una duda, Boca ultima detalles para la semifinal ante Rosario Central",
@@ -448,6 +481,17 @@
    "revisada": 2
   },
   {
+   "id": "4a8453817ce1",
+   "titulo": "Rosario Central y una ventaja histórica sobre Boca en Arroyito: los números de una semifinal caliente",
+   "resumen": "El equipo de la Ribera se juega el pase a la final del Torneo Clausura frente al Canalla, en un escenario que históricamente le resultó complicado.",
+   "link": "https://www.mejorinformado.com/deportes/rosario-central-ventaja-historica-boca-arroyito-numeros-semifinal-caliente_1796507534",
+   "fuente": "Mejor Informado",
+   "fecha": "2026-12-05T14:14:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1796506705852.jpg?cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
    "id": "b0ba4ac5cff0",
    "titulo": "La formación de Boca vs. Rosario Central, por el Torneo Clausura",
    "resumen": "Tras la obtenci&oacute;n de la Copa Argentina, Rodolfo Arruabarrena prepara el equipo con el objetivo de lograr el pase a otra final.",
@@ -456,6 +500,39 @@
    "fecha": "2026-12-05T14:03:21.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.tycsports.com/files/2026/10/19/997458/placa-formacion-boca_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "d7c8282dbd0c",
+   "titulo": "Cuándo juegan Boca vs. Rosario Central por la semifinal: horario, cómo ver en vivo y posibles formaciones",
+   "resumen": "El Xeneize y el Canalla se enfrentan en el Gigante de Arroyito por un lugar en la final del Torneo Clausura 2026. A qué hora es el partido y todo lo que hay que saber del encuentro.",
+   "link": "https://www.clarin.com/deportes/juegan-boca-vs-rosario-central-semifinal-horario-ver-vivo-posibles-formaciones_0_9PqoAc8cGB.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-05T14:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2026/12/04/xOKkgDI9x_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e88f2c471f3d",
+   "titulo": "Clausura 2026: Boca visita a Rosario Central por un lugar en la final",
+   "resumen": "El encuentro será este domingo a partir de las 22 en el Gigante de Arroyito. Los dos equipos llegan en un buen momento.",
+   "link": "https://el-periodico.com.ar/deportes/clausura-2026--boca-visita-a-rosario-central-por-un-lugar-en-la-final_a6b14274ec6dad136fb59e526",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-05T14:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://periodico-app.tadevel-cdn.com/hostname/el-periodico.com.ar/api/v1/image/article/6b14274ec6dad136fb59e526/facebook?v=230661ac7e0c3f88b630f04d44c9815a&s=b7f0b79b8ddc49463a23bb31b2c9390e",
+   "revisada": 2
+  },
+  {
+   "id": "99d24662e2f1",
+   "titulo": "Boca va por otra final ante Rosario Central: hora, formaciones y TV",
+   "resumen": "El Xeneize buscará extender su racha ganadora en el Gigante de Arroyito, mientras Lautaro Blanco arrastra una sobrecarga muscular.",
+   "link": "https://www.lmneuquen.com/deportes/boca-va-otra-final-rosario-central-hora-formaciones-y-tv-n1263927",
+   "fuente": "LMNeuquén",
+   "fecha": "2026-12-05T13:57:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lmneuquen.com/p/bfdcf836c1e982d68d7c32e7f7b13b13/adjuntos/195/imagenes/008/459/0008459214/1200x675/smart/boca-central.png",
    "revisada": 2
   },
   {
@@ -478,6 +555,17 @@
    "fecha": "2026-12-05T13:54:52.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/leandro-paredes-seria-titular-en-las-semifinales-SJIL4TQQKBBRBKASQIWNHKDIZU.JPG?auth=f62ccca83f047608affffe1da032cef1ff99f2f65a631e28fa6cfe61caa3558f&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "ee8969b4152e",
+   "titulo": "La racha negativa que buscará cortar Boca en el Gigante de Arroyito: cómo le fue ante Rosario Central de visitante",
+   "resumen": "El Xeneize visita al Canalla este domingo por las semifinales del Torneo Clausura. Aunque domina ampliamente el historial general, tiene una estadística adversa cuando juega en Rosario: perdió más par ...",
+   "link": "https://infodelestero.com/2026/12/05/la-racha-negativa-que-buscara-cortar-boca-en-el-gigante-de-arroyito-como-le-fue-ante-rosario",
+   "fuente": "infodelestero",
+   "fecha": "2026-12-05T13:43:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.sanity.io/images/wp253i6j/production/f89fc2955ef92886b8f70cfc53ff1c332fab0899-1200x720.webp?rect=0,0,1200,630&w=1200&h=630",
    "revisada": 2
   },
   {
@@ -588,6 +676,17 @@
    "fecha": "2026-12-05T11:40:18.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/09/06/RYQC3PMDk_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "2483569803c2",
+   "titulo": "Con lo mejor que tiene, así formará Rosario Central para enfrentar a Boca Juniors en la semifinal",
+   "resumen": "Estos son los once futbolistas que dispondrá Rosario Central para recibir a Boca Juniors en la semifinal del Torneo Clausura.",
+   "link": "https://www.futbolargentino.com/primera-division/noticias/la-formacion-de-rosario-central-para-enfrentar-a-boca-615668",
+   "fuente": "Futbolargentino.com",
+   "fecha": "2026-12-05T11:12:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/05/la-formacion-de-rosario-central-para-enfrentar-a-boca-1369099.jpg",
    "revisada": 2
   },
   {
@@ -2757,106 +2856,6 @@
    "fecha": "2026-12-02T20:45:58.000Z",
    "etiqueta": null,
    "imagen": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b10298c59d8ba7b5a317c7f/facebook?v=889dc81c3f2d312d11811ee70525d7b6&s=ec06d638e6ef64c8ccd00ca3da69e6ae",
-   "revisada": 2
-  },
-  {
-   "id": "3a58bd356d7f",
-   "titulo": "Preocupación en Rosario Central: dos titulares están en duda para la semifinal contra Boca",
-   "resumen": "Rosario Central encendió las alarmas después de la clasificación ante Barracas Central. Ignacio Ovando y Gastón Ávila, los dos defensores centrales titulares del equipo de Jorge Almirón…",
-   "link": "https://radiofonica.com/preocupacion-en-rosario-central-dos-titulares-estan-en-duda-para-la-semifinal-contra-boca/",
-   "fuente": "Radiofonica 100.7",
-   "fecha": "2026-12-02T19:48:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/gaston_avila_central.jpg_2045344936.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8b01ac46019d",
-   "titulo": "VLOG CANALLA | Rosario Central 2 (3) - Barracas Central 2 (2)",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=67N3yw4h9Oc",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-02T19:03:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://i.ytimg.com/vi/67N3yw4h9Oc/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "0d493589c2d7",
-   "titulo": "Rosario Central vs. Boca",
-   "resumen": "Evento deportivo en Olé.",
-   "link": "https://www.ole.com.ar/eventos-argentina/futbol/rosario-central-vs-boca_9_Lv1hXQ7t2.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-02T17:57:46.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/img/logo-ole-share.png",
-   "revisada": 2
-  },
-  {
-   "id": "387bf577b64d",
-   "titulo": "¡Rosario Central y Boca se miden por las semifinales del Clausura!",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/video/clip/_/id/17590690/rosario-central-y-boca-se-miden-por-las-semifinales-del-clausura",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-02T17:46:24.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "dab621982f52",
-   "titulo": "El Vasco ya piensa en Central: \"Los jugadores deben volver rápido de los festejos\"",
-   "resumen": "Tras la consagración en la Copa Argentina, su tercer título en 25 días, el entrenador de Boca ya está con la cabeza en las semifinales del Clausura frente al Canalla en el Gigante de Arroyito.",
-   "link": "https://www.diariopopular.com.ar/futbol/el-vasco-ya-piensa-central-los-jugadores-deben-volver-rapido-los-festejos-n932281",
-   "fuente": "Diario Popular",
-   "fecha": "2026-12-02T16:00:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.diariopopular.com.ar/p/83541f8acc511149df3b9b9655c1cc7d/adjuntos/143/imagenes/008/267/0008267926/1200x675/smart/image.png",
-   "revisada": 2
-  },
-  {
-   "id": "9fdf5878d668",
-   "titulo": "Preocupación en Rosario Central: dos futbolistas importantes podrían perderse la semifinal ante Boca por lesión",
-   "resumen": "El entrenador Jorge Almirón prepara el partido ante el Xeneize con la posibilidad latente de tener que realizar cambios importantes en el equipo por molestias físicas.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/03/preocupacion-en-rosario-central-dos-futbolistas-importantes-podrian-perderse-la-semifinal-ante-boca-por-lesion/",
-   "fuente": "Todo Noticias",
-   "fecha": "2026-12-02T16:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "42e7a2a29b84",
-   "titulo": "Cuándo se juegan las semifinales del Clausura: River vs. Independiente y Rosario Central vs. Boca",
-   "resumen": "La Liga Profesional de Fútbol confirmó el día y horarios de dos cruces que prometen emociones, tensión y goles",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-se-juegan-las-semifinales-del-clausura-river-vs-independiente-y-rosario-central-vs-boca-nid01122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-02T12:59:25.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-figura-de-rosario-central-y-3WFMGW4CYRGKJP7ULL2ZJ5P4LQ.JPEG?auth=9582f07c562534f4c6ea18c49e012f95350d0fda659c37522a9c6800069bf160&width=1200&height=800&quality=70&smart=true",
-   "revisada": true
-  },
-  {
-   "id": "3cea0d99a510",
-   "titulo": "Semifinales del Clausura: cuándo juegan River-Independiente y Rosario Central-Boca",
-   "resumen": "",
-   "link": "https://grupolaprovincia.com/amp/603935/semifinales-del-clausura-cuando-juegan-river-independiente-y-rosario-central-boca",
-   "fuente": "Grupo La Provincia",
-   "fecha": "2026-12-02T11:28:00.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "433f2aaf8e01",
-   "titulo": "Los Menores y camisetas de Central: el rapero Yamir Antiman mostró cómo filmó en Rosario",
-   "resumen": "Después del rodaje del videoclip se realizó un operativo policial con 14 detenidos. \"No busco polémicas\", dijo el artista sobre la grabación",
-   "link": "https://www.lacapital.com.ar/la-ciudad/los-menores-y-camisetas-central-el-rapero-yamir-antiman-mostro-como-filmo-rosario-n10295312.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-02T11:27:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/522a5b3f0812fb6dc0dc3b8678be40b1/adjuntos/203/imagenes/103/565/0103565837/yamir-antiman-1.jpg",
    "revisada": 2
   }
  ]
