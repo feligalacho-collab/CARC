@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T05:41:07.929Z",
+ "actualizado": "2026-12-05T06:33:22.293Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 27
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -115,6 +115,17 @@
    "fecha": "2026-12-05T01:59:39.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/11/16/1005239/rodolfo-arruabarrena-en-el-entrenamiento-de-boca_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "7ed043dd48d8",
+   "titulo": "Rosario Central realiza una muestra de camisetas históricas y una colección dedicada a Marco Ruben",
+   "resumen": "La exposición se desarrolla en la sede fundacional del club y reúne prendas de distintas épocas, prototipos y objetos vinculados con la historia canalla. Entre las piezas se destaca una camiseta de…",
+   "link": "https://rtsmedios.com.ar/rosario-central-realiza-una-muestra-de-camisetas-historicas-y-una-coleccion-dedicada-a-marco-ruben/",
+   "fuente": "RTS Medios",
+   "fecha": "2026-12-04T23:54:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://rtsmedios.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-04-203235.png",
    "revisada": 2
   },
   {
@@ -2845,17 +2856,6 @@
    "fecha": "2026-11-30T21:00:02.000Z",
    "etiqueta": null,
    "imagen": "https://cdn4.alertadigital.ar/s4/2026/11/30/alertadigital/images/29/82/298293_4d9da7011f0ce3b697787adeea161e60852506c105575d2d4234bc1c8e0a218c/lg.webp?_v=v3-22",
-   "revisada": 2
-  },
-  {
-   "id": "5b255b436de9",
-   "titulo": "La respuesta del gobierno de Santa Fe a la Liga por la fecha de Rosario Central - Boca",
-   "resumen": "\"Pedimos domingo o martes\", le informaron a <strong>Olé </strong>desde el Ministerio de Seguridad. No es fácil conseguir disponibilidad policial para el lunes.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosariocentral-boca-juanromanriquelme-vascoarruabarrena-ligaprofesional_0_0msphVX0dx.html",
-   "fuente": "Olé",
-   "fecha": "2026-11-30T20:57:17.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/11/30/9HaC4J_MI_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
