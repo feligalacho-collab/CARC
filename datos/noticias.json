@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T12:10:42.547Z",
+ "actualizado": "2026-12-05T13:08:26.328Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -140,6 +140,17 @@
    "revisada": 2
   },
   {
+   "id": "bc836937c1c9",
+   "titulo": "Boca hoy: dos jugadores llegan con lo justo ante Rosario Central, las nuevas camisetas 2027 y River llamó a Cristian Medina",
+   "resumen": "El Vasco quiere poner lo mejor que tiene contra el Canalla y hay dos futbolistas que llegan con lo justo desde lo físico. Se trata de Lautaro Blanco y Milton Delgado, que fueron titulares en la final ...",
+   "link": "https://planetabj.com/noticias/boca-hoy-dos-jugadores-llegan-con-lo-justo-ante-rosario-central-las-nuevas-camisetas-2027-y-river-llamo-a-cristian-medina-a0Mhr7p42TGi/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-05T04:11:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.planetabj.com/prod/images/original/ae2307dd7023-foto-dividida.png",
+   "revisada": 2
+  },
+  {
    "id": "550d97967bfc",
    "titulo": "Di María al límite y Ávila casi descartado: la posible alineación de Rosario Central para las semis del Clausura ante Boca",
    "resumen": "El Canalla tiene varios futbolistas comprometidos de cara al partido frente a Boca de este domingo. Rosario Central ultima detalles para el duelo de semifinales del Clausura de este domingo, donde rec ...",
@@ -159,6 +170,17 @@
    "fecha": "2026-12-05T01:59:39.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/11/16/1005239/rodolfo-arruabarrena-en-el-entrenamiento-de-boca_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "7c3bfd92739b",
+   "titulo": "Por qué Arruabarrena decidió cambiar la rutina de Boca antes de Rosario Central",
+   "resumen": "El plantel viajará a Rosario después de la práctica, en un vuelo chárter que partirá a las 18:45 y llegará al hotel entre las 20:30 y las 21.",
+   "link": "https://elintransigente.com/2026/12/05/arruabarrena-decidio-cambiar-rutina-boca-antes-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T01:38:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Arruabarrena201001-3.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-01T08:30:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://fotos.perfil.com/2026/11/07/trim/1140/641/el-flamante-trofeo-del-torneo-clausura-2362238.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a03ac5f50b3e",
-   "titulo": "Resumen Rosario Central vs Barracas Central",
-   "resumen": "Rosario Central 2-2 Barracas Central (Liga Profesional Argentina, 29 nov 2026) – goles: Nicolás Orsini 15",
-   "link": "https://m.dongqiudi.com/es/highlights/54655780",
-   "fuente": "懂球帝",
-   "fecha": "2026-12-01T08:24:29.000Z",
-   "etiqueta": null,
-   "imagen": "https://m.dongqiudi.com/allfootball/icon-192.png",
-   "revisada": 2
-  },
-  {
-   "id": "b28d4afb434f",
-   "titulo": "Un famoso astrólogo reveló quién avanzará en el partido entre Rosario Central y Boca Juniors: “No se define en los 90”",
-   "resumen": "Una inesperada advertencia sobre el desenlace del cruce más esperado del fin de semana encendió todas las alarmas entre los hinchas.",
-   "link": "https://viapais.com.ar/horoscopo/boca-central-clausura-centralbocaprediccion_0_fD1ejGRMBE.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-01T07:35:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://viapais.com.ar/images/2026/12/01/P2kKNeOs09_1200x675.jpg",
    "revisada": 2
   }
  ]
