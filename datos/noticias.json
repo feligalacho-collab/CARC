@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T11:20:27.445Z",
+ "actualizado": "2026-12-05T12:10:42.547Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "Infobae",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 27
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1a5bfe264200",
+   "titulo": "Domingo, tremendo domingo: choque de trenes en Arroyito y un clásico en Núñez que casi siempre gana el mism...",
+   "resumen": "Central-Boca y River-Independiente definen los finalistas del torneo Clausura que se enfrentarán el sábado próximo en La Plata",
+   "link": "https://www.rosario3.com/deportes/domingo-tremendo-domingo-choque-de-trenes-en-arroyito-y-un-clasico-en-nunez-que-casi-siempre-gana-el-mismo-20261204-0015.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-05T11:45:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.rosario3.com/__export/1796390993041/sites/rosario3/img/2026/12/04/domingo_que_domingo.jpg_928314581.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4105c985bb45",
+   "titulo": "Cómo será el operativo de seguridad para Rosario Central vs. Boca: horario de apertura del estadio y más",
+   "resumen": "Gustavo Velázquez, coordinador de Seguridad Deportiva y Eventos Masivos de Santa Fe, detalló el despliegue para la gran semifinal del Clausura.",
+   "link": "https://www.ole.com.ar/informacion-general/operativo-seguridad-rosario-central-vs-boca_0_x9EyqllbJB.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T11:40:18.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/09/06/RYQC3PMDk_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5b7fd16ef728",
+   "titulo": "Leandro Paredes y Ángel Di María, una amistad que se pondrá en pausa porque ambos buscan un lugar en la final",
+   "resumen": "Los campeones del mundo en Qatar comparten una gran amistad y hasta proyectan formar una dupla técnica cuando se retiren. Este domingo, sin embargo, estarán enfrentados en el Gigante de Arroyito: serán los líderes de Boca y Rosario Central en la pelea por el título del Clausura.",
+   "link": "https://www.clarin.com/deportes/leandro-paredes-angel-di-maria-amistad-pondra-pausa-ambos-buscan-lugar-final_0_wriB80lSWU.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-05T09:00:05.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2025/09/14/TiZF1XPws_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "550d97967bfc",
    "titulo": "Di María al límite y Ávila casi descartado: la posible alineación de Rosario Central para las semis del Clausura ante Boca",
@@ -126,6 +159,28 @@
    "fecha": "2026-12-05T01:59:39.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/11/16/1005239/rodolfo-arruabarrena-en-el-entrenamiento-de-boca_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "5ca593e07c30",
+   "titulo": "Arruabarrena afronta con Boca la racha de Rosario Central en el Gigante",
+   "resumen": "El Canalla convirtió en sus últimos 20 partidos como local ante Boca; la semifinal se jugará este domingo desde las 22 en el Gigante de Arroyito.",
+   "link": "https://elintransigente.com/2026/12/05/arruabarrena-afronta-boca-racha-rosario-central-gigante/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T00:54:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/Rodolfo20Arruabarrena-13.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "ac8bbaf311cf",
+   "titulo": "Con 514 policías: cómo será el operativo de seguridad para Boca-Rosario Central",
+   "resumen": "El operativo contará con 514 efectivos policiales y controles desde las 16, mientras que el estadio abrirá a las 19, tres horas antes del partido del domingo.",
+   "link": "https://elintransigente.com/2026/12/05/torneo-clausura-514-policias-como-sera-operativo-seguridad-boca-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T00:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Gigante20de20Arroyito.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2801,61 +2856,6 @@
    "fecha": "2026-12-01T07:35:00.000Z",
    "etiqueta": null,
    "imagen": "https://viapais.com.ar/images/2026/12/01/P2kKNeOs09_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c3928893520e",
-   "titulo": "Jesús Méndez, el único futbolista que vistió las camisetas de Boca, River, Independiente y Rosario Central",
-   "resumen": "El mediocampista es el nexo entre los cuatro semifinalistas del Torneo Clausura: pasó por todos ellos y construyó una carrera que lo llevó incluso a la Selección argentina.",
-   "link": "https://www.diariopopular.com.ar/futbol/jesus-mendez-el-unico-futbolista-que-vistio-las-camisetas-boca-river-independiente-y-rosario-central-n931966",
-   "fuente": "Diario Popular",
-   "fecha": "2026-12-01T06:56:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.diariopopular.com.ar/p/5d48e571bf7f47bcb25cefe82b0d78ac/adjuntos/143/imagenes/008/267/0008267665/1200x675/smart/jesus-mendez.png",
-   "revisada": 2
-  },
-  {
-   "id": "dad11cebdc08",
-   "titulo": "Rosario Central va por su segunda final",
-   "resumen": "El conjunto de Jorge Almirón se jugará ante su gente la posibilidad de volver a jugarse la chance de coronarse en el fútbol argentino, algo que más allá del polémico título de liga otorgado en 2025, consiguió en su momento de la mano de Miguel Ángel Russo, cuando derrotó a Platense en la final de la",
-   "link": "https://www.eldia.com/deportes/rosario-central-va-por-su-segunda-final-deportes_1796104316",
-   "fuente": "Diario El Día de La Plata",
-   "fecha": "2026-12-01T05:51:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn1.eldia.com/6b0e4584d1660f00145a7117/1796104501002.jpg?&cw=1200&ch=630",
-   "revisada": 2
-  },
-  {
-   "id": "6e3f925696ef",
-   "titulo": "Se conoció cuándo jugarían Rosario Central-Boca Juniors y River Plate-Independiente en las semifinales del Clausura: en qué día y horario será",
-   "resumen": "Los hinchas ya preparan la agenda para un fin de semana a puro fútbol que promete paralizar por completo a todo el país.",
-   "link": "https://viapais.com.ar/deportes/boca-river-central-independiente-semifinalesclausura_0_yeANHIbNfi.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-01T05:35:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://viapais.com.ar/images/2026/12/01/8n2VHiqjdN_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ef7b30200475",
-   "titulo": "Rosario Central se plantó con la AFA y Boca y definió cuándo se juega la semifinal",
-   "resumen": "La semifinal ante Boca se disputaría el domingo 6 de diciembre a las 22, mientras que River e Independiente jugarían ese día desde las 19, según Doble Amarilla.",
-   "link": "https://elintransigente.com/2026/12/01/rosario-central-planto-afa-boca-definio-cuando-juega-semifinal/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-01T03:46:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2022/02/rosario-central-boca-bombonera.jpg?fit=1200%2C832&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "df8928f29145",
-   "titulo": "Rosario Central-Boca y River-Independiente se perfilan para el domingo: los horarios de las semifinales",
-   "resumen": "El Canalla recibiría al Xeneize a las 22 en el Gigante de Arroyito. El Millonario abriría la jornada a las 19 en el Monumental. La final se jugará el 12 de diciembre.",
-   "link": "https://www.ellitoral.com/deportes/rosario-central-vs-boca-river-vs-independiente-semifinales-torneo-clausura-2026-horarios-arbitros-afa-facundo-tello-hernan-mastrangelo_0_CR2IKPTM7G.html",
-   "fuente": "El Litoral",
-   "fecha": "2026-12-01T01:47:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.-8HfgfpHopZMOM3CriHtMg&pid=News&w=800&h=800&c=7",
    "revisada": 2
   }
  ]
