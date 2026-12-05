@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-04T23:41:48.668Z",
+ "actualizado": "2026-12-05T00:38:06.794Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "La Capital",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -84,13 +84,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 42
+   "cantidad": 41
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "f86f8a729b0c",
+   "titulo": "Las dos dudas de Rosario Central vs. Boca: ¿pierde titulares en las semifinales del Clausura?",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17602731/rosario-central-vs-boca-dudas-clave-semifinales-clausura-lesiones-avila-ovando",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-04T23:53:00.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "6135c556c78e",
    "titulo": "Dólares falsos y el hincha que lo encaró en pleno partido: el mal recuerdo del Vasco en Arroyito",
@@ -2846,17 +2857,6 @@
    "fecha": "2026-11-30T14:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://deportv.gob.ar/thumbs/advf/imagenes/2026/11/6b0d84589006b_450.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a25443a71bde",
-   "titulo": "Rosario Central se plantó con Boca y eligió día para las semifinales del Clausura 2026",
-   "resumen": "Boca busca trasladar el encuentro al lunes 7 de diciembre para sumar descanso tras la final de la Copa Argentina, mientras Central insiste en jugar el domingo.",
-   "link": "https://elintransigente.com/2026/11/30/rosario-central-planto-boca-eligio-dia-semifinales-clausura-2026/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-11-30T13:32:30.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2022/02/rosario-central-boca-bombonera.jpg?fit=1200%2C832&quality=95&ssl=1",
    "revisada": 2
   }
  ]
