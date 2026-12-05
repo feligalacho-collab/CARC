@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T14:12:40.476Z",
+ "actualizado": "2026-12-05T14:53:56.125Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "La Capital",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -48,13 +48,13 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "Bing Noticias",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 85
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "16ddc4551114",
+   "titulo": "Horario del partido River vs. Independiente por las semifinales del Torneo Clausura 2026",
+   "resumen": "El encuentro entre el Millonario y el Rojo se disputa este domingo en el Monumental; el ganador avanzará a la final y se enfrentará a Rosario Central o Boca",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/horario-del-partido-river-vs-independiente-por-las-semifinales-del-torneo-clausura-2026-nid05122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-05T14:47:17.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-correa-seria-titular-en-las-semifinales-del-L5RGGCAY5FGHNDGEVDKTESMPOY.jpg?auth=6ddab7857513f2c3de6fd9cf2ec07616d0cdad6b684e98acbe2a253f469c09c0&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "4e3c5c0e891c",
+   "titulo": "Gastón Ávila y Rosario Central: una deuda que se paga con garra y goles",
+   "resumen": "Una infancia atravesada por conflictos familiares y una oportunidad en Arroyito que cambió el rumbo de su vida. \"El club me sacó del barrio y me dio de comer, siempre le voy a quedar debiendo\", reconoció el Gato, que después de años vistiendo distintas camisetas volvió para retribuir, dentro de…",
+   "link": "https://www.ole.com.ar/boca-juniors/gaston-avila-boca-rosario-central-semifinal-clausura_0_TFUjBxkDEf.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T14:36:03.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/QLs3WUzV4_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8a33c7e2aa65",
+   "titulo": "Las formaciones de River Plate-Independiente y Rosario Central-Boca Juniors: cómo ver en vivo las semifinales del Torneo Clausura",
+   "resumen": "Este domingo se disputarán los duelos en el Monumental y Rosario. Todo lo que hay que saber",
+   "link": "https://www.infobae.com/deportes/2026/12/05/las-formaciones-de-river-plate-independiente-y-boca-juniors-rosario-central-como-ver-en-vivo-las-semifinales-del-torneo-clausura/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T14:29:56.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/XYOZDCSODRFI7ALM7M4A22IEFA.jpg?auth=1ac6132cb293faa98960a8af95236b012ad32b1c272ca0d1947b2336c340eec4&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "a7c785dfb271",
+   "titulo": "Milei en Rosario: habrá un importante operativo de tránsito en la Costa Central desde las 15",
+   "resumen": "Se extenderá hasta las 23.30 de este sábado y afectará a 13 esquinas del sector. La Municipalidad recomendó evitar la zona y circular por vías alternativas",
+   "link": "https://www.rosario3.com/informaciongeneral/milei-en-rosario-habra-un-importante-operativo-de-transito-en-la-costa-central-desde-las-15-20261205-0011.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-05T14:23:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1796422382796/sites/rosario3/img/2026/12/04/milei_y_karina_en_rosario.jpg_1825222445.jpg",
+   "revisada": 2
+  },
   {
    "id": "b0ba4ac5cff0",
    "titulo": "La formación de Boca vs. Rosario Central, por el Torneo Clausura",
@@ -151,6 +195,17 @@
    "revisada": 2
   },
   {
+   "id": "261f51871546",
+   "titulo": "Boca visita a Rosario Central por la semifinal del Clausura 2026: qué pasará con Lautaro Blanco",
+   "resumen": "El lateral viene de jugar prácticamente todos los partidos en un semestre cargadísimo y quiere estar presente ante su exequipo en el Gigante de Arroyito.",
+   "link": "https://www.c5n.com/deportes/boca-visita-rosario-central-la-semifinal-del-clausura-2026-que-pasara-lautaro-blanco-n256182",
+   "fuente": "C5N",
+   "fecha": "2026-12-05T13:26:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.c5n.com/p/095c378bfc99aa9ba0dceb7c4d83f2aa/adjuntos/326/imagenes/000/405/0000405700/1200x675/smart/lautaro-blanco-boca.jpg",
+   "revisada": 2
+  },
+  {
    "id": "0a1461495f2b",
    "titulo": "La trasfondo del pase frustrado de Di María a Boca: \"Lo normal era a ir, pero...\"",
    "resumen": "Fideo será rival el domingo en la semifinal del Torneo Clausura en el Gigante de Arroyito.",
@@ -192,6 +247,17 @@
    "fecha": "2026-12-05T09:00:05.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.clarin.com/img/2025/09/14/TiZF1XPws_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b89255837e0a",
+   "titulo": "Las dos dudas del Vasco Arruabarrena en Boca para la semifinal contra Rosario Central",
+   "resumen": "Rodolfo \"Vasco\" Arruabarrena cuenta con dos dudas para el once titular de Boca ante Rosario Central para la semifinal del Clausura en el Gigante Arroyito.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/alertas-boca-dos-dudas-vasco-arruabarrena-semifinal-rosario-central-20261205114100",
+   "fuente": "El Destape",
+   "fecha": "2026-12-05T06:41:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796479792783/540-jpg..jpg?&cw=1600&ch=900&ma=4",
    "revisada": 2
   },
   {
@@ -2790,72 +2856,6 @@
    "fecha": "2026-12-01T15:36:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.bing.com/th?id=ONUT.pPDkSXqToMD5geCKniNznw&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "854436d6fb28",
-   "titulo": "Jueves de fiesta en Arroyito con una gran Noche en mi Barrio",
-   "resumen": "Será de 19 a 23 y se peatonalizará Avellaneda en el tramo entre Génova y Enrique del Valle. Allí confluirá una interesantísima propuesta gastrónica, ferias, musica en vivo, juegos para los chicos y demás atracciones que mostrarán a este tradicional barrio con todo su brillo y color. La entrada es li",
-   "link": "https://www.rosario3.com/informaciongeneral/jueves-de-fiesta-en-arroyito-con-una-gran-noche-en-mi-barrio-20261201-0033.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-01T15:24:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796139816975/sites/rosario3/img/2026/12/01/nocheenmibarrio.jpg_928314581.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "03b02debec11",
-   "titulo": "Semifinales definidas: cuándo y a qué hora se jugarán el River-Independiente y el Rosario Central-Boca",
-   "resumen": "La Liga Profesional de F&uacute;tbol confirm&oacute; que d&iacute;a y a que hora se disputar&aacute;n las semifinales del Torneo Clausura 2026.",
-   "link": "https://www.0223.com.ar/nota/2026-12-1-12-8-0-semifinales-definidas-cuando-y-a-que-hora-se-jugaran-el-river-independiente-y-el-rosario-central-boca",
-   "fuente": "0223.com.ar",
-   "fecha": "2026-12-01T15:08:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://pxcdn.0223.com.ar/f/122026/1796134381651.jpeg?&cw=600&ch=365",
-   "revisada": 2
-  },
-  {
-   "id": "d21fb79151b9",
-   "titulo": "Rosario Central y Boca irá el domingo a las 22 horas en el Gigante de Arroyito",
-   "resumen": "Una de las semifinales del Clausura es tema de debate. La que definen el Canalla y el Xeneize. El día de la disputa todavía no está establecido. Surgieron versiones que podría ir el lunes pero se ...",
-   "link": "https://es-us.noticias.yahoo.com/deportes/rosario-central-boca-ir%C3%A1-domingo-140400067.html",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-01T14:04:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://s.yimg.com/lo/mysterio/api/6ae13e818ced7657004204314de94296dc68012a996ce96049337e1153a836b3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F159d1043cc2522d78fe92167f034cb4a",
-   "revisada": 2
-  },
-  {
-   "id": "fd51947704e4",
-   "titulo": "Rosario Central confirmó los precios de las entradas para el partido ante Boca",
-   "resumen": "El Canalla anunció el cronograma de venta de localidades para la semifinal del Torneo Clausura 2026 frente a Boca Juniors. Los valores varían según la condición de socio y los abonados tendrán prioridad para comprar.",
-   "link": "https://www.infocielo.com/santa-fe/rosario-central-confirmo-los-precios-de-las-entradas-para-el-partido-ante-boca",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-01T13:39:38.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261201-WA0004.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "31f11a8bc6cf",
-   "titulo": "Boca y Rosario Central mantienen diferencias por la fecha de la semifinal del Clausura",
-   "resumen": "El Xeneize pretende jugar el lunes 7 de diciembre para contar con mayor descanso tras la final de la Copa Argentina. El Canalla quiere disputar el encuentro el domingo",
-   "link": "https://www.puntal.com.ar/boca/boca-y-rosario-central-mantienen-diferencias-la-fecha-la-semifinal-del-clausura-n269177",
-   "fuente": "puntal.com.ar",
-   "fecha": "2026-12-01T13:26:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.puntal.com.ar/p/0c4d9c806794a7a6e90abefaf88c83a1/adjuntos/279/imagenes/001/627/0001627677/1200x675/smart/jfn4udinc_1290x650__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "82f631a01332",
-   "titulo": "A falta de confirmación oficial, River-Independiente y Rosario Central-Boca jugarían ambas semifinales el domingo 6/12",
-   "resumen": "",
-   "link": "https://www.dobleamarilla.com.ar/rosca/a-falta-de-confirmacion-oficial--river-independiente-y-rosario-central-boca-jugarian-ambas-semifinales-el-domingo-6-12_a6b0d7ba5f4e0d1d3825c6cd7",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-01T12:50:41.000Z",
-   "etiqueta": null,
-   "imagen": null,
    "revisada": 2
   }
  ]
