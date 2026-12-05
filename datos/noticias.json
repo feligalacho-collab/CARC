@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T02:05:54.747Z",
+ "actualizado": "2026-12-05T02:59:36.512Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "108a7498b6d8",
+   "titulo": "Boca puede repetir el equipo, pero Blanco está al límite: ¿juega contra Rosario Central?",
+   "resumen": "El lateral es el &uacute;nico que llega desde lo f&iacute;sico con lo justo y m&aacute;s all&aacute; de que quiere estar, habr&aacute; que ver qu&eacute; decisi&oacute;n tomar&aacute; el Vasco Arruabarrena. La semifinal del torneo Clausura se jugar&aacute; el domingo, desde las 22 y en Arroyito.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-equipo-formacion-blanco-rosario-central-semifinales-torneo-clausura-id774227.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-05T01:59:39.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/11/16/1005239/rodolfo-arruabarrena-en-el-entrenamiento-de-boca_862x485.webp?v=1",
+   "revisada": 2
+  },
   {
    "id": "f86f8a729b0c",
    "titulo": "Las dos dudas de Rosario Central vs. Boca: ¿pierde titulares en las semifinales del Clausura?",
@@ -173,6 +184,17 @@
    "revisada": 2
   },
   {
+   "id": "ee4aa793dda3",
+   "titulo": "Rosario Central recibe al Boca campeón por el pase a la final: ¿habrá pasillo en Arroyito?",
+   "resumen": "Es el primer partido del Xeneize tras consagrarse en Copa Argentina. Se enfrentan este domingo, por semifinales del Torneo Clausura.",
+   "link": "https://viapais.com.ar/rosario/rosario-central-recibe-boca-campeon-pase-final-pasillo-arroyito_0_enkB1HDhVB.html",
+   "fuente": "Vía País",
+   "fecha": "2026-12-04T22:42:52.000Z",
+   "etiqueta": null,
+   "imagen": "https://viapais.com.ar/images/2026/12/04/fvxZOkkhoK_1200x675.jpg",
+   "revisada": 2
+  },
+  {
    "id": "3de7330bb94e",
    "titulo": "LPF. Rosario Central vs Boca: hora, TV y todo lo que se juega en la semifinal del Clausura 2026",
    "resumen": "El Canalla recibirá este domingo al Xeneize en la segunda semifinal del Clausura 2026. Los rosarinos buscan revancha tras perder el Campeonato de Liga, mientras que Boca sueña con seguir agrandando una temporada histórica.",
@@ -181,6 +203,17 @@
    "fecha": "2026-12-04T21:19:39.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lavoz.com.ar/2026/03/01/RmNlwmjj0w_1300x867.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5b86c4749c33",
+   "titulo": "Rosario Central tiene en duda a dos de sus titulares",
+   "resumen": "Noticias del cuarto diario más antiguo de Argentina, desde Tandil. Información confiable, objetiva y fehaciente, las 24 horas, todos los días.",
+   "link": "https://www.eleco.com.ar/deportes/central-tiene-en-duda-a-dos-de-sus-titulares",
+   "fuente": "El Eco",
+   "fecha": "2026-12-04T21:13:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdnartic.ar/L3JZlQpXl2ZvQyMRYNT_BD1vEeM=/1200x630/smart/filters:format(jpeg):quality(70)/https://eleco.cdnartic.ar/media/2026/12/central.webp",
    "revisada": 2
   },
   {
@@ -414,6 +447,17 @@
    "fecha": "2026-12-04T18:09:42.000Z",
    "etiqueta": null,
    "imagen": "https://elonce-media.elonce.com/fotos/2026/11/25/m_1795653310_74143.webp",
+   "revisada": 2
+  },
+  {
+   "id": "a869c5cb820d",
+   "titulo": "¿Rosario Central le hará pasillo de campeón a Boca? Qué dice el reglamento y qué se espera",
+   "resumen": "En la previa de un duelo decisivo en el Gigante de Arroyito y con varios antecedentes polémicos todavía frescos en el fútbol argentino, crece la expectativa por el posible pasillo de honor de Rosario",
+   "link": "https://442.perfil.com/noticias/futbol/rosario-central-le-hara-pasillo-de-campeon-a-boca-que-dice-el-reglamento-y-que-se-espera.phtml",
+   "fuente": "Perfil - 442",
+   "fecha": "2026-12-04T18:03:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://fotos.perfil.com/2026/12/05/trim/1140/641/boca-pasillo-2372740.jpg",
    "revisada": 2
   },
   {
@@ -2812,51 +2856,6 @@
    "fecha": "2026-11-30T19:36:20.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.a24.com/p/066ebcc059e91efecf5115d2b769927c/adjuntos/296/imagenes/009/856/0009856262/1200x675/smart/imagenes-notas-a24-2026-11-30t163522369.png",
-   "revisada": 2
-  },
-  {
-   "id": "46adec41ec26",
-   "titulo": "Boca le pidió a la AFA cambiar la fecha de la semifinal contra Rosario Central",
-   "resumen": "El Xeneize quiere tener un día más de descanso después de la final de la Copa Argentina pero el Canalla pretende mantener el partido el domingo 6 de diciembre.",
-   "link": "https://www.diariopopular.com.ar/futbol/boca-le-pidio-la-afa-cambiar-la-fecha-la-semifinal-contra-rosario-central-n931946",
-   "fuente": "Diario Popular",
-   "fecha": "2026-11-30T19:01:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.diariopopular.com.ar/p/7004110d202c48a80a2a426c00d36c30/adjuntos/143/imagenes/008/267/0008267590/1200x675/smart/image.png",
-   "revisada": 2
-  },
-  {
-   "id": "a1a610322984",
-   "titulo": "Gastón Ávila, la carta aérea de Central y defensor más goleador del fútbol argentino",
-   "resumen": "El zaguero canalla igualó la marca de Gonzalo Montiel y se convirtió en el defensor con más goles en el 2026, con varias estadísticas propias de un delantero",
-   "link": "https://www.lacapital.com.ar/ovacion/gaston-avila-la-carta-aerea-central-y-defensor-mas-goleador-del-futbol-argentino-n10295028.html",
-   "fuente": "La Capital",
-   "fecha": "2026-11-30T18:28:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/d8f3d2e8848a4e664bf7e2835f19ba68/adjuntos/203/imagenes/103/562/0103562577/1200x675/smart/gaston-avila-central.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "d066376a0b6f",
-   "titulo": "Boca pidió postergar la semifinal del Clausura ante Rosario Central: el motivo",
-   "resumen": "Boca solicitó postergar la semifinal del Torneo Clausura ante Rosario Central que se disputará en el Gigante de Arroyito. Los detalles.",
-   "link": "https://lanumero12.com.ar/boca-pidio-cambiar-dia-vs-rosario-central/",
-   "fuente": "La Número 12",
-   "fecha": "2026-11-30T18:20:41.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://lanumero12.com.ar/storage/2026/11/Leandro-Paredes-Boca-29112026.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "838c63ea836b",
-   "titulo": "La tanda de penales ante Barracas, en la que Rosario Central se clasificó a semis del Clausura",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=LLDcHk77BNc",
-   "fuente": "Rosario Central",
-   "fecha": "2026-11-30T17:07:13.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i.ytimg.com/vi/LLDcHk77BNc/hqdefault.jpg",
-   "tipo": "video",
    "revisada": 2
   }
  ]
