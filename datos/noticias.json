@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T00:29:04.856Z",
+ "actualizado": "2026-12-06T01:46:05.337Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -42,13 +42,13 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "La Nación",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 90
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 46
+   "cantidad": 47
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,72 @@
   }
  ],
  "noticias": [
+  {
+   "id": "c8b91dda5c9d",
+   "titulo": "Furor en Rosario: el recibimiento a Boca y los convocados del Vasco para la semifinal ante Central",
+   "resumen": "Con Leandro Paredes a la cabeza, cientos de hinchas desataron la euforia en la puerta del hotel tras el arribo del plantel campeón.",
+   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104325/furor-en-rosario-el-recibimiento-a-boca-y-los-convocados-del-vasco-para-la-semifinal-ante-central",
+   "fuente": "El Gráfico",
+   "fecha": "2026-12-06T01:18:45.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/c8/af/c8afb71e596b8358ae344098a0f48ae57b3f92ce.png",
+   "revisada": 2
+  },
+  {
+   "id": "f357cec13cd2",
+   "titulo": "Boca llegó a Rosario para enfrentar a Central por las semifinales del torneo Clausura",
+   "resumen": "El plantel arrib&oacute; al hotel pasada las 21.30 y fue recibido por una multitud.",
+   "link": "https://www.tycsports.com/video/boca-juniors/boca-llego-a-rosario-para-enfrentar-a-central-por-las-semifinales-del-torneo-clausura-id1009808.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T01:14:40.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/05/1009808/boca-llego-a-rosario-para-enfrentar-a-central-por-las-semifinales-del-torneo-clausura_416x234.webp",
+   "revisada": 2
+  },
+  {
+   "id": "f8f683fc3c59",
+   "titulo": "Barracas Central venció 1-0 a River Plate y se consagró campeón de la Primera División del futsal argentino",
+   "resumen": "Alan De Candia convirtió el gol del triunfo del Guapo, que volvió a levantar el trofeo principal del fútbol de salón después del campeonato obtenido en 2021",
+   "link": "https://www.infobae.com/deportes/2026/12/06/barracas-central-vencio-1-0-a-river-plate-y-se-consagro-campeon-de-la-primera-division-del-futsal-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-06T01:14:28.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/3DL3G7AZJFE57KL4P4PPXVPRRU.png?auth=5ded730d4973829f5e251b3d71d917b2db914f2e7153d3bc5f1b15490da70f07&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "10d66b3a7fd7",
+   "titulo": "Rosario Central vs. Boca Juniors: día, horario, canal de TV y cómo ver el partido del Torneo Clausura 2026",
+   "resumen": "Todo lo que tenés que saber para ver el partido entre Rosario Central y Boca Juniors por el Torneo Clausura 2026: fecha, hora, estadio y transmisión.",
+   "link": "https://www.canal26.com/futbol/liga-profesional-de-futbol/rosario-central-vs-boca-juniors-dia-horario-canal-de-tv-y-como-ver-el-partido-del-torneo-clausura-2026/",
+   "fuente": "Canal26",
+   "fecha": "2026-12-06T00:49:14.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.canal26.com/resizer/v2/GPCCKXDRZJBYVHY3I7DDP4G4LU.jpg?auth=dcdcb8f3ef7094b072ec2d745136bc7c43316d426e7e663148f5cd82ee17494a&height=630&width=1200&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "2e4177434cc1",
+   "titulo": "Rosario Central recibe a Boca por un lugar en la final del Torneo Clausura",
+   "resumen": "(Desde las 19 de este domingo) Transmite Estadio 3 por Cadena 3 Rosario (FM 100.1), Cadena3.com, YouTube y app.",
+   "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-recibe-a-boca-por-un-lugar-en-la-final-del-torneo-clausura_619762",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-06T00:42:32.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://images-tools.cadena3.com/tools/r/7d4c1846-cadc-44bc-b5f8-a4b136c923d0.jpg?width=1200&height=1216",
+   "revisada": 2
+  },
+  {
+   "id": "f4dbd3d83340",
+   "titulo": "Sigue la gira de Boca: ya está en Rosario, lo recibió una multitud y espera por la semi ante Central",
+   "resumen": "El plantel del Vasco Arruabarrena llegó al hotel donde pasará el día previo a jugar contra el equipo de Jorge Almirón por un lugar en la final del Clausura.",
+   "link": "https://www.ole.com.ar/boca-juniors/buenosaires-vascoarruabarrena-xeneize_0_Ky7iWPtum5.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T00:29:28.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/06/y_4IwqSZe_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "47aef1e3e3c1",
    "titulo": "Por qué Rosario Central festejó en la previa del duelo ante Boca",
@@ -459,6 +525,17 @@
    "revisada": 2
   },
   {
+   "id": "7ee80a14c43f",
+   "titulo": "Pronósticos: Rosario Central vs Boca",
+   "resumen": "Bolavip Argentina presenta los mejores pronósticos para Rosario Central vs. Boca Juniors por las semifinales del Torneo Clausura 2026.",
+   "link": "https://bolavip.com/ar/apuestas/pronosticos/rosario-central-vs-boca-juniors-06-12-2026",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-05T17:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03124213/Gemini_Generated_Image_sspj15sspj15sspj-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "32b1117cdcf0",
    "titulo": "Santiago Garat presenta su nueva obra: “Mi sueño era publicar un libro de cuentos canallas”",
    "resumen": "El periodista y escritor rosarino lanza “De mi vida vos sos la alegría” compilado de textos atravesados por su pasión por Rosario Central Se presenta el martes 8 en la Sede Fundacional del club",
@@ -478,6 +555,17 @@
    "fecha": "2026-12-05T16:31:58.000Z",
    "etiqueta": "liga",
    "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b1435d5201e707c671519b1/facebook?v=5751a1c4b0db16e9bc764bb6c304afbb&s=d63827c2690b150a1c704ddc9519f502",
+   "revisada": 2
+  },
+  {
+   "id": "8e9c2f1f0f81",
+   "titulo": "Seis campeones distintos y el dominio general de Rosario Central marcaron el cierre de los Juveniles de AFA 2026",
+   "resumen": "Por primera vez desde el segundo semestre de 2019, las seis categorías formativas tuvieron dueños diferentes en una temporada infartante que se definió en la última jornada.",
+   "link": "https://www.elgrafico.com.ar/articulo/la-jornada-esta-aqui/104326/seis-campeones-distintos-y-el-dominio-general-de-rosario-central-marcaron-el-cierre-de-los-juveniles-de-afa-2026",
+   "fuente": "El Gráfico",
+   "fecha": "2026-12-05T16:01:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/e9/9b/e99b0571d82dab545ca94042194c2522383e4b2e.jpg",
    "revisada": 2
   },
   {
@@ -709,6 +797,17 @@
    "fecha": "2026-12-05T13:42:12.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/05/2qrN7_ND3_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b1be0d4807ee",
+   "titulo": "Contra quién jugaría Rosario Central la final del Torneo Clausura",
+   "resumen": "Rosario Central enfrentará a Boca este domingo, desde las 22:00, por la semifinal del Torneo Clausura. El equipo dirigido por Jorge Almirón va por un triunfo que lo clasifique a la última instancia ...",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/contra-quien-jugaria-rosario-central-la-final-del-torneo-clausura-id773893.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-05T13:36:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/02/1008975/angel-di-maria_1440x810.webp",
    "revisada": 2
   },
   {
@@ -2757,105 +2856,6 @@
    "fecha": "2026-12-03T11:49:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://media.lacapital.com.ar/p/83dde2c055e9a24120218cd93df3f525/adjuntos/203/imagenes/103/568/0103568020/1200x675/smart/vasco-arruabarrena.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6e8af3cf570b",
-   "titulo": "Rosario Central recibe a Boca con dudas físicas y espera por Ovando y Ávila",
-   "resumen": "Ovando y Ávila arrastran problemas musculares y serán evaluados por Jorge Almirón hasta el domingo, mientras Di María e Ibarra también generan atención por sus condiciones físicas.",
-   "link": "https://elintransigente.com/2026/12/03/rosario-central-recibe-boca-dudas-fisicas-espera-ovando-avila/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-03T11:45:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2021/09/gaston-avila-central.jpg?fit=1250%2C703&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "8a016afa2159",
-   "titulo": "Boca prepara la semifinal ante Rosario Central con siete futbolistas en duda",
-   "resumen": "El partido se jugará a las 22, hora argentina, y siete futbolistas de Boca quedaron bajo seguimiento físico antes de la semifinal en Rosario.",
-   "link": "https://elintransigente.com/2026/12/03/boca-prepara-semifinal-rosario-central-siete-futbolistas-duda/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-03T11:45:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca.jpg?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "f577f2a0ea34",
-   "titulo": "Los 7 titulares \"tocados\" de Boca que no estarían ante Rosario Central: la decisión de Arruabarrena",
-   "resumen": "Boca Juniors tiene varios titulares \"tocados\" que podrían perderse la semifinal del Torneo Clausura ante Rosario Central y Arruabarrena tomó una decisión.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/7-titulares-tocados-boca-no-estarian-rosario-central-decision-arruabarrena-2026123163729",
-   "fuente": "El Destape",
-   "fecha": "2026-12-03T11:37:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796323303241.jpeg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "8b62074af5b8",
-   "titulo": "Boca Juniors de Enner Valencia visitará a Rosario Central por semifinales del Clausura",
-   "resumen": "Boca visitará a Rosario Central este domingo 6 de diciembre a las 20:00 en el estadio Gigante de Arroyito, en duelo único por las semifinales del Torneo Clausura 2026.",
-   "link": "https://www.teleamazonas.com/deportes/futbol/legionarios/boca-juniors-rosario-central-semifinal-clausura-enner-valencia-134964/",
-   "fuente": "Teleamazonas",
-   "fecha": "2026-12-03T10:56:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11fcb4de03a.r_d.684-104-10000.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "27d0e6a8752b",
-   "titulo": "Sufre Arruabarrena: siete jugadores de Boca en duda para jugar vs. Rosario Central",
-   "resumen": "Las dudas alcanzan a Tomás Aranda, Milton Delgado, Santiago Ascacíbar, Miguel Merentiel, Sebastián Villa, Lautaro Blanco y Facundo Herrera antes del cruce en el Gigante de Arroyito.",
-   "link": "https://elintransigente.com/2026/12/03/sufre-arruabarrena-siete-jugadores-boca-duda-jugar-vs-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-03T10:36:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rodolfo20Arruabarrena202.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "5aa990546cf5",
-   "titulo": "¿Cómo le fue a Central cada vez que jugó partidos de eliminación directa ante Boca?",
-   "resumen": "Será el decimotercer mano a mano entre ambos. Los auriazules tienen un registro muy negativo frente al Xeneize, pero las pocas victorias fueron en los últimos años. Todos los antecedentes",
-   "link": "https://www.rosario3.com/deportes/como-le-fue-a-central-cada-vez-que-jugo-partidos-de-eliminacion-directa-ante-boca-20261202-0018.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-03T10:30:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796216832274/sites/rosario3/img/2026/12/02/campi-2026.jpg_784194878.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "2ce6187d20cd",
-   "titulo": "Jorge Almirón mantiene dos dudas en Rosario Central para la semifinal con Boca",
-   "resumen": "Los estudios médicos comprometen la presencia de ambos zagueros el domingo 6 de diciembre en el Gigante de Arroyito, aunque Central todavía no emitió un parte oficial.",
-   "link": "https://elintransigente.com/2026/12/03/jorge-almiron-mantiene-dos-dudas-rosario-central-semifinal-boca/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-03T09:39:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Jorge20AlmirC3B3n.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "43d1a515d518",
-   "titulo": "Werner se gana su lugar en Central y se prepara para enfrentar a Boca",
-   "resumen": "Axel Werner está aprovechando sus oportunidades en Rosario Central. Pese a la escasa continuidad que tuvo durante el segundo semestre del año, el arquero surgido de Atlético de Rafaela respondió en mo ...",
-   "link": "https://diariocastellanos.com.ar/deportes/2026/12/03/werner-se-gana-su-lugar-en-central-y-se-prepara-para-enfrentar-a-boca.htm",
-   "fuente": "Diario Castellanos",
-   "fecha": "2026-12-03T08:18:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://diariocastellanos.com.ar/wp-content/uploads/2026/12/Werner.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a7e7c93cbbbd",
-   "titulo": "Ovando y Ávila, las alarmas encendidas en Rosario Central para enfrentar a Boca",
-   "resumen": "Los defensores debieron ser reemplazados ante Barracas Central y sus presencias están severamente comprometidas.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/ovando-y-avila-las-alarmas-encendidas-en-rosario-central-para-enfrentar-a-boca-id773945.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-03T06:55:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
    "revisada": 2
   }
  ]
