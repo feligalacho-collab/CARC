@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T16:31:54.489Z",
+ "actualizado": "2026-12-06T17:19:52.043Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 9
   },
   {
    "fuente": "El Ciudadano",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "Infobae",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -77,26 +77,26 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 88
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 50
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 20
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 6
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "fuente": "Rosario Central",
@@ -390,6 +390,17 @@
    "fecha": "2026-12-06T09:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/6bbe618bb20c6e616ba33864cc825020/adjuntos/203/imagenes/103/574/0103574378/1200x675/smart/santiago-garat.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5877402bb09c",
+   "titulo": "Las alineaciones de Rosario Central y Boca por la semifinal del Torneo Clausura 2026",
+   "resumen": "El Canalla y el Xeneize se miden en el Gigante de Arroyito por un boleto para la gran final. El Torneo Clausura 2026 conocerá a su segundo finalista este domingo desde las 22:00 hs. En el Gigante de A ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/las-alineaciones-de-rosario-central-y-boca-por-la-semifinal-del-torneo-clausura-2026/ar-AA2iY5gv",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-06T08:44:49.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.A6kZeBj7FkAguEGwje3yTw&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -2845,17 +2856,6 @@
    "fecha": "2026-12-04T12:44:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.diariopopular.com.ar/p/2529cb7bbffeea8121c1d5191002accd/adjuntos/143/imagenes/008/268/0008268194/1200x675/smart/rosario-central_3.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a6693b67069a",
-   "titulo": "Boca busca repetir el equipo campeón ante Rosario Central, pero Arruabarrena tiene tres jugadores bajo la lupa",
-   "resumen": "El “Vasco” pretende mantener la formación que conquistó la Copa Argentina frente a Platense. Sin embargo, el desgaste físico de algunos futbolistas podría obligarlo a realizar modificaciones para la s ...",
-   "link": "https://www.lagaceta.com.ar/nota/1165668/deportes/boca-busca-repetir-equipo-campeon-ante-rosario-central-pero-arruabarrena-tiene-tres-jugadores-bajo-lupa.html",
-   "fuente": "LA GACETA",
-   "fecha": "2026-12-04T12:44:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/01/busca-variantes-arruabarrena-podria-ubicar-alan-velasco-como-titular-este-miercoles-copa-argentina-1165144-122440.jpg",
    "revisada": 2
   }
  ]
