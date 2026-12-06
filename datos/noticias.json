@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T12:38:24.139Z",
+ "actualizado": "2026-12-06T13:42:25.426Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "La Nación",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 20
+   "cantidad": 21
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "4d72d33d6096",
+   "titulo": "Boca Juniors jugará con Rosario Central por la otra semifinal del Torneo Clausura: hora, TV y formaciones",
+   "resumen": "El equipo del Vasco Arruabarrena viene de superar a Gimnasia y ahora se enfrentará al Canalla en el Gigante de Arroyito. Transmite ESPN Premium y TNT Sports a las 22",
+   "link": "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-06T13:25:17.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/5IZ4KRNO2RCLNJMPTOU4LMALHE.jpg?auth=01b2499667f33fa9c598cbcaff936b88582ed7919d932ee9b8ac9b146e5faacc&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "e4a89d66248d",
+   "titulo": "Dónde ver Rosario Central vs. Boca EN VIVO por las semifinales del Torneo Clausura 2026 y qué canal lo transmite",
+   "resumen": "El Canalla recibe al Xeneize este domingo desde las 22:00 en el Gigante de Arroyito, en busca de un lugar en la final del campeonato. Conocé qué canales transmitirán el encuentro, cómo seguirlo por internet y cuáles son las posibles formaciones.",
+   "link": "https://www.airedesantafe.com.ar/deportes/donde-ver-rosario-central-vs-boca-vivo-las-semifinales-del-torneo-clausura-2026-y-que-canal-lo-transmite-n679232",
+   "fuente": "Aire de Santa Fe",
+   "fecha": "2026-12-06T13:02:41.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.airedesantafe.com.ar/p/212ed1d2a09d0761639d258eee3b45da/adjuntos/268/imagenes/003/980/0003980013/1200x675/smart/central-vs-boca.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "49543a54d038",
+   "titulo": "Dónde ver Rosario Central vs. Boca en vivo por la Liga Profesional y qué canal lo transmite",
+   "resumen": "Rosario Central y Boca se enfrentan por la semifinal 2 de la Liga Profesional. Conocé cómo ver el partido en vivo.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/06/donde-ver-rosario-central-vs-boca-en-vivo-por-la-liga-profesional-y-que-canal-lo-transmite/",
+   "fuente": "TN",
+   "fecha": "2026-12-06T13:00:26.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://tn.com.ar/resizer/v2/tn-deportes-YNT2CUALDZHGDNSKPTLAJ474QQ.png?auth=bbb0b9551c37cd0747e3167b6ef2a8725f82a9b72f242172f9d59b57fe18efd0&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "d2012621b2bc",
+   "titulo": "A qué hora juegan hoy Rosario Central vs. Boca por las semifinales del Torneo Clausura 2026",
+   "resumen": "El Canalla y el xeneize se enfrentan este domingo en el Gigante de Arroyito, con arbitraje de Facundo Tello; el ganador avanzará a la final del certamen local",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-juegan-hoy-rosario-central-vs-boca-por-las-semifinales-del-torneo-clausura-2026-nid06122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-06T13:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-y-miguel-merentiel-serian-FNK3IYWR2FG6RFZ42RUITHCCYE.jpg?auth=b2c634a680c55e388ef2a3cf09929d7dbc473e321edb144558f38c2cab777026&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
   {
    "id": "554447e75f1c",
    "titulo": "Boca Juniors vs Rosario Central en vivo: canales, streaming y horarios de la semifinal del Clausura de Argentina para España, México, Latinoamérica y USA",
@@ -184,6 +228,17 @@
    "revisada": 2
   },
   {
+   "id": "c76313b5a900",
+   "titulo": "Un domingo de alta tensión en el fútbol argentino: cuatro gigantes, distintas urgencias y el sueño de una final del Clausura",
+   "resumen": "River e Independiente abrirán el juego en el Monumental y Rosario Central y Boca definirán en Arroyito al otro finalista. El Xeneize quiere convertirse en un equipo de época, el Millonario necesita salvar el año, el Canalla busca revancha y el Rojo sueña con romper una sequía de 24 años. Las…",
+   "link": "https://www.clarin.com/deportes/domingo-alta-tension-futbol-argentino-gigantes-distintas-urgencias-sueno-final-clausura_0_xJijZDpmR4.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-06T09:00:23.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/img/2026/12/06/d3Im87qRC_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "ea4c1567e849",
    "titulo": "Partidos de hoy, domingo 6 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
    "resumen": "River, Independiente, Boca y Rosario Central disputan las semis del Torneo Clausura, se define la final del reducido de la Primera Nacional, hay acción en el fútbol europeo y mucho más.",
@@ -214,6 +269,17 @@
    "fecha": "2026-12-06T07:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://pxcdn.ellitoral.com.ar/litoral/122026/1796511661740.jpg?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "68a28905084a",
+   "titulo": "Ver Rosario Central vs. Boca por Fútbol Libre, Pelota Libre o Xuper TV es un riesgo: dónde hacerlo de manera legal",
+   "resumen": "Ver partidos por Fútbol Libre o Xuper TV es ilegal, por lo que la forma correcta de hacerlo es a través de los canales oficiales. El encuentro entre Rosario Central o Boca será transmitido por ESPN Premium.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/ver-rosario-central-vs-boca-futbol-libre-pelota-libre-xuper-tv-riesgo-donde-hacerlo-manera-legal-20261206100032",
+   "fuente": "El Destape",
+   "fecha": "2026-12-06T05:01:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796314215582.jpg?&cw=1600&ch=900&ma=4",
    "revisada": 2
   },
   {
@@ -2078,6 +2144,17 @@
    "revisada": 2
   },
   {
+   "id": "166d3a51a9b8",
+   "titulo": "Almirón prepara el cruce frente a Boca: las dos dudas de Rosario Central para las semis del Clausura",
+   "resumen": "El Canalla y el equipo de la Ribera se enfrentar&aacute;n el domingo en busca de un lugar en la final del campeonato local.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-boca-almiron-torneo-clausura-semis-semifinal--id774198.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T18:20:49.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/03/02/928275/jorge-almiron_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
    "id": "bc6d624fad62",
    "titulo": "Rosario Central vs. Boca: a qué hora juegan y dónde ver en VIVO",
    "resumen": "El ganador avanzará a la final, donde se medirá con el vencedor del cruce entre River e Independiente",
@@ -2141,6 +2218,17 @@
    "fecha": "2026-12-04T17:39:56.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/04/5pLTCnLan_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "bc8424bcef48",
+   "titulo": "La postura de Rosario Central sobre el pasillo de campeón a Boca en Arroyito",
+   "resumen": "El Canalla le har&iacute;a el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Ser&aacute; el primer partido del equipo del Vasco Arruabarrena tras su coronaci&oacute;n en la Copa Argentina.  ",
+   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-04T17:36:46.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
    "revisada": 2
   },
   {
@@ -2768,94 +2856,6 @@
    "fecha": "2026-12-04T09:01:52.000Z",
    "etiqueta": null,
    "imagen": "https://www.clarin.com/img/2026/12/04/IGY6IVH41_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "3d7e04156895",
-   "titulo": "Central y una nueva semifinal, otra vez frente a un grande, aunque ahora en Arroyito",
-   "resumen": "Las otras dos que disputó bajo este formato de torneo fueron contra River, una en cancha neutral y la otra en Núñez. Todo un aprendizaje",
-   "link": "https://www.lacapital.com.ar/ovacion/central-y-una-nueva-semifinal-otra-vez-frente-un-grande-aunque-ahora-arroyito-n10295434.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-04T09:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/fbf9804e086f69d550e5369ddad723d3/adjuntos/203/imagenes/103/567/0103567643/centra.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "10efaf06a51b",
-   "titulo": "Boca recibiría el pasillo de Central en Arroyito: la AFA se lo habría sugerido al Canalla",
-   "resumen": "Según Olé, Rosario Central le haría el pasillo a Boca en la semifinal del domingo. No es una obligación reglamentaria: la AFA se lo habría sugerido y el Canalla lo haría de buena voluntad.",
-   "link": "https://www.elfutbolero.com.ar/ligaprofesional/boca-recibiria-el-pasillo-de-central-en-arroyito-la-afa-se-lo-habria-sugerido-al-canalla-20261204.html",
-   "fuente": "El Futbolero Argentina",
-   "fecha": "2026-12-04T09:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.elfutbolero.com.ar/el-futbolero-argentina/images/v80bdb9ac/ligaprofesional-boca-recibiria-el-pasillo-de-central-en-arroyito-la-afa-se-lo-habria-sugerido-al-canalla-20261204/ligaprofesional-boca-recibiria-el-pasillo-de-central-en-arroyito-la-afa-se-lo-habria-sugerido-al-canalla-20261204-1200x630.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c32b62522de4",
-   "titulo": "Se conoció la decisión que tomó Rosario Central sobre el pasillo de campeón a Boca en Arroyito",
-   "resumen": "El equipo rosarino recibiría a Boca este domingo, por la semifinal del Clausura y aunque el reglamento no lo obligaría en este caso, existe predisposición para reconocer al campeón de la Copa Argentin ...",
-   "link": "https://radiomitre.cienradios.com/deportes/se-conocio-la-decision-que-tomo-rosario-central-sobre-el-pasillo-de-campeon-a-boca-en-arroyito/",
-   "fuente": "Radio Mitre",
-   "fecha": "2026-12-04T08:58:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://radiomitre.cienradios.com/resizer/v2/T7LZ76ZTDFDVDIQF5ZPZECFV6Q.jpg?smart=true&auth=ed1c8f14642e970e3b3534b8f99bfd275b9fa0d80fa5139d244b6b72044452f7&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "910689bae289",
-   "titulo": "Qué postura tomó Rosario Central sobre el posible pasillo a Boca en Arroyito",
-   "resumen": "El reglamento de la Liga Profesional no obliga al anfitrión a reconocer a un campeón visitante; la semifinal se jugará el domingo 6 de diciembre a las 22.",
-   "link": "https://elintransigente.com/2026/12/04/postura-tomo-rosario-central-sobre-posible-pasillo-boca-arroyito/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T08:55:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca20vs.20Central-1.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "911530402520",
-   "titulo": "Con dos futbolistas al límite, Boca define su probable equipo ante Rosario Central",
-   "resumen": "Lautaro Blanco y Milton Delgado figuran en la formación probable pese a sus dudas físicas, mientras Boca espera enfrentar a Rosario Central el domingo 6 de diciembre.",
-   "link": "https://elintransigente.com/2026/12/04/dos-futbolistas-limite-boca-define-probable-equipo-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T08:39:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Boca201-1.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "4c5ccde877aa",
-   "titulo": "¿Habrá pasillo para Boca en el Gigante de Arroyito? Qué dice el reglamento de la AFA en la previa de la semifinal ante Rosario Central",
-   "resumen": "Tras conquistar la Copa Argentina y sumar su tercer título en 25 días, el equipo de Rodolfo Arruabarrena visitará este domingo al Canalla por un lugar en la final del Torneo Clausura. Los detalles de ...",
-   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104304/%C2%BFhabra-pasillo-para-boca-en-el-gigante-de-arroyito%3F-que-dice-el-reglamento-de-la-afa-en-la-previa-de-la-semifinal-ante-rosario-central",
-   "fuente": "El Gráfico",
-   "fecha": "2026-12-04T08:24:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/73/92/7392fd00a37905bae36514c675736b53ff849f9d.JPG",
-   "revisada": 2
-  },
-  {
-   "id": "18affe714510",
-   "titulo": "Boca visita a Rosario Central: la racha negativa de cinco años sin ganar en el Gigante de Arroyito",
-   "resumen": "El Xeneize no vence a Rosario Central en su estadio desde 2021 y se volverán a medir este domingo desde las 22 en un cruce decisivo por ...",
-   "link": "https://gnnoticias.com.ar/deportes/boca-visita-a-rosario-central-la-racha-negativa-de-cinco-anos-sin-ganar-en-el-gigante-de-arroyito",
-   "fuente": "gnnoticias",
-   "fecha": "2026-12-04T08:06:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.sMiew-0JMRt7MmXEba39Vg&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "0cdec5d27973",
-   "titulo": "Rosario Central vs Boca Juniors",
-   "resumen": "Evento deportivo en Olé.",
-   "link": "https://www.ole.com.ar/eventos-argentina/futbol/rosario-central-vs-boca_9_Lv1hXQ7t2.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/img/logo-ole-share.png",
    "revisada": 2
   }
  ]
