@@ -33,10 +33,11 @@
     "TNT Sports"
    ],
    "fuentes": [
-    "Canal26",
-    "Canal Showsport"
+    "DeporTV",
+    "Diario UNO",
+    "Canal26"
    ],
-   "revisado": "2026-12-06T09:23:50.185Z"
+   "revisado": "2026-12-06T11:49:04.017Z"
   }
  },
  "proximos": [
@@ -73,10 +74,11 @@
      "TNT Sports"
     ],
     "fuentes": [
-     "Canal26",
-     "Canal Showsport"
+     "DeporTV",
+     "Diario UNO",
+     "Canal26"
     ],
-    "revisado": "2026-12-06T09:23:50.185Z"
+    "revisado": "2026-12-06T11:49:04.017Z"
    }
   }
  ],
@@ -537,5 +539,5 @@
    }
   ]
  },
- "actualizado": "2026-12-06T09:23:50.233Z"
+ "actualizado": "2026-12-06T11:49:04.095Z"
 }

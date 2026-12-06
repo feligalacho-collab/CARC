@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T11:04:00.696Z",
+ "actualizado": "2026-12-06T11:49:01.508Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 8
   },
   {
    "fuente": "El Ciudadano",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 46
+   "cantidad": 48
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 21
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2812067ce8fe",
+   "titulo": "Qué canal transmite Rosario Central vs. Boca por el Torneo Clausura: hora, TV y cómo verlo en vivo",
+   "resumen": "El Canalla y el Xeneize quieren el pasaje a la final en La Plata. Anhelan un cierre de año perfecto, con un título que se les viene negando hace varias temporadas.",
+   "link": "https://deportv.gob.ar/futbol/canal-transmite-rosario-central-vs-boca-torneo-clausura-hora-tv-verlo-vivo-nid:19456",
+   "fuente": "DeporTV",
+   "fecha": "2026-12-06T11:33:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b1166672d59c_450.webp",
+   "revisada": 2
+  },
+  {
+   "id": "39cb0feda1a8",
+   "titulo": "¿Hay alargue en Rosario Central vs. Boca por el Torneo Clausura?",
+   "resumen": "El Canalla y el Xeneize se ver&aacute;n las caras por las semifinales del campeonato. Conoc&eacute; qu&eacute; pasa si el partido finaliza empatado al t&eacute;rmino de los 90 minutos.",
+   "link": "https://www.tycsports.com/boca-juniors/hay-alargue-en-rosario-central-vs-boca-por-el-torneo-clausura-op-id774073.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T11:20:04.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009386/angel-di-maria-y-leandro-paredes-capitanes-de-ambos-equipos_1440x810.webp",
+   "revisada": 2
+  },
   {
    "id": "8c2a5d21b9ee",
    "titulo": "Rosario Central: sus estadísticas en el Gigante de Arroyito antes de recibir a Boca Juniors",
@@ -129,6 +151,17 @@
    "revisada": 2
   },
   {
+   "id": "b9ce4c8bd91e",
+   "titulo": "Central, sus ganas y su sueño: enfrenta a Boca en una semifinal para alquilar balcones",
+   "resumen": "El Canalla quiere llegar a la gran definición en La Plata, pero para eso debe sortear un Xeneize súper entonado. Primero y el segundo de la anual, cara a cara",
+   "link": "https://www.lacapital.com.ar/ovacion/central-sus-ganas-y-su-sueno-enfrenta-boca-una-semifinal-alquilar-balcones-n10295941.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-06T09:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/816357c20852eaad6590ea64239d53d8/adjuntos/203/imagenes/103/573/0103573069/cencml.jpeg",
+   "revisada": 2
+  },
+  {
    "id": "fada4f7db7b2",
    "titulo": "Rosario Central buscará frenar a Boca Juniors",
    "resumen": "El Gigante de Arroyito será el escenario para la segunda semifinal del domingo.",
@@ -140,6 +173,17 @@
    "revisada": 2
   },
   {
+   "id": "9f19041e6a54",
+   "titulo": "Boca, que busca la quíntuple corona, visita a Rosario Central por la semifinal del Torneo Clausura hora, TV y formaciones",
+   "resumen": "Boca juega este domingo con Rosario Central, en el Gigante de Arroyito, en busca del boleto para la final del Torneo Clausura ...",
+   "link": "https://www.diariouno.com.ar/ovacion/futbol/boca-que-busca-la-quintuple-corona-visita-rosario-central-la-semifinal-del-torneo-clausura-hora-tv-y-formaciones-n1623150",
+   "fuente": "Diario UNO",
+   "fecha": "2026-12-06T03:42:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.diariouno.com.ar/p/47e331bde05dd23fd81e720d32eb0441/adjuntos/298/imagenes/009/852/0009852563/1200x675/smart/paredes-boca.jpg",
+   "revisada": 2
+  },
+  {
    "id": "4ec0d77aac0c",
    "titulo": "TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas 7s y polo",
    "resumen": "Fútbol, rugby, vóleibol y NFL completan la actividad deportiva del cierre del fin de semana, disponible a través de las pantallas",
@@ -148,6 +192,17 @@
    "fecha": "2026-12-06T03:38:16.000Z",
    "etiqueta": null,
    "imagen": "https://www.lanacion.com.ar/resizer/v2/river-plate-independiente-rosario-central-y-boca-RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "56a9c30212f5",
+   "titulo": "Boca, River, Independiente y Rosario Central van por la final del Torneo Clausura: a qué hora se juegan las semifinales",
+   "resumen": "Los dos cruces se disputan este domingo y definirán quiénes jugarán el partido por el título, previsto para el 12 de diciembre ...",
+   "link": "https://radiomitre.cienradios.com/deportes/boca-river-independiente-y-rosario-central-van-por-la-final-del-torneo-clausura-a-que-hora-se-juegan-las-semifinales/",
+   "fuente": "Radio Mitre",
+   "fecha": "2026-12-06T03:02:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://radiomitre.cienradios.com/resizer/v2/QJAI63TP4JBYBOZ7GFOTFLSUPQ.jpg?smart=true&auth=95014886ffd7f234b7f84bc2c8677a8a5ada4438a95860aa7b2ace7ab841416b&width=1200&height=630",
    "revisada": 2
   },
   {
@@ -291,6 +346,28 @@
    "fecha": "2026-12-06T00:29:28.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/06/y_4IwqSZe_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "944b712e8f54",
+   "titulo": "Qué pasa si hay empate en Rosario Central vs. Boca, por el Torneo Clausura",
+   "resumen": "El Canalla y el Xeneize se verán las caras por las semifinales del campeonato. Conocé qué pasa si el partido finaliza empatado al término de los 90 minutos.",
+   "link": "https://www.tycsports.com/boca-juniors/que-pasa-si-hay-empate-en-rosario-central-vs-boca-por-el-torneo-clausura-op-id774072.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T00:20:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009386/angel-di-maria-y-leandro-paredes-capitanes-de-ambos-equipos_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "cab5ef227ab4",
+   "titulo": "Los últimos antecedentes entre Rosario Central y Boca de cara a las semifinales",
+   "resumen": "En sistema eliminatorio histórico, los xeneizes sostienen una amplía ventaja por sobre los canallas. Este domingo se cruzarán, desde las 22, en el Gigante de Arroyito.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/los-ultimos-antecedentes-entre-rosario-central-y-boca-de-cara-a-las-semifinales-id774277.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T00:19:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/05/1009691/central_862x485.webp?v=1",
    "revisada": 2
   },
   {
@@ -687,6 +764,28 @@
    "fecha": "2026-12-05T17:54:51.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/05/1009719/paredes-en-la-ultima-visita-de-boca-a-rosario-central-en-el-gigante-de-arroyito_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "1f048a827d74",
+   "titulo": "Pablo \"Vitamina\" Sánchez: \"Felicité a Belloso por la manera en que bancó el ciclo de Almirón\"",
+   "resumen": "El técnico de Olimpia ponderó la labor del presidente de Central, de quien dijo que tiene todo para transformarse en el mejor de la historia en el cargo",
+   "link": "https://www.lacapital.com.ar/ovacion/pablo-vitamina-sanchez-felicite-belloso-la-manera-que-banco-el-ciclo-almiron-n10295649.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-05T17:35:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/acf88b14d0de84ea0bd99dc580f77b28/adjuntos/203/imagenes/103/569/0103569965/vitaminavb.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "54d3e2aa7517",
+   "titulo": "Pablo \"Vitamina\" Sánchez, el ex-Central que está feliz por un bicampeonato: \"Hice mucho para llegar a esto\"",
+   "resumen": "El técnico rosarino le contó a Ovación sus sensaciones tras su doble consagración al frente de Olimpia en Paraguay",
+   "link": "https://www.lacapital.com.ar/ovacion/pablo-vitamina-sanchez-el-ex-central-que-esta-feliz-un-bicampeonato-hice-mucho-llegar-esto-n10295643.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-05T17:34:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/b7ab6f8d835764e74d2edd305142c817/adjuntos/203/imagenes/103/569/0103569870/vita.jpeg",
    "revisada": 2
   },
   {
@@ -2757,105 +2856,6 @@
    "fecha": "2026-12-04T02:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "3283133d5019",
-   "titulo": "Arruabarrena evalúa preservar a siete titulares de Boca ante Rosario Central",
-   "resumen": "El cuerpo técnico revisará la condición de Facundo Herrera, Lautaro Blanco, Milton Delgado, Santiago Ascacíbar, Tomás Aranda, Miguel Merentiel y Sebastián Villa antes del domingo.",
-   "link": "https://elintransigente.com/2026/12/04/arruabarrena-evalua-preservar-siete-titulares-boca-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T01:40:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rodolfo20Arruabarrena.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "cdfe9eca6350",
-   "titulo": "Es defensor central, suma seis goles en el Clausura y está en duda para enfrentar a Boca",
-   "resumen": "Gastón Ávila convirtió ante Barracas Central en los cuartos de final y alcanzó a Ángel Di María como máximo goleador de Rosario Central en el torneo.",
-   "link": "https://elintransigente.com/2026/12/04/es-defensor-central-suma-seis-goles-clausura-esta-duda-enfrentar-boca/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T01:07:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Gemini_Generated_Image_8xrggf8xrggf8xrg.webp",
-   "revisada": 2
-  },
-  {
-   "id": "cc363c53a159",
-   "titulo": "Rosario Central, entre la ilusión que despierta Di María y una racha que incomoda a Boca",
-   "resumen": "Mientras Jorge Almirón busca soluciones para una defensa diezmada, el Canalla se aferra a la jerarquía del Fideo y a la fortaleza del Gigante de Arroyito.El Xeneize apenas ganó uno de sus últimos diez ...",
-   "link": "https://www.clarin.com/deportes/rosario-central-ilusion-despierta-di-maria-racha-incomoda-boca_0_DTQlpexiqg.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-04T01:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/04/IGY6IVH41_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4dc885aa6839",
-   "titulo": "Alerta en Rosario Central: dos figuras están en duda para enfrentar a Boca",
-   "resumen": "El \"Canalla\" se encuentra a la espera de saber si podrá contar con dos piezas clave para el partido ante el \"Xeneize\".",
-   "link": "https://www.nexofin.com/notas/1303963-alerta-en-rosario-central-dos-figuras-estan-en-duda-para-enfrentar-a-boca-n-/",
-   "fuente": "Nexofin",
-   "fecha": "2026-12-04T00:46:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.nexofin.com/archivos/2026/12/diseno-sin-titulo-2026-12-03t210655-852.png",
-   "revisada": 2
-  },
-  {
-   "id": "e27f00e611eb",
-   "titulo": "Cómo se jugará la Recopa de campeones entre Estudiantes, Boca y Rosario Central",
-   "resumen": "La competencia se disputará del 10 al 16 de enero con grandes chances de que la sede sea en La Plata",
-   "link": "https://www.eldia.com/deportes/como-se-jugara-la-recopa-de-campeones-entre-estudiantes-boca-y-rosario-central-deportes_1796343410",
-   "fuente": "Diario El Día de La Plata",
-   "fecha": "2026-12-04T00:24:08.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn1.eldia.com/122026/1796343446788.webp?&cw=1200&ch=630",
-   "revisada": 2
-  },
-  {
-   "id": "2ddf2ab20407",
-   "titulo": "El plan de Arruabarrena para llegar sano al duelo clave ante Rosario Central",
-   "resumen": "El equipo visitará a Rosario Central el domingo 6 de diciembre a las 22, en el Gigante de Arroyito, tras vencer a Platense en la final de la Copa Argentina.",
-   "link": "https://elintransigente.com/2026/12/04/plan-arruabarrena-llegar-sano-duelo-clave-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T00:18:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Arruabarrena201001-2.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "8769abf5ab1f",
-   "titulo": "Qué variantes tiene Almirón en Rosario Central ante las dudas de Ávila y Ovando",
-   "resumen": "El defensor salió ante Barracas a los 69 minutos por una sobrecarga muscular, mientras Ovando dejó la cancha a los 12 del segundo tiempo por una dolencia en el posterior.",
-   "link": "https://elintransigente.com/2026/12/04/variantes-tiene-almiron-rosario-central-dudas-avila-ovando/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-04T00:13:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "19da0bebfb6a",
-   "titulo": "El sueño del pibe de Facundo Herrera: tres títulos en 100 días y una racha demoledora en la defensa de Boca",
-   "resumen": "El zaguero de 20 años conquistó tres trofeos y sufrió una sola caída en sus primeros 20 partidos en la Primera del club. Consolidado como titular indiscutido por Rodolfo Arruabarrena, desplazó a futbolistas con más trayectoria en la zaga central.",
-   "link": "https://www.clarin.com/deportes/sueno-pibe-facundo-herrera-titulos-100-dias-racha-demoledora-defensa-boca_0_u5ZfuRIgNV.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-04T00:01:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/03/SS8zHO8_A_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "94b651bb43e6",
-   "titulo": "Boca viaja sin respiro: suma 14.000 kilómetros en tres semanas y va por otro paso clave en Rosario",
-   "resumen": "El equipo de Arruabarrena sigue sumando millas en un cierre de año muy exigente. Con la visita a Rosario Central, el equipo habrá recorrido una multitud de destinos. Un itinerario que, sumado a los partidos disputados, profundiza el desgaste del plantel.",
-   "link": "https://www.clarin.com/deportes/boca-viaja-respiro-suma-14000-kilometros-semanas-va-paso-clave-rosario_0_d8HAfKg7up.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-03T23:53:58.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/03/oh5TeZHxA_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
