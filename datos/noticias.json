@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T06:25:22.688Z",
+ "actualizado": "2026-12-06T09:23:47.865Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 3
   },
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 90
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "ea4c1567e849",
+   "titulo": "Partidos de hoy, domingo 6 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
+   "resumen": "River, Independiente, Boca y Rosario Central disputan las semis del Torneo Clausura, se define la final del reducido de la Primera Nacional, hay acción en el fútbol europeo y mucho más.",
+   "link": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-domingo-6-diciembre-horario-ver-futbol-vivo-tv-online-formaciones_0_TxudWUsVXo.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T09:00:20.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/01/oW22zfOM1_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "fada4f7db7b2",
+   "titulo": "Rosario Central buscará frenar a Boca Juniors",
+   "resumen": "El Gigante de Arroyito será el escenario para la segunda semifinal del domingo.",
+   "link": "https://www.ellitoral.com.ar/deportes/2026-12-6-4-0-0-rosario-central-buscara-frenar-a-boca-juniors",
+   "fuente": "El Litoral | Novedades de Corrientes",
+   "fecha": "2026-12-06T07:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://pxcdn.ellitoral.com.ar/litoral/122026/1796511661740.jpg?&cw=1200&ch=630",
+   "revisada": 2
+  },
   {
    "id": "4ec0d77aac0c",
    "titulo": "TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas 7s y polo",
@@ -195,6 +217,17 @@
    "revisada": 2
   },
   {
+   "id": "9ac66a155233",
+   "titulo": "Pronósticos Rosario Central vs. Boca Juniors: el Xeneize y el Canalla chocan en Arroyito por un lugar en la final",
+   "resumen": "Bolavip Argentina presenta los mejores pronósticos para Rosario Central vs. Boca Juniors por las semifinales del Torneo Clausura 2026.",
+   "link": "https://bolavip.com/ar/apuestas/pronosticos/rosario-central-vs-boca-juniors-06-12-2026",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-06T01:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03124213/Gemini_Generated_Image_sspj15sspj15sspj-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "7369c84bf26c",
    "titulo": "Milei en Rosario: las imágenes del gran operativo de seguridad en la Costa Central",
    "resumen": "Se extendía hasta las 23.30 de este sábado y afectará a 13 esquinas del sector. La Municipalidad recomendó evitar la zona y circular por vías alternativas y aclaró que el operativo fue dispuesto por autoridades nacionales",
@@ -203,6 +236,17 @@
    "fecha": "2026-12-06T00:57:49.000Z",
    "etiqueta": null,
    "imagen": "https://www.rosario3.com/__export/1796518897556/sites/rosario3/img/2026/12/05/foton.jpg_982625323.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "936c3feb2b6b",
+   "titulo": "Boca visita a Rosario Central en busca de un lugar en la final del Torneo Clausura",
+   "resumen": "El Xeneize atraviesa una gran racha de victorias y buscará extender su buen momento ante el Canalla, que intentará hacerse fuerte en el estadio Gigante de Arroyito con su gente.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/06/boca-visita-a-rosario-central-en-busca-de-un-lugar-en-la-final-del-torneo-clausura/",
+   "fuente": "Todo Noticias",
+   "fecha": "2026-12-06T00:53:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://tn.com.ar/resizer/v2/rosario-central-y-boca-juegan-por-las-semifinales-del-torneo-clausura-foto-fotobaires-YX2H5NFPMVH5TPVM2NGPEOWRN4.jpg?auth=aa3623babcd412dd2e2db04542cebcfa1c156bcc34326705a7f9a68800943a96&width=1023",
    "revisada": 2
   },
   {
@@ -1077,6 +1121,17 @@
   {
    "id": "2483569803c2",
    "titulo": "Con lo mejor que tiene, así formará Rosario Central para enfrentar a Boca Juniors en la semifinal",
+   "resumen": "Estos son los once futbolistas que dispondrá Rosario Central para recibir a Boca Juniors en la semifinal del Torneo Clausura.",
+   "link": "https://www.futbolargentino.com/primera-division/noticias/la-formacion-de-rosario-central-para-enfrentar-a-boca-615668",
+   "fuente": "Futbolargentino.com",
+   "fecha": "2026-12-05T11:12:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/05/la-formacion-de-rosario-central-para-enfrentar-a-boca-1369099.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "92fe7b756d67",
+   "titulo": "Estos son los once futbolistas que dispondrá Rosario Central para recibir a Boca Juniors en la semifinal del Torneo Clausura.",
    "resumen": "Estos son los once futbolistas que dispondrá Rosario Central para recibir a Boca Juniors en la semifinal del Torneo Clausura.",
    "link": "https://www.futbolargentino.com/primera-division/noticias/la-formacion-de-rosario-central-para-enfrentar-a-boca-615668",
    "fuente": "Futbolargentino.com",
@@ -2801,61 +2856,6 @@
    "fecha": "2026-12-03T23:36:34.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/el-poster-del-campeon-se-repite-titulo-tras-PAUO7R5OVZBGZPKCJR3JFENMEU.JPG?auth=e53909444dd50635d09167d4e0bbefb11ef769b6c8197f6b79b5bf6e2b44faf6&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "913a63b41694",
-   "titulo": "Preocupación en Rosario Central por Gastón Ávila en la previa de la semifinal ante Boca por el Torneo Clausura",
-   "resumen": "El Canalla podría estar sin una de sus grandes figuras ante Boca por las semifinales del Torneo Clausura.",
-   "link": "https://bolavip.com/ar/futbolargentino/preocupacion-en-rosario-central-por-gaston-avila-en-la-previa-de-la-semifinal-ante-boca-por-el-torneo-clausura",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-03T23:07:38.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03193141/avila-1-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "ed71b01d4aba",
-   "titulo": "La posible formación de Boca para visitar a Rosario Central por las semifinales del Clausura",
-   "resumen": "Arruabarrena analiza el estado físico de siete futbolistas que arrastran molestias después de la consagración en la Copa Argentina. El Xeneize buscará sostener la base del equipo para el duelo en el Gigante de Arroyito.",
-   "link": "https://www.airedesantafe.com.ar/deportes/la-posible-formacion-boca-visitar-rosario-central-las-semifinales-del-clausura-n679016",
-   "fuente": "Aire de Santa Fe",
-   "fecha": "2026-12-03T22:01:15.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.airedesantafe.com.ar/p/1165ea4eb30f38ad63c9677d57bb77b4/adjuntos/268/imagenes/003/979/0003979769/1200x675/smart/boca-formacino.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b3f292f03f54",
-   "titulo": "La Sub 17 Argentina, con mucha presencia Canalla",
-   "resumen": "Ramos, Giménez, Armoa y Gutiérrez disputaron amistosos en Ezeiza.",
-   "link": "https://rosariocentral.com/noticia/la-sub-17-argentina-con-mucha-presencia-canalla/",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-03T19:46:51.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://rosariocentral.com/wp-content/uploads/2021/03/CARC-DORADO.png",
-   "revisada": 2
-  },
-  {
-   "id": "70a2a04b21e0",
-   "titulo": "De debutar con Boca en un superclásico a buscar eliminarlo con Central: la historia de Axel Werner",
-   "resumen": "El arquero rafaelino que festejó en el Monumental ante River, le ganaría la pulseada a Jeremías Ledesma para custodiar los tres palos del Canalla en busca de un lugar en la final del Torneo Clausura.",
-   "link": "https://www.ole.com.ar/rosario-central/axel-werner-rosario-central-boca-juniors-semifinal-clausura_0_1p79bHVOwl.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-03T18:29:40.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.ole.com.ar/images/2026/10/29/fQxvaKl_b_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c98021a5be3c",
-   "titulo": "El plan de Arruabarrena para sostener el ritmo y meter a Boca en otra final",
-   "resumen": "Después de conquistar la Copa Argentina, el plantel volvió a Buenos Aires y piensa en Central. Cómo será la preparación para la semifinal del domingo en Rosario",
-   "link": "https://www.ole.com.ar/boca-juniors/plan-arruabarrena-sostener-ritmo-meter-boca-final_0_2h7QTPxSiS.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-03T18:13:26.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.ole.com.ar/images/2026/12/03/0mCZH0G9g_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
