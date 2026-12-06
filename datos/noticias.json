@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T17:19:52.043Z",
+ "actualizado": "2026-12-06T18:01:35.310Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 10
   },
   {
    "fuente": "El Ciudadano",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": false,
-   "error": "HTTP 503"
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 50
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": false,
-   "error": "HTTP 503"
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": false,
-   "error": "HTTP 503"
+   "error": "HTTP 429"
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "53bb88a3aef4",
+   "titulo": "Central-Boca: Jorge Almirón fue este domingo a la misa del padre Ignacio antes de la semifinal",
+   "resumen": "El entrenador canalla, vestido con la ropa del club, asistió a la iglesia Natividad del Señor acompañado por su ayudante Eduardo Bustos Montoya.",
+   "link": "https://www.lacapital.com.ar/ovacion/central-boca-jorge-almiron-fue-este-domingo-la-misa-del-padre-ignacio-antes-la-semifinal-n10296107.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-06T17:41:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/89016ade5f1d7680d504726f1c7ca2b3/adjuntos/203/imagenes/103/575/0103575409/1200x675/smart/imagealmiron.jpg",
+   "revisada": 2
+  },
   {
    "id": "fbfdd5a11c95",
    "titulo": "La formación de Rosario Central vs. Boca, por el Torneo Clausura",
@@ -338,6 +349,17 @@
    "revisada": 2
   },
   {
+   "id": "aa4ba3483b10",
+   "titulo": "Dónde ver EN VIVO Rosario Central vs. Boca por la semifinal del Torneo Clausura 2026",
+   "resumen": "En el Gigante de Arroyito, el Canalla y el Xeneize definen al segundo clasificado a la final del campeonato doméstico.",
+   "link": "https://bolavip.com/ar/futbolargentino/donde-ver-en-vivo-rosario-central-vs-boca-por-la-semifinal-del-torneo-clausura-2026",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-06T09:47:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/05194307/Notas-Compartidas-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "0cdec5d27973",
    "titulo": "Rosario Central vs Boca Juniors",
    "resumen": "Evento deportivo en Olé.",
@@ -434,6 +456,17 @@
    "fecha": "2026-12-06T07:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://pxcdn.ellitoral.com.ar/litoral/122026/1796511661740.jpg?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "68c06b504139",
+   "titulo": "Rosario Central y Boca definen al segundo finalista del Clausura",
+   "resumen": "El Canalla recibe al Xeneize este domingo en el Gigante de Arroyito por las semifinales del Torneo Clausura 2026. Ángel Di María y Leandro Paredes aparecen como dos de las grandes figuras de un cruce ...",
+   "link": "https://www.infocielo.com/santa-fe/rosario-central-y-boca-definen-al-segundo-finalista-del-clausura",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-06T06:02:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/images-16.jpeg",
    "revisada": 2
   },
   {
@@ -2823,39 +2856,6 @@
    "fecha": "2026-12-04T12:56:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.ambito.com/p/34e7f15208223eb653f7215b0e9485c6/adjuntos/239/imagenes/043/815/0043815583/1200x675/smart/avila-gaston.webp",
-   "revisada": 2
-  },
-  {
-   "id": "0dc6c67153ed",
-   "titulo": "El plan de Rodolfo Arruabarrena para la semifinal ante Rosario Central por el Torneo Clausura",
-   "resumen": "El entrenador del Xeneize definió su postura respecto de la formación que utilizará en la semifinal del Torneo Clausura, pese al desgaste físico acumulado por sus jugadores",
-   "link": "https://la100.cienradios.com/deportes/el-plan-de-rodolfo-arruabarrena-para-la-semifinal-ante-rosario-central-por-el-torneo-clausura/",
-   "fuente": "La 100",
-   "fecha": "2026-12-04T12:47:32.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://la100.cienradios.com/resizer/v2/PXOHB4YPXNGHVM2GH4OZSEUV5U.png?smart=true&auth=12bca93bf9cae2b423a34a28df4c357e7513abae10defc75d06a8778a830b1d7&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "4de0d779676d",
-   "titulo": "River e Independiente y Rosario Central ante Boca: días, horarios y árbitros de las semifinales del Clausura",
-   "resumen": "Ambos encuentros se disputarán el domingo 6 de diciembre, en el Monumental y el Gigante de Arroyito. Los ganadores definirán el campeonato en La Plata",
-   "link": "https://www.puntal.com.ar/boca/river-e-independiente-y-rosario-central-boca-dias-horarios-y-arbitros-las-semifinales-del-clausura-n269383",
-   "fuente": "puntal.com.ar",
-   "fecha": "2026-12-04T12:44:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.puntal.com.ar/p/90cd889c23a575a607778f14991639da/adjuntos/279/imagenes/001/627/0001627978/1200x675/smart/1796391048603-ow22zfom1_970x660__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "803a388e6b30",
-   "titulo": "Las dos dudas de Almirón en Rosario Central para enfrentar a Boca por las semifinales",
-   "resumen": "El Canalla tiene dos interrogantes en su defensa para recibir al Xeneize este domingo a las 22, ya que Ignacio Ovando y Gastón Ávila arrastran molestias y serán evaluados hasta último momento.",
-   "link": "https://www.diariopopular.com.ar/futbol/las-dos-dudas-almiron-rosario-central-enfrentar-boca-las-semifinales-n932540",
-   "fuente": "Diario Popular",
-   "fecha": "2026-12-04T12:44:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.diariopopular.com.ar/p/2529cb7bbffeea8121c1d5191002accd/adjuntos/143/imagenes/008/268/0008268194/1200x675/smart/rosario-central_3.jpg",
    "revisada": 2
   }
  ]
