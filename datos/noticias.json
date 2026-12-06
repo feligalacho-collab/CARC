@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T22:35:24.378Z",
+ "actualizado": "2026-12-06T23:20:25.708Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 3
   },
   {
    "fuente": "Infobae",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 90
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 52
+   "cantidad": 51
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 17
+   "cantidad": 16
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1b4c69c9c308",
+   "titulo": "La formación de Boca vs. Rosario Central por las semifinales del Clausura, confirmada",
+   "resumen": "Arruabarrena realiza una modificación en el equipo: Lautaro Blanco irá al banco y Ayrton Costa jugará por primera vez como lateral izquierdo en su ciclo como DT. Almirón, por su parte, todavía no confirmó el once del Canalla, que cuenta con dos bajas de peso: Ignacio Ovando y Gastón Ávila.\r\n\r\n ",
+   "link": "https://www.rionegro.com.ar/deportes/la-formacion-de-boca-vs-rosario-central-por-las-semifinales-del-clausura-confirmada-4828092/",
+   "fuente": "Diario Río Negro",
+   "fecha": "2026-12-06T22:43:06.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/00024337-02-e1796592475782.jpg?w=1200&h=630&crop=1&resize=1200,630",
+   "revisada": 2
+  },
+  {
+   "id": "718dc606aa05",
+   "titulo": "El 11 de Boca con una baja sensible y una sorpresa inédita para ir en busca de la final",
+   "resumen": "El Vasco confirmó los 11 para jugar ante el Canalla por un lugar en la final del Clausura: esperó hasta último momento a Blanco pero no podrá repetir el equipo.",
+   "link": "https://www.ole.com.ar/boca-juniors/equipo-gala-11-boca-jugar-semifinal-rosario-central_0_Evtwo0wu4z.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T22:42:39.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/11/22/POIqOwdvk_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "76e3bdfe9aae",
+   "titulo": "El caribe canalla, tapado por las lluvias",
+   "resumen": "<p>Así se encuentra el espacio recreativo de Rosario Central en la previa del partido ante Boca, por las semifinales del Torneo Clausura.</p>",
+   "link": "https://www.ole.com.ar/futbol-primera/caribe-canalla-tapado-lluvias_3_l2OPJJKHfE.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T22:33:32.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.jwplayer.com/v2/media/AvTtfDpc/poster.jpg?width=1920",
+   "revisada": 2
+  },
   {
    "id": "f83d8a83c420",
    "titulo": "Qué se sabe del pasillo de Central a Boca en Arroyito",
@@ -137,6 +170,17 @@
    "fecha": "2026-12-06T20:46:07.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/lautaro-di-lollo-seria-titular-en-las-semifinales-JTOVVR75AZARXJYA6UNPQEBKYM.jpg?auth=e42b394cdfae9adde9397ca91fd2ae2c9ac8910bc353cd01735dce872e6369c3&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "7507d2032b09",
+   "titulo": "Bajas de peso: Rosario Central no podrá contar con dos jugadores para la semifinal diciembre 2026",
+   "resumen": "Rosario Central sufrió dos bajas sensibles para la semifinal del Torneo Clausura ante Boca, que se jugará esta noche, desde",
+   "link": "https://canalshowsport.com.ar/bajas-de-peso-rosario-central-no-podra-contar-con-dos-jugadores-para-la-semifinal/",
+   "fuente": "Canal Showsport",
+   "fecha": "2026-12-06T20:45:25.000Z",
+   "etiqueta": null,
+   "imagen": "https://canalshowsport.com.ar/wp-content/uploads/2026/12/avila.jpg",
    "revisada": 2
   },
   {
@@ -327,6 +371,17 @@
    "revisada": 2
   },
   {
+   "id": "a2f5c0a4f479",
+   "titulo": "Dos golpes para Rosario Central: los dos titulares que se quedan afuera del duelo decisivo ante Boca",
+   "resumen": "El Canalla hizo todo lo posible para recuperar a sus defensores, pero ninguno estará disponible para el cruce en el Gigante de Arroyito.",
+   "link": "https://www.mdzol.com/deportes/2026/12/6/dos-golpes-para-rosario-central-los-dos-titulares-que-se-quedan-afuera-del-duelo-decisivo-ante-boca-2000373.html",
+   "fuente": "MDZ Online",
+   "fecha": "2026-12-06T14:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.IZpyckVehFgWNmZEXAPbaA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "23ef3acb0264",
    "titulo": "Boca Juniors, de Enner Valencia, vs. Rosario Central: hora en Ecuador y dónde ver la semifinal del Clausura de Argentina",
    "resumen": "El ecuatoriano figura entre los convocados para este crucial duelo. ",
@@ -489,6 +544,17 @@
    "fecha": "2026-12-06T11:57:16.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.clarin.com/img/2026/11/27/897H-WrCc_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "82a7675a5c46",
+   "titulo": "Historial de Boca vs. Rosario Central: quién ganó más y los enfrentamientos",
+   "resumen": "El Xeneize y el Canalla se miden esta noche en el Gigante de Arroyito en busca del último boleto a la final del Torneo Clausura. Conocé el registro completo entre ambos clubes, que favorece a los de B ...",
+   "link": "https://www.tycsports.com/boca-juniors/historial-boca-rosario-central-quien-gano-mas-enfrentamientos-id774391.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T11:56:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/06/1009951/rosario-central-vs-boca_1440x810.webp?v=2",
    "revisada": 2
   },
   {
@@ -2790,72 +2856,6 @@
    "fecha": "2026-12-04T18:20:49.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.tycsports.com/files/2026/03/02/928275/jorge-almiron_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "166d3a51a9b8",
-   "titulo": "Almirón prepara el cruce frente a Boca: las dos dudas de Rosario Central para las semis del Clausura",
-   "resumen": "El Canalla y el equipo de la Ribera se enfrentar&aacute;n el domingo en busca de un lugar en la final del campeonato local.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-boca-almiron-torneo-clausura-semis-semifinal--id774198.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T18:20:49.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/03/02/928275/jorge-almiron_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "bc6d624fad62",
-   "titulo": "Rosario Central vs. Boca: a qué hora juegan y dónde ver en VIVO",
-   "resumen": "El ganador avanzará a la final, donde se medirá con el vencedor del cruce entre River e Independiente",
-   "link": "https://eleconomista.com.ar/deportes/rosario-central-vs-boca-semifinal-torneo-clausura-2026-n100198",
-   "fuente": "El Economista - Últimas noticias económicas y financieras",
-   "fecha": "2026-12-04T18:17:53.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.eleconomista.com.ar/2026/11/6b0d8ac53a0f5.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "37bce1d42950",
-   "titulo": "Boca y su probable formación: Arruabarrena planea repetir el equipo para enfrentar a Rosario Central",
-   "resumen": "Arruabarrena planea repetir el equipo de Boca ante Rosario Central por la semifinal del Clausura. La probable formación, el horario y el árbitro.",
-   "link": "https://www.elonce.com/deportes/arruabarrena-planea-repetir-el-equipo-de-boca-para-enfrentar-a-rosario-central.htm",
-   "fuente": "Elonce.com",
-   "fecha": "2026-12-04T18:09:42.000Z",
-   "etiqueta": null,
-   "imagen": "https://elonce-media.elonce.com/fotos/2026/11/25/m_1795653310_74143.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a869c5cb820d",
-   "titulo": "¿Rosario Central le hará pasillo de campeón a Boca? Qué dice el reglamento y qué se espera",
-   "resumen": "En la previa de un duelo decisivo en el Gigante de Arroyito y con varios antecedentes polémicos todavía frescos en el fútbol argentino, crece la expectativa por el posible pasillo de honor de Rosario",
-   "link": "https://442.perfil.com/noticias/futbol/rosario-central-le-hara-pasillo-de-campeon-a-boca-que-dice-el-reglamento-y-que-se-espera.phtml",
-   "fuente": "Perfil - 442",
-   "fecha": "2026-12-04T18:03:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://fotos.perfil.com/2026/12/05/trim/1140/641/boca-pasillo-2372740.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "23ecff120d2d",
-   "titulo": "¿Hay pasillo a Boca por la Copa Argentina? Qué dice el reglamento y qué hará Rosario Central",
-   "resumen": "El Canalla homenajeará al Xeneize en la previa de la semifinal.",
-   "link": "https://planetabj.com/noticias/hay-pasillo-a-boca-por-la-copa-argentina-que-dice-el-reglamento-y-que-hara-rosario-central-abx4V9v1jJoA/",
-   "fuente": "Planeta Boca Juniors",
-   "fecha": "2026-12-04T17:48:45.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.planetabj.com/prod/images/original/00456f78771f-foto-dividida.png",
-   "revisada": 2
-  },
-  {
-   "id": "95b785594ae7",
-   "titulo": "Armá tu 11 de Boca para la semifinal del Clausura ante Rosario Central",
-   "resumen": "En Olé te invitamos a que juegues a ser el Vasco Arruabarrena por un rato. ¿Cuál sería tu equipo ideal para el complejo partido en el Gigante de Arroyito?",
-   "link": "https://www.ole.com.ar/boca-juniors/arma-11-boca-semifinales-rosariocentral-formacion-torneoclausura_0_UrVN3yn6tz.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T17:41:10.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/07/25/9rRWheIlE_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
