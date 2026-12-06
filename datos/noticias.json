@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-05T23:47:36.244Z",
+ "actualizado": "2026-12-06T00:29:04.856Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "47aef1e3e3c1",
+   "titulo": "Por qué Rosario Central festejó en la previa del duelo ante Boca",
+   "resumen": "El Canalla tuvo una jornada inolvidable antes de medirse frente al Xeneize por la semi del Clausura. Los motivos...",
+   "link": "https://www.ole.com.ar/boca-juniors/rosario-central-boca-inferiores-quinta-campeona-consagracion-canalla-xeneize_0_DTPc87Z9Db.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-05T23:46:57.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/05/z4TLKgXPQ_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "0631caef5370",
    "titulo": "La TV y streaming del domingo: River vs. Independiente y Rosario Central vs. Boca, corre Colapinto y polo en Palermo",
@@ -786,6 +797,17 @@
    "fecha": "2026-12-05T11:45:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.rosario3.com/__export/1796390993041/sites/rosario3/img/2026/12/04/domingo_que_domingo.jpg_928314581.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b8f90c87ec08",
+   "titulo": "Todo listo: los once de Jorge Almirón de cara a Rosario Central vs. Boca",
+   "resumen": "El equipo de Jorge Almirón terminó primero en su grupo con 34 puntos y llega a la semifinal tras eliminar a Gimnasia de Mendoza y Barracas Central.",
+   "link": "https://elintransigente.com/2026/12/05/todo-listo-once-jorge-almiron-cara-rosario-central-vs-boca/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T11:41:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-03T06:55:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d198d03e9df0",
-   "titulo": "Watch CA Rosario Central vs Argentinos Juniors",
-   "resumen": "",
-   "link": "https://www.fubo.tv/welcome/matches/EP015987116089?irad=366904&irmp=3160064&sharedid=USA-FN-NewWidget-CFL-FOOTBALL-Tiger-Cats_vs_Blue%20Bombers",
-   "fuente": "Fubo",
-   "fecha": "2026-12-03T05:02:21.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "e2e18d5d8e1c",
-   "titulo": "¿Cuándo juega Boca de nuevo? Fecha, horario y canales para ver la semifinal con Rosario Central",
-   "resumen": "Tras consagrarse campeón de la Copa Argentina, el equipo de Rodolfo Arruabarrena visita este domingo 6 de diciembre a Rosario Central por el pase a la final del Torneo Clausura.",
-   "link": "https://www.lagaceta.com.ar/nota/1165437/deportes/cuando-juega-boca-nuevo-fecha-horario-canales-para-ver-semifinal-rosario-central.html",
-   "fuente": "LA GACETA",
-   "fecha": "2026-12-03T04:28:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/03/boca-festejo-copa-argentina-ante-platense-ya-piensa-semifinal-clausura-1165437-092520.png",
    "revisada": 2
   }
  ]
