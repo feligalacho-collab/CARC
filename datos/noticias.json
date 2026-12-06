@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T05:33:17.065Z",
+ "actualizado": "2026-12-06T06:25:22.688Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 90
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
@@ -115,6 +115,17 @@
    "fecha": "2026-12-06T03:38:16.000Z",
    "etiqueta": null,
    "imagen": "https://www.lanacion.com.ar/resizer/v2/river-plate-independiente-rosario-central-y-boca-RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "1646389d18c8",
+   "titulo": "River, Independiente, Rosario Central y Boca se miden por las semifinales del Torneo Clausura 2026",
+   "resumen": "Este domingo por la noche se conocen los 2 finalistas que se enfrentarán el próximo 12 de diciembre para definir el título.",
+   "link": "https://bolavip.com/ar/futbolargentino/river-independiente-rosario-central-y-boca-se-miden-por-las-semifinales-del-torneo-clausura-2026",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-06T02:41:28.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/10/26145755/El-trofeo-del-Futbol-Argentino-1200x740.webp",
    "revisada": 2
   },
   {
@@ -2793,6 +2804,17 @@
    "revisada": 2
   },
   {
+   "id": "913a63b41694",
+   "titulo": "Preocupación en Rosario Central por Gastón Ávila en la previa de la semifinal ante Boca por el Torneo Clausura",
+   "resumen": "El Canalla podría estar sin una de sus grandes figuras ante Boca por las semifinales del Torneo Clausura.",
+   "link": "https://bolavip.com/ar/futbolargentino/preocupacion-en-rosario-central-por-gaston-avila-en-la-previa-de-la-semifinal-ante-boca-por-el-torneo-clausura",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-03T23:07:38.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03193141/avila-1-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "ed71b01d4aba",
    "titulo": "La posible formación de Boca para visitar a Rosario Central por las semifinales del Clausura",
    "resumen": "Arruabarrena analiza el estado físico de siete futbolistas que arrastran molestias después de la consagración en la Copa Argentina. El Xeneize buscará sostener la base del equipo para el duelo en el Gigante de Arroyito.",
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-03T18:13:26.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://www.ole.com.ar/images/2026/12/03/0mCZH0G9g_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0794e8af6545",
-   "titulo": "Panorama auriazul: ¿Cómo están Ovando y Ávila?",
-   "resumen": "Los dos zagueros de Rosario Central trabajan de manera diferenciada y sus presencias para el domingo están en duda. ¿Están lesionados o solamente se trata de molestias? ¿Pueden llegar o es imposible? La entrada Panorama auriazul: ¿Cómo están Ovando y Ávila? se publicó primero en El Ciudadano .",
-   "link": "https://elciudadanoweb.com/panorama-auriazul-como-estan-ovando-y-avila/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-03T18:10:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Avila-Ovando-Central-JuanJoseGarcia.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c98740be4239",
-   "titulo": "El dolor de cabeza de Almirón en Rosario Central para enfrentar a Boca",
-   "resumen": "Los defensores debieron ser reemplazados ante Barracas Central y sus presencias est&aacute;n severamente comprometidas.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/ovando-y-avila-las-alarmas-encendidas-en-rosario-central-para-enfrentar-a-boca-id773945.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-03T17:55:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
    "revisada": 2
   }
  ]
