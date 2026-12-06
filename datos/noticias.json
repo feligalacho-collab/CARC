@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T21:13:39.806Z",
+ "actualizado": "2026-12-06T22:35:24.378Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Infobae",
@@ -54,19 +54,19 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -84,7 +84,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 53
+   "cantidad": 52
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "f83d8a83c420",
+   "titulo": "Qué se sabe del pasillo de Central a Boca en Arroyito",
+   "resumen": "El Canalla le har&iacute;a el reconocimiento al Xeneize en el Gigante, en la semifinal del Clausura. Ser&aacute; el primer partido del equipo del Vasco Arruabarrena tras su coronaci&oacute;n en la Copa Argentina.  ",
+   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T22:17:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "9e884686b5bb",
+   "titulo": "La particular visita de Jorge Almirón en la previa de la semi entre Central y Boca",
+   "resumen": "En la antesala del duelo en el Gigante de Arroyito, el entrenador canalla estuvo presente en la misa del padre Ignacio.",
+   "link": "https://www.ole.com.ar/rosario-central/jorge-almiron-rosario-central-boca-misa-religiosa-entrenador-canalla_0_vccbCKpQbY.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T22:06:12.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/06/YNQkLw3TS_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "bbcc015c0234",
    "titulo": "En qué canal pasan Rosario Central vs. Boca hoy",
@@ -316,6 +338,17 @@
    "revisada": 2
   },
   {
+   "id": "98289c8f875c",
+   "titulo": "Por qué no juega Lautaro Blanco en Boca vs. Rosario Central por las semifinales del Clausura",
+   "resumen": "El lateral izquierdo se perderá el duelo ante su ex equipo por el cansancio acumulado de los últimos partidos.",
+   "link": "https://bolavip.com/ar/boca/por-que-no-juega-lautaro-blanco-en-boca-vs-rosario-central-por-las-semifinales-del-clausura",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-06T14:23:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/10/29113849/Lautaro-Blanco-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "1dc465d0e891",
    "titulo": "La racha de siete años que Rosario Central buscará romper ante Boca",
    "resumen": "Con &Aacute;ngel Di Mar&iacute;a y Leandro Paredes como protagonistas estelares, canallas y xeneizes vuelven a verse las caras este domingo en un cruce eliminatorio. Repasamos los &uacute;ltimos enfrentamientos y una racha de siete a&ntilde;os sin triunfos rosarinos.",
@@ -324,6 +357,17 @@
    "fecha": "2026-12-06T14:12:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/06/alta/2234988.webp",
+   "revisada": 2
+  },
+  {
+   "id": "918ee783d074",
+   "titulo": "Rosario Central vs. Boca en vivo y online por las semifinales del Torneo Clausura 2026: minuto a minuto",
+   "resumen": "En el Gigante de Arroyito se define el segundo finalista entre dos de los equipos más regulares del año. Por las semifinales del Torneo Clausura 2026 , Rosario Central y Boca Juniors se miden este dom ...",
+   "link": "https://www.msn.com/es-ar/noticias/otras/rosario-central-vs-boca-en-vivo-y-online-por-las-semifinales-del-torneo-clausura-2026-minuto-a-minuto/ar-AA2iZtxF",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-06T13:57:34.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.Gyr3h3_q_LZHVSs3IXY6ig&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -412,6 +456,17 @@
    "fecha": "2026-12-06T13:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-y-miguel-merentiel-serian-FNK3IYWR2FG6RFZ42RUITHCCYE.jpg?auth=b2c634a680c55e388ef2a3cf09929d7dbc473e321edb144558f38c2cab777026&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "3a3558ad8086",
+   "titulo": "Rosario Central vs. Boca HOY: A qué hora juegan, dónde ver y formaciones",
+   "resumen": "Rosario Central y Boca se juegan el pase a la final del Torneo Clausura 2026. Se enfrentan en el Estadio Gigante de Arroyito.",
+   "link": "https://urgente24.com/golazo24/rosario-central-vs-boca-hoy-que-hora-juegan-donde-ver-y-formaciones-n638021",
+   "fuente": "Urgente24",
+   "fecha": "2026-12-06T12:25:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.urgente24.com/p/e8865e15d789a94dbd81265011f9509d/adjuntos/319/imagenes/003/521/0003521022/1200x675/smart/rosario-central-boca.png",
    "revisada": 2
   },
   {
@@ -533,6 +588,17 @@
    "fecha": "2026-12-06T10:12:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.diariopopular.com.ar/p/0a74986d54658ee225111402370acff0/adjuntos/143/imagenes/008/268/0008268389/1200x675/smart/dimariaprevia.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "fea44f7dc3ad",
+   "titulo": "Quién es el árbitro para Rosario Central vs. Boca por las semis del Clausura 2026",
+   "resumen": "El bahiense dirigirá el partido de las 22 en Arroyito, con Gabriel Chade y José Castelli como asistentes y Salomé Di Iorio a cargo del VAR.",
+   "link": "https://elintransigente.com/2026/12/06/facundo-tello-quien-es-arbitro-rosario-central-vs-boca-semis-clausura-2026/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-06T10:05:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Facundo20Tello-1.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2790,72 +2856,6 @@
    "fecha": "2026-12-04T17:41:10.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/07/25/9rRWheIlE_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ef81fa67f5bd",
-   "titulo": "Arruabarrena vs. Rosario Central, entre el paso clave como jugador y la polémica que no se olvida",
-   "resumen": "El Vasco buscará en el Gigante de Arroyito la clasificación a la final del Torneo Clausura.",
-   "link": "https://www.ole.com.ar/boca-juniors/boca-torneo-clausura-rosario-central-antecedentes-pasado-rodolfo-arruabarrena_0_BeP8RTCU4N.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T17:39:56.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/04/5pLTCnLan_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "bc8424bcef48",
-   "titulo": "La postura de Rosario Central sobre el pasillo de campeón a Boca en Arroyito",
-   "resumen": "El Canalla le har&iacute;a el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Ser&aacute; el primer partido del equipo del Vasco Arruabarrena tras su coronaci&oacute;n en la Copa Argentina.  ",
-   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T17:36:46.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "4711450840dd",
-   "titulo": "Matías Tapia, hijo del Chiqui, fue reconocido como dirigente destacado del fútbol argentino",
-   "resumen": "El presidente de Barracas Central recibió un galardón por su rol como directivo en la ceremonia de los Premios Alumni.",
-   "link": "https://www.ole.com.ar/futbol-primera/matias-tapia-hijo-chiqui-reconocido-dirigente-destacado-futbol-argentino_0_o7QZS6i1JJ.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T17:11:52.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/04/azoVxA4Sk_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "74ddaa64eb79",
-   "titulo": "Para torcer la historia: Central cuenta con antecedentes negativos frente a Boca en los duelos decisivos",
-   "resumen": "A partido único este domingo en Rosario, el Canalla y el Xeneize protagonizarán su decimotercer cruce oficial de eliminación directa. En los doce que ya jugaron, el elenco de Arroyito apenas ganó dos y ambos fueron Copa Argentina en las ediciones 2016 y 2017 La entrada Para torcer la historia:…",
-   "link": "https://elciudadanoweb.com/para-torcer-la-historia-central-cuenta-con-antecedentes-negativos-frente-a-boca-en-los-duelos-decisivos/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-04T17:02:49.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/CENTRAL-BOCA.webp",
-   "revisada": 2
-  },
-  {
-   "id": "302583f937bb",
-   "titulo": "Bomba en Arroyito: ¿Rosario Central le hará el pasillo de campeón a Boca?",
-   "resumen": "Se confirmó la postura sobre el pasillo de campeón a Boca en Arroyito: Rosario Central homenajeará al Xeneize en la semifinal",
-   "link": "https://cholilaonline.ar/2026/12/bomba-en-arroyito-rosario-central-le-hara-el-pasillo-de-campeon-a-boca.html",
-   "fuente": "» Cholila Online",
-   "fecha": "2026-12-04T17:01:25.000Z",
-   "etiqueta": null,
-   "imagen": "https://cholilaonline.ar/wp-content/uploads/2026/12/Boca-Juniors-Rosario-Central-Torneo-Clausura.webp",
-   "revisada": 2
-  },
-  {
-   "id": "ea5e6db1131c",
-   "titulo": "Los 3 jugadores de Boca comprometidos para la semifinal con Rosario Central",
-   "resumen": "Rodolfo Arruabarrena tiene pensado repetir equipo, pero depende de la evolución de tres futbolistas que están al límite desde lo físico.",
-   "link": "https://bolavip.com/ar/boca/los-3-jugadores-de-boca-comprometidos-para-la-semifinal-con-rosario-central",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-04T16:52:41.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/04132255/Boca-Juniors-jugadores-1200x740.webp",
    "revisada": 2
   }
  ]
