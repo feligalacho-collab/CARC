@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T19:36:36.713Z",
+ "actualizado": "2026-12-06T20:25:06.164Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 7
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 51
+   "cantidad": 52
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 18
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "3e67f3037340",
+   "titulo": "Un Gigante de Arroyito soleado a la espera de un partidazo",
+   "resumen": "<p>Desde las 22 hs, Rosario Central recibe a Boca por la semifinal del Clausura 2026 y así está ahora la cancha del Canalla. Video: @nicolaroccanarvaez @gonzalosuli - enviados Olé</p>",
+   "link": "https://www.ole.com.ar/rosario-central/gigante-arroyito-soleado-espera-partidazo_3_6RY5cl8i0N.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T19:59:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.jwplayer.com/v2/media/9jQP1G9v/poster.jpg?width=1920",
+   "revisada": 2
+  },
+  {
+   "id": "257909cb121e",
+   "titulo": "Por dónde pasan Rosario Central vs. Boca y qué canal lo transmite en vivo",
+   "resumen": "El partido de semifinales del Torneo Clausura se disputa este domingo a las 22 en el Gigante de Arroyito con arbitraje de Facundo Tello",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-rosario-central-vs-boca-y-que-canal-lo-transmite-en-vivo-nid06122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-06T19:40:23.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/boca-juniors-ya-gano-tres-titulos-este-ano-y-va-XZEUC2DDWZEOXDCLZ2KJJQ4VRA.JPEG?auth=2cff4477ee1e4f38c3b2e3b75656221cdb2ce9b9b17df4e3de9b857be61812dd&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "602ef5528782",
+   "titulo": "Blanco, el \"canalla\" de Boca que vivirá un partido especial ante Rosario Central",
+   "resumen": "El lateral lleva tatuado el escudo del Canalla, fue capit&aacute;n del equipo y volver&aacute; al Gigante de Arroyito con la camiseta xeneize en un cruce atravesado por su historia personal.",
+   "link": "https://www.tycsports.com/boca-juniors/lautaro-blanco-partido-especial-boca-rosario-central-semifinales-clausura-id774371.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T19:29:07.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/06/1009903/lautaro-blanco_862x485.webp?v=1",
+   "revisada": 2
+  },
   {
    "id": "eee0508ebc68",
    "titulo": "Doble baja de mucho peso en Rosario Central vs. Boca",
@@ -470,6 +503,39 @@
    "revisada": 2
   },
   {
+   "id": "c0aa77b15bdc",
+   "titulo": "Liga Profesional: Boca Juniors jugará con Rosario Central por la otra semifinal del Torneo",
+   "resumen": "Rosario Central afrontará este domingo uno de los partidos más importantes de su temporada. Desde las 22 hs, recibirá a Boca en el Gigante de Arroyito por las semifinales del Torneo Clausura 2026, en ...",
+   "link": "https://www.nuevojujuy.com.ar/t-d-ar/26279-liga-profesional-boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo",
+   "fuente": "Nuevo Jujuy",
+   "fecha": "2026-12-06T09:12:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.nuevojujuy.com.ar/images/rosario-central-y-boca-jugaran-la-semifinal-en-el-gigante-de-arroyito_862x485_resultado.webp",
+   "revisada": 2
+  },
+  {
+   "id": "ee9e63b1b6f6",
+   "titulo": "Rosario Central corre con ventaja ante Boca en el Gigante de Arroyito: los detalles",
+   "resumen": "El Canalla ganó 34 de los 77 partidos oficiales disputados ante Boca en Arroyito, mientras que el historial completo favorece al equipo xeneize con 80 victorias.",
+   "link": "https://elintransigente.com/2026/12/06/rosario-central-corre-ventaja-boca-gigante-arroyito-detalles/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-06T09:03:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rosario20Central.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "f9fcbe2887df",
+   "titulo": "Rosario Central sufrirá dos ausencias muy importantes para la semifinal del Torneo Clausura 2026 ante Boca Juniors.",
+   "resumen": "Rosario Central sufrirá dos ausencias muy importantes para la semifinal del Torneo Clausura 2026 ante Boca Juniors.",
+   "link": "https://www.futbolargentino.com/primera-division/noticias/dos-bajas-claves-para-rosario-central-615734",
+   "fuente": "Futbolargentino.com",
+   "fecha": "2026-12-06T09:02:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/06/dos-bajas-claves-para-rosario-central-1369147.jpg",
+   "revisada": 2
+  },
+  {
    "id": "c76313b5a900",
    "titulo": "Un domingo de alta tensión en el fútbol argentino: cuatro gigantes, distintas urgencias y el sueño de una final del Clausura",
    "resumen": "River e Independiente abrirán el juego en el Monumental y Rosario Central y Boca definirán en Arroyito al otro finalista. El Xeneize quiere convertirse en un equipo de época, el Millonario necesita salvar el año, el Canalla busca revancha y el Rojo sueña con romper una sequía de 24 años. Las…",
@@ -522,6 +588,17 @@
    "fecha": "2026-12-06T09:00:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/2f/25/2f2560c8c81c8b805f2e8405ac33177d586e4d13.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "3e599f508bb3",
+   "titulo": "Lautaro Blanco tendrá un partido especial en Rosario: su amor por Central y su presente en Boca",
+   "resumen": "El lateral lleva tatuado el escudo del Canalla, fue capitán del equipo y volverá al Gigante de Arroyito con la camiseta xeneize en un cruce atravesado por su historia personal.",
+   "link": "https://www.tycsports.com/boca-juniors/lautaro-blanco-partido-especial-boca-rosario-central-semifinales-clausura-id774371.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T08:46:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/06/1009903/lautaro-blanco_862x485.webp?v=1",
    "revisada": 2
   },
   {
@@ -2779,83 +2856,6 @@
    "fecha": "2026-12-04T15:51:32.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/la-decision-de-arruabarrena-para-el-partido-entre-boca-y-rosario-central-por-las-semifinales-del-torneo-clausura-foto-fotobaires-MXSOBRO6GVEAJH2ZVTP2JMPCXU.jpg?auth=c5e6e6ac4597f1955cd49ff992c77e0e47414112a1b6f2f2dff82cc242a3dd3a&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "5adda338b4a6",
-   "titulo": "¿Habrá pasillo de campeón? Se confirmó cómo recibirá Rosario Central a Boca en el Gigante de Arroyito",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17600267/rosario-central-vs-boca-pasillo-de-campeon-homenaje",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-04T15:50:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "a809417a5968",
-   "titulo": "Cuidacoches en Rosario: qué hará la Policía ante un llamado al 911 y cómo será el operativo para Central-Bo...",
-   "resumen": "Con la prohibición ya vigente, el secretario de Gestión Institucional del Ministerio de Seguridad, Federico Angelini, explicó cómo se actuará ante un pedido de dinero por estacionar. El domingo habrá controles en los alrededores del Gigante de Arroyito, donde se jugará la semifinal del Clausura",
-   "link": "https://www.rosario3.com/informaciongeneral/cuidacoches-en-rosario-que-hara-la-policia-ante-un-llamado-al-911-y-como-sera-el-operativo-para-central-boca-20261204-0033.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-04T15:38:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1770038924619/sites/rosario3/img/2026/02/02/cuidacoches_rosario.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "80441e2eca5d",
-   "titulo": "Pasillo de Rosario Central a Boca: qué dice el reglamento y qué puede pasar",
-   "resumen": "El Canalla le har&iacute;a el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Ser&aacute; el primer partido del equipo del Vasco Arruabarrena tras su coronaci&oacute;n en la Copa Argentina.  ",
-   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T15:36:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "47c1280538cb",
-   "titulo": "Rosario Central le haría un pasillo de honor a Boca tras su consagración en la Copa Argentina",
-   "resumen": "Rosario Central recibiría a Boca con un pasillo de reconocimiento tras su consagración en la Copa Argentina, pese a que el reglamento no lo obliga.",
-   "link": "https://www.futbolparatodos.com.ar/noticias/2026/12/05/rosario-central-le-haria-un-pasillo-de-honor-a-boca-tras-su-consagracion-en-la-copa-argentina/",
-   "fuente": "Fútbol para Todos",
-   "fecha": "2026-12-04T15:33:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.futbolparatodos.com.ar/noticias/wp-content/uploads/2026/12/pasillo-de-ind-rivadavia-tras-consagracion-de-boca.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a3ac43d787fd",
-   "titulo": "Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y cómo ver online",
-   "resumen": "El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-por-las-semifinales-del-torneo-clausura-2026-dia-horario-tv-y-como-ver-nid04122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-04T15:29:31.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/angel-di-maria-y-leandro-paredes-intimos-amigos-y-VRGDNZX5LBFEHL77TW2JC6TZOQ.JPEG?auth=fcac43576fcea7bd74e86463399a8349e643cf5a9a9858f92cf3148f69b1421e&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "b5f6b03b0abf",
-   "titulo": "Un amor que lleva en la piel: la historia de Lautaro Blanco con Rosario Central",
-   "resumen": "El escudo que lleva tatuado, los sueños que cumplió en Arroyito y el recuerdo de su papá, el gran responsable de ese amor. Con toda esa mochila, el rosarino saldrá a vivir una semifinal especial. Volverá a su casa, pero esta vez, como rival.",
-   "link": "https://www.ole.com.ar/boca-juniors/lautaro-blanco-rosario-central-boca-semifinal-torneo-clausura_0_WmB0o0MIxy.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T15:22:12.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/04/m1nXfT8D-_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "692503fcf6f4",
-   "titulo": "Rosario Central pierde dos piezas importantes para el clásico ante Boca Juniors",
-   "resumen": "",
-   "link": "https://lu17.com/contenido/160418/rosario-central-pierde-dos-piezas-importantes-para-el-clasico-ante-boca-juniors",
-   "fuente": "LA17",
-   "fecha": "2026-12-04T15:00:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": null,
    "revisada": 2
   }
  ]
