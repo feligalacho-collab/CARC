@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T15:55:14.096Z",
+ "actualizado": "2026-12-06T16:31:54.489Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 7
   },
   {
    "fuente": "El Ciudadano",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 88
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 48
+   "cantidad": 50
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "fbfdd5a11c95",
+   "titulo": "La formación de Rosario Central vs. Boca, por el Torneo Clausura",
+   "resumen": "Jorge Almir&oacute;n esperar&aacute; hasta &uacute;ltimo momento a sus dos centrales titulares, quienes arrastan molestias y podr&iacute;an perderse la semifinal.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/la-formacion-de-rosario-central-vs-boca-por-el-torneo-clausura-id774363.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T16:27:45.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/04/1009588/jorge-almiron_1440x810.webp?v=1",
+   "revisada": 2
+  },
   {
    "id": "71f45c13c29b",
    "titulo": "Arroyito define a otro finalista: Boca se juega mucho ante Rosario Central",
@@ -203,6 +214,17 @@
    "fecha": "2026-12-06T13:00:26.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/tn-deportes-YNT2CUALDZHGDNSKPTLAJ474QQ.png?auth=bbb0b9551c37cd0747e3167b6ef2a8725f82a9b72f242172f9d59b57fe18efd0&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "a315301f9281",
+   "titulo": "Dónde y cómo ver en vivo y gratis Rosario Central vs. Boca hoy: TV y streaming online de la semifinal del Clausura 2026",
+   "resumen": "Canallas y Xeneizes definen al último finalista del Clausura 2026.",
+   "link": "https://es-us.noticias.yahoo.com/deportes/d%C3%B3nde-vivo-gratis-rosario-central-130001048.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-06T13:00:01.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/12519fdee33caf8752420f71caa8b696a191d67e1abb74a726a082a6f0c48bb2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fthe_sporting_news_es_us_711%2Fe0eca72266252c6725f17641673cde46",
    "revisada": 2
   },
   {
@@ -360,6 +382,17 @@
    "revisada": 2
   },
   {
+   "id": "6a2b6dca28c7",
+   "titulo": "Garat presenta un libro de cuentos de Central: \"Fontanarrosa es el gran responsable de que yo escriba\"",
+   "resumen": "El libro de cuentos canayas \"De mi vida, vos sos la alegría\" , del periodista, escritor y militante de Hijos, Santiago Garat , será presentado este martes, a las 19.30, en la Sede Fundacional de Rosario Central",
+   "link": "https://www.lacapital.com.ar/informacion-general/garat-presenta-un-libro-cuentos-central-fontanarrosa-es-el-gran-responsable-que-yo-escriba-n10296031.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-06T09:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/6bbe618bb20c6e616ba33864cc825020/adjuntos/203/imagenes/103/574/0103574378/1200x675/smart/santiago-garat.jpg",
+   "revisada": 2
+  },
+  {
    "id": "2d4e85dcd7da",
    "titulo": "Di María y Paredes, cara a cara en Rosario Central-Boca: cuándo fue la única vez que se enfrentaron",
    "resumen": "Compartieron la Selección Argentina, PSG y Juventus, levantaron títulos juntos y construyeron una gran amistad. Ahora volverán a cruzarse desde equipos diferentes, en busca del boleto a la final del T",
@@ -368,6 +401,17 @@
    "fecha": "2026-12-06T07:40:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.diariopopular.com.ar/p/a581330a0c214a56e00cd02e775c61eb/adjuntos/143/imagenes/008/268/0008268380/1200x675/smart/centrall-boca.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "7437a44de57f",
+   "titulo": "Boca visita a Rosario Central por la semifinal del Torneo Clausura: todos los detalles",
+   "resumen": "Este domingo Rosario Central recibirá a Boca en el Gigante de Arroyito por la semifinal del Torneo Clausura. El Canalla buscará hacerse fuerte ante su gente contra un Xeneize que está atravesando un s ...",
+   "link": "https://www.noticiasnet.com.ar/noticias/2026/12/06/238445-boca-visita-a-rosario-central-por-la-semifinal-del-torneo-clausura-todos-los-detalles",
+   "fuente": "NoticiasNet",
+   "fecha": "2026-12-06T07:37:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://noticiasnet-s3.cdn.net.ar/s3i233/2026/12/noticiasnet/images/02/89/18/2891831_5fe9c8b0872be5305f713d0015e36fb50a2090e24b6ae62b0b0fcaa67a72b5a0/lg.webp?_v=v3-1240",
    "revisada": 2
   },
   {
@@ -415,6 +459,17 @@
    "revisada": 2
   },
   {
+   "id": "d6036ed81b2b",
+   "titulo": "Tato Aguilera dio la formación titular de Boca vs. Rosario Central: «11 ideal»",
+   "resumen": "El entrenador analiza repetir ante el equipo rosarino la formación que venció a Platense en la final de la Copa Argentina, aunque Lautaro Blanco está al límite.",
+   "link": "https://elintransigente.com/2026/12/06/tato-aguilera-dio-formacion-titular-boca-vs-rosario-central-11-ideal/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-06T04:36:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2024/09/tato-aguilera-3.png?fit=1200%2C802&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "0d6d4927f67b",
    "titulo": "Rosario Central y Boca se enfrentan en la semifinal del Torneo Clausura: horarios, transmisión y alineaciones previstas",
    "resumen": "El Canalla recibirá al Xeneize este domingo, con un lugar en la final en juego. El equipo de Arruabarrena llega tras conquistar la Copa Argentina.",
@@ -423,6 +478,17 @@
    "fecha": "2026-12-06T04:31:13.000Z",
    "etiqueta": "liga",
    "imagen": "https://i0.wp.com/media.ambito.com/p/de457ef8d08825378817b0006f4d602a/adjuntos/239/imagenes/043/818/0043818296/1200x675/smart/rosario-central-boca.png?fit=1024%2C1024&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "0c6ad6925546",
+   "titulo": "Qué pasa si Rosario Central y Boca empatan por la semifinal del Torneo Clausura: ¿alargue o penales?",
+   "resumen": "El partido se jugará este domingo 6 de diciembre a las 22 en el Gigante de Arroyito, por un lugar en la final del torneo.",
+   "link": "https://elintransigente.com/2026/12/06/pasa-si-rosario-central-boca-empatan-semifinal-torneo-clausura-alargue-penales/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-06T04:30:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/BeFunky-collage2015.webp?fit=1200%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -478,6 +544,17 @@
    "fecha": "2026-12-06T03:12:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/06/alta/2234988.webp",
+   "revisada": 2
+  },
+  {
+   "id": "d5c1e0a70761",
+   "titulo": "Fútbol Libre de riesgo: ver Rosario Central vs. Boca EN VIVO por TV y ONLINE",
+   "resumen": "Conoc&eacute; las opciones para seguir por televisi&oacute;n e internet la semifinal entre el Xeneize y el Canalla, por el Torneo Clausura 2026.",
+   "link": "https://www.tycsports.com/boca-juniors/futbol-libre-de-riesgo-ver-rosario-central-vs-boca-en-vivo-por-tv-y-online-id774033.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T03:06:28.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009282/boca-play_1440x810.webp?v=1",
    "revisada": 2
   },
   {
@@ -2779,83 +2856,6 @@
    "fecha": "2026-12-04T12:44:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/01/busca-variantes-arruabarrena-podria-ubicar-alan-velasco-como-titular-este-miercoles-copa-argentina-1165144-122440.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "48173efb92f7",
-   "titulo": "Rosario Central y Boca definirán en Arroyito quién llega a la final del Clausura",
-   "resumen": "El Canalla recibir&aacute; al Xeneize este 6 de diciembre, desde las 22, por una de las semifinales del Torneo Clausura 2026. Facundo Tello ser&aacute; el &aacute;rbitro principal del encuentro.",
-   "link": "https://rosario.mitelefe.com/deportes/rosario-central-y-boca-definiran-en-arroyito-quien-llega-a-la-final-del-clausura-pid2573799",
-   "fuente": "Telefe Rosario",
-   "fecha": "2026-12-04T12:33:43.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/paredes-6b12b3274c453.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "85e70116b8ae",
-   "titulo": "¿Rosario Central le hará pasillo a Boca Juniors? Qué dice el reglamento en la previa de la semifinal",
-   "resumen": "Rosario Central recibirá a Boca Juniors en las semifinales del Torneo Clausura. ¿Habrá pasillo para el Xeneize por su título en la Copa Argentina?",
-   "link": "https://www.futbolargentino.com/primera-division/noticias/habra-pasillo-de-rosario-central-a-boca-juniors-615569",
-   "fuente": "Futbolargentino.com",
-   "fecha": "2026-12-04T12:03:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://cdn.futbolargentino.com/sdi/2026/12/04/habra-pasillo-de-rosario-central-a-boca-juniors-1369013.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ec563e47ca09",
-   "titulo": "Los rayos X de las semifinales del Clausura: si hay penales, cómo patean Paredes, Montiel, Maxi Meza y Di María, con el machete para los arqueros",
-   "resumen": "Una infografía interactiva con todos los datos de los pateadores y los arqueros. Y qué esconden los números de Boca, River, Independiente y Central en las tandas de penales de la última década.",
-   "link": "https://www.ole.com.ar/futbol-primera/penales-clausura-boca-river-independiente-central-angeldimaria-leandroparedes-gonzalomontiel-maximeza-santiagobeltran-werner-montero-mele_0_8hLhnaG4JJ.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-04T11:13:23.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/03/Nrvvz6D-3_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9e7976db4ceb",
-   "titulo": "Boca y Rosario Central: el historial de sus cruces eliminatorios antes de la semifinal del Clausura 2026",
-   "resumen": "Conoce en Boca y Rosario Central: el historial de sus cruces eliminatorios, las 7 finales jugadas y los datos previos a la semifinal del Clausura 2026.",
-   "link": "https://www.365scores.com/es/news/boca-central-historial-cruces-fase/",
-   "fuente": "365Scores",
-   "fecha": "2026-12-04T11:10:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2025/09/GettyImages-2235430673-1024x683.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6c8275066d40",
-   "titulo": "Un exjugador de Central se ilusionó con un partido despedida en River: \"Un último baile\"",
-   "resumen": "El delantero Teo Guiterrez, que tendrá su partido homenaje en Barranquilla, deslizó la idea de replicar el adiós en el Estadio Monumental",
-   "link": "https://www.rosario3.com/deportes/un-exjugador-de-central-se-ilusiono-con-un-partido-despedida-en-river-un-ultimo-baile-20261204-0009.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-04T11:07:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1796381043463/sites/rosario3/img/2026/12/04/image_-_2026-12-04t074341_313.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "45376e320504",
-   "titulo": "Rosario Central le haría un pasillo de reconocimiento a Boca pese a no estar obligado",
-   "resumen": "El Canalla será el primer rival del Xeneize tras su reciente consagración en la Copa Argentina. Boca Juniors visitará a Rosario Central este domingo en el marco del Torneo Clausura 2026 y todo apunta ...",
-   "link": "https://www.msn.com/es-ar/deportes/futbol/rosario-central-le-har%C3%ADa-un-pasillo-de-reconocimiento-a-boca-pese-a-no-estar-obligado/ar-AA2iSfqQ",
-   "fuente": "Bolavip on MSN",
-   "fecha": "2026-12-04T11:04:53.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.bing.com/th?id=ONUT.JpfML5vjpoKDSRF-If_q8Q&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "67f6a1756081",
-   "titulo": "El golazo olímpico de Di María para Rosario Central ante Boca",
-   "resumen": "Torneo Clausura",
-   "link": "https://www.tycsports.com/video/boca-juniors/el-golazo-olimpico-de-di-maria-para-rosario-central-ante-boca-id1009446.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T11:01:50.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/03/1009446/el-golazo-olimpico-de-di-maria-para-rosario-central-ante-boca_1440x810.webp",
    "revisada": 2
   }
  ]
