@@ -44,7 +44,7 @@ DTSTART:20261207T010000Z
 DTEND:20261207T030000Z
 SUMMARY:⚽ Central vs Boca
 LOCATION:Gigante de Arroyito
-DESCRIPTION:Liga Profesional · Clausura · Semifinal\n📺 ESPN Premium / TNT Sports Premium\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+DESCRIPTION:Liga Profesional · Clausura · Semifinal\n📺 ESPN Premium / TNT Sports\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
 URL:https://feligalacho-collab.github.io/CARC/#partidos
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,14 +30,14 @@
   "tv": {
    "canales": [
     "ESPN Premium",
-    "TNT Sports Premium"
+    "TNT Sports"
    ],
    "fuentes": [
     "Canal26",
-    "La Número 12",
-    "TyC Sports"
+    "Canal Showsport",
+    "Perfil - 442"
    ],
-   "revisado": "2026-12-06T02:38:49.783Z"
+   "revisado": "2026-12-06T05:33:19.945Z"
   }
  },
  "proximos": [
@@ -71,14 +71,14 @@
    "tv": {
     "canales": [
      "ESPN Premium",
-     "TNT Sports Premium"
+     "TNT Sports"
     ],
     "fuentes": [
      "Canal26",
-     "La Número 12",
-     "TyC Sports"
+     "Canal Showsport",
+     "Perfil - 442"
     ],
-    "revisado": "2026-12-06T02:38:49.783Z"
+    "revisado": "2026-12-06T05:33:19.945Z"
    }
   }
  ],
@@ -539,5 +539,5 @@
    }
   ]
  },
- "actualizado": "2026-12-06T02:38:49.916Z"
+ "actualizado": "2026-12-06T05:33:19.980Z"
 }

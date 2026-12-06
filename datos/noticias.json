@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T04:37:11.095Z",
+ "actualizado": "2026-12-06T05:33:17.065Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -698,6 +698,17 @@
    "fecha": "2026-12-05T16:01:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.canal26.com/resizer/v2/326RDJ4USBHEZCWCACUOMBUL3Q.jpeg?auth=c6d6b09f0b7082f5378c81029891b58c15e6c88fda2cf7c7b79e542ec29164a4&height=630&width=1200&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "bb0b07d3d338",
+   "titulo": "El Canalla domina el historial en Arroyito",
+   "resumen": "Rosario Central y Boca se enfrentan esta noche en el Gigante de Arroyito en busca de la final del Torneo Clausura.En este caso, el historial del cruce entre ambos es ampliamente favorable para el Xene ...",
+   "link": "https://www.eldia.com/deportes/el-canalla-domina-el-historial-en-arroyito-deportes_1796530403",
+   "fuente": "El Día",
+   "fecha": "2026-12-05T16:01:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn1.eldia.com/122026/1796530525032.jpg?&cw=1200&ch=630",
    "revisada": 2
   },
   {
@@ -2845,17 +2856,6 @@
    "fecha": "2026-12-03T17:55:10.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "4c0fdb5ea853",
-   "titulo": "Con la zaga central en duda, quiénes son los candidatos y con qué ritmo llegan al choque con Boca",
-   "resumen": "El técnico canalla Jorge Almirón ya trabaja pensando en la posibilidad de que Ovando y Ávila no lleguen en condiciones en la semi frente al Xeneize",
-   "link": "https://www.lacapital.com.ar/ovacion/con-la-zaga-central-duda-quienes-son-los-candidatos-y-que-ritmo-llegan-al-choque-boca-n10295547.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-03T17:23:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/94fa0b2caba959d2ccae1968cf38ebb5/adjuntos/203/imagenes/103/568/0103568983/gimenez.jpg",
    "revisada": 2
   }
  ]
