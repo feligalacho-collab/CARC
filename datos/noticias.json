@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T03:34:07.876Z",
+ "actualizado": "2026-12-06T04:37:11.095Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -42,13 +42,13 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 89
+   "cantidad": 90
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 47
+   "cantidad": 46
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 22
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "4ec0d77aac0c",
+   "titulo": "TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas 7s y polo",
+   "resumen": "Fútbol, rugby, vóleibol y NFL completan la actividad deportiva del cierre del fin de semana, disponible a través de las pantallas",
+   "link": "https://www.lanacion.com.ar/deportes/la-tv-y-streaming-del-domingo-river-vs-independiente-y-rosario-central-vs-boca-corre-colapinto-y-nid05122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-06T03:38:16.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/river-plate-independiente-rosario-central-y-boca-RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "264f7cfca881",
+   "titulo": "Boca, que va por la quíntuple corona, visita a Rosario Central por un lugar en la final",
+   "resumen": "El encuentro será este domingo a partir de las 22 en el Gigante de Arroyito.",
+   "link": "https://www.puntal.com.ar/liga-profesional-futbol-lpf/boca-que-va-la-quintuple-corona-visita-rosario-central-un-lugar-la-final-n269451/amp",
+   "fuente": "puntal.com.ar",
+   "fecha": "2026-12-06T02:11:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.puntal.com.ar/p/63643fd69b255a828f6b810c63714351/adjuntos/270/imagenes/001/628/0001628044/1200x675/smart/boca_previa_central_semi.jpg",
+   "revisada": 2
+  },
   {
    "id": "def50ec6ca51",
    "titulo": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
@@ -1196,6 +1218,17 @@
    "revisada": 2
   },
   {
+   "id": "aa57e950eb29",
+   "titulo": "Boca y Rosario Central se juegan el pase a la final del Clausura en un duelo imperdible",
+   "resumen": "El Canalla y el Xeneize protagonizarán un atractivo choque en el Gigante de Arroyito, con Ángel Di María y Leandro Paredes como principales figuras.",
+   "link": "https://www.diariopanorama.com/noticia/575231/boca-rosario-central-se-juegan-pase-final-clausura-duelo-imperdible",
+   "fuente": "Diario Panorama",
+   "fecha": "2026-12-05T06:37:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/05/paredes-di-maria-575231-113823.jpg",
+   "revisada": 2
+  },
+  {
    "id": "85ad183cac21",
    "titulo": "Boca visita a Rosario Central: las dudas en la defensa que pueden cambiar el partido",
    "resumen": "Gastón Ávila y Ignacio Ovando arrastran molestias y Jorge Almirón esperará hasta último momento para definir la zaga de Rosario Central ante Boca, el domingo 6 de diciembre.",
@@ -1369,6 +1402,17 @@
    "fecha": "2026-12-04T23:25:55.000Z",
    "etiqueta": null,
    "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261204-WA0028.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "df8928f29145",
+   "titulo": "Rosario Central-Boca y River-Independiente se perfilan para el domingo: los horarios de las semifinales",
+   "resumen": "",
+   "link": "https://www.ellitoral.com/deportes/rosario-central-vs-boca-river-vs-independiente-semifinales-torneo-clausura-2026-horarios-arbitros-afa-facundo-tello-hernan-mastrangelo_0_CR2IKPTM7G.html",
+   "fuente": "El Litoral",
+   "fecha": "2026-12-04T23:24:52.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2812,50 +2856,6 @@
    "fecha": "2026-12-03T17:23:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/94fa0b2caba959d2ccae1968cf38ebb5/adjuntos/203/imagenes/103/568/0103568983/gimenez.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b69943fe20a6",
-   "titulo": "Boca evalúa a sus jugadores pensando en la semifinal con Rosario Central",
-   "resumen": "Después de la consagración en la Copa Argentina 2026, Boca cambió rápidamente el foco y empezó a preparar el compromiso ante el Canalla. El equipo de Rodolfo Arruabarrena llegó a Ezeiza alrededor de l ...",
-   "link": "https://nuevodiariodesalta.com.ar/boca-evalua-a-sus-jugadores-pensando-en-la-semifinal-con-rosario-central/",
-   "fuente": "Nuevo Diario de Salta",
-   "fecha": "2026-12-03T16:00:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.bing.com/th?id=ONUT.D1oh7BdlEy9lAFkiRC17Iw&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "e1bb1688525c",
-   "titulo": "Central espera por dos piezas claves para recibir a Boca",
-   "resumen": "Rosario Central ultima detalles para recibir a Boca el domingo por la noche en el Gigante de Arroyito. Con la zaga central al límite desde lo físico, Jorge Almirón analiza distintas alternativas y esp ...",
-   "link": "https://www.eldia.com/deportes/central-espera-por-dos-piezas-claves-para-recibir-a-boca-deportes_1796364052",
-   "fuente": "El Día",
-   "fecha": "2026-12-03T16:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn1.eldia.com/122026/1796364806460.jpg?&cw=1200&ch=630",
-   "revisada": 2
-  },
-  {
-   "id": "bd35edea79dd",
-   "titulo": "¿Habrá pasillo para el campeón?: la postura de Rosario Central en la previa del partido frente a Boca",
-   "resumen": "El Canalla habría tomado la decisión en la previa de la semifinal del Clausura, que se juega este domingo en Arroyito.",
-   "link": "https://diariondi.com/habra-pasillo-para-el-campeon-la-postura-de-rosario-central-en-la-previa-del-partido-frente-a-boca/",
-   "fuente": "Diario NDI",
-   "fecha": "2026-12-03T16:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://diariondi.com/wp-content/uploads/2026/12/images.webp",
-   "revisada": 2
-  },
-  {
-   "id": "4a7d349b7cde",
-   "titulo": "Alarma en Rosario Central: uno de sus goleadores podría perderse la semifinal ante Boca",
-   "resumen": "Jorge Almirón sigue de cerca la evolución de uno de los futbolistas más determinantes del Torneo Clausura. El entrenador también podría verse obligado a modificar toda la zaga central para el encuentr ...",
-   "link": "https://viapais.com.ar/rosario/alarma-rosario-central-goleadores-podria-perderse-semifinal-boca_0_Nx4gOOYgRH.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-03T15:54:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://viapais.com.ar/images/2026/05/13/Rtpuvl3v6X_1200x675.jpg",
    "revisada": 2
   }
  ]
