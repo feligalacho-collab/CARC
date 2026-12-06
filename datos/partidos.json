@@ -33,11 +33,11 @@
     "TNT Sports"
    ],
    "fuentes": [
-    "DeporTV",
-    "Diario UNO",
-    "Canal26"
+    "Infobae",
+    "Aire de Santa Fe",
+    "TN"
    ],
-   "revisado": "2026-12-06T11:49:04.017Z"
+   "revisado": "2026-12-06T14:26:31.068Z"
   }
  },
  "proximos": [
@@ -74,11 +74,11 @@
      "TNT Sports"
     ],
     "fuentes": [
-     "DeporTV",
-     "Diario UNO",
-     "Canal26"
+     "Infobae",
+     "Aire de Santa Fe",
+     "TN"
     ],
-    "revisado": "2026-12-06T11:49:04.017Z"
+    "revisado": "2026-12-06T14:26:31.068Z"
    }
   }
  ],
@@ -539,5 +539,5 @@
    }
   ]
  },
- "actualizado": "2026-12-06T11:49:04.095Z"
+ "actualizado": "2026-12-06T14:26:31.101Z"
 }
