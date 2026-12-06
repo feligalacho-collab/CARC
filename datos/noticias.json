@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T11:49:01.508Z",
+ "actualizado": "2026-12-06T12:38:24.139Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "Olé",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -84,19 +84,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 48
+   "cantidad": 49
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 21
+   "cantidad": 20
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "554447e75f1c",
+   "titulo": "Boca Juniors vs Rosario Central en vivo: canales, streaming y horarios de la semifinal del Clausura de Argentina para España, México, Latinoamérica y USA",
+   "resumen": "",
+   "link": "https://www.dazn.com/es-MX/news/f%C3%BAtbol/boca-juniors-vs-rosario-central-vivo-canales-streaming-horarios-clausura-argentina/13hfdv2ryt4hl1tvhs9xoyc6in",
+   "fuente": "DAZN",
+   "fecha": "2026-12-06T12:12:33.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "2812067ce8fe",
    "titulo": "Qué canal transmite Rosario Central vs. Boca por el Torneo Clausura: hora, TV y cómo verlo en vivo",
@@ -118,6 +129,17 @@
    "revisada": 2
   },
   {
+   "id": "c99f7ca7e1cd",
+   "titulo": "Boca y Rosario Central van por la final del Clausura: a qué hora juegan y dónde ver la semifinal",
+   "resumen": "Boca enfrenta a Rosario Central este domingo en el Gigante de Arroyito. Conocé el horario, dónde ver la semifinal del Clausura y cómo llegan los equipos.",
+   "link": "https://www.sitioandino.com.ar/andino-sports/boca-y-rosario-central-van-la-final-del-clausura-que-hora-juegan-y-donde-ver-la-semifinal-n5734947",
+   "fuente": "Sitio Andino",
+   "fecha": "2026-12-06T11:23:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.sitioandino.com.ar/p/28c44ff2d51788d8917b10a64e4a62ff/adjuntos/335/imagenes/000/901/0000901002/1200x630/smart/boca-vs-central.png",
+   "revisada": 2
+  },
+  {
    "id": "39cb0feda1a8",
    "titulo": "¿Hay alargue en Rosario Central vs. Boca por el Torneo Clausura?",
    "resumen": "El Canalla y el Xeneize se ver&aacute;n las caras por las semifinales del campeonato. Conoc&eacute; qu&eacute; pasa si el partido finaliza empatado al t&eacute;rmino de los 90 minutos.",
@@ -126,6 +148,28 @@
    "fecha": "2026-12-06T11:20:04.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009386/angel-di-maria-y-leandro-paredes-capitanes-de-ambos-equipos_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "ba201bc4201e",
+   "titulo": "\"Más que un amigo\", la historia de amistad entre Di María y Paredes sumará otro capítulo en la semi entre Rosario Central y Boca",
+   "resumen": "Los capitanes del Canalla y el Xeneize, de gran relaci&oacute;n entre ambos, se cruzar&aacute;n por segunda vez en su carrera, esta vez con el objetivo de meterse en la final del Torneo Clausura.",
+   "link": "https://www.tycsports.com/boca-juniors/mas-que-un-amigo-la-historia-de-amistad-entre-di-maria-y-paredes-sumara-otro-capitulo-en-la-semi-entre-rosario-central-y-boca-id774075.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-06T11:17:52.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009404/angel-di-maria-y-leandro-paredes-en-su-unico-enfrentamiento-un-empate-a-uno-en-2025_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "03f854e9e8ef",
+   "titulo": "Rosario Central vs. Boca, por la semifinal del Torneo Clausura 2026: dónde ver en vivo, horario y formaciones",
+   "resumen": "El Canalla recibir� al Xeneize este domingo en el Gigante de Arroyito, por un lugar en la final del campeonato.",
+   "link": "https://www.somosjujuy.com.ar/deportes/rosario-central-vs-boca-semifinal-torneo-clausura-2026-donde-ver-vivo-horario-formaciones-n128190",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-06T11:00:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://statics.somosjujuy.com.ar/2026/11/6b0cdba84607c.jpg",
    "revisada": 2
   },
   {
@@ -173,6 +217,28 @@
    "revisada": 2
   },
   {
+   "id": "0d6d4927f67b",
+   "titulo": "Rosario Central y Boca se enfrentan en la semifinal del Torneo Clausura: horarios, transmisión y alineaciones previstas",
+   "resumen": "El Canalla recibirá al Xeneize este domingo, con un lugar en la final en juego. El equipo de Arruabarrena llega tras conquistar la Copa Argentina.",
+   "link": "https://infoarenales.com/2026/12/06/rosario-central-y-boca-se-enfrentan-en-la-semifinal-del-torneo-clausura-horarios-transmision-y-alineaciones-previstas/",
+   "fuente": "Info Arenales",
+   "fecha": "2026-12-06T04:31:13.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/media.ambito.com/p/de457ef8d08825378817b0006f4d602a/adjuntos/239/imagenes/043/818/0043818296/1200x675/smart/rosario-central-boca.png?fit=1024%2C1024&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "94d0e3bda964",
+   "titulo": "River-Independiente y Rosario Central-Boca definen este domingo a los finalistas del Torneo Clausura",
+   "resumen": "El Millonario recibirá al Rojo desde las 19:00 en el Monumental, mientras que el Xeneize visitará al Canalla a las 22:00 en el Gigante de Arroyito.",
+   "link": "https://www.filo.news/noticia/2026/12/06/river-independiente-y-rosario-central-boca-definen-este-domingo-a-los-finalistas-del-torneo-clausura",
+   "fuente": "Filo News",
+   "fecha": "2026-12-06T03:58:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://assets.dev-filo.dift.io/img/2026/12/06/6939f72129bb03867_re.jpg",
+   "revisada": 2
+  },
+  {
    "id": "9f19041e6a54",
    "titulo": "Boca, que busca la quíntuple corona, visita a Rosario Central por la semifinal del Torneo Clausura hora, TV y formaciones",
    "resumen": "Boca juega este domingo con Rosario Central, en el Gigante de Arroyito, en busca del boleto para la final del Torneo Clausura ...",
@@ -192,6 +258,17 @@
    "fecha": "2026-12-06T03:38:16.000Z",
    "etiqueta": null,
    "imagen": "https://www.lanacion.com.ar/resizer/v2/river-plate-independiente-rosario-central-y-boca-RUBUUSEZ2BEUHJXFX3XJYNY2NI.jpg?auth=e204a46a7fbc5e8d58decd73a9389759b25844ac9d251ac586b83661712ce4f2&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "79f739fca619",
+   "titulo": "Central recibe a Boca en Arroyito con la ilusión de meterse en una nueva final",
+   "resumen": "El Canalla afrontará este domingo una semifinal decisiva del Torneo Clausura ante el Xeneize, que llega con tres títulos en el semestre.",
+   "link": "https://11noticias.com/deportes/central-recibe-a-boca-en-arroyito-con-la-ilusion-de-meterse-en-una-nueva-final_53984",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-06T03:31:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/6b4becfdb051a0c6.webp",
    "revisada": 2
   },
   {
@@ -291,6 +368,17 @@
    "fecha": "2026-12-06T01:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/03124213/Gemini_Generated_Image_sspj15sspj15sspj-1200x740.webp",
+   "revisada": 2
+  },
+  {
+   "id": "3173b40903cf",
+   "titulo": "A horas de enfrentar a Boca, Rosario Central se quedó con una importante distinción de la AFA",
+   "resumen": "Las seis categorías de Rosario Central sumaron 458 puntos en la tabla acumulada de 2026 y quedaron por delante de River, Talleres y Lanús.",
+   "link": "https://elintransigente.com/2026/12/06/horas-enfrentar-boca-rosario-central-quedo-importante-distincion-afa/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-06T00:58:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/10/Gaston20Avila.webp",
    "revisada": 2
   },
   {
@@ -591,6 +679,17 @@
    "revisada": 2
   },
   {
+   "id": "f5e6fbf87a1e",
+   "titulo": "Rosario Central recibe a Boca en el Gigante de Arroyito por un lugar en la final",
+   "resumen": "El Canalla de Ángel Di María juega este domingo desde las 22 ante el equipo de Leandro Paredes, que ya ganó tres títulos en el año y sigue en carrera por otros dos.",
+   "link": "https://www.ellitoral.com/deportes/rosario-central-vs-boca-semifinal-torneo-clausura-2026-horario-central-boca-ver-central-boca-gigante-arroyito-angel-di-maria-leandro-paredes_0_NSa9Mt5kju.html",
+   "fuente": "El Litoral",
+   "fecha": "2026-12-05T19:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.vK5fab1AmFNx-SQryXqtyA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "8ed29aad55f1",
    "titulo": "¿Con o sin Blanco? El probable equipo de Boca para la semifinal ante Rosario Central",
    "resumen": "",
@@ -599,6 +698,17 @@
    "fecha": "2026-12-05T19:30:00.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "3f5bc3ebf9a1",
+   "titulo": "Rosario Central y Boca se miden en una batalla por llegar a la final del Clausura: a qué hora juegan",
+   "resumen": "El Canalla y el Xeneize se enfrentan en el Gigante de Arroyito en una semifinal de alto vuelo. El equipo de Rodolfo Arruabarrena llega tras ganar la Copa Argentina y buscará meterse en otra definición ...",
+   "link": "https://www.mejorinformado.com/deportes/rosario-central-boca-miden-batalla-llegar-final-clausura-hora-juegan_1796528276",
+   "fuente": "Mejor Informado",
+   "fecha": "2026-12-05T19:30:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1796527837254/rosario-central-boca-torneo-clausura-jpg..jpg?cw=1200&ch=630",
    "revisada": 2
   },
   {
@@ -2650,6 +2760,17 @@
    "revisada": 2
   },
   {
+   "id": "cc363c53a159",
+   "titulo": "Rosario Central, entre la ilusión que despierta Di María y una racha que incomoda a Boca",
+   "resumen": "Mientras Jorge Almirón busca soluciones para una defensa diezmada, el Canalla se aferra a la jerarquía del Fideo y a la fortaleza del Gigante de Arroyito.El Xeneize apenas ganó uno de sus últimos diez partidos en ese escenario.",
+   "link": "https://www.clarin.com/deportes/rosario-central-ilusion-despierta-di-maria-racha-incomoda-boca_0_DTQlpexiqg.html",
+   "fuente": "Clarin.com",
+   "fecha": "2026-12-04T09:01:52.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/04/IGY6IVH41_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "3d7e04156895",
    "titulo": "Central y una nueva semifinal, otra vez frente a un grande, aunque ahora en Arroyito",
    "resumen": "Las otras dos que disputó bajo este formato de torneo fueron contra River, una en cancha neutral y la otra en Núñez. Todo un aprendizaje",
@@ -2735,127 +2856,6 @@
    "fecha": "2026-12-04T08:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/img/logo-ole-share.png",
-   "revisada": 2
-  },
-  {
-   "id": "b48f0842f3b8",
-   "titulo": "Cuándo juegan Rosario Central vs. Boca por el Torneo Clausura: equipo, fecha, hora y TV en vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17588155/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-04T08:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "166d3a51a9b8",
-   "titulo": "Almirón prepara el cruce frente a Boca: las dos dudas de Rosario Central para las semis del Clausura",
-   "resumen": "El Canalla y el equipo de la Ribera se enfrentarán el domingo en busca de un lugar en la final del campeonato local.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-boca-almiron-torneo-clausura-semis-semifinal--id774198.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T07:20:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/03/02/928275/jorge-almiron_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "951ffc175308",
-   "titulo": "Rosario Central: Ovando y Ávila sufrieron lesiones y están en duda para recibir a Boca",
-   "resumen": "De cara al trascendental cruce frente al equipo xeneize en el Gigante de Arroyito, el cuerpo técnico de Rosario Central evalúa la evolución ...",
-   "link": "https://gnnoticias.com.ar/deportes/rosario-central-ovando-y-avila-sufrieron-lesiones-y-estan-en-duda-para-recibir-a-boca",
-   "fuente": "gnnoticias",
-   "fecha": "2026-12-04T05:49:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.Tes9sGgA7Zw1TJqDDhwbiw&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "4945cbb209e0",
-   "titulo": "Di María vs. Paredes, el duelo de campeones del mundo que engalana la semifinal entre Rosario Central y Boca",
-   "resumen": "El Canalla y el Xeneize se enfrentan en el Gigante de Arroyito por las semifinales del Torneo Clausura 2026. El cruce tendrá el atractivo especial del reencuentro entre Ángel Di María y Leandro Parede ...",
-   "link": "https://www.losprimeros.tv/deportes/di-maria-vs--paredes--el-duelo-de-campeones-del-mundo-que-engalana-la-semifinal-entre-rosario-central-y-boca_a6b12c21921b373160b4ba88d",
-   "fuente": "Los Primeros TV",
-   "fecha": "2026-12-04T05:39:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.losprimeros.tv/api/v1/image/article/6b12c21921b373160b4ba88d/facebook?v=154b5399cbbe835f812420832dc3e27f&s=79ec148acc8cce4209283e09966d94ba",
-   "revisada": 2
-  },
-  {
-   "id": "20276e64bee1",
-   "titulo": "Rosario Central-Boca Juniors: qué dijo la IA sobre la semifinal, cuáles son las claves del partido y en qué momentos podría haber goles",
-   "resumen": "Las predicciones digitales ponen en alerta a los hinchas ante un desenlace dramático que nadie esperaba para este fin de semana.",
-   "link": "https://viapais.com.ar/deportes/boca-bocajuniors-central-rosariocentral-comosaldracentralboca_0_6gKdlJAQIQ.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-04T05:36:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://viapais.com.ar/images/2026/12/04/J8U8mIh1K4_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "bc8424bcef48",
-   "titulo": "La postura de Rosario Central sobre el pasillo de campeón a Boca en Arroyito",
-   "resumen": "El Canalla le haría el reconocimiento al Xeneize en el Gigante de Arroyito, en la semifinal del Clausura. Será el primer partido del equipo del Vasco Arruabarrena tras su coronación en la Copa Argenti ...",
-   "link": "https://www.tycsports.com/boca-juniors/pasillo-de-rosario-central-a-boca-que-dice-el-reglamento-y-que-puede-pasar--id774170.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T05:14:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/04/1009535/pasillo-boca_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "549bb00f7b31",
-   "titulo": "¿Festeja Boca? Las dos figuras de Central que podrían perderse las semifinales contra el Xeneize",
-   "resumen": "A dos días de la semifinal en el Gigante de Arroyito, el Canalla podría no contar con dos de sus grandes figuras para el choque contra el Xeneize.",
-   "link": "https://www.mdzol.com/deportes/2026/12/4/festeja-boca-las-dos-figuras-de-central-que-podrian-perderse-las-semifinales-contra-el-xeneize-1999899.html",
-   "fuente": "MDZ Online",
-   "fecha": "2026-12-04T05:09:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.EvcHG3BVK_Yihk7Lk-tXAQ&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "446d59d8f073",
-   "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal del Clausura contra Rosario Central",
-   "resumen": "El Xeneize, que viene de celebrar la coronaci&oacute;n en la Copa Argentina, no se conforma: el Vasco piensa poner lo mejor frente al Canalla el domingo. Sue&ntilde;an con conquistar tambi&eacute;n el Clausura.",
-   "link": "https://www.tycsports.com/boca-juniors/boca-va-por-todo-el-plan-de-arruabarrena-para-la-semifinal-contra-central-id774109.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T02:23:04.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/01/1008741/rodolfo-arruabarrena_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "29d636199b2e",
-   "titulo": "Rosario Central recibe a Boca con dos titulares habituales en duda por molestias físicas",
-   "resumen": "El entrenador Jorge Almirón prepara el partido ante el Xeneize con la posibilidad latente de tener que realizar cambios importantes en el equipo por molestias físicas.",
-   "link": "https://www.losprimeros.tv/deportes/rosario-central-recibe-a-boca-con-dos-titulares-habituales-en-duda-por-molestias-fisicas_a6b12923d21b373160b46b263",
-   "fuente": "Los Primeros TV",
-   "fecha": "2026-12-04T02:16:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.losprimeros.tv/api/v1/image/article/6b12923d21b373160b46b263/facebook?v=e40a9ddd7f0bd450b6bd3e8ad0841f47&s=9f4f70c1ecb24bcc6db19b10d2f811a8",
-   "revisada": 2
-  },
-  {
-   "id": "a1ed63d20368",
-   "titulo": "Alarma en Rosario Central: los 2 futbolistas que son duda para enfrentar a Boca por las semifinales del Torneo Clausura",
-   "resumen": "Rosario Central l lega a la semifinal de l Torneo Clausura frente a Boca con dos dudas importantes en la defensa: Gastón Ávila e Ignacio Ovando terminaron con molestias físicas el partido ante ...",
-   "link": "https://la100.cienradios.com/deportes/alarma-en-rosario-central-los-2-futbolistas-que-son-duda-para-enfrentar-a-boca-por-las-semifinales-del-torneo-clausura/",
-   "fuente": "La 100",
-   "fecha": "2026-12-04T02:08:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://la100.cienradios.com/resizer/v2/HCEQJHMTFZCGNN2IQ67JGMIXAA.png?smart=true&auth=bda5ac10ee549fb306c0b22a04dcde00d46a351a082c05f6aa3e9d5107dc76c7&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "8cd8364a576c",
-   "titulo": "Preocupación en Rosario Central: el goleador que podría perderse la semifinal del Torneo Clausura ante Boca",
-   "resumen": "El entrenador Jorge Almirón prepara el partido ante el Xeneize con la posibilidad latente de tener que realizar cambios importantes en el equipo por molestias físicas.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/03/preocupacion-en-rosario-central-dos-futbolistas-importantes-podrian-perderse-la-semifinal-ante-boca-por-lesion/",
-   "fuente": "TN",
-   "fecha": "2026-12-04T02:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://tn.com.ar/resizer/v2/jorge-almiron-esta-pendiente-de-la-evolucion-fisica-de-varios-futbolistas-de-rosario-central-foto-fotobaires-QEXCAJ7LWVGJTOYSD6JDZQNYQ4.jpg?auth=b7b0d783a170dc0414c07a7f1c3f00e011996477d5ba7b3a6195c9ff9ff95f31&width=1023",
    "revisada": 2
   }
  ]
