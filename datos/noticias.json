@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T02:38:47.539Z",
+ "actualizado": "2026-12-06T03:34:07.876Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
@@ -382,6 +382,17 @@
    "revisada": 2
   },
   {
+   "id": "618b06e372c6",
+   "titulo": "Con Lautaro Blanco: los convocados de Boca para la semifinal del Torneo Clausura con Rosario Central",
+   "resumen": "Rodolfo Arruabarrena dio a conocer la lista de futbolistas que viajan a Santa Fe en busca de la clasificación a la final.",
+   "link": "https://bolavip.com/ar/boca/con-lautaro-blanco-los-convocados-de-boca-para-la-semifinal-del-torneo-clausura-con-rosario-central",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-05T20:57:45.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/05151424/Arruabarrena-Boca-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "510bad4ee19b",
    "titulo": "Con todo lo mejor: los convocados de Boca para ir en busca de otra final en Rosario",
    "resumen": "El Vasco Arruabarrena citó a 25 jugadores para la dura visita que tendrá en Arroyito ante el Central de Di María.",
@@ -415,6 +426,17 @@
    "revisada": 2
   },
   {
+   "id": "bdbe31abce92",
+   "titulo": "Rosario Central y Boca se enfrentan por un lugar en la final del Torneo Clausura: hora, TV y formaciones",
+   "resumen": "Rosario Central y Boca Juniors se enfrentarán este domingo 6 de diciembre por las semifinales del Torneo Clausura 2026. El ...",
+   "link": "https://canalshowsport.com.ar/rosario-central-y-boca-se-enfrentan-por-un-lugar-en-la-final-del-torneo-clausura-hora-tv-y-formaciones/",
+   "fuente": "Canal Showsport",
+   "fecha": "2026-12-05T18:58:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.kihYYf-8_lqshq0j4zXG0A&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "8df88cc59823",
    "titulo": "Central y otro desafío gigante: cómo le fue la última vez que recibió a los cinco grandes",
    "resumen": "De cara al choque ante Boca, por las semifinales del Clausura, el repaso de los últimos cruces en Arroyito ante los más poderosos. No perdió ninguno",
@@ -423,6 +445,17 @@
    "fecha": "2026-12-05T18:44:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.lacapital.com.ar/p/3dafc0aa8de34fcf489428045aec176a/adjuntos/203/imagenes/103/573/0103573672/grandesssm.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a32fd75c3309",
+   "titulo": "Rosario Central vs. Boca por las semifinales del Clausura: horario, TV y posibles formaciones",
+   "resumen": "El Xeneize buscará meterse en una nueva definición después de conquistar la Copa Argentina, mientras que el Canalla intentará aprovechar la localía en el Gigante de Arroyito. Ambos llegan con interrog ...",
+   "link": "https://442.perfil.com/noticias/futbol/rosario-central-vs-boca-por-las-semifinales-del-clausura-horario-tv-y-posibles-formaciones.phtml",
+   "fuente": "Perfil - 442",
+   "fecha": "2026-12-05T18:34:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://fotos.perfil.com/2026/12/06/trim/1140/641/boca-vs-rosario-central-2372948.jpg",
    "revisada": 2
   },
   {
@@ -2823,39 +2856,6 @@
    "fecha": "2026-12-03T15:54:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://viapais.com.ar/images/2026/05/13/Rtpuvl3v6X_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ff7f6f9b7883",
-   "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal contra Central",
-   "resumen": "El Xeneize, que viene de celebrar la coronación en la Copa Argentina, no se conforma: el Vasco piensa poner lo mejor frente al Canalla el domingo. Sueñan con conquistar también el Clausura.",
-   "link": "https://www.tycsports.com/boca-juniors/boca-va-por-todo-el-plan-de-arruabarrena-para-la-semifinal-contra-central-id774109.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-03T15:30:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.tycsports.com/files/2026/12/01/1008741/rodolfo-arruabarrena_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "9bb8a321261b",
-   "titulo": "Arruabarrena reveló cómo llegarán los jugadores de Boca al partido ante Rosario Central: \"En 4 días...\"",
-   "resumen": "El entrenador dio detalles de la preparación para el duelo del domingo en el Gigante de Arroyito.",
-   "link": "https://planetabj.com/noticias/arruabarrena-revelo-como-llegaran-los-jugadores-de-boca-al-partido-ante-rosario-central-en-4-dias...-aAnDa0M9RuM1/",
-   "fuente": "Planeta Boca Juniors",
-   "fecha": "2026-12-03T15:23:41.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.planetabj.com/prod/images/original/c67a7aa08c35-arruabarrena.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "913a63b41694",
-   "titulo": "Preocupación en Rosario Central por Gastón Ávila en la previa de la semifinal ante Boca por el Torneo Clausura",
-   "resumen": "El Canalla podría estar sin una de sus grandes figuras ante Boca por las semifinales del Torneo Clausura. Mientras el Vasco Arruabarrena prepara el once de Boca Juniors con siete titulares tocados , e ...",
-   "link": "https://www.msn.com/es-ar/deportes/futbol/preocupaci%C3%B3n-en-rosario-central-por-gast%C3%B3n-%C3%A1vila-en-la-previa-de-la-semifinal-ante-boca-por-el-torneo-clausura/ar-AA2iP1Vk",
-   "fuente": "Bolavip on MSN",
-   "fecha": "2026-12-03T15:07:40.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.bing.com/th?id=ONUT.57oa_CAi4sACVw4xE1WgXQ&pid=News&w=800&h=800&c=7",
    "revisada": 2
   }
  ]
