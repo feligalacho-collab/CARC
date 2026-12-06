@@ -33,11 +33,11 @@
     "TNT Sports"
    ],
    "fuentes": [
+    "C5N",
     "Planeta Boca Juniors",
-    "Infobae",
-    "Aire de Santa Fe"
+    "Infobae"
    ],
-   "revisado": "2026-12-06T16:31:56.742Z"
+   "revisado": "2026-12-06T18:44:03.845Z"
   }
  },
  "proximos": [
@@ -74,11 +74,11 @@
      "TNT Sports"
     ],
     "fuentes": [
+     "C5N",
      "Planeta Boca Juniors",
-     "Infobae",
-     "Aire de Santa Fe"
+     "Infobae"
     ],
-    "revisado": "2026-12-06T16:31:56.742Z"
+    "revisado": "2026-12-06T18:44:03.845Z"
    }
   }
  ],
@@ -539,5 +539,5 @@
    }
   ]
  },
- "actualizado": "2026-12-06T16:31:56.796Z"
+ "actualizado": "2026-12-06T18:44:03.918Z"
 }
