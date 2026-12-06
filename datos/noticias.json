@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T09:23:47.865Z",
+ "actualizado": "2026-12-06T11:04:00.696Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 90
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 22
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8c2a5d21b9ee",
+   "titulo": "Rosario Central: sus estadísticas en el Gigante de Arroyito antes de recibir a Boca Juniors",
+   "resumen": "Conoce en Rosario Central: sus estadísticas en el Gigante de Arroyito en 2026, su racha invicta y los números previos ante Boca Juniors.",
+   "link": "https://www.365scores.com/es/news/rosario-central-estadisticas-como-local/",
+   "fuente": "365Scores",
+   "fecha": "2026-12-06T10:40:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/10/GettyImages-2294711377-1024x681.jpg",
+   "revisada": 2
+  },
   {
    "id": "ea4c1567e849",
    "titulo": "Partidos de hoy, domingo 6 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
@@ -313,6 +324,17 @@
    "fecha": "2026-12-05T23:46:57.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/05/z4TLKgXPQ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a15fa1a05d40",
+   "titulo": "Quiénes son los ex Boca que buscarán cortarle la racha con Rosario Central",
+   "resumen": "El partido se jugará el 6 de diciembre a las 22 en el Gigante de Arroyito; Central llega tras eliminar a Gimnasia y Barracas Central.",
+   "link": "https://elintransigente.com/2026/12/06/quienes-son-ex-boca-buscaran-cortarle-racha-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-05T23:46:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron-1.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -2834,28 +2856,6 @@
    "fecha": "2026-12-03T23:53:58.000Z",
    "etiqueta": null,
    "imagen": "https://www.clarin.com/img/2026/12/03/oh5TeZHxA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "33a986477dc4",
-   "titulo": "Boca viaja sin respiro: suma 14.000 kilómetros en dos semanas y va por otro paso clave en Rosario",
-   "resumen": "El equipo de Arruabarrena sigue sumando millas en un cierre de año muy exigente. Con la visita a Rosario Central, el equipo habrá recorrido una multitud de destinos. Un itinerario que, sumado a los partidos disputados, profundiza el desgaste del plantel.",
-   "link": "https://www.clarin.com/deportes/boca-viaja-respiro-suma-14000-kilometros-semanas-va-paso-clave-rosario_0_d8HAfKg7up.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-03T23:53:58.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/03/oh5TeZHxA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "33c741a175d7",
-   "titulo": "Boca desafía al cansancio: las claves del trabajo físico que sostiene al equipo que más jugó y viajó en el semestre",
-   "resumen": "Tras la conquista de la Copa Argentina, el cuerpo técnico ya piensa en cómo recuperar al plantel para la semifinal ante Rosario Central",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/boca-desafia-al-cansancio-las-claves-del-trabajo-fisico-que-sostiene-al-equipo-que-mas-jugo-y-viajo-nid03122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-03T23:36:34.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/el-poster-del-campeon-se-repite-titulo-tras-PAUO7R5OVZBGZPKCJR3JFENMEU.JPG?auth=e53909444dd50635d09167d4e0bbefb11ef769b6c8197f6b79b5bf6e2b44faf6&width=1200&height=800&quality=70&smart=true",
    "revisada": 2
   }
  ]
