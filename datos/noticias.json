@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-06T14:26:28.746Z",
+ "actualizado": "2026-12-06T15:55:14.096Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 88
+   "cantidad": 89
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 49
+   "cantidad": 48
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 21
+   "cantidad": 20
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "71f45c13c29b",
+   "titulo": "Arroyito define a otro finalista: Boca se juega mucho ante Rosario Central",
+   "resumen": "El Xeneize intentará sostener su gran momento frente a un Canalla que quiere ser finalista,",
+   "link": "https://amdelplata.com/arroyito-define-a-otro-finalista-boca-se-juega-mucho-ante-rosario-central/",
+   "fuente": "Radio del Plata",
+   "fecha": "2026-12-06T15:48:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://amdelplata.com/wp-content/uploads/2026/12/boca-vs-rosario-central-2372948.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ca68ddd0df50",
+   "titulo": "Boca va por todo y visita a un Central que quiere revancha por el festejo atragantado",
+   "resumen": "El Xeneize quiere jugar otra final, pero antes tendrá que superar al Canalla en un partido caliente que resolverá al segundo finalista del Clausura.",
+   "link": "https://www.ole.com.ar/boca-juniors/boca-central-partido-semi-clave-equipos_0_jdFIenAbZh.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-06T15:00:26.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/11/30/JfN4udInc_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "13f92b52a486",
+   "titulo": "A qué hora y qué canal pasa Boca vs. Rosario Central por el Torneo Clausura 2026",
+   "resumen": "Los detalles del encuentro que se le viene al Xeneize en el Gigante de Arroyito.",
+   "link": "https://planetabj.com/noticias/a-que-hora-y-que-canal-pasa-boca-vs.-rosario-central-por-el-torneo-clausura-2026-aCeFU4J1wzWm/",
+   "fuente": "Planeta Boca Juniors",
+   "fecha": "2026-12-06T14:59:01.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.planetabj.com/prod/images/original/37e1a69eb469-canal-1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "5ba976cbe4b3",
+   "titulo": "Rosario Central vs Boca: qué pasa si empatan en semifinales del Torneo Clausura 2026",
+   "resumen": "Conoce en Rosario Central vs Boca: qué pasa si empatan en semifinales del Torneo Clausura 2026, cuándo hay tiempo suplementario, penales y horario.",
+   "link": "https://www.365scores.com/es/news/central-boca-que-pasa-si-empatan-hoy/",
+   "fuente": "365Scores",
+   "fecha": "2026-12-06T14:50:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/11/GettyImages-2303568099-1024x731.jpg",
+   "revisada": 2
+  },
   {
    "id": "9a576c62a923",
    "titulo": "Leandro Paredes y Ángel Di María: una amistad que trascendió el fútbol y un Central - Boca eliminatorio",
@@ -313,6 +357,17 @@
    "fecha": "2026-12-06T09:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/816357c20852eaad6590ea64239d53d8/adjuntos/203/imagenes/103/573/0103573069/cencml.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "2d4e85dcd7da",
+   "titulo": "Di María y Paredes, cara a cara en Rosario Central-Boca: cuándo fue la única vez que se enfrentaron",
+   "resumen": "Compartieron la Selección Argentina, PSG y Juventus, levantaron títulos juntos y construyeron una gran amistad. Ahora volverán a cruzarse desde equipos diferentes, en busca del boleto a la final del T",
+   "link": "https://www.diariopopular.com.ar/futbol/di-maria-y-paredes-cara-cara-rosario-central-boca-cuando-fue-la-unica-vez-que-se-enfrentaron-n932808",
+   "fuente": "Diario Popular",
+   "fecha": "2026-12-06T07:40:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.diariopopular.com.ar/p/a581330a0c214a56e00cd02e775c61eb/adjuntos/143/imagenes/008/268/0008268380/1200x675/smart/centrall-boca.jpg",
    "revisada": 2
   },
   {
@@ -2801,61 +2856,6 @@
    "fecha": "2026-12-04T11:01:50.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009446/el-golazo-olimpico-de-di-maria-para-rosario-central-ante-boca_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "6678ea0499ef",
-   "titulo": "El día que Di María bailó al Negro Ibarra en un Boca vs. Rosario Central",
-   "resumen": "Por el Torneo Clausura 2007, el Xeneize y el Canalla igualaron 1-1 en La Bombonera en un partido que se recuera por el regreso de Juan Rom&aacute;n Riquelme de Europa y por un Fideo imparable que se luci&oacute; frente al Negro.",
-   "link": "https://www.tycsports.com/video/boca-juniors/el-dia-que-di-maria-bailo-al-negro-ibarra-en-un-boca-vs-rosario-central-id1009460.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-04T11:01:50.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/04/1009460/el-dia-que-di-maria-bailo-al-negro-ibarra-en-un-boca-vs-rosario-central_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a6c57f06aa79",
-   "titulo": "Almirón tiene dos dudas en la defensa de Rosario Central para enfrentar a Boca",
-   "resumen": "El entrenador del Canalla sigue de cerca la evolución de dos futbolistas que arrastran molestias físicas y podría modificar la formación titular para la semifinal del Torneo Clausura.",
-   "link": "https://www.diariopanorama.com/noticia/575136/almiron-tiene-dos-dudas-defensa-rosario-central-para-enfrentar-boca",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-12-04T10:43:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/04/almiron-rosario-central-575136-154452.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d7f8c74a6cb3",
-   "titulo": "Boca y Rosario Central se juegan el pase a la final del Clausura el domingo en Arroyito",
-   "resumen": "",
-   "link": "https://rafaelainforma.com/contenido/34566/boca-y-rosario-central-se-juegan-el-pase-a-la-final-del-clausura-el-domingo-en-arroyito",
-   "fuente": "Rafaela Informa",
-   "fecha": "2026-12-04T10:33:00.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "4d0a6599ea38",
-   "titulo": "Rosario Central podría perder a dos piezas clave para enfrentar a Boca",
-   "resumen": "Rosario Central encendió las alarmas en la previa de la semifinal del Torneo Clausura frente a Boca. El entrenador Jorge Almirón sigue de cerca la evolución física de Gastón Ávila e Ignacio Ovando,…",
-   "link": "https://www.elsol.com.ar/deportes/rosario-central-podria-perder-a-dos-piezas-clave-para-enfrentar-a-boca/",
-   "fuente": "Diario El Sol Mendoza",
-   "fecha": "2026-12-04T10:29:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/12/gaston_avila_central.jpg_506286608.jpg?fit=1200%2C630&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "abad770dff11",
-   "titulo": "Rosario Central confirmó que le hará el pasillo a Boca por la obtención de la Copa Argentina",
-   "resumen": "El “Canalla” felicitará al “Xeneize” luego de alcanzar el Tricampeonato por salir campeón de la Copa Argentina, la Tabla Anual y la Copa Sudamericana.",
-   "link": "https://www.directvsports.com/futbol/rosario-central-confirmo-que-le-hara-el-pasillo-a-boca-por-la-obtencion-de-la-copa-argentina-20261204-0026.html",
-   "fuente": "DSPORTS",
-   "fecha": "2026-12-04T10:29:00.000Z",
-   "etiqueta": "sudamericana",
-   "imagen": null,
    "revisada": 2
   }
  ]
