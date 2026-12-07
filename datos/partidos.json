@@ -6,16 +6,16 @@
   "torneo": "Liga Profesional",
   "fase": "Clausura · Semifinal",
   "fecha": "2026-12-07T01:00Z",
-  "estado": "programado",
+  "estado": "final",
   "reloj": "",
-  "detalle": "12/6 - 8:00 PM EST",
+  "detalle": "FT",
   "estadio": "Gigante de Arroyito",
   "local": {
    "id": "17",
    "nombre": "Central",
    "completo": "Rosario Central",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-   "goles": null,
+   "goles": 2,
    "penales": null
   },
   "visitante": {
@@ -23,10 +23,18 @@
    "nombre": "Boca",
    "completo": "Boca Juniors",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "goles": null,
+   "goles": 0,
    "penales": null
   },
-  "goles": [],
+  "goles": [
+   {
+    "minuto": "50'",
+    "jugador": "Vicente Pizarro",
+    "equipo": "17",
+    "penal": false,
+    "enContra": false
+   }
+  ],
   "tv": {
    "canales": [
     "ESPN Premium",
@@ -39,23 +47,24 @@
    "revisado": "2026-12-07T00:02:46.997Z"
   }
  },
- "proximos": [
+ "proximos": [],
+ "ultimos": [
   {
    "id": "401937487",
    "liga": "arg.1",
    "torneo": "Liga Profesional",
    "fase": "Clausura · Semifinal",
    "fecha": "2026-12-07T01:00Z",
-   "estado": "programado",
+   "estado": "final",
    "reloj": "",
-   "detalle": "12/6 - 8:00 PM EST",
+   "detalle": "FT",
    "estadio": "Gigante de Arroyito",
    "local": {
     "id": "17",
     "nombre": "Central",
     "completo": "Rosario Central",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-    "goles": null,
+    "goles": 2,
     "penales": null
    },
    "visitante": {
@@ -63,24 +72,19 @@
     "nombre": "Boca",
     "completo": "Boca Juniors",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-    "goles": null,
+    "goles": 0,
     "penales": null
    },
-   "goles": [],
-   "tv": {
-    "canales": [
-     "ESPN Premium",
-     "TNT Sports"
-    ],
-    "fuentes": [
-     "La Nación",
-     "Olé"
-    ],
-    "revisado": "2026-12-07T00:02:46.997Z"
-   }
-  }
- ],
- "ultimos": [
+   "goles": [
+    {
+     "minuto": "50'",
+     "jugador": "Vicente Pizarro",
+     "equipo": "17",
+     "penal": false,
+     "enContra": false
+    }
+   ]
+  },
   {
    "id": "401936373",
    "liga": "arg.1",
@@ -323,33 +327,6 @@
     "goles": 0,
     "penales": null
    }
-  },
-  {
-   "id": "401841562",
-   "liga": "arg.1",
-   "torneo": "Liga Profesional",
-   "fase": "Clausura",
-   "fecha": "2026-09-13T17:45Z",
-   "estado": "final",
-   "reloj": "",
-   "detalle": "FT",
-   "estadio": "Monumental de Victoria (José Dellagiovanna)",
-   "local": {
-    "id": "7767",
-    "nombre": "Tigre",
-    "completo": "Tigre",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7767.png",
-    "goles": 0,
-    "penales": null
-   },
-   "visitante": {
-    "id": "17",
-    "nombre": "Central",
-    "completo": "Rosario Central",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-    "goles": 1,
-    "penales": null
-   }
   }
  ],
  "tabla": {
@@ -537,5 +514,5 @@
    }
   ]
  },
- "actualizado": "2026-12-07T00:02:47.063Z"
+ "actualizado": "2026-12-07T07:35:40.464Z"
 }
