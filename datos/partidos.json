@@ -1,53 +1,85 @@
 {
  "tema": "rosario-central",
  "actual": {
-  "id": "401937487",
+  "id": "401938808",
   "liga": "arg.1",
   "torneo": "Liga Profesional",
-  "fase": "Clausura · Semifinal",
-  "fecha": "2026-12-07T01:00Z",
-  "estado": "final",
+  "fase": "Clausura · Final",
+  "fecha": "2026-12-12T20:00Z",
+  "estado": "programado",
   "reloj": "",
-  "detalle": "FT",
-  "estadio": "Gigante de Arroyito",
+  "detalle": "TBD",
+  "estadio": "Estadio Único Diego Armando Maradona",
   "local": {
    "id": "17",
    "nombre": "Central",
    "completo": "Rosario Central",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-   "goles": 2,
+   "goles": null,
    "penales": null
   },
   "visitante": {
-   "id": "5",
-   "nombre": "Boca",
-   "completo": "Boca Juniors",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "goles": 0,
+   "id": "16",
+   "nombre": "River Plate",
+   "completo": "River Plate",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+   "goles": null,
    "penales": null
   },
-  "goles": [
-   {
-    "minuto": "50'",
-    "jugador": "Vicente Pizarro",
-    "equipo": "17",
-    "penal": false,
-    "enContra": false
-   }
-  ],
+  "goles": [],
   "tv": {
    "canales": [
     "ESPN Premium",
     "TNT Sports"
    ],
    "fuentes": [
-    "La Nación",
-    "Olé"
+    "Olé",
+    "Diario Popular"
    ],
-   "revisado": "2026-12-07T00:02:46.997Z"
+   "revisado": "2026-12-07T20:58:55.377Z"
   }
  },
- "proximos": [],
+ "proximos": [
+  {
+   "id": "401938808",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Clausura · Final",
+   "fecha": "2026-12-12T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "Estadio Único Diego Armando Maradona",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "16",
+    "nombre": "River Plate",
+    "completo": "River Plate",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+    "goles": null,
+    "penales": null
+   },
+   "goles": [],
+   "tv": {
+    "canales": [
+     "ESPN Premium",
+     "TNT Sports"
+    ],
+    "fuentes": [
+     "Olé",
+     "Diario Popular"
+    ],
+    "revisado": "2026-12-07T20:58:55.377Z"
+   }
+  }
+ ],
  "ultimos": [
   {
    "id": "401937487",
@@ -74,16 +106,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
     "goles": 0,
     "penales": null
-   },
-   "goles": [
-    {
-     "minuto": "50'",
-     "jugador": "Vicente Pizarro",
-     "equipo": "17",
-     "penal": false,
-     "enContra": false
-    }
-   ]
+   }
   },
   {
    "id": "401936373",
@@ -514,5 +537,5 @@
    }
   ]
  },
- "actualizado": "2026-12-07T07:35:40.464Z"
+ "actualizado": "2026-12-07T20:58:55.590Z"
 }

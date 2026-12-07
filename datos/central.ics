@@ -37,4 +37,19 @@ LOCATION:Gigante de Arroyito
 DESCRIPTION:Liga Profesional · Clausura · Semifinal\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
 URL:https://feligalacho-collab.github.io/CARC/#partidos
 END:VEVENT
+BEGIN:VEVENT
+UID:401938808@central-al-dia
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:⚽ Central vs River Plate
+LOCATION:Estadio Único Diego Armando Maradona
+DESCRIPTION:Liga Profesional · Clausura · Final\n📺 ESPN Premium / TNT Sports\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central · ESPN Premium
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
