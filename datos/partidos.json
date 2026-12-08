@@ -5,10 +5,10 @@
   "liga": "arg.1",
   "torneo": "Liga Profesional",
   "fase": "Clausura · Final",
-  "fecha": "2026-12-12T20:00Z",
+  "fecha": "2026-12-12T22:00Z",
   "estado": "programado",
   "reloj": "",
-  "detalle": "TBD",
+  "detalle": "12/12 - 5:00 PM EST",
   "estadio": "Estadio Único Diego Armando Maradona",
   "local": {
    "id": "17",
@@ -33,10 +33,10 @@
     "TNT Sports"
    ],
    "fuentes": [
-    "Olé",
-    "Diario Popular"
+    "Infobae",
+    "Olé"
    ],
-   "revisado": "2026-12-07T20:58:55.377Z"
+   "revisado": "2026-12-08T06:58:49.838Z"
   }
  },
  "proximos": [
@@ -45,10 +45,10 @@
    "liga": "arg.1",
    "torneo": "Liga Profesional",
    "fase": "Clausura · Final",
-   "fecha": "2026-12-12T20:00Z",
+   "fecha": "2026-12-12T22:00Z",
    "estado": "programado",
    "reloj": "",
-   "detalle": "TBD",
+   "detalle": "12/12 - 5:00 PM EST",
    "estadio": "Estadio Único Diego Armando Maradona",
    "local": {
     "id": "17",
@@ -73,10 +73,10 @@
      "TNT Sports"
     ],
     "fuentes": [
-     "Olé",
-     "Diario Popular"
+     "Infobae",
+     "Olé"
     ],
-    "revisado": "2026-12-07T20:58:55.377Z"
+    "revisado": "2026-12-08T06:58:49.838Z"
    }
   }
  ],
@@ -537,5 +537,5 @@
    }
   ]
  },
- "actualizado": "2026-12-07T20:58:55.590Z"
+ "actualizado": "2026-12-08T06:58:50.068Z"
 }
