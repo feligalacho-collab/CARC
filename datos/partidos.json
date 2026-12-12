@@ -30,16 +30,12 @@
   "tv": {
    "canales": [
     "ESPN Premium",
-    "TNT Sports",
-    "TNT Sports Premium",
-    "TyC Sports"
+    "Fox Sports"
    ],
    "fuentes": [
-    "La Capital",
-    "Diario Panorama",
     "TyC Sports"
    ],
-   "revisado": "2026-12-11T14:07:08.679Z"
+   "revisado": "2026-12-12T07:02:25.338Z"
   }
  },
  "proximos": [
@@ -73,16 +69,12 @@
    "tv": {
     "canales": [
      "ESPN Premium",
-     "TNT Sports",
-     "TNT Sports Premium",
-     "TyC Sports"
+     "Fox Sports"
     ],
     "fuentes": [
-     "La Capital",
-     "Diario Panorama",
      "TyC Sports"
     ],
-    "revisado": "2026-12-11T14:07:08.679Z"
+    "revisado": "2026-12-12T07:02:25.338Z"
    }
   }
  ],
@@ -543,5 +535,5 @@
    }
   ]
  },
- "actualizado": "2026-12-11T14:07:08.723Z"
+ "actualizado": "2026-12-12T07:02:25.366Z"
 }
