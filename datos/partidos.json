@@ -6,9 +6,9 @@
   "torneo": "Liga Profesional",
   "fase": "Clausura · Final",
   "fecha": "2026-12-12T22:00Z",
-  "estado": "en_vivo",
-  "reloj": "45'+2'",
-  "detalle": "HT",
+  "estado": "final",
+  "reloj": "",
+  "detalle": "FT-Pens",
   "estadio": "Estadio Único Diego Armando Maradona",
   "local": {
    "id": "17",
@@ -16,7 +16,7 @@
    "completo": "Rosario Central",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
    "goles": 0,
-   "penales": null
+   "penales": 2
   },
   "visitante": {
    "id": "16",
@@ -24,7 +24,7 @@
    "completo": "River Plate",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
    "goles": 0,
-   "penales": null
+   "penales": 4
   },
   "goles": [],
   "tv": {
@@ -40,16 +40,17 @@
    "revisado": "2026-12-12T22:59:19.153Z"
   }
  },
- "proximos": [
+ "proximos": [],
+ "ultimos": [
   {
    "id": "401938808",
    "liga": "arg.1",
    "torneo": "Liga Profesional",
    "fase": "Clausura · Final",
    "fecha": "2026-12-12T22:00Z",
-   "estado": "en_vivo",
-   "reloj": "45'+2'",
-   "detalle": "HT",
+   "estado": "final",
+   "reloj": "",
+   "detalle": "FT-Pens",
    "estadio": "Estadio Único Diego Armando Maradona",
    "local": {
     "id": "17",
@@ -57,7 +58,7 @@
     "completo": "Rosario Central",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
     "goles": 0,
-    "penales": null
+    "penales": 2
    },
    "visitante": {
     "id": "16",
@@ -65,24 +66,10 @@
     "completo": "River Plate",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
     "goles": 0,
-    "penales": null
+    "penales": 4
    },
-   "goles": [],
-   "tv": {
-    "canales": [
-     "ESPN Premium",
-     "TNT Sports"
-    ],
-    "fuentes": [
-     "C5N",
-     "La Nación",
-     "TyC Sports"
-    ],
-    "revisado": "2026-12-12T22:59:19.153Z"
-   }
-  }
- ],
- "ultimos": [
+   "goles": []
+  },
   {
    "id": "401937487",
    "liga": "arg.1",
@@ -325,33 +312,6 @@
     "goles": 1,
     "penales": null
    }
-  },
-  {
-   "id": "401841578",
-   "liga": "arg.1",
-   "torneo": "Liga Profesional",
-   "fase": "Clausura",
-   "fecha": "2026-09-20T20:00Z",
-   "estado": "final",
-   "reloj": "",
-   "detalle": "FT",
-   "estadio": "Gigante de Arroyito",
-   "local": {
-    "id": "17",
-    "nombre": "Central",
-    "completo": "Rosario Central",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-    "goles": 1,
-    "penales": null
-   },
-   "visitante": {
-    "id": "3",
-    "nombre": "Argentinos",
-    "completo": "Argentinos Juniors",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png",
-    "goles": 0,
-    "penales": null
-   }
   }
  ],
  "tabla": {
@@ -539,5 +499,5 @@
    }
   ]
  },
- "actualizado": "2026-12-12T22:59:19.253Z"
+ "actualizado": "2026-12-13T09:54:54.105Z"
 }
