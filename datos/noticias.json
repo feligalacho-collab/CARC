@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-13T09:54:53.363Z",
+ "actualizado": "2026-12-14T01:25:34.787Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 5
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 17
+   "cantidad": 10
   },
   {
    "fuente": "El Ciudadano",
@@ -42,19 +42,19 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 2
   },
   {
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 18
+   "cantidad": 21
   },
   {
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 20
+   "cantidad": 18
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 97
+   "cantidad": 94
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 57
+   "cantidad": 48
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 28
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 36
+   "cantidad": 30
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,325 @@
   }
  ],
  "noticias": [
+  {
+   "id": "62575b3f9e74",
+   "titulo": "La figura de Rosario Central que se despidió entre lágrimas tras perder la final con River",
+   "resumen": "El Gato, una de las grandes figuras del Canalla esta temporada, deber&aacute; regresar a Ajax, due&ntilde;o de su pase, pero prometi&oacute; volver.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/la-despedida-entre-lagrimas-de-gaston-avila-de-rosario-central-id775234.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-14T00:59:55.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/13/1011429/gaston-avila_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "597fc6558824",
+   "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
+   "resumen": "Tras la caída por penales ante River, la comisión directiva comandada por Belloso y el cuerpo técnico deben resolver qué harán en 2027.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-14T00:18:09.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b6e0134bef54",
+   "titulo": "Tiempos de definiciones en Rosario Central: se termina el contrato de Jorge Almirón, ¿sigue?",
+   "resumen": "Tras la caída por penales ante River, la Comisión Directiva comandada por Belloso y el cuerpo técnico deben resolver qué harán en 2027.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-14T00:17:32.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "18bb3c07bb74",
+   "titulo": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+   "resumen": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".",
+   "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-14T00:02:28.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/13/eiw9o4MBs_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "902bbe918330",
+   "titulo": "La despedida de Gastón Ávila de Rosario Central",
+   "resumen": "El zaguero confirmó su regreso al Ajax, dueño de su pase, tras pasar un año en el Canalla. \"Dios y el camino nos van volver a cruzar\", afirmó en un posteo.",
+   "link": "https://www.ole.com.ar/rosario-central/gastonavila-rosariocentral-ajax-paisesbajos_0_9dWujmtBwc.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-13T23:27:07.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/12/rCL0sn0Vl_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "68639ad1a43c",
+   "titulo": "Tras el subcampeonato, cuándo vuelve Rosario Central a la competencia",
+   "resumen": "El Canalla cerró su calendario oficial de 2026 luego de caer por penales ante River en la definición del Torneo Clausura y comienza a proyectar la pretemporada de cara a las competencias del próximo año",
+   "link": "https://www.rosario3.com/deportes/tras-el-subcampeonato-cuando-vuelve-rosario-central-a-la-competencia-20261213-0034.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-13T23:10:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1797204174643/sites/rosario3/img/2026/12/13/rc_di_maria.jpg_1838792380.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "0154240b8555",
+   "titulo": "Con un emotivo mensaje en sus redes sociales, Gastón Ávila se despidió de Central y confirmó su regreso al Ajax",
+   "resumen": "Tras disputar la final del Torneo Clausura ante River y cerrar un gran 2026 con 40 partidos y ocho goles, el defensor de 25 años agradeció el apoyo de los hinchas canallas, prometió volver en el futuro y se prepara para reincorporarse al club neerlandés cuando finalice su préstamo el 31 de…",
+   "link": "https://elciudadanoweb.com/con-un-emotivo-mensaje-en-sus-redes-sociales-gaston-avila-se-despidio-de-central-y-confirmo-su-regreso-al-ajax/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-13T22:07:41.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/avilaaaa.webp",
+   "revisada": 2
+  },
+  {
+   "id": "bdb9f2fbe90d",
+   "titulo": "La final de Andrada vs. Rosario Central (@egrodriguez_)",
+   "resumen": "La final de Andrada vs. Rosario Central (@egrodriguez_).",
+   "link": "https://www.tycsports.com/video/river-plate/la-final-de-andrada-vs-rosario-central-egrodriguez_-id1011372.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-13T22:07:15.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/13/1011372/la-final-de-andrada-vs-rosario-central-egrodriguez__1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "38ab014f93d1",
+   "titulo": "Un antecedente al gol anulado a Copetti: a Croacia en el Mundial ante Portugal: ¿qué diferencia hubo?",
+   "resumen": "La polémica por el supuesto desvío de la pelota en Ovando en el tanto de Rosario Central generó el recuerdo de una situación similar en un tanto invalidado a los croatas, cuando quedaron eliminados ante Portugal.",
+   "link": "https://www.ole.com.ar/futbol-primera/copetti-rosariocentral-river-lucasnovelli-joskogvardiol-croacia_0_jJtlegeKoQ.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-13T21:51:18.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/13/9F9bCgH71_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "75c0d937c72a",
+   "titulo": "Los límites del nuevo VAR y una desconfianza que ni la tecnología logra revertir en el fútbol argentino",
+   "resumen": "El gol anulado a Central ante River abrió una doble discusión: qué recursos tienen los árbitros y cuánto cuesta incorporar el sistema de la FIFA",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/los-limites-del-nuevo-var-y-una-desconfianza-que-ni-la-tecnologia-logra-revertir-en-el-futbol-nid13122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-13T21:38:40.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/final-del-torneo-clausura-de-futbol-river-plate-TLQ2VTPUBBB2DDIERJX42YVOZQ.jpg?auth=bb291fca9e38e9d126882b613b6284ae224e9f8516736f577d840dda064b716c&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "2e1b73158a66",
+   "titulo": "Falleció Helio Gallo, histórico pianista y referente indiscutido del jazz rosarino",
+   "resumen": "El pianista, compositor y referente indiscutido del jazz en Rosario, Helio Gallo, murió dejando una huella profunda tras más de siete décadas dedicadas a la música. Figura central de la escena local y protagonista de proyectos artísticos que cruzaron generaciones, su partida marca el cierre de…",
+   "link": "https://elciudadanoweb.com/fallecio-helio-gallo-historico-pianista-y-referente-indiscutido-del-jazz-rosarino/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-13T21:35:55.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/jazz-referente-1.webp",
+   "revisada": 2
+  },
+  {
+   "id": "078f8306f120",
+   "titulo": "“Momentos”: el álbum de Otamendi con la intimidad de los festejos de River Plate campeón del Torneo Clausura",
+   "resumen": "El defensor publicó fotos y videos desde el vestuario y el micro. Las postales junto a Thiago Almada, Ángel Correa y Enzo Francescoli tras obtener el título ante Rosario Central",
+   "link": "https://www.infobae.com/deportes/2026/12/13/momentos-el-album-de-otamendi-con-la-intimidad-de-los-festejos-de-river-plate-campeon-del-torneo-clausura/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-13T21:23:33.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/Z6OEMOEID5FB5EBACDTKTKUEYM.jpg?auth=ce6656a91696185285bd38c327a056bc4ac13e125b11f90b2ef4daf70a67e594&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "353b4bca1193",
+   "titulo": "Una polémica de River - Central: ¿qué dice la regla FIFA si la pelota toca en el pelo?",
+   "resumen": "La polémica por el gol anulado a Copetti en la final que River le ganó a Rosario Central tiene una explicación contundente en el reglamento.",
+   "link": "https://www.ole.com.ar/futbol-primera/river-rosariocentral-var-yaelfalconperez-enzocopetti-lucasnovelli-ignacioovando-fifa_0_rlB4zGtTa2.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-13T20:29:47.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/13/_OwgpKqZu_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ebc171639792",
+   "titulo": "El VAR semiautomático no cambió las sospechas con los goles anulados en la final del Torneo Clausura, pero AFA sigue su plan para 2027",
+   "resumen": "La tecnología de fuera de juego semiautomático debutó en la definición entre River y Rosario Central, con dos intervenciones polémicas. Pese a que se busca reducir los tiempos de revisión, las primeras intervenciones registraron extensas demoras.",
+   "link": "https://www.clarin.com/deportes/var-semiautomatico-cambio-sospechas-goles-anulados-final-torneo-clausura-afa-sigue-plan-2027_0_qzYXHuPfgo.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-13T20:10:26.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.clarin.com/images/2026/12/13/lxWFWU4uI_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "98fc3a1409d1",
+   "titulo": "El gesto de Ángel Correa que destacó Jorgelina Cardoso tras la final que River le ganó al Rosario Central de Di María: “Es de grandes”",
+   "resumen": "La esposa de Fideo resaltó la conducta del delantero después de la tanda de penales: fue durante un ida y vuelta de mensajes con Sabrina di Marzo, pareja de Angelito",
+   "link": "https://www.infobae.com/deportes/2026/12/13/el-gesto-de-angel-correa-que-destaco-jorgelina-cardoso-tras-la-final-que-river-le-gano-al-rosario-central-de-di-maria-es-de-grandes/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-13T20:08:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/P5OEC2AO7ZFCPOGU2YLTRPUEWM.jpg?auth=60eb9f76c576d2106c0c6e6561a9ca432467468201bbcf3342a852d39c929233&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "f2ed73de55e5",
+   "titulo": "Banco Nación cayó ante Barracas Central y se quedó a un paso de la Copa Libertadores de futsal",
+   "resumen": "El equipo rosarino perdió 3 a 1 en Buenos Aires (6-3 en el global) tras igualar 1-1 en el primer tiempo y cerró una dignísima participación frente al último campeón de AFA. El otro boleto argentino para el certamen continental de 2027 se define desde las 21 en Río Gallegos entre Opción Joven y Pinoc",
+   "link": "https://www.rosario3.com/deportes/banco-nacion-va-por-la-hazana-enfrenta-a-barracas-central-en-busca-de-la-clasificacion-a-la-copa-libertadores-de-futsal-20261213-0027.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-13T19:25:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.rosario3.com/__export/1797187812321/sites/rosario3/img/2026/12/13/banco-barracas.jpg_928314580.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b3091f9145d9",
+   "titulo": "Qué le dijo Thiago Almada a Nicolás Otamendi sobre la definición del título para River",
+   "resumen": "El volante millonario reveló una charla con el defensor acerca de su último penal ante Rosario Central",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate/que-le-dijo-thiago-almada-a-nicolas-otamendi-sobre-la-definicion-del-titulo-para-river-nid13122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-13T16:50:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/thiago-almada-festeja-su-gol-de-penal-el-que-le-DYFG7YCE3NFHZOWEZ42BKNWWZE.jpg?auth=622c567aea79aa098c90c3707bfaf10bc7183ae5e203ac1b88ce238e025abcd6&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "d6325f8f9ed6",
+   "titulo": "Gastón Ávila se despidió de Central y regresará al Ajax tras un año como figura del Canalla",
+   "resumen": "El defensor publicó una emotiva carta para agradecerle a los hinchas después de disputar la final del Clausura ante River. Su préstamo vence el 31 de diciembre y deberá volver a Países Bajos, donde de ...",
+   "link": "https://11noticias.com/deportes/gaston-avila-se-despidio-de-central-y-regresara-al-ajax-tras-un-ano-como-figura-del-canalla_54123",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-13T16:26:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/a8b76d5adc449397.webp",
+   "revisada": 2
+  },
+  {
+   "id": "67c00dc77ca1",
+   "titulo": "La despedida entre lágrimas de Gastón Ávila de Rosario Central: “Elegir con el corazón es para valientes”",
+   "resumen": "El Gato, una de las grandes figuras del Canalla esta temporada, deberá regresar a Ajax, dueño de su pase, pero prometió volver.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/la-despedida-entre-lagrimas-de-gaston-avila-de-rosario-central-id775234.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-13T13:59:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/13/1011429/gaston-avila_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "49abc8c59ff8",
+   "titulo": "Thiago Almada, de la chicana de Riquelme al penal decisivo de River campeón: \"Vine para esto, no se paga con nada\"",
+   "resumen": "El campeón del mundo no había tenido un rendimiento a la altura de los 20 millones de euros que pagó el Millonario para contratarlo. En los 90 minutos le habían anulado un golazo, pero tuvo su revancha en el remate final contra Rosario Central.",
+   "link": "https://www.clarin.com/deportes/thiago-almada-chicana-riquelme-penal-decisivo-river-campeon-vine-paga_0_19EYJgZ9A2.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-13T13:57:17.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/images/2026/12/13/Y-6W25PNl_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "53a00d102d42",
+   "titulo": "El gesto de Di María en la premiación que llamó la atención: evitó saludar al presidente de River tras la derrota de Rosario Central",
+   "resumen": "El emblema del Canalla pasó primero a recibir la medalla por el subcampeonato en el Torneo Clausura y pasó de largo antes del encuentro con Stefano Di Carlo",
+   "link": "https://www.infobae.com/deportes/2026/12/13/el-gesto-de-di-maria-en-la-premiacion-que-llamo-la-atencion-evito-saludar-al-presidente-de-river-tras-la-derrota-de-rosario-central/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-13T13:03:49.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/IIAHWRCAJVGMHJMLGO6ALOXJZA.jpg?auth=d0d40741955f19a9323dd54031884b9b1bba2b56ad571e1459c3a5a919395c62&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "64033de00925",
+   "titulo": "Di María rompió el silencio tras perder con Rosario Central la final ante River del Clausura: “Solo tengo palabras de agradecimiento”",
+   "resumen": "En su cuenta de Instagram, Fideo hizo un balance de la temporada del Canalla, valoró el sacrificio de sus compañeros y les dejó un mensaje a los hinchas. \"Quédense tranquilos que vamos a seguir dejand ...",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/di-maria-rompio-el-silencio-tras-perder-con-rosario-central-la-final-ante-river-del-clausura--id775216.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-13T12:33:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/13/1011397/angel-di-maria_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "523d23dc11bd",
+   "titulo": "El posteo de Ramón Díaz luego de la consagración de River ante Rosario Central",
+   "resumen": "El exentrenador publicó una historia de Instagram con un saludo y una imagen del plantel campeón, tras la victoria de River en la final por penales.",
+   "link": "https://elintransigente.com/2026/12/13/posteo-ramon-diaz-luego-consagracion-river-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-13T12:21:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/RamC3B3n20DC3ADaz.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "dab74287eb10",
+   "titulo": "Gonzalo Montiel reveló que jugó con una lesión la definición del Torneo Clausura que ganó River Plate: \"Tuve la mala suerte de desgarrarme\"",
+   "resumen": "El defensor del Millonario contó que tuvo una molestias a principios de la semana, pero decidió estar en la final contra Rosario Central",
+   "link": "https://www.infobae.com/deportes/2026/12/13/gonzalo-montiel-revelo-que-jugo-con-una-lesion-la-definicion-del-torneo-clausura-que-gano-river-plate-tuve-la-mala-suerte-de-desgarrarme/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-13T11:24:41.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.infobae.com/resizer/v2/PSPHLLNKSNBSZN77GTX6YY2J2E.JPG?auth=69561ce3b43d01cebd325161fa83f4c4c9ba5e1f705220bb4c73a161eba3284a&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "eded1fb1234c",
+   "titulo": "River campeón: Santiago Beltrán, el heredero del arco de Armani que superó el bajón y fue decisivo en los penales",
+   "resumen": "El arquero de 22 años, determinante en la tanda contra Rosario Central, fue uno de los puntales del ganador del Clausura",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate/river-campeon-santiago-beltran-el-heredero-del-arco-de-armani-que-supero-el-bajon-y-fue-decisivo-en-nid13122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-13T11:21:54.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/santiago-beltran-celebra-con-el-trofeo-del-AL2YCOKJNJB37AUYHBMFMP4E2M.JPG?auth=2b9422382f56ca5fef428ce54b345e7b1fe6c055d92c3a7575f6f1704dce46ef&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "e7a35c097833",
+   "titulo": "Lo que no se vio de la victoria de River ante Central en la final del Clausura: el regreso de una cábala y el pedido en las tribunas",
+   "resumen": "El Millonario se impuso desde los doce pasos ante el Canalla, se proclamó campeón del fútbol argentino y se aseguró un lugar en la Copa Libertadores 2027",
+   "link": "https://www.infobae.com/deportes/2026/12/13/lo-que-no-se-vio-de-la-victoria-de-river-ante-central-en-la-final-del-clausura-el-regreso-de-una-cabala-y-el-pedido-en-las-tribunas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-13T09:56:34.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.infobae.com/resizer/v2/XQTRPINRUNGR3CBMVXUG7NMUS4.JPG?auth=8f07b70c481b855bbf18d2a3016d20e116d67dc39957fbd5557c0943b887018f&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "09ac626fea89",
+   "titulo": "El polémico gesto de Enzo Copetti de \"robo\" que no se vio en TV, tras River vs. Rosario Central",
+   "resumen": "Enzo Copetti hizo un gesto polémico de robo tras River vs. Rosario Central, que no se vio en televisión luego de la final del Torneo Clausura 2026.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/no-vio-tv-enzo-copetti-hizo-gesto-polemico-robo-river-vs-rosario-central-20261213143132",
+   "fuente": "El Destape",
+   "fecha": "2026-12-13T09:31:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797181455715/enzo-copetti-gesto-polemico-river-rosario-central-final-2026-jpg..jpg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
+   "id": "72a65b40e228",
+   "titulo": "Las 30 finales de Central en su historia y una deuda que no pudo saldar en La Plata",
+   "resumen": "Los canallas disputaron nada menos que 30 definiciones mano a mano y esperaban cortar una racha importante, pero quedaron a un paso.",
+   "link": "https://www.lacapital.com.ar/ovacion/las-30-finales-central-su-historia-y-una-deuda-que-no-pudo-saldar-la-plata-n10297227.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-13T09:30:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/45fa50485ed9df33fad24b073233b4f0/adjuntos/203/imagenes/103/589/0103589348/1200x675/smart/image-6.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "99e55c24ada4",
+   "titulo": "Rosario Central y una racha que parece no tener fin: nunca le ganó una final a River ni a Boca",
+   "resumen": "El Canalla cayó por penales en la definición del Torneo Clausura y profundizó una estadística negativa que arrastra desde hace más de un siglo.",
+   "link": "https://www.diariopanorama.com/noticia/576109/rosario-central-racha-parece-no-tener-fin-nunca-le-gano-final-river-ni-boca",
+   "fuente": "Diario Panorama",
+   "fecha": "2026-12-13T06:27:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/13/rosario-central-576109-112629.jpg",
+   "revisada": 2
+  },
   {
    "id": "44b6849a25c4",
    "titulo": "Nicolás Otamendi no saludó a Chiqui Tapia en la premiación de River y Di María esquivó a Stefano Di Carlo",
@@ -668,6 +987,17 @@
    "revisada": 2
   },
   {
+   "id": "5408388d7af1",
+   "titulo": "Jugador x jugador: los puntajes de River vs. Rosario Central en la final del Torneo Clausura 2026",
+   "resumen": "Uno por uno, la calificación de los futbolistas de River Plate tras coronarse en la final del Torneo Clausura ante Rosario Central.",
+   "link": "https://bolavip.com/ar/river/jugador-x-jugador-los-puntajes-de-river-vs-rosario-central-en-la-final-del-torneo-clausura-2026",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-13T00:53:52.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/12195433/river-1-2-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "39cf1670d1dd",
    "titulo": "La diferencia entre el gol anulado a Central ante River y el de Croacia frente a Portugal en el Mundial",
    "resumen": "El tanto de Enzo Copetti en la final del Clausura se anul&oacute; por un roce de Ignacio Ovando que dej&oacute; al delantero en offside, una jugada casi id&eacute;ntica a la que elimin&oacute; a los croatas en el la Copa del Mundo 2026.",
@@ -945,6 +1275,17 @@
   {
    "id": "ec445eee3b29",
    "titulo": "Rosario Central iguala sin goles ante River en una final de alta intensidad",
+   "resumen": "Después de un partido disputadísimo en el que el VAR anuló un gol por lado, en la tanda de remates desde los doce pasos el Millonario se impuso al Canalla por 4 a 2.",
+   "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-iguala-sin-goles-la-final-ante-river-el-var-le-anulo-un-gol-a-copetti_621552",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-12T23:25:28.000Z",
+   "etiqueta": null,
+   "imagen": "https://images-tools.cadena3.com/tools/r/a1fb3052-0c83-4d2b-bd67-6506452a969e.jpg?width=1200&height=740",
+   "revisada": 2
+  },
+  {
+   "id": "ac39a5e243ff",
+   "titulo": "Rosario Central iguala sin goles la final ante River: el VAR le anuló un gol a Copetti",
    "resumen": "Después de un partido disputadísimo en el que el VAR anuló un gol por lado, en la tanda de remates desde los doce pasos el Millonario se impuso al Canalla por 4 a 2.",
    "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-iguala-sin-goles-la-final-ante-river-el-var-le-anulo-un-gol-a-copetti_621552",
    "fuente": "Cadena 3 Argentina",
@@ -1504,6 +1845,17 @@
    "revisada": 2
   },
   {
+   "id": "eafab589eb31",
+   "titulo": "La formación de River vs. Rosario Central, por la final del Torneo Clausura",
+   "resumen": "Leonardo Ponzio ya defini&oacute; el equipo del Millonario que buscar&aacute; conseguir el t&iacute;tulo de la Liga Profesional.",
+   "link": "https://www.tycsports.com/river-plate/la-formacion-de-river-vs-rosario-central-por-la-final-del-torneo-clausura-id774786.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-12T21:08:01.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/10/17/996992/la-formacion-de-leonardo-ponzio-en-river-para-el-proximo-partido-_1440x810.webp",
+   "revisada": 2
+  },
+  {
    "id": "c5d7c46a506d",
    "titulo": "Se desmadró el ingreso de River-Central: represión a los hinchas con palos y gases",
    "resumen": "La previa de la final se vive con una multitud de hinchas, con demoras en los accesos y complicaciones para ingresar al estadio.",
@@ -1853,6 +2205,17 @@
    "fecha": "2026-12-12T17:22:33.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.bolavip.com/wp-content/uploads/sites/23/2026/12/12112039/rosario-central-vs-river-plate-bv-1200x740.webp",
+   "revisada": 2
+  },
+  {
+   "id": "05e679013729",
+   "titulo": "River es campeón: dominó a Rosario Central, ganó por penales y jugará la Libertadores",
+   "resumen": "Después de 120 minutos sin goles, el Millonario se impuso en la definición por penales ante el Canalla en el estadio Único de La Plata y se consagró campeón del Torneo Clausura 2026. Con esta conquist ...",
+   "link": "https://www.losandes.com.ar/deportes/river-es-campeon-domino-rosario-central-gano-penales-y-jugara-la-libertadores-n6017606",
+   "fuente": "Los Andes",
+   "fecha": "2026-12-12T17:17:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://media.losandes.com.ar/p/bf5672d14b2b67aa593ee7fc4ef5d2a7/adjuntos/368/imagenes/100/775/0100775550/1200x675/smart/river-plate.png",
    "revisada": 2
   },
   {
@@ -2491,369 +2854,6 @@
    "fecha": "2026-12-12T05:38:18.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.infobae.com/resizer/v2/RKKSCVOL2RE5JEN2TGO3YRFAP4.jpg?auth=0d0fb348230ed73a8cdac1daa8d501072d106637f97f4bb03b8f57ef45c251cf&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "34a32de98df0",
-   "titulo": "Ingresos, el tamaño de las banderas y la situación de las barras: el especial operativo de seguridad para la final del Torneo Clausura",
-   "resumen": "River Plate y Rosario Central definirán en La Plata el título del certamen. Los detalles de las medidas de precaución tomadas de cara al encuentro",
-   "link": "https://www.infobae.com/deportes/2026/12/12/ingresos-el-tamano-de-las-banderas-y-la-situacion-de-las-barras-el-especial-operativo-de-seguridad-para-la-final-del-torneo-clausura/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-12T05:37:53.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/BHUJ3IBTSVD3VAGAN4ANQNPONQ.png?auth=cde075d7e7550acadd142d60f56a62a05e12176d34bb1eed45014ec58d7438dc&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "d4c6c8056cfa",
-   "titulo": "Correa y Di María: dos guerreros, una final, y los socios para el primer título del ciclo Scaloni en la selección",
-   "resumen": "Las banderas futbolísticas de Rosario Central y River, cruzados por los mismos colores; el dato para la conquista de la Copa América 2021",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/correa-y-di-maria-dos-guerreros-una-final-y-los-socios-para-el-primer-titulo-del-ciclo-scaloni-en-la-nid12122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-12T04:42:51.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/los-angeles-de-la-final-correa-y-di-maria-las-NX6IFXFVQZGCZBXCZ43LS5ER2M.jpg?auth=24cf03ffd1ba2ec8635f5afa95994587259d4037fc75d3712eb94f9d2e70b9db&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "d2e05485f700",
-   "titulo": "Agenda de TV y streaming del sábado: River - Rosario Central, final del Abierto de Palermo y GP Carlos Pellegrini",
-   "resumen": "La definición del Clausura, La Natividad-La Dolfina vs. La Zeta-Kazak, TC2000, Pro League de hockey y más en las pantallas",
-   "link": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-sabado-river-rosario-central-final-del-abierto-de-palermo-y-gp-carlos-nid12122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-12T04:34:45.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/sebastian-driussi-y-angel-di-maria-serian-UKR3IYIM4BGB7BKHKG47BVYBHY.jpg?auth=179eee1dbb0fc3b176cf9338f771ecb3e4a75efd9a371b3df58d5f19db737024&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "3e4dcfcdfb51",
-   "titulo": "Fútbol libre de riesgo, EN VIVO: dónde ver River vs. Rosario Central por TV y ONLINE",
-   "resumen": "Conoc&eacute; las opciones para seguir, por televisi&oacute;n y de manera online, la final del Torneo Clausura 2026.",
-   "link": "https://www.tycsports.com/river-plate/futbol-libre-de-riesgo-en-vivo-donde-ver-river-vs-rosario-central-por-tv-y-online-id775000.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:11:58.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/10/13/995591/como-ver-sarmiento-de-junin-vs-river-en-vivo_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "f35eb8d5c482",
-   "titulo": "A qué hora juega River hoy vs. Rosario Central y en qué canal lo pasan EN VIVO",
-   "resumen": "Conoc&eacute; las opciones para seguir la definici&oacute;n entre el Millonario y el Canalla de este s&aacute;bado, por la gran final del Torneo Clausura. ",
-   "link": "https://www.tycsports.com/river-plate/a-que-hora-juega-river-hoy-vs-rosario-central-final-torneo-clausura-y-en-que-canal-lo-pasan-en-vivo-id774983.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:11:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1010938/river-y-rosario-central-definen-el-torneo-clausura_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "5960520267db",
-   "titulo": "Pelota Libre de riesgo: ver partido de River vs. Rosario Central EN VIVO, por TV y online",
-   "resumen": "Conoc&eacute; las opciones para seguir por televisi&oacute;n e internet la final del Torneo Clausura entre el Millonario y el Canalla en el Estadio &Uacute;nico Diego Armando Maradona - Tricampeones del Mundo, de La Plata. ",
-   "link": "https://www.tycsports.com/river-plate/pelota-libre-de-riesgo-ver-partido-de-river-vs-rosario-central-final-torneo-clausura-en-vivo-por-tv-y-online-id774984.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:11:21.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1010935/_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "b042bf2386ac",
-   "titulo": "Partido de River vs. Rosario Central, EN VIVO: dónde ver por TV y ONLINE",
-   "resumen": "Conoc&eacute; las opciones para seguir por televisi&oacute;n e internet la final entre el Millonario y el Canalla para definir al campe&oacute;n del Torneo Clausura. ",
-   "link": "https://www.tycsports.com/river-plate/partido-de-river-vs-rosario-central-en-vivo-donde-ver-por-tv-y-online-id774989.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:11:02.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1010932/rosario-central-y-river-juegan-la-final-del-torneo-clausura_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "e82b622f8958",
-   "titulo": "River vs. Rosario Central, EN VIVO: qué canal lo pasa por TV y dónde ver online",
-   "resumen": "Conoc&eacute; las opciones para seguir por televisi&oacute;n e internet la final del Torneo Clausura entre el Millonario y el Canalla, que se jugar&aacute; en el Estadio &Uacute;nico Diego Maradona - Tricampeones del Mundo, de La Plata. ",
-   "link": "https://www.tycsports.com/river-plate/river-vs-rosario-central-en-vivo-que-canal-lo-pasa-por-tv-y-donde-ver-online-octavos-de-final-torneo-clausura-2026-id774985.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:10:51.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1010934/rosario-central-y-river-definen-el-torneo-clausura_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "e27bd722f92d",
-   "titulo": "Por dónde pasan River vs. Rosario Central y qué canal lo transmite EN VIVO por TV e internet",
-   "resumen": "Conoc&eacute; las opciones para seguir por televisi&oacute;n e internet la final entre el Millonario y el Canalla de este s&aacute;bado, por la definici&oacute;n del Torneo Clausura. ",
-   "link": "https://www.tycsports.com/river-plate/por-donde-pasan-river-vs-rosario-central-y-que-canal-lo-transmite-en-vivo-por-tv-e-internet-id774986.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:10:35.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1010933/rosario-central-y-river-definen-el-torneo-clausura-en-la-plata_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "76070d4b52d1",
-   "titulo": "¿Hay alargue en River vs. Rosario Central?",
-   "resumen": "El Millonario y el Canalla se enfrentan en la final del Torneo Clausura en busca del t&iacute;tulo. Conoc&eacute; qu&eacute; pasa si el partido finaliza empatado al t&eacute;rmino de los 90 minutos.",
-   "link": "https://www.tycsports.com/river-plate/hay-alargue-en-river-vs-rosario-central-por-la-final-del-torneo-clausura-id774712.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T02:10:15.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/09/1010562/river-vs-rosario-central_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "1f4c693a37fb",
-   "titulo": "River vs. Rosario Central: Montiel y Ávila, los defensores \"goleadores\" que pueden ser clave en la final",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17629545/montiel-avila-defensores-goleadores-river-vs-rosario-central-final-torneo-clausura-2026",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T01:49:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "bf3c33ade2bc",
-   "titulo": "Así será el megaoperativo de seguridad para River vs Rosario Central por el Torneo Clausura",
-   "resumen": "Con la apertura de puertas a las 15 y caminos diferenciados en los accesos al Estadio Único de La Plata, la Provincia de Buenos Aires detalló el esquema de seguridad para la final del Torneo Clausura de este sábado. Todos los detalles.",
-   "link": "https://442.perfil.com/noticias/futbol/asi-sera-el-megaoperativo-de-seguridad-para-river-vs-rosario-central-por-el-torneo-clausura.phtml",
-   "fuente": "Perfil",
-   "fecha": "2026-12-12T01:38:49.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://fotos.perfil.com/2026/12/12/trim/1140/641/hinchas-de-river-y-de-central-2375284.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c85a7bbd6dcb",
-   "titulo": "Vicente Pizarro, el hijo de un campeón de América que cambió silbidos por aplausos y quiere hacer historia ante River",
-   "resumen": "Tras convertir el gol que terminó de sellar la clasificación de Central ante Boca, el volante transandino fue ovacionado en un Gigante de Arroyito que varias veces lo había reprobado. Ahora, buscará ratificarlo en la definición.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-river-boca-final-torneo-clausura_0_wOx0Q0wLnZ.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T01:04:04.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/jV2qOkMFC_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "2ccc1db877fc",
-   "titulo": "River y Rosario Central, seis campeones del mundo y una final única",
-   "resumen": "De las dudas sobre el interinato de Ponzio y los pedidos de despido de Almirón a una final del Clausura que tenía apenas un 0,46% de chances de darse. De Qatar a La Plata, la historia de dos resurrecciones.",
-   "link": "https://www.ole.com.ar/river-plate/river-rosariocentral-angeldimaria-qatar2022-leoponzio_0_kqQFUsuWyG.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T00:57:56.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/y0Q61uajz_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c8b7e7bfed6f",
-   "titulo": "Todos los títulos de Rosario Central en la historia",
-   "resumen": "El Canalla, tras ganar la Supercopa Internacional, quiere sumar una nueva estrella a su escudo ante River. Conoc&eacute; todas las copas de sus vitrinas.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/todos-los-titulos-de-rosario-central-en-su-historia-id775022.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T00:49:02.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/09/26/990957/rosario-central-campeon-supercopa-internacional-2026-fotobairescom_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "56a1f1568a34",
-   "titulo": "La sorpresiva ausencia de Almirón y el deseo de Ponzio en la previa de la final entre Rosario Central vs. River por el Torneo Clausura",
-   "resumen": "El DT del Canalla no estuvo en la conferencia de prensa y su par millonario se ilusiona con el crecimiento del equipo",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/la-sorpresiva-ausencia-de-almiron-y-el-deseo-de-ponzio-en-la-previa-de-la-final-entre-rosario-nid11122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-12T00:45:25.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/el-asistente-pablo-ricchetti-y-agustin-sandez-de-TTHQPGSN3BGZBALXSAVUI5L2RI.jpg?auth=92950a297ce6342dfa93cbdda626db39107e78d262c7ee1edfa08a81ba37af6b&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "3a2f4a8bf1fe",
-   "titulo": "Qué pasa si hay empate en River vs. Rosario Central: ¿alargue o penales?",
-   "resumen": "El Millonario y el Canalla se ver&aacute;n las caras en la definici&oacute;n del campeonato. Conoc&eacute; c&oacute;mo se define el partido si finaliza empatado al t&eacute;rmino de los 90 minutos: &iquest;alargue o penales?",
-   "link": "https://www.tycsports.com/river-plate/que-pasa-si-hay-empate-en-river-vs-rosario-central-por-la-final-del-torneo-clausura-id774711.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T00:34:41.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/09/1010559/river-vs-rosario-central_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "33c7b0ab435d",
-   "titulo": "¿Hay alargue en River vs. Rosario Central por el Torneo Clausura?",
-   "resumen": "El Millonario y el Canalla se ver&aacute;n las caras por la final del campeonato. Conoc&eacute; qu&eacute; pasa si el partido en La Plata finaliza empatado al t&eacute;rmino de los 90 minutos.",
-   "link": "https://www.tycsports.com/river-plate/hay-alargue-en-river-vs-rosario-central-por-la-final-del-torneo-clausura-id774555.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T00:29:11.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/08/1010282/river-vs-rosario-central_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "37d2aa57f493",
-   "titulo": "Rosario Central vs. River Plate: alineaciones, hora y dónde ver la final del Clausura 2026",
-   "resumen": "Canallas y millonarios chocan por el título del Clausura 2026 con figuras en cancha; revisa dónde ver, alineaciones probables y horario",
-   "link": "https://www.extra.ec/noticia/deportes/rosario-central-vs-river-plate-alineaciones-hora-ver-final-clausura-2026-170607.html",
-   "fuente": "Diario Extra",
-   "fecha": "2026-12-12T00:24:27.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/11/6b1c9432bd05f.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "77c9acd24194",
-   "titulo": "Leonardo Ponzio explicó las virtudes de su River y analizó a Rosario Central antes de la final del Clausura",
-   "resumen": "Video: TyC Sports",
-   "link": "https://www.tycsports.com/video/river-plate/leonardo-ponzio-explico-las-virtudes-de-su-river-y-analizo-a-rosario-central-antes-de-la-final-del-clausura-id1011051.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T00:20:48.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/11/1011051/leonardo-ponzio-explico-las-virtudes-de-su-river-y-analizo-a-rosario-central-antes-de-la-final-del-clausura-3_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a41a9f49a243",
-   "titulo": "Jorge Almirón se descompensó y no estuvo en la conferencia previa a la final del Clausura: las palabras de Ponzio, Beltrán y Sández",
-   "resumen": "El entrenador de Rosario Central sufrió un bajón de presión y no pudo hablar ante los medios en la previa del partido con River, mientras su ayudante Pablo Ricchetti dio detalles sobre los jugadores que llegaban con dudas físicas",
-   "link": "https://www.infobae.com/deportes/2026/12/12/jorge-almiron-se-descompenso-y-se-ausento-de-la-conferencia-previa-a-la-final-del-clausura-las-palabras-de-ponzio-beltran-y-sandez/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-12T00:14:19.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/AO5AV6PVKRDBDPMSZ2H75VY4UY.png?auth=81715212e3ddf2fec4009bf17fabc10c112f25d4b132b88126a33544905080fb&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "3215075e1358",
-   "titulo": "Marco Ruben y la revancha que quiere cobrarse contra River y Leonardo Ponzio",
-   "resumen": "Aquel 4-3 en la final de la Copa Argentina 2016 dejó una espina en Arroyito: el artillero canalla metió dos goles, vio la roja y va por su desquite ante el Millonario en la definición del Torneo Clausura.",
-   "link": "https://www.ole.com.ar/rosario-central/river-rosario-central-final-torneo-clausura-marco-ruben-ponzio_0_SO4S6LmvD7.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T00:01:03.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.ole.com.ar/images/2026/12/08/rv-66YDMt_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "08efdb2f243e",
-   "titulo": "River vs. Rosario Central: todo lo que hay que saber de cara a la final del Torneo Clausura",
-   "resumen": "River buscará una nueva consagración liguera y para eso deberá superar a Rosario Central en La Plata. Lo que hay que saber.",
-   "link": "https://lapaginamillonaria.com/torneo-clausura/river-vs-rosario-central-hora-tv-como-llegan-los-equipos-y-posibles-formaciones-para-la-final-del-clausura",
-   "fuente": "La Página Millonaria",
-   "fecha": "2026-12-12T00:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/11135550/River-Rosario-Central-anuncio-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "6da8c3ec82c6",
-   "titulo": "Las frases de Central antes de River: \"Vamos a dejar la vida\" y \"están todos disponibles para jugar\"",
-   "resumen": "La Liga organizó una conferencia conjunta entre Central y River, en la víspera de la final del sábado por el título del Clausura. No estuvo Almirón, pero sobró ilusión",
-   "link": "https://www.lacapital.com.ar/ovacion/las-frases-central-antes-river-vamos-dejar-la-vida-y-estan-todos-disponibles-jugar-n10297142.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-11T23:57:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/0fbb4de0353165ee351bc4cbacf98d02/adjuntos/203/imagenes/103/587/0103587869/juegan.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e9e7a9dce630",
-   "titulo": "\"El presente va a ser mañana para ratificar lo que somos\", Leo Ponzio en la conferencia previa a la final entre River y Rosario Central",
-   "resumen": "<p>El técnico habló en la conferencia previa a la final entre River y Rosario Central @lucasbenda</p>",
-   "link": "https://www.ole.com.ar/river-plate/presente-va-manana-ratificar-leo-ponzio-conferencia-previa-final-river-rosario-central_3_yBPadts2lF.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-11T23:44:48.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/mz0qp4R5/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "883423b8f68f",
-   "titulo": "El posible 11 de Rosario Central para la final del Clausura ante River",
-   "resumen": "Jorge Almirón ya tiene en mente el posible equipo del Canalla de cara al duelo decisivo en La Plata. ",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-posible-11-formacion-jorge-almiron-river-torneo-clausura_0_HBhjMpHn4A.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-11T23:44:06.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "28ce4ecd13a2",
-   "titulo": "Jorge Almirón se descompensó y no estuvo en la conferencia previa a la final entre Rosario Central y River",
-   "resumen": "El entrenador Canalla sintió mareos y luego de algunos chequeos se constató que le bajó la presión. Su lugar lo ocupó uno de sus ayudantes, Pablo Ricchetti. El otro integrante de la mesa para el Canalla fue Agustín Sández. Por el lado de River estuvieron Ponzio y Beltrán",
-   "link": "https://www.rosario3.com/deportes/jorge-almiron-se-descompenso-y-no-estuvo-en-la-conferencia-previa-a-la-final-entre-rosario-central-y-river-20261211-0065.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-11T23:40:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797031173219/sites/rosario3/img/2026/12/11/sandez_y_beltran.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "32484377f9c2",
-   "titulo": "Almirón se ausentó y su ayudante habló sobre los 'lesionados' en Rosario Central",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17629868/jorge-almiron-ausencia-dt-lesionados-rosario-central-ayudante-pablo-richetti-final-vs-river-torneo-clausura-2026",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-11T23:36:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "dff213428f5b",
-   "titulo": "Nació sordo, es hincha de River, jugó en Boca e interpretará el himno en la final del Clausura en lenguaje de señas",
-   "resumen": "Juan Pablo Nehin nació con hipoacusia bilateral y formará parte de la ceremonia previa al inicio de la definición entre Rosario Central y el Millonario. Le confesó a Olé: \"En Boca me enseñaron a hablar\".",
-   "link": "https://www.ole.com.ar/futbol-primera/juan-pablo-nehim-himno-lenguaje-senas_0_EqogHWAp7P.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-11T23:28:29.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/YEy6owItl_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e5093f087a92",
-   "titulo": "Jorge Almirón sufrió una descompensación y encendió las alarmas en Rosario Central a horas de la final con River por el Torneo Clausura",
-   "resumen": "El entrenador del Canalla debió ausentarse de la conferencia de prensa y fue reemplazado por su ayudante de campo, Pablo Ricchetti. En medio de la expectativa por la definición en La Plata, el cuerpo técnico confirmó que tendrá a todos los futbolistas a disposición.",
-   "link": "https://www.clarin.com/deportes/jorge-almiron-sufrio-descompensacion-encendio-alarmas-rosario-central-horas-final-river-torneo-clausura_0_UV0yiIBXAc.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-11T23:20:59.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/images/2026/12/12/rzu_ibJAm_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "15b052680f5a",
-   "titulo": "El DT de Central no participó de la conferencia previa a la final por un contratiempo en el avión",
-   "resumen": "La Liga Profesional organizó una rueda de prensa conjunta entre el Canalla y River, en la víspera de la final del sábado por el título del Clausura",
-   "link": "https://www.lacapital.com.ar/ovacion/el-dt-central-no-participo-la-conferencia-previa-la-final-un-contratiempo-el-avion-n10297135.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-11T23:11:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/2fc3f09959a9748d5f3f15262780bbbb/adjuntos/203/imagenes/103/587/0103587755/liga.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "837809fd80e5",
-   "titulo": "El DT de Central Almirón no participa de la conferencia previa a la final por un contratiempo en el avión",
-   "resumen": "La Liga Profesional organizó una rueda de prensa conjunta entre el Canalla y River, en la víspera de la final del sábado por el título del Clausura",
-   "link": "https://www.lacapital.com.ar/ovacion/el-dt-central-no-participo-la-conferencia-previa-la-final-un-contratiempo-el-avion-n10297135.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-11T23:11:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/2fc3f09959a9748d5f3f15262780bbbb/adjuntos/203/imagenes/103/587/0103587755/liga.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "174d1a52c3c5",
-   "titulo": "Victor, el hincha de Rosario Central que viaja en bici a ver los partidos",
-   "resumen": "<p>Vive en la Isla Maciel pero es fanático del 'Canalla' y mañana estará presente en La Plata para la final del Torneo Clausura entre Rosario Central y River @lucasbenda.</p>",
-   "link": "https://www.ole.com.ar/rosario-central/victor-hincha-rosario-central-viaja-bici-ver-partidos_3_5ihjP8cUwv.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-11T23:07:36.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/ib1ekpF0/poster.jpg?width=1920",
    "revisada": 2
   }
  ]
