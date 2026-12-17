@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-16T23:14:28.620Z",
+ "actualizado": "2026-12-17T03:15:10.786Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 87
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 45
+   "cantidad": 43
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 20
+   "cantidad": 19
   },
   {
    "fuente": "Rosario Central",
@@ -159,6 +159,17 @@
    "fecha": "2026-12-16T10:32:00.000Z",
    "etiqueta": "libertadores",
    "imagen": "https://www.rosario3.com/__export/1797346179543/sites/rosario3/img/2026/12/15/di_maria_central_-2-.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e6dad4de040b",
+   "titulo": "Cayó un joven miembro de “Los Menores” e integrante de la barra brava de Rosario Central",
+   "resumen": "Ian Daniel Palavecino fue capturado este martes por pedido de un fiscal provincial que lo tiene sindicado como integrante de la presunta asociación ilícita. Se sospecha administraba búnkeres de la org",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-joven-miembro-de-los-menores-y-la-barra-brava-de-rosario-central/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T10:05:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/IN5J3K4PYFGWTLLVMKT4IZQPMM.jpeg?auth=cc00d6bddf35dca91697f57c24e7d579760549240244d0942449f190f41f6ae4&smart=true&width=1200&height=630&quality=85",
    "revisada": 2
   },
   {
@@ -2462,6 +2473,17 @@
    "revisada": 2
   },
   {
+   "id": "d475f029b331",
+   "titulo": "La formación de Rosario Central vs. River, por la final del Torneo Clausura 2026",
+   "resumen": "Jorge Almir&oacute;n defini&oacute; el once titular para buscar el campeonato en La Plata, y varios titulares que arrastraban molestias ser&aacute;n de la partida.",
+   "link": "https://www.tycsports.com/river-plate/la-formacion-de-rosario-central-vs-river-por-la-final-del-torneo-clausura-id774638.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-12T22:02:58.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
+   "revisada": 2
+  },
+  {
    "id": "265c4bcdce15",
    "titulo": "Empezó la gran final del torneo Clausura: River y Rosario Central empatan sin goles",
    "resumen": "Con el Único Diego Maradona de La Plata como escenario y el estreno del VAR semiautomático, el Millonario le ganó desde los doce pasos al Canalla y abrochó el torneo Clausura. En los 90 y el suplementario fue 0-0. ",
@@ -2833,28 +2855,6 @@
    "fecha": "2026-12-12T20:07:45.000Z",
    "etiqueta": null,
    "imagen": "https://cdn.jwplayer.com/v2/media/MgxJLqE0/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "87a6fc647456",
-   "titulo": "Seguí en vivo la final del Torneo Clausura entre Rosario Central y River",
-   "resumen": "Cinco campeones del mundo en River y Ángel Di María en Rosario Central se verán las caras en La Plata, en una final con duelo especial entre el Fideo y Otamendi",
-   "link": "https://radiomitre.cienradios.com/deportes/segui-en-vivo-la-final-del-torneo-clausura-entre-rosario-central-y-river/",
-   "fuente": "Radio Mitre",
-   "fecha": "2026-12-12T20:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://radiomitre.cienradios.com/resizer/v2/YP34TBL76RDLXIBGXL44MLNTRE.png?smart=true&auth=c7f7cb04dbac062c5c14ef2cace0bbda6ba980ca7687a917061e17026db6f234&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "e40794cc20b7",
-   "titulo": "Fotos y videos: así llegan los hinchas de Central al Estadio Único de La Plata para ver la final contra River",
-   "resumen": "Los simpatizantes canallas le pusieron mucho color a la previa de la definición del torneo Clausura ante el Millonario",
-   "link": "https://www.lacapital.com.ar/ovacion/fotos-y-videos-asi-llegan-los-hinchas-central-al-estadio-unico-la-plata-ver-la-final-contra-river-n10297220.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-12T19:57:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/596d1351baeb86df76f19abd282105c0/adjuntos/203/imagenes/103/588/0103588981/1200x675/smart/image.png",
    "revisada": 2
   }
  ]
