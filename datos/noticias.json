@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-17T16:06:35.142Z",
+ "actualizado": "2026-12-17T20:30:02.331Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 85
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 41
+   "cantidad": 37
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 27
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 13
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "50597b4c6f61",
+   "titulo": "Central en el mercado de pases: Facundo Mallo interesa en Nacional de Montevideo",
+   "resumen": "El zaguero es pretendido por el club uruguayo, que debe afrontar la Fase 1 de la próxima Copa Libertadores. Tiene contrato con el Canalla hasta fines de 2027",
+   "link": "https://www.lacapital.com.ar/ovacion/central-el-mercado-pases-facundo-mallo-interesa-nacional-montevideo-n10298160.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-17T19:47:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a0eca444e04a",
+   "titulo": "El jugador que regresa a Central como campeón tras el préstamo por un año",
+   "resumen": "Dio la vuelta olímpica en Colombia con la camiseta de Independiente Santa Fe. Puede pelear un puesto en el Canalla o salir cedido nuevamente",
+   "link": "https://www.lacapital.com.ar/ovacion/el-jugador-que-regresa-central-como-campeon-el-prestamo-un-ano-n10298118.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-17T17:41:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/0bad8bc49ac5f6c4db7d54e8f8b1bd8b/adjuntos/203/imagenes/103/597/0103597778/inde.jpg",
+   "revisada": 2
+  },
   {
    "id": "e5f9140f25e8",
    "titulo": "Central anunció importantes reformas en el Gigante de Arroyito para la temporada 2027",
@@ -122,6 +144,17 @@
    "titulo": "El ex-Central que vuelve al fútbol tras contar sus problemas de ludopatía",
    "resumen": "Jonatan Gómez fue anunciado como refuerzo de Centro Sportivo Alagoano (Brasil), equipo en el que jugó en 2019. \"Un placer regresar al club más grande de Alagoas\", dijo el volante en un video",
    "link": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-contar-sus-problemas-ludopatia-n10298033.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-17T14:21:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/9af0d990f36bdd4060b85ff997b6f58f/adjuntos/203/imagenes/103/597/0103597185/1200x675/smart/jonatan-gomez.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "23ae3efd087f",
+   "titulo": "El ex-Central que vuelve al fútbol tras revelar sus problemas de ludopatía",
+   "resumen": "Jonatan Gómez fue anunciado como refuerzo de Centro Sportivo Alagoano (Brasil), equipo en el que jugó en 2019. \"Un placer regresar al club más grande de Alagoas\", dijo el volante en un video",
+   "link": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-revelar-sus-problemas-ludopatia-n10298033.html",
    "fuente": "La Capital",
    "fecha": "2026-12-17T14:21:00.000Z",
    "etiqueta": "mercado",
@@ -999,6 +1032,17 @@
    "revisada": 2
   },
   {
+   "id": "1a7ceb0683b3",
+   "titulo": "River campeón del Torneo Clausura 2026: venció a Rosario Central por penales y Leonardo Ponzio seguirá como DT",
+   "resumen": "El Millonario se impuso 4-2 en la definición desde los doce pasos, después de igualar sin goles durante los 120 minutos de la final disputada en La Plata. El entrenador, que había asumido de manera interina, confirmó su continuidad para 2027 tras la consagración.",
+   "link": "https://www.filo.news/noticia/2026/12/13/river-campeon-del-torneo-clausura-2026-vencio-a-rosario-central-por-penales-y-leonardo-ponzio-seguira-como-dt",
+   "fuente": "Filo News",
+   "fecha": "2026-12-13T13:09:18.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://assets.dev-filo.dift.io/img/2026/12/13/ciberataque171287_re.jpg",
+   "revisada": 2
+  },
+  {
    "id": "53a00d102d42",
    "titulo": "El gesto de Di María en la premiación que llamó la atención: evitó saludar al presidente de River tras la derrota de Rosario Central",
    "resumen": "El emblema del Canalla pasó primero a recibir la medalla por el subcampeonato en el Torneo Clausura y pasó de largo antes del encuentro con Stefano Di Carlo",
@@ -1725,6 +1769,17 @@
    "revisada": 2
   },
   {
+   "id": "cace6c97850d",
+   "titulo": "Los millones que ganó River tras la final del Torneo Clausura ante Rosario Central",
+   "resumen": "No solo llenó los corazones del público del Millonario, el triunfo en el Torneo Clausura también llenó los bolsillos de River.",
+   "link": "https://bolavip.com/ar/river/los-millones-que-gano-river-tras-la-final-del-torneo-clausura-ante-rosario-central",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-13T00:57:46.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/12214334/river-4-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "6dbca746548e",
    "titulo": "Rosario Central vs River Plate: River Plate es Campeón tras vencer a Rosario Central en penales",
    "resumen": "Los Millonarios se impusieron en la Final en la tanda de penalti y se corona como campeones",
@@ -2239,6 +2294,17 @@
    "fecha": "2026-12-12T23:07:00.000Z",
    "etiqueta": null,
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "14c37b55c991",
+   "titulo": "Incidentes entre los hinchas de River y la policía en la previa de la final contra Rosario Central: hay ocho heridos",
+   "resumen": "Tras demoras en el ingreso, un grupo de fanáticos rompió un cordón de seguridad y se inició un enfrentamiento con los efectivos; hay personas con entradas que quedaron afuera",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/incidentes-entre-los-hinchas-y-la-policia-en-la-previa-de-la-final-entre-river-y-rosario-central-nid12122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-12T23:02:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/incidentes-antes-de-la-final-del-torneo-clausura-2NRQFWTHK5DALAAXYMQYBP3HGA.JPG?auth=a096489f15376bd0761b0bd9327dc2ca965b81482bcfe4c6b9a60c3e1bb9fbc1&width=1200&height=800&quality=70&smart=true",
    "revisada": 2
   },
   {
@@ -2789,72 +2855,6 @@
    "fecha": "2026-12-12T21:12:18.000Z",
    "etiqueta": null,
    "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/8f/3d/8f3de7b1aba10e32d8a6c67561f9563a2a13e960.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "eafab589eb31",
-   "titulo": "La formación de River vs. Rosario Central, por la final del Torneo Clausura",
-   "resumen": "Leonardo Ponzio ya defini&oacute; el equipo del Millonario que buscar&aacute; conseguir el t&iacute;tulo de la Liga Profesional.",
-   "link": "https://www.tycsports.com/river-plate/la-formacion-de-river-vs-rosario-central-por-la-final-del-torneo-clausura-id774786.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T21:08:01.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/10/17/996992/la-formacion-de-leonardo-ponzio-en-river-para-el-proximo-partido-_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c5d7c46a506d",
-   "titulo": "Se desmadró el ingreso de River-Central: represión a los hinchas con palos y gases",
-   "resumen": "La previa de la final se vive con una multitud de hinchas, con demoras en los accesos y complicaciones para ingresar al estadio.",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-plata-caos-incidentes-policia_0_HOI46TWaL9.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:06:35.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/Vvo07f0ne_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cd059519e0b3",
-   "titulo": "Graves incidentes en River vs. Central: represión y gases a los hinchas",
-   "resumen": "En la antesala de la final, la polic&iacute;a golpe&oacute; y gase&oacute; a los simpatizantes del Millonario que se agolparon ante el cierre de uno de los accesos a las populares.",
-   "link": "https://www.tycsports.com/river-plate/graves-incidentes-en-river-vs-central-represion-y-gases-a-los-hinchas-id775128.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T21:06:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011189/hubo-incidentes-en-el-ingreso-de-los-hinchas-de-river-al-unico-1_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "2be05bd0de48",
-   "titulo": "Caos y tensión en el ingreso al Estadio Único de La Plata en la previa de la final entre Rosario Central y ...",
-   "resumen": "A pocas horas del inicio del partido decisivo por el Torneo Clausura, el acceso destinado a los hinchas de River Plate se convirtió en escenario de corridas, avalanchas y choques con la policía, en una tarde marcada por la demora en la apertura de las puertas",
-   "link": "https://www.rosario3.com/informaciongeneral/caos-y-tension-en-el-ingreso-al-estadio-unico-de-la-plata-en-la-previa-de-la-final-entre-rosario-central-y-river-20261212-0019.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-12T21:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797110458985/sites/rosario3/img/2026/12/12/incidentes.jpg_2106848869.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "92aea0b205f7",
-   "titulo": "Corridas en el ingreso de la gente de River al Estadio Único de La Plata para la finall con Rosario Central por el accionar de la policía",
-   "resumen": "<p>@gastonpestarino - @lucasbenda - Facu Echarren</p>",
-   "link": "https://www.ole.com.ar/river-plate/corridas-ingreso-gente-river-estadio-unico-plata-finall-rosario-central-accionar-policia_3_WXrr3m7onD.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:00:15.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/bvOAnwCU/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "823364a085f9",
-   "titulo": "Doble transmisión para Rosario Central vs. River: qué canales pasan en vivo la final del Torneo Clausura",
-   "resumen": "La final entre Rosario Central y River irá por doble pantalla, algo poco habitual reservada para partidos clave. Dónde verlo.",
-   "link": "https://www.c5n.com/deportes/doble-transmision-rosario-central-vs-river-que-canales-pasan-vivo-la-final-del-torneo-clausura-n256829",
-   "fuente": "C5N",
-   "fecha": "2026-12-12T20:45:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.c5n.com/p/d3196739ea658a3868843c1a79a0d49e/adjuntos/326/imagenes/000/413/0000413184/1200x675/smart/river-rosario-central.jpg",
    "revisada": 2
   }
  ]
