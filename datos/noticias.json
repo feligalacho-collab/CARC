@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-17T20:30:02.331Z",
+ "actualizado": "2026-12-17T23:46:04.583Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "822162494c52",
+   "titulo": "Con la oferta de Central sobre la mesa, Jorge Almirón analiza si seguirá o no en Arroyito",
+   "resumen": "El técnico debe responder a la propuesta de renovación de contrato que le hizo el club. Ante el supuesto interés de México, la prioridad la tendría el Canalla",
+   "link": "https://www.lacapital.com.ar/ovacion/con-la-oferta-central-la-mesa-jorge-almiron-analiza-si-seguira-o-no-arroyito-n10297988.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-17T20:59:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
+   "revisada": 2
+  },
   {
    "id": "50597b4c6f61",
    "titulo": "Central en el mercado de pases: Facundo Mallo interesa en Nacional de Montevideo",
@@ -1406,6 +1417,17 @@
    "revisada": 2
   },
   {
+   "id": "cd059519e0b3",
+   "titulo": "Graves incidentes en River vs. Central: represión y gases a los hinchas",
+   "resumen": "En la antesala de la final donde el Millonario se impondr&iacute;a por penales, la polic&iacute;a golpe&oacute; y gase&oacute; a los simpatizantes riverplatenses que se agolparon ante el cierre de uno de los accesos a las populares.",
+   "link": "https://www.tycsports.com/river-plate/graves-incidentes-en-river-vs-central-represion-y-gases-a-los-hinchas-id775128.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-13T02:06:38.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/12/1011189/hubo-incidentes-en-el-ingreso-de-los-hinchas-de-river-al-unico-1_1440x810.webp",
+   "revisada": 2
+  },
+  {
    "id": "f4b078c1a250",
    "titulo": "Cuando la derrota no es fracaso: Central perdió y cerró el 2026 con un título",
    "resumen": "El Canalla jugó un partido dramático y perdió por penales con River, con sus figuras afuera en el tiempo extra. Un año intenso y cerca de más gloria",
@@ -1557,6 +1579,17 @@
    "fecha": "2026-12-13T01:37:31.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lavoz.com.ar/2026/12/12/X1k42ha9K1_1300x867.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4badce591106",
+   "titulo": "River Plate vence en penales a Rosario Central y es campeón en liga argentina",
+   "resumen": "BUENOS AIRES, 12 dic () - River Plate se consagró campeón del torneo Clausura del fútbol argentino al vencer el sábado 4-2 en la tanda de penales a ‌Rosario Central luego de igualar sin goles en tiemp...",
+   "link": "https://es-us.noticias.yahoo.com/deportes/river-plate-vence-penales-rosario-013620404.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-13T01:36:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.yimg.com/lo/mysterio/api/0ebe6080c869fc321987751bfe52294b91ddfae39616222368f041954d162430/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Freuters.com%2Ff96ded8726c748372852a63ca31bc2f9.jpg_up.jpg",
    "revisada": 2
   },
   {
@@ -2822,39 +2855,6 @@
    "fecha": "2026-12-12T21:29:37.000Z",
    "etiqueta": "liga",
    "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/rosario-central-vs-river-plate-20261212-162321_20261212_162321_twitter.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "7daa8ef04627",
-   "titulo": "¡EN VIVO! Rosario Central y River definen al campeón del Torneo Clausura 2026",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17619693/rosario-central-vs-river-en-vivo-final-torneo-clausura-2026-como-salieron",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T21:26:00.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "e04edd5f6686",
-   "titulo": "Transmisión EN VIVO de Rosario Central vs River Plate: cómo mirar el partido por TV o streaming",
-   "resumen": "Sigue la transmisión EN VIVO de Rosario Central vs River Plate: cómo mirar la final del Torneo Clausura 2026 por TV o streaming.",
-   "link": "https://www.365scores.com/es/news/rosario-central-vs-river-transmision-hoy/",
-   "fuente": "365Scores",
-   "fecha": "2026-12-12T21:15:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/eb4b229e-7642-4b6f-a743-b1f70ed3f038.png",
-   "revisada": 2
-  },
-  {
-   "id": "3e4dcfcdfb51",
-   "titulo": "Fútbol libre de riesgo, EN VIVO: dónde ver River vs. Rosario Central, por TV y ONLINE",
-   "resumen": "Conocé las opciones para seguir por televisión e internet el partido entre River y Central, por la final del Clausura 2026.",
-   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104429/futbol-libre-de-riesgo-en-vivo-donde-ver-river-vs-rosario-central-por-tv-y-online",
-   "fuente": "El Gráfico",
-   "fecha": "2026-12-12T21:12:18.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/8f/3d/8f3de7b1aba10e32d8a6c67561f9563a2a13e960.jpg",
    "revisada": 2
   }
  ]
