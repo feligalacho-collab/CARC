@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-17T03:15:10.786Z",
+ "actualizado": "2026-12-17T09:49:44.489Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -54,13 +54,13 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 86
+   "cantidad": 87
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 43
+   "cantidad": 41
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 18
   },
   {
    "fuente": "Rosario Central",
@@ -1571,6 +1571,17 @@
    "revisada": 2
   },
   {
+   "id": "dabdd26da197",
+   "titulo": "¡Millionario campeón! River se corona en penales ante Rosario Central",
+   "resumen": "River Plate extendió su marca como el equipo con más títulos en la Liga Argentina y levantó el trofeo de campeón ante Rosario Central en La Plata.",
+   "link": "https://www.tudn.com/futbol/river-plate-se-corono-campeon-en-argentina-tras-derrotar-en-penales-a-rosario-central",
+   "fuente": "TUDN",
+   "fecha": "2026-12-13T01:16:19.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.tudn.com/api/image/og/us/futbol/river-plate-se-corono-campeon-en-argentina-tras-derrotar-en-penales-a-rosario-central",
+   "revisada": 2
+  },
+  {
    "id": "c3a1cf8432d1",
    "titulo": "Seguimiento individual canalla: Axel Werner fue la gran figura que sostuvo al equipo hasta los penales",
    "resumen": "El rendimiento de los futbolistas auriazules en la gran final del Torneo Clausura ante River que se disputó en La Plata",
@@ -2088,6 +2099,17 @@
    "revisada": 2
   },
   {
+   "id": "59d4a768107c",
+   "titulo": "River campeón: el Millonario venció a Rosario Central por penales y se quedó con el Torneo Clausura",
+   "resumen": "River Plate se consagr� campe�n del Torneo Clausura 2026 tras imponerse 4-2 en la definici�n desde los doce pasos, luego de igualar 0-0 con Rosario Central durante los 90 minutos y el alargue",
+   "link": "https://www.somosjujuy.com.ar/futbol/river-campeon-millonario-vencio-rosario-central-penales-quedo-torneo-clausura-n128569",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-12T23:15:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://statics.somosjujuy.com.ar/2026/12/6b1df9fb59d14.jpg",
+   "revisada": 2
+  },
+  {
    "id": "b101afc1848f",
    "titulo": "El remate de Andrada para River contra Rosario Central",
    "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
@@ -2140,6 +2162,17 @@
    "fecha": "2026-12-12T23:09:00.000Z",
    "etiqueta": null,
    "imagen": "https://cdn1.eldia.com/122026/1797116975591.jpeg?&cw=1200&ch=630",
+   "revisada": 2
+  },
+  {
+   "id": "fa9078b91f88",
+   "titulo": "Montiel sintió una molestia en River y debió dejar la final ante Rosario Central",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17633623/video-lesion-montiel-river-vs-rosario-central-final-clausura-2026",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-12T23:07:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2228,6 +2261,17 @@
    "fecha": "2026-12-12T22:52:39.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.infobae.com/resizer/v2/A3NGED4DN5HG7ICWCPQJBFE42M.JPG?auth=70b58064d3cb4a582b73688ef32b0d5cdbe60372edd394047c3f4bbb72927eb1&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "09ad5ad21118",
+   "titulo": "Las fotos de River - Rosario Central - Olé",
+   "resumen": "",
+   "link": "https://www.ole.com.ar/river-plate/rosario-central-river_5_vgTi2rfzEh.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-12T22:52:08.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2811,50 +2855,6 @@
    "fecha": "2026-12-12T20:17:30.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.jwplayer.com/v2/media/MmE9pPu3/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "f1565e7b573d",
-   "titulo": "Mundial de Rugby 2035: World Rugby inspeccionó el estadio de Rosario Central y crece la ilusión en la ciuda...",
-   "resumen": "Una comitiva integrada por autoridades de World Rugby, la UAR, Sudamérica Rugby y referentes locales recorrió el renovado Gigante de Arroyito, propuesto como sede de la candidatura conjunta con Chile, Uruguay y Brasil. El escenario geopolítico tras la postulación de Inglaterra para 2039, el detalle ",
-   "link": "https://www.rosario3.com/deportes/mundial-de-rugby-2035-world-rugby-inspecciono-el-estadio-de-rosario-central-y-crece-la-ilusion-en-la-ciudad-20261212-0018.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-12T20:14:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797107310669/sites/rosario3/img/2026/12/12/rugby1.jpg_2106848869.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "5c7a594ee041",
-   "titulo": "El posteo de Tapia con imágenes del Único de La Plata, a horas de la final",
-   "resumen": "El presidente de la Asociación de Fútbol Argentino publicó en su cuenta de Instagram cómo se prepara el estadio Diego Armando Maradona para la final entre River y Rosario Central.",
-   "link": "https://www.ole.com.ar/futbol-primera/chiqui-tapia-estadio-unico-plata-river-rosario-central-posteo_0_aXBhddi5ws.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T20:10:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/n4HxD3QiE_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "bb5fcc1faf18",
-   "titulo": "Tensión y reproches de los hinchas de Central por un ingreso demorado y complicado",
-   "resumen": "Los plateístas canallas fueron los más afectados ante el retraso en la apertura de las puertas y hasta debió apelarse a un alicate para romper un candado",
-   "link": "https://www.lacapital.com.ar/ovacion/tension-y-reproches-los-hinchas-central-un-ingreso-demorado-y-complicado-n10297219.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-12T20:08:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/bb1b0925642828d50bc5c8e3584faed6/adjuntos/203/imagenes/103/588/0103588923/1200x675/smart/image-2026-12-12t165943639.png",
-   "revisada": 2
-  },
-  {
-   "id": "75a5e0b89411",
-   "titulo": "¿Al hincha de Boca le importa la final de River con Rosario Central?",
-   "resumen": "<p>@pilarblanco__ @gonzalosuli</p>",
-   "link": "https://www.ole.com.ar/boca-juniors/hincha-boca-importa-final-river-rosario-central_3_AODMKvVVhq.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T20:07:45.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/MgxJLqE0/poster.jpg?width=1920",
    "revisada": 2
   }
  ]
