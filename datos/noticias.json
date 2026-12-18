@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-18T02:45:23.397Z",
+ "actualizado": "2026-12-18T08:49:51.949Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "La Nación",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 13
+   "cantidad": 12
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "5de144818447",
+   "titulo": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
+   "resumen": "Pese a estar vinculados al fútbol, ambos se subirán al ring, donde también pondrán en juego la rivalidad Newell´s-Rosario Central",
+   "link": "https://www.infobae.com/deportes/2026/12/18/la-curiosa-historia-como-luchador-de-mma-de-emiliano-vecchio-rival-de-brian-sarmiento-en-parense-de-manos-voy-por-vos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T05:11:20.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
   {
    "id": "96f319ae993a",
    "titulo": "Este si el el Marco (Ruben) final",
@@ -1703,6 +1714,17 @@
    "revisada": 2
   },
   {
+   "id": "d18366e88e23",
+   "titulo": "River sumó su título oficial número 73 al ganar el Clausura ante Rosario Central",
+   "resumen": "Thiago Almada convirtió el penal decisivo ante Rosario Central en La Plata, luego de que Santiago Beltrán atajara dos ejecuciones durante la definición del sábado 12 de diciembre.",
+   "link": "https://elintransigente.com/2026/12/12/river-sumo-titulo-oficial-numero-73-ganar-clausura-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-13T01:17:36.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2020/10/River-Hinchas.jpg?fit=1200%2C675&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "4161856538e3",
    "titulo": "Resumen del River campeón ante Rosario Central",
    "resumen": "<p>Video: ESPN</p>",
@@ -1898,6 +1920,17 @@
    "fecha": "2026-12-13T00:53:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.0221.com.ar/p/8499b33ef30b40c07988af065c76ea3f/adjuntos/357/imagenes/100/308/0100308257/1200x630/671x591:691x611/river-campeon-del-torneo-clausura-2026-1.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "1516283601c0",
+   "titulo": "Goles del Rosario Central 0(2)-0(4) River: Resumen EN VIVO, videos, PENALES y resultado de la FINAL de Argentina",
+   "resumen": "Revisa las imágenes y los mejores momentos que dejó la gran definición del fútbol argentino en su Clausura 2026, que quedó en manos del River de Leo Ponzio.",
+   "link": "https://www.t13.cl/noticia/deportes13/goles-del-rosario-central-vs-river-resumen-vivo-videos-resultado-final-argentin-12-12-2026",
+   "fuente": "Teletrece",
+   "fecha": "2026-12-13T00:53:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.t13.cl/sites/default/files/styles/manualcrop_850x475/public/t13/field-imagen/2026-12/1797118798.jpg.jpeg?h=73da7c4c&itok=5BluWmfb",
    "revisada": 2
   },
   {
@@ -2822,39 +2855,6 @@
    "fecha": "2026-12-12T21:40:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/12/Vvo07f0ne_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "36f67728a772",
-   "titulo": "Equipo titular confirmado de River para la final con Rosario Central",
-   "resumen": "<p>@gastonpestarino - @lucasbenda - Facu Echarren</p>",
-   "link": "https://www.ole.com.ar/river-plate/equipo-titular-confirmado-river-final-rosario-central_3_jrtwfg8pb5.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:37:06.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/fdcnrPek/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "0f039c9b5311",
-   "titulo": "En vivo: Central empata al final del primer tiempo, con una gran actuación de Werner",
-   "resumen": "El país futbolero, pendiente de la gran definición del torneo Clausura, donde Central va por otra estrella y River por el pase además a la Copa Libertadores",
-   "link": "https://www.lacapital.com.ar/ovacion/en-vivo-central-empata-al-final-del-primer-tiempo-una-gran-actuacion-werner-n10297216.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-12T21:31:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://media.lacapital.com.ar/p/7cc3d881d0dace721ed3dfe788ff9a11/adjuntos/203/imagenes/103/589/0103589210/1200x675/smart/image-2026-12-12t192247214.png",
-   "revisada": 2
-  },
-  {
-   "id": "83b41833fff2",
-   "titulo": "🔴 EN VIVO | Vea la final del Torneo Clausura entre Rosario Central y River Plate gratis",
-   "resumen": "En Minuto60 le traemos toda la transmisión, los goles, las polémicas y lo mejor que deje este encuentro.",
-   "link": "https://www.minuto60.com/deportes/vivo-rosario-central-vs-river-plate-final-clausura-online-gratis/20779",
-   "fuente": "Minuto60",
-   "fecha": "2026-12-12T21:29:37.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/rosario-central-vs-river-plate-20261212-162321_20261212_162321_twitter.jpg",
    "revisada": 2
   }
  ]
