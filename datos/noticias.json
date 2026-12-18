@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-18T08:49:51.949Z",
+ "actualizado": "2026-12-18T15:24:58.616Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 84
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 22
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "132b8c9c01d7",
+   "titulo": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
+   "resumen": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.",
+   "link": "https://www.ole.com.ar/futbol-internacional/america/nacional-montevideo-facundo-mallo-rosario-central_0_DtWjyrkMis.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-18T13:46:31.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.ole.com.ar/images/2024/08/13/qmRcaYvJU_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1beeea1a0951",
+   "titulo": "Santiago Espíndola, el pibe que revolucionó a River en 45 días: de promesa desconocida a figura del campeón y dueño de un récord",
+   "resumen": "Tiene 18 años, es de Rojas y llegó al club luego de probarse en una posición inesperada. Se adueñó del mediocampo y sueña con seguir los pasos de Leonardo Ponzio. Su actuación en la final contra Rosario Central rompió una marca a nivel mundial.",
+   "link": "https://www.clarin.com/deportes/santiago-espindola-pibe-revoluciono-river-45-dias-promesa-desconocida-figura-campeon-dueno-record_0_d2VzmTTUzB.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-18T09:01:42.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/17/lBPbbhOMU_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "5de144818447",
    "titulo": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
@@ -126,6 +148,17 @@
    "fecha": "2026-12-18T01:11:58.000Z",
    "etiqueta": "mercado",
    "imagen": "https://www.ole.com.ar/images/2026/12/18/hxrjMP1Pg_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4860ba576903",
+   "titulo": "Qué es la Recopa de Campeones: el nuevo título de la AFA que jugarán Estudiantes, Rosario Central y Boca",
+   "resumen": "La AFA estrena en 2027 un triangular entre los campeones de la Copa Argentina, la Supercopa Argentina y la Supercopa Internacional. Tiene un sistema de puntos inédito y arranca con la revancha de la f ...",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/que-es-la-recopa-de-campeones-el-nuevo-titulo-de-la-afa-que-jugaran-estudiantes-rosario-central-y-boca-id775495.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-18T00:37:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.tycsports.com/files/2026/12/10/1010723/recopa-de-campeones_1440x810.webp",
    "revisada": 2
   },
   {
@@ -1890,6 +1923,17 @@
    "revisada": 2
   },
   {
+   "id": "1720f2e5e01f",
+   "titulo": "Uno por uno: los puntajes de los jugadores de River tras vencer a Rosario Central y salir campeón del Clausura",
+   "resumen": "River salió campeón del fútbol argentino con un Beltrán impresionante en el arco. Leo Ponzio sacó campeón al equipo de Núñez.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/uno-uno-puntajes-jugadores-river-vencer-rosario-central-salir-campeon-clausura-20261212220029",
+   "fuente": "El Destape",
+   "fecha": "2026-12-13T00:54:46.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797122833456.jpg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
    "id": "de6529846846",
    "titulo": "River venció a Rosario Central por penales y se coronó campeón del Torneo Clausura",
    "resumen": "River Plate se consagró campeón del Torneo Clausura 2026 de la Liga Profesional de Fútbol este sábado, luego de superar por penales a Rosario Central en una intensa final disputada en el Estadio Único Diego Armando Maradona de La Plata. El conjunto dirigido por Leonardo Ponzio consiguió cerrar el ca",
@@ -2811,50 +2855,6 @@
    "fecha": "2026-12-12T21:48:46.000Z",
    "etiqueta": null,
    "imagen": "https://cdn.jwplayer.com/v2/media/wGogVcgz/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "2214770826ce",
-   "titulo": "Los símbolos de River, presentes en un palco durante la final ante Rosario Central",
-   "resumen": "Fillol, Alonso, Enzo Pérez y otras tantas caras importantes en la historia del Millonario formaron parte de una comitiva que partió desde el club para alentar en el Único de La Plata.",
-   "link": "https://www.ole.com.ar/futbol-primera/idolos-river-gallardo-alonso-fillol-enzo-perez-rosario-central-final-trezeguet_0_XOOeMkt0xm.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:48:31.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/eDe0JiAjc_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "761a9484e4ed",
-   "titulo": "Ni Magis TV ni Xuper TV: dónde ver en vivo Rosario Central vs. River por la final del Torneo Clausura",
-   "resumen": "River y Rosario Central definen este sábado al campeón del Torneo Clausura 2026. Todas las opciones para verlo en vivo.",
-   "link": "https://www.c5n.com/deportes/ni-magis-tv-ni-xuper-tv-donde-ver-vivo-rosario-central-vs-river-la-final-del-torneo-clausura-n256801",
-   "fuente": "C5N",
-   "fecha": "2026-12-12T21:45:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.c5n.com/p/7e0b9013d24b6e4f2470a36e2c9ed336/adjuntos/326/imagenes/000/412/0000412509/entradas-rosario-central-river.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "3ae0790d9372",
-   "titulo": "Caos en el ingreso de los hinchas de River al estadio de La Plata: miles de personas con entrada se quedaron afuera y hay incidentes con la Policía",
-   "resumen": "Hubo corridas, gases lacrimógenos, balas de fogueo y botellazos. En la previa, colapsó un vallado e ingresaron muchos hinchas sin tickets. El ingreso de Rosario Central no presentó complicaciones.",
-   "link": "https://www.clarin.com/deportes/caos-ingreso-hinchas-river-estadio-plata-miles-personas-entrada-quedaron-afuera-incidentes-policia_0_Fv0lkH1OcA.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-12T21:44:07.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/images/2026/12/12/cpx9siUjG_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "20d0704aeca3",
-   "titulo": "Caos en el ingreso de River-Central: represión a los hinchas con palos y gases",
-   "resumen": "La previa de la final se vive con una multitud de hinchas, con demoras en los accesos y complicaciones para ingresar al estadio.",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-plata-caos-incidentes-policia_0_HOI46TWaL9.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:40:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/Vvo07f0ne_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
