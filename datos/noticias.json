@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-18T15:24:58.616Z",
+ "actualizado": "2026-12-18T19:52:39.387Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -48,13 +48,13 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 85
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 37
+   "cantidad": 36
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 22
+   "cantidad": 21
   },
   {
    "fuente": "Google Noticias",
@@ -107,6 +107,17 @@
  ],
  "noticias": [
   {
+   "id": "7766a7903576",
+   "titulo": "Central niega haber recibido ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
+   "resumen": "Hay al menos otros dos equipos interesados en el volante: Olimpiakos y Vasco da Gama, aunque ninguno contactó al club de Arroyito",
+   "link": "https://www.lacapital.com.ar/ovacion/central-niega-haber-recibido-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-18T19:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
+   "revisada": 2
+  },
+  {
    "id": "132b8c9c01d7",
    "titulo": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
    "resumen": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.",
@@ -115,6 +126,17 @@
    "fecha": "2026-12-18T13:46:31.000Z",
    "etiqueta": "libertadores",
    "imagen": "https://www.ole.com.ar/images/2024/08/13/qmRcaYvJU_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a31ab7abdcea",
+   "titulo": "Emiliano Vecchio, el ex Rosario Central que también peleó en una jaula y ahora enfrentará a Brian Sarmiento",
+   "resumen": "Emiliano Vecchio volverá a ser protagonista de una pelea, aunque esta vez no tendrá una pelota en los pies. El exjugador de Rosario Central se enfrentará a Brian Sarmiento en Párense de Manos IV, el e ...",
+   "link": "https://www.msn.com/es-ar/deportes/general/emiliano-vecchio-el-ex-rosario-central-que-tambi%C3%A9n-pele%C3%B3-en-una-jaula-y-ahora-enfrentar%C3%A1-a-brian-sarmiento/ar-AA2jSNat",
+   "fuente": "Vía País on MSN",
+   "fecha": "2026-12-18T10:12:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.6g0tGqIwRVQB-BkcObUmvg&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -129,6 +151,28 @@
    "revisada": 2
   },
   {
+   "id": "b52748bed382",
+   "titulo": "Nacional de Uruguay sigue de cerca a Facundo Mallo y enciende las alarmas en Central",
+   "resumen": "El zaguero uruguayo posee contrato vigente con el Canalla hasta diciembre de 2027, pero aparece en el radar del Bolso para reforzar la defensa de cara a la Fase 1 de la próxima Copa Libertadores. Por ...",
+   "link": "https://www.rosario3.com/deportes/nacional-de-uruguay-sigue-de-cerca-a-facundo-mallo-y-enciende-las-alarmas-en-central-20261218-0040.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-18T08:23:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.rosario3.com/__export/1770381628355/sites/rosario3/img/2026/02/06/mallo-rc.jpg_421298246.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d3a7685e6fef",
+   "titulo": "La postura de Rosario Central sobre la continuidad de Jorge Almirón tras perder la final con River",
+   "resumen": "En el ‘Canalla’ hubo dudas sobre el futuro del entrenador. La dirigencia dejó en claro qué piensa sobre el trabajo que hizo en la temporada.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/la-postura-de-rosario-central-sobre-la-continuidad-de-jorge-almiron-tras-perder-la-final-con-river_a6b23a1940c6f6aa5622dd0a0",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-18T05:58:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23a1940c6f6aa5622dd0a0/facebook?v=4885abd9ae0fc513f9825e34b53895f5&s=38eb83122406d89861b716bd38ae62ba",
+   "revisada": 2
+  },
+  {
    "id": "5de144818447",
    "titulo": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
    "resumen": "Pese a estar vinculados al fútbol, ambos se subirán al ring, donde también pondrán en juego la rivalidad Newell´s-Rosario Central",
@@ -137,6 +181,28 @@
    "fecha": "2026-12-18T05:11:20.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "49583f373d9a",
+   "titulo": "Arruabarrena aclaró el retó a Flores y negó retarlo sin jugar ante Rosario Central",
+   "resumen": "El entrenador explicó que Flores quedó fuera del equipo titular ante Rosario Central por un motivo distinto a una penitencia tras la final contra Platense.",
+   "link": "https://elintransigente.com/2026/12/18/arruabarrena-aclaro-reto-flores-nego-retarlo-sin-jugar-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-18T04:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/Rodolfo20Arruabarrena2015.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "24bd92955935",
+   "titulo": "El volante ex Rosario Central que fue ofrecido y gusta en San Lorenzo para 2027",
+   "resumen": "El mediocampista de 23 años juega en Juventud de Las Piedras y su eventual llegada depende de que el club resuelva la inhibición y quede habilitado.",
+   "link": "https://elintransigente.com/2026/12/18/volante-ex-rosario-central-fue-ofrecido-gusta-san-lorenzo-2027/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-18T04:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/11/San20Lorenzo-11.webp",
    "revisada": 2
   },
   {
@@ -2789,72 +2855,6 @@
    "fecha": "2026-12-12T22:02:17.000Z",
    "etiqueta": "liga",
    "imagen": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/12/elterritorio/images/02/90/08/2900824_eb91e5b3e14ff527af34e9eb20d4b249e7e8f449b8438f8d96a8dca869943fe9/lg.webp?_v=v3-610",
-   "revisada": 2
-  },
-  {
-   "id": "80be76af5d7e",
-   "titulo": "Se juega la gran final del torneo Clausura: River y Rosario Central empatan sin goles",
-   "resumen": "Con el Único Diego Maradona de La Plata como escenario y el estreno del VAR semiautomático, el Millonario le ganó desde los doce pasos al Canalla y abrochó el torneo Clausura. En los 90 y el suplementario fue 0-0. ",
-   "link": "https://www.elterritorio.com.ar/noticias/2026/12/12/932896-se-juega-la-gran-final-del-torneo-clausura-river-y-rosario-central-empatan-sin-goles",
-   "fuente": "El Territorio",
-   "fecha": "2026-12-12T22:02:17.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/12/elterritorio/images/02/90/08/2900824_eb91e5b3e14ff527af34e9eb20d4b249e7e8f449b8438f8d96a8dca869943fe9/lg.webp?_v=v3-610",
-   "revisada": 2
-  },
-  {
-   "id": "d1b8d4a8329d",
-   "titulo": "Rosario Central vs River Plate EN VIVO: resultado y campeón de la Liga Profesional 2026",
-   "resumen": "Sigue Rosario Central vs River Plate EN VIVO: resultado y quién se corona campeón de la Liga Profesional 2026.",
-   "link": "https://www.365scores.com/es/news/rosario-central-vs-river-resultado-final/",
-   "fuente": "365Scores",
-   "fecha": "2026-12-12T22:00:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/84b27099-a991-4d05-8825-9f2c80848d54.png",
-   "revisada": 2
-  },
-  {
-   "id": "c7527cfbf636",
-   "titulo": "River Plate y Rosario Central definen al campeón del Clausura",
-   "resumen": "Después de 120 minutos sin goles, el Millonario se impuso en la definición por penales ante el Canalla en el estadio Único de La Plata y se consagró campeón del Torneo Clausura 2026. Con esta conquista, también aseguró su participación en la Copa Libertadores del próximo año.",
-   "link": "https://www.losandes.com.ar/deportes/river-es-campeon-domino-rosario-central-gano-penales-y-jugara-la-libertadores-n6017606",
-   "fuente": "Los Andes",
-   "fecha": "2026-12-12T21:59:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.losandes.com.ar/p/bf5672d14b2b67aa593ee7fc4ef5d2a7/adjuntos/368/imagenes/100/775/0100775550/1200x675/smart/river-plate.png",
-   "revisada": 2
-  },
-  {
-   "id": "569e4c01ac1a",
-   "titulo": "¡Rosario Central y River se miden en la final del Torneo Clausura!",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/video/clip/_/id/17633373/rosario-central-y-river-se-miden-en-la-final-del-torneo-clausura",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T21:54:52.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "0a8329f38b6b",
-   "titulo": "Con Gallardo, los símbolos de River dijeron presente en un palco durante la final ante Rosario Central",
-   "resumen": "El Muñeco, Fillol, Alonso, Enzo Pérez y otras tantas caras importantes en la historia del Millonario formaron parte de una comitiva que partió desde el club para alentar en el Único de La Plata.",
-   "link": "https://www.ole.com.ar/futbol-primera/idolos-river-gallardo-alonso-fillol-enzo-perez-rosario-central-final-trezeguet_0_XOOeMkt0xm.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:49:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/eDe0JiAjc_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ee3a9ff30628",
-   "titulo": "Yael Falcón Pérez, el árbitro de la final entre River y Rosario Central",
-   "resumen": "<p>@gastonpestarino - @lucasbenda - Facu Echarren</p>",
-   "link": "https://www.ole.com.ar/futbol-primera/yael-falcon-perez-arbitro-final-river-rosario-central_3_XmDhxod3M3.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T21:48:46.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/wGogVcgz/poster.jpg?width=1920",
    "revisada": 2
   }
  ]
