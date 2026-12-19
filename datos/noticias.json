@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-19T17:48:50.407Z",
+ "actualizado": "2026-12-19T20:35:08.974Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Infobae",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 81
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 21
+   "cantidad": 19
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
@@ -140,6 +140,17 @@
    "revisada": 2
   },
   {
+   "id": "cfa8c1767e4f",
+   "titulo": "Vecchio ganó el clásico rosarino de Párense de Manos IV ante Brian Sarmiento",
+   "resumen": "El exfutbolista de Central cantó victoria en la pelea de boxeo con un fallo dividido, pero no quedó conforme y le ofreció la revancha al hincha de Newell's",
+   "link": "https://www.lacapital.com.ar/ovacion/vecchio-gano-el-clasico-rosarino-parense-manos-iv-brian-sarmiento-n10298459.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-19T12:17:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/0c7071c1e02eb6aa829d9f7e0c161a9d/adjuntos/203/imagenes/103/601/0103601152/brian-sarmiento-emiliano-vecchio-1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "4e75269f6bd3",
    "titulo": "En Central no dejan de aplaudir al goleador histórico: esta vez sí se retira Marco Ruben",
    "resumen": "El emblemático nueve canalla cierra una era inolvidable en Arroyito. Títulos, idolatría y la pasión de volver a Central siempre por más",
@@ -148,6 +159,17 @@
    "fecha": "2026-12-19T09:10:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/361607f983f9d16759694616bd98a10b/adjuntos/203/imagenes/103/600/0103600768/9.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "d4d0c5a16f43",
+   "titulo": "Almirón rechazó a Tigres y Rosario Central espera una señal para renovar",
+   "resumen": "El entrenador desestimó la oferta del club mexicano, que finalmente cerró a Tiago Nunes. Mientras, el Canalla busca abrochar su continuidad para 2027 ...",
+   "link": "https://www.lt10.com.ar/noticia/516913--almiron-rechazo-a-tigres-y-rosario-central-espera-una-senal-para-renovar",
+   "fuente": "LT10",
+   "fecha": "2026-12-19T08:14:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.lt10.com.ar/multimedia/in1797707727585.jpeg",
    "revisada": 2
   },
   {
@@ -302,6 +324,17 @@
    "fecha": "2026-12-18T19:28:09.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.clarin.com/img/2026/12/18/feQViR7PZ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b136ba55131d",
+   "titulo": "Almirón no será DT de Tigres y Rosario Central se ilusiona con su continuidad",
+   "resumen": "Jorge Almirón no continuará con su futuro en Tigres de México como una posibilidad concreta. El entrenador argentino desestimó la propuesta del conjunto mexicano, que finalmente avanzó por la contrata ...",
+   "link": "https://santafedeportivo.com.ar/2026/12/19/almiron-no-sera-dt-de-tigres-y-rosario-central-se-ilusiona-con-su-continuidad/",
+   "fuente": "santafedeportivo.com.ar",
+   "fecha": "2026-12-18T16:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://santafedeportivo.com.ar/wp-content/uploads/2026/12/jorge-almiron_862x485-2.webp",
    "revisada": 2
   },
   {
@@ -665,6 +698,17 @@
    "fecha": "2026-12-15T18:11:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.urgente24.com/p/f3e62ab5712e22ef07aa18eac1397a1b/adjuntos/319/imagenes/003/524/0003524753/1200x675/303x297:323x317/jorge-almiron-rosario-central.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "37110258e2b6",
+   "titulo": "El dato del VAR que la Liga Profesional tuvo que corregir tres días después de la final entre River y Rosario Central: \"Fue un error de tipeo\"",
+   "resumen": "La organización confirmó que el delantero estaba en fuera de juego por ocho centímetros y no por ocho milímetros, como había anunciado anteriormente. ",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/15/la-liga-profesional-corrigio-un-error-en-el-informe-del-var-sobre-el-gol-anulado-a-rosario-central-ante-river/",
+   "fuente": "TN",
+   "fecha": "2026-12-15T17:30:20.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://tn.com.ar/resizer/v2/la-liga-profesional-informo-un-error-de-tipeo-en-los-datos-del-offside-de-copetti-foto-lpfreuter-SIT5U6O76BFYPILFFOJPZ2KEOQ.jpg?auth=6bfe834028ad6611864aaad8f7f3385a5b57ca61eaf85be801cbf4208a46a3d7&width=1023",
    "revisada": 2
   },
   {
@@ -1417,6 +1461,17 @@
    "revisada": 2
   },
   {
+   "id": "c3bdff2f39dc",
+   "titulo": "River le ganó a Rosario Central por penales y se coronó campeón del Torneo Clausura",
+   "resumen": "",
+   "link": "https://andigital.com.ar/nota/145550/river-le-gano-a-rosario-central-por-penales-y-se-corono-campeon-del-torneo-clausura/",
+   "fuente": "ANDigital",
+   "fecha": "2026-12-13T12:25:18.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "523d23dc11bd",
    "titulo": "El posteo de Ramón Díaz luego de la consagración de River ante Rosario Central",
    "resumen": "El exentrenador publicó una historia de Instagram con un saludo y una imagen del plantel campeón, tras la victoria de River en la final por penales.",
@@ -1546,6 +1601,17 @@
    "fecha": "2026-12-13T06:02:59.000Z",
    "etiqueta": null,
    "imagen": "https://www.lanacion.com.ar/resizer/v2/chiqui-tapia-y-nicolas-otamendi-protagonizaron-un-75BA3NSREVCERDEVDVTWZ7TSBQ.jpg?auth=e5354663f96ba07648562b7c4c6c0e627b71652eeaa76dee37edc02de7bcb930&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "b9519c7c662f",
+   "titulo": "El VAR salvó a River y a Central: los goles anulados en la final del Clausura",
+   "resumen": "Copetti y Almada habían anotado en el Único de La Plata pero la tecnología detectó dos offsides previos.",
+   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104472/el-var-salvo-a-river-y-a-central-los-goles-anulados-en-la-final-del-clausura",
+   "fuente": "El Gráfico",
+   "fecha": "2026-12-13T05:42:57.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/f1/90/f190786d2790e52fec7a68e96dc23d106f300213.jpg",
    "revisada": 2
   },
   {
@@ -2789,72 +2855,6 @@
    "fecha": "2026-12-12T23:25:28.000Z",
    "etiqueta": null,
    "imagen": "https://images-tools.cadena3.com/tools/r/a1fb3052-0c83-4d2b-bd67-6506452a969e.jpg?width=1200&height=740",
-   "revisada": 2
-  },
-  {
-   "id": "49a6984d28d0",
-   "titulo": "¡Se les borró la sonrisa! ¡Echan para atrás el gol de Rosario Central!",
-   "resumen": "Se marcó un fuera de jugo milimétrico que anula el gol de los Canallas",
-   "link": "https://www.tudn.com/futbol/rosario-central-vs-river-final-liga-argentina-video",
-   "fuente": "TUDN",
-   "fecha": "2026-12-12T23:24:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.tudn.com/api/image/og/us/futbol/rosario-central-vs-river-final-liga-argentina-video",
-   "revisada": 2
-  },
-  {
-   "id": "59d4a768107c",
-   "titulo": "River campeón: el Millonario venció a Rosario Central por penales y se quedó con el Torneo Clausura",
-   "resumen": "River Plate se consagr� campe�n del Torneo Clausura 2026 tras imponerse 4-2 en la definici�n desde los doce pasos, luego de igualar 0-0 con Rosario Central durante los 90 minutos y el alargue",
-   "link": "https://www.somosjujuy.com.ar/futbol/river-campeon-millonario-vencio-rosario-central-penales-quedo-torneo-clausura-n128569",
-   "fuente": "Somos Jujuy",
-   "fecha": "2026-12-12T23:15:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://statics.somosjujuy.com.ar/2026/12/6b1df9fb59d14.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b101afc1848f",
-   "titulo": "El remate de Andrada para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-remate-de-andrada-para-river-contra-rosario-central-id1011252.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:10:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011252/el-remate-de-tomas-andrada-para-river-contra-rosario-central_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "7dda431bf5fa",
-   "titulo": "El remate de chilena de Tomás Galván para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-remate-de-chilena-de-tomas-galvan-para-river-contra-rosario-central-id1011247.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:10:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011247/el-remate-de-chilena-de-tomas-galvan-para-river-contra-rosario-central_416x234.webp",
-   "revisada": 2
-  },
-  {
-   "id": "e5fac0a4c52b",
-   "titulo": "VIDEO | Cruces e insultos en la previa entre Canallas y Pinchas",
-   "resumen": "Si bien el ingreso de los simpatizantes de Rosario Central al Estadio Único Diego Armando Maradona se desarrolló en líneas generales con normalidad, se registraron algunos episodios de tensión en distintos puntos de La Plata durante la previa de la final frente a River.Uno de los hechos ocurrió sobr",
-   "link": "https://www.eldia.com/deportes/video-cruces-e-insultos-en-la-previa-entre-canallas-y-pinchas-deportes_1797116962/amp",
-   "fuente": "Diario El Día de La Plata",
-   "fecha": "2026-12-12T23:09:22.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn1.eldia.com/122026/1797116975591.jpeg?&cw=1200&ch=630",
-   "revisada": 2
-  },
-  {
-   "id": "587183a0a41b",
-   "titulo": "Las fotos de River - Rosario Central",
-   "resumen": "",
-   "link": "https://www.ole.com.ar/river-plate/rosario-central-river_5_vgTi2rfzEh.amp.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T23:09:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/river-plate/rosario-central-river_5_vgTi2rfzEh.amp.html#",
    "revisada": 2
   }
  ]
