@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-18T23:10:39.786Z",
+ "actualizado": "2026-12-19T02:02:08.321Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
@@ -48,13 +48,13 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "Bing Noticias",
@@ -77,26 +77,26 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 83
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 35
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 20
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8cc80b7227f7",
+   "titulo": "El filoso dardo de Brian Sarmiento a Emiliano Vecchio tras perder en Párense de Manos IV: “17 kilos de más y no me pudiste noquear”",
+   "resumen": "El ex jugador de Newell’s se quejó por la diferencia física con el oriundo de Rosario Central",
+   "link": "https://www.infobae.com/deportes/2026/12/19/el-filoso-dardo-de-brian-sarmiento-a-emiliano-vecchio-tras-perder-en-parense-de-manos-iv-17-kilos-de-mas-y-no-me-pudiste-noquear/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T01:53:06.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.infobae.com/resizer/v2/DRJYSYUJCNERDJSQSO25QO2HM4.jpg?auth=581263aa75e850538a6c2c19273b7bba055a5c0f596bb82e60c2926fbe2b5a82&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "d4c9361e91b8",
+   "titulo": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
+   "resumen": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
+   "link": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T01:17:15.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "1c6d2732db48",
+   "titulo": "Emiliano Vecchio boxeó a Brian Sarmiento, que contraatacó: \"Pedazo de garca, sin aliento\"",
+   "resumen": "En un duelo futbolero dentro del ring, y con la pica clásica por sus pasados en Newell's y Rosario Central, fue Vecchio quien se quedó con la victoria en Párense de Manos IV. Mirá el video de la pelea completa.",
+   "link": "https://www.ole.com.ar/boxeo/brian-sarmiento-boxeo-emiliano-vecchio-mejores-golpes-video-pelea-completa-parense-manos_0_LUZK1Jxkjv.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-19T01:07:21.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.ole.com.ar/images/2026/12/19/xpNBXD2KZ_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "74a05ade693c",
    "titulo": "Panorama auriazul: Central espera por la respuesta de Jorge Almirón",
@@ -2822,39 +2855,6 @@
    "fecha": "2026-12-12T22:30:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.losandes.com.ar/p/02c1879e100fb59f72c7c431457307fb/adjuntos/368/imagenes/100/775/0100775515/1200x675/smart/river-vs-rosario-central.png",
-   "revisada": 2
-  },
-  {
-   "id": "51f1210f620a",
-   "titulo": "VIDEO: Driussi y un errado increíble en el inicio de la final entre River y Rosario Central",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17633444/errado-driussi-final-river-rosario-central-clausura",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T22:28:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "5cbe0e2d69b7",
-   "titulo": "River y Rosario Central ya definen el Torneo Clausura en La Plata",
-   "resumen": "El equipo de Leonardo Ponzio tuvo las oportunidades más claras pero no pudo romper el cero en la primera mitad.",
-   "link": "https://www.ambito.com/deportes/river-y-rosario-central-definen-el-torneo-clausura-hora-formaciones-y-como-ver-la-final-n6355140",
-   "fuente": "Ambito",
-   "fecha": "2026-12-12T22:24:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.ambito.com/p/63a7c4356b2a606f6160bf03f60a4d57/adjuntos/239/imagenes/043/830/0043830991/1200x675/smart/angel-correa-gonzalo-montiel-river.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b0d8b035d1b0",
-   "titulo": "Roja Directa no va más: cómo ver River vs. Rosario Central EN VIVO por Internet",
-   "resumen": "Conocé cómo ver River vs. Rosario Central EN VIVO por Internet sin recurrir a Roja Directa, qué canales lo pasan y cómo comprar el Pack Fútbol por un día.",
-   "link": "https://www.minutouno.com/deportes/roja-directa-no-va-mas-como-ver-river-vs-rosario-central-vivo-internet-n6355268",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-12T22:22:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/907709dddcefdfb4186d9e733b722e97/adjuntos/150/imagenes/043/830/0043830987/1200x675/smart/gemini_generated_image_cmvrykcmvrykcmvr.jpeg",
    "revisada": 2
   }
  ]
