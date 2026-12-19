@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-19T20:35:08.974Z",
+ "actualizado": "2026-12-19T23:24:48.799Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 7
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "ESPN",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -84,19 +84,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 27
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 18
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "b695bf142ef1",
+   "titulo": "Deportivo Madryn venció a Colón y logró el ascenso a la Liga Profesional 2027",
+   "resumen": "El equipo del sur superó 3 a 2 al sabalero y logró el ascenso a la máxima categoría, donde enfrentará a Central y Newell's en 2027",
+   "link": "https://www.lacapital.com.ar/ovacion/deportivo-madryn-vencio-colon-y-logro-el-ascenso-la-liga-profesional-2027-n10298559.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-19T22:42:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/60df45f621bf507e7b4ed6371733c55b/adjuntos/203/imagenes/103/602/0103602537/sabalero__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d6cc5d2940f5",
+   "titulo": "La famosa palomita de Poy: un gol que se grita desde hace 55 años",
+   "resumen": "El 19 de diciembre de 1971 quedó grabado a fuego en la memoria del hincha de Central gracias al tanto de cabeza con el que Aldo Pedro Poy le dio la victoria por 1-0 al Canalla frente a Newell's en las semifinales del Torneo Nacional, que días más tarde el elenco auriazul le ganó la final a San…",
+   "link": "https://elciudadanoweb.com/la-famosa-palomita-de-poy-un-gol-que-se-grita-desde-hace-55-anos/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-19T19:57:30.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/palomita.webp",
+   "revisada": 2
+  },
   {
    "id": "6611629b9c32",
    "titulo": "El adiós definitivo de Marco Ruben: el goleador histórico de Central esta vez sí se retira",
@@ -338,6 +360,17 @@
    "revisada": 2
   },
   {
+   "id": "9a8fa9f90d67",
+   "titulo": "El hincha viral de Rosario Central y Paris Saint-Germain unidos en un curioso posteo en redes",
+   "resumen": "El título de la Copa Intercontinental del PSG generó un curioso meme. La cuenta oficial de Ligue 1 es que armó un posteo con el viral hincha de Rosario Central que gritó bicampeones. En el marco d...",
+   "link": "https://es-us.noticias.yahoo.com/deportes/hincha-viral-rosario-central-paris-135300540.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-18T13:53:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.yimg.com/lo/mysterio/api/36ce9591afb1af415d10a1d6faae20cea52054fdc1518f91c049770ff08801a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F1ef584d65cabbac46fb275de3319b375",
+   "revisada": 2
+  },
+  {
    "id": "132b8c9c01d7",
    "titulo": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
    "resumen": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.",
@@ -470,6 +503,17 @@
    "revisada": 2
   },
   {
+   "id": "ecb179c0034d",
+   "titulo": "Con Rosario Central a la espera, un equipo del exterior viene a la carga por Jorge Almirón",
+   "resumen": "Mientras el Canalla ya le hizo una oferta contractual, al entrenador de San Miguel lo quieren de otro pa�s.",
+   "link": "https://www.cronica.com.ar/depo/actualidad/con-rosario-central-a-la-espera-un-equipo-del-exterior-viene-a-la-carga-por-jorge-almiron/",
+   "fuente": "Crónica",
+   "fecha": "2026-12-17T18:31:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.cronica.com.ar/files/image/1747/1747963/6b242426276fc_600_315!.jpg?s=971819b52df95c663a3cb14f4d82eac1&d=1797707462",
+   "revisada": 2
+  },
+  {
    "id": "a0eca444e04a",
    "titulo": "El jugador que regresa a Central como campeón tras el préstamo por un año",
    "resumen": "Dio la vuelta olímpica en Colombia con la camiseta de Independiente Santa Fe. Puede pelear un puesto en el Canalla o salir cedido nuevamente",
@@ -522,6 +566,17 @@
    "fecha": "2026-12-17T14:16:57.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "60557cbaebfd",
+   "titulo": "Rosario Central renueva el Gigante de Arroyito: recambio de césped, nuevos bancos de suplentes y avances en la tercera bandeja",
+   "resumen": "Aprovechando el receso, el club retiró el campo de juego tras una temporada de 25 partidos como local. La nueva superficie llegará desde Mendoza en camiones refrigerados y también colocarán una escalera mecánica.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/rosario-central-renueva-el-gigante-de-arroyito--recambio-de-cesped--nuevos-bancos-de-suplentes-y-avances-en-la-tercera-bandeja_a6b23d0e60c6f6aa5622f6a8d",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-17T12:21:16.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23d0e60c6f6aa5622f6a8d/facebook?v=b181ea79eb5f034ac641c3423c4de4b9&s=0027429558c11812cd0804faa7e0b1d1",
    "revisada": 2
   },
   {
@@ -742,6 +797,17 @@
    "fecha": "2026-12-15T16:56:29.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/15/7KiRavDdQ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "ad7e37fb4a09",
+   "titulo": "AFA rectificó el gol anulado a Rosario Central en la final del Torneo Clausura ante River Plate: “8 centíme...",
+   "resumen": "La Liga Profesional de Fútbol aclaró por qué fue anulado el gol de Enzo Copetti en la final del Torneo Clausura entre Rosario Central y River Plate.",
+   "link": "https://bolavip.com/ar/futbolargentino/afa-rectifico-el-gol-anulado-a-rosario-central-en-la-final-del-torneo-clausura-ante-river-plate-8-centimetros-adelantado",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-15T16:47:49.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/15131507/central-1200x740.webp",
    "revisada": 2
   },
   {
@@ -977,6 +1043,17 @@
    "revisada": 2
   },
   {
+   "id": "b316c805ef02",
+   "titulo": "Cómo es y cuánto sale la pintura con la que se habría retocado el césped de la final entre Rosario Central y River",
+   "resumen": "",
+   "link": "https://news.agrofy.com.ar/noticia/217199/es-cuanto-sale-pintura-se-habria-retocado-cesped-final-rosario-central-river",
+   "fuente": "Agrofy News",
+   "fecha": "2026-12-14T18:54:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "b7ed81dfb139",
    "titulo": "¡De no creer! AFA confirmó de cuánto fue el fuera de juego de Copetti en la final entre Rosario Central y River",
    "resumen": "",
@@ -1073,6 +1150,17 @@
    "fecha": "2026-12-14T11:38:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797263593442.jpg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
+   "id": "d362a09e7f75",
+   "titulo": "Ángel Di María analizó el año de Rosario Central tras perder la final con River: “La vida por los colores”",
+   "resumen": "Fideo subió un posteo en su cuenta de Instagram, repasó la temporada y palpitó el 2027 con mucha ambición.",
+   "link": "https://bolavip.com/ar/futbolargentino/angel-di-maria-analizo-el-ano-de-rosario-central-tras-perder-la-final-con-river-la-vida-por-los-colores",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-14T11:35:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/10/11182208/Angel-Di-Maria-autor-de-un-gol-de-Rosario-Central-ante-Independiente-Rivadavia-1200x740.webp",
    "revisada": 2
   },
   {
@@ -1351,6 +1439,17 @@
    "revisada": 2
   },
   {
+   "id": "4b13caad2adb",
+   "titulo": "River campeón en La Plata: venció a Rosario Central por penales y se quedó con el Clausura",
+   "resumen": "River se consagró campeón del Torneo Clausura 2026 en La Plata, luego de vencer a Rosario Central por 4-2 en los penales. La final, disputada en el Estadio",
+   "link": "https://vivelaplata.com.ar/river-campeon-en-la-plata-vencio-a-rosario-central-por-penales-y-se-quedo-con-el-clausura/",
+   "fuente": "Vive La Plata",
+   "fecha": "2026-12-13T16:51:17.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://i0.wp.com/vivelaplata.com.ar/wp-content/uploads/2026/12/6ef2aad5-e5f9-4e16-9c6e-dcc226037112.png",
+   "revisada": 2
+  },
+  {
    "id": "b3091f9145d9",
    "titulo": "Qué le dijo Thiago Almada a Nicolás Otamendi sobre la definición del título para River",
    "resumen": "El volante millonario reveló una charla con el defensor acerca de su último penal ante Rosario Central",
@@ -1549,6 +1648,17 @@
    "revisada": 2
   },
   {
+   "id": "702cf4fade6f",
+   "titulo": "River venció a Rosario Central por penales y es el campeón del Torneo Clausura",
+   "resumen": "",
+   "link": "https://www.republicadecorrientes.com/77286-river-vencio-a-rosario-central-por-penales-y-es-el-campeon-del-torneo-clausura",
+   "fuente": "República de Corrientes",
+   "fecha": "2026-12-13T10:57:34.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "e7a35c097833",
    "titulo": "Lo que no se vio de la victoria de River ante Central en la final del Clausura: el regreso de una cábala y el pedido en las tribunas",
    "resumen": "El Millonario se impuso desde los doce pasos ante el Canalla, se proclamó campeón del fútbol argentino y se aseguró un lugar en la Copa Libertadores 2027",
@@ -1700,6 +1810,17 @@
    "fecha": "2026-12-13T03:23:59.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.infobae.com/resizer/v2/6UK46N3HCJFCNB4J56SQ6MXL4U.jpg?auth=181d108da27515518f9a0677f9534f215898e44502a23c9e07a61fc51bfa5fbf&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "335de5f340eb",
+   "titulo": "River le ganó por penales a Rosario Central y se consagró campeón del Torneo Clausura",
+   "resumen": "No se sacaron ventajas en el tiempo reglamentario (ni el alargue) y hubo un gol por bando anulado a instancias del VAR. En la definición, los de Ponzio se impusieron por 4 a 2.",
+   "link": "https://www.cadena3.com/noticia/la-cadena-del-gol/river-le-gano-por-penales-a-rosario-central-y-se-consagro-campeon-del-torneo-clausura_621143",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-13T03:22:47.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://images-tools.cadena3.com/tools/r/847f6ce0-88be-4195-ae5b-6c2d90e7b658.jpg?width=1200&height=740",
    "revisada": 2
   },
   {
@@ -2143,6 +2264,17 @@
    "revisada": 2
   },
   {
+   "id": "3273c81d1ff2",
+   "titulo": "Rafael Santos Borré se coronó campeón con River: Jaminton Campaz erró penalti para Rosario Central",
+   "resumen": "Con este título, el Millonario ingresó de manera directa a la Copa Libertadores 2027.",
+   "link": "https://www.semana.com/deportes/articulo/rafael-santos-borre-se-corono-campeon-con-river-jaminton-campaz-erro-penalti-para-rosario-central/202653/",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-13T01:28:09.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.semana.com/resizer/v2/RSONNAAPNFGAZLZV6XK4Z7KD2E.jpg?auth=a437f49631d66018a489f9b096d3e3abfe1d6c763c8ab5cc60cd9805e57b0928&smart=true&quality=75&width=1280&height=720",
+   "revisada": 2
+  },
+  {
    "id": "bff020f77529",
    "titulo": "El golazo que le anularon a Thiago Almada en la final River-Rosario Central con el fuera de juego semiautomático",
    "resumen": "El futbolista del Millonario había anotado desde afuera del área, pero el tanto no tuvo validez por un fino offside",
@@ -2242,6 +2374,17 @@
    "revisada": 2
   },
   {
+   "id": "7a37f0c4b638",
+   "titulo": "River Plate tocó el cielo en los penales: venció a Rosario Central y se quedó con el Torneo Clausura 2026",
+   "resumen": "Los &lsquo;Millonarios&rsquo; vencieron 4-2 a Rosario Central desde los doce pasos, tras igualar 0-0 en 120 minutos, y asegur&oacute; su clasificaci&oacute;n a la Copa Libertadores 2027.",
+   "link": "https://rpp.pe/futbol/futbol-mundial/rosario-central-vs-river-plate-en-vivo-a-que-hora-y-donde-ver-en-directo-final-final-torneo-clausura-lpf-a-via-l1-espn-disney-partidos-de-hoy-noticia-1722367",
+   "fuente": "RPP Noticias",
+   "fecha": "2026-12-13T01:13:58.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://f.rpp-noticias.io/2026/12/12/440844_1938883.jpg?width=860&quality=80",
+   "revisada": 2
+  },
+  {
    "id": "73cd7cda9bfe",
    "titulo": "VIDEO | La definición por penales: River campeón tras vencer a Rosario Central en La Plata",
    "resumen": "River se consagró campeón del Torneo Clausura de fútbol, al vencer a Rosario Central por 4-2 durante la definción por penales, tras haber igualado 0-0 durante el tiempo reglamentario y el alargue, en el partido jugado esta noche en el estadio Unico-Diego Maradona de esta ciudad.Thiago Almada anotó e",
@@ -2261,6 +2404,17 @@
    "fecha": "2026-12-13T01:09:00.000Z",
    "etiqueta": "liga",
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "98067cafcc58",
+   "titulo": "No se le dio a Vicente Pizarro: River vence a Rosario Central en penales y es el campeón del Clausura argentino",
+   "resumen": "Tras un empate sin goles en 120 minutos, los Millonarios superaron a los Canallas en la definición desde los 12 pasos (4-2), para lograr el título local y clasificar a la Libertadores 2027. En la espantosa cancha del Estadio Único de La Plata, el seleccionado chileno cumplió una buena labor.",
+   "link": "https://www.latercera.com/el-deportivo/noticia/no-se-le-dio-a-vicente-pizarro-river-vence-a-rosario-central-en-penales-y-es-el-campeon-del-clausura-argentino/",
+   "fuente": "La Tercera",
+   "fecha": "2026-12-13T01:07:22.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.latercera.com/resizer/v2/HC5OTKXWGVB6LAA35EFE7HFYZY.jpg?auth=17615a40caf2dc87b4b1100f800d4432d8341241efb310859e417072fbb61a01&height=630&width=1200&focal=1076%2C692",
    "revisada": 2
   },
   {
@@ -2371,6 +2525,17 @@
    "fecha": "2026-12-13T01:02:00.000Z",
    "etiqueta": "liga",
    "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "026d1b8202e7",
+   "titulo": "ESPN Premium ha transmitido River Plate 0 (4) - (2) 0 Rosario Central por final del Clausura 2026",
+   "resumen": "Transmisión oficial vía ESPN Premium EN VIVO ONLINE para mirar el partido River Plate vs. Rosario Central hoy por la final del Torneo Clausura de la Liga Profesional en el Estadio Único Diego Armando Maradona - Tricampeones del Mundo de La Plata.",
+   "link": "https://elcomercio.pe/mag/usa/en-vivo-us/espn-premium-en-vivo-por-internet-transmision-ahora-final-river-plate-vs-rosario-central-por-futbol-libre-tv-y-flow-online-disney-plus-nnda-nnrt-noticia/",
+   "fuente": "El Comercio Perú",
+   "fecha": "2026-12-13T01:01:55.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://elcomercio.pe/resizer/v2/FV5N34FAKNA2PLT3PH67OIA2MQ.jpg?auth=e2328d3bf0a1e431070d94b44b39aa91369648904dcf189512819dd6ca81a25f&width=980&height=528&quality=75&smart=true",
    "revisada": 2
   },
   {
@@ -2690,171 +2855,6 @@
    "fecha": "2026-12-12T23:55:59.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/1d61621528cccd6c38b7b129b691edfa/adjuntos/203/imagenes/103/589/0103589308/1200x675/smart/image-5.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "dd06535c1df0",
-   "titulo": "La lupa sobre el gol anulado a Rosario Central ante River en la final del Clausura",
-   "resumen": "Enzo Copetti había marcado para el Canalla, pero la conquista fue invalidada tras la revisión tecnológica. La jugada generó repercusiones en la final ante River.",
-   "link": "https://442.perfil.com/noticias/futbol/la-lupa-sobre-el-gol-anulado-a-rosario-central-ante-river-en-la-final-del-clausura.phtml",
-   "fuente": "Perfil",
-   "fecha": "2026-12-12T23:47:55.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://fotos.perfil.com/2026/12/12/trim/1140/641/polemica-river-vs-central-2375456.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9d84644ad7a5",
-   "titulo": "Polémica en la final del Clausura: por qué anularon el gol de Rosario Central ante River",
-   "resumen": "Enzo Copetti había marcado el 1-0 en La Plata, pero el árbitro del partido retrocedió en la decisión tras la revisión de la jugada con asistencia de video.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/12/el-var-le-anulo-un-gol-a-rosario-central-ante-river-y-desato-la-polemica-en-la-final-del-torneo-clausura/",
-   "fuente": "TN",
-   "fecha": "2026-12-12T23:47:11.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-14-a69379ae10af1797118561326.png%3F823569?auth=382118c096a81b513daf5e44d6aaa1cae2b70253a6e402e8e27e69e3b270cc50&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "ad72502f846a",
-   "titulo": "La formación titular de River Plate vs. Rosario Central para la final del Clausura",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17613894/formacion-river-vs-rosario-central-final-torneo-clausura-2026",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T23:47:02.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "67a932b0cd34",
-   "titulo": "El cabezazo de Lautaro Rivero para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-cabezazo-de-lautaro-rivero-para-river-contra-rosario-central-id1011232.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:45:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011232/el-cabezazo-de-lautaro-rivero-para-river-contra-rosario-central_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "30f06ddfacbe",
-   "titulo": "El gol de Enzo Copetti para Rosario Central contra River que fue anulado por el VAR",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-gol-de-enzo-copetti-para-rosario-central-contra-river-que-fue-anulado-por-el-var-id1011235.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:45:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011235/el-gol-de-enzo-copetti-para-rosario-central-contra-river-1-0_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "8ec7eb06b44c",
-   "titulo": "El VAR semiautomático debutó en la final del torneo Clausura ente River y Rosario Central",
-   "resumen": "El VAR semiautom&aacute;tico debut&oacute; en la final del torneo Clausura ente River y Rosario Central",
-   "link": "https://www.tycsports.com/video/river-plate/el-var-semiautomatico-debuto-en-la-final-del-torneo-clausura-ente-river-y-rosario-central-id1011233.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:45:44.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011233/el-var-semiautomatico-debuto-en-la-final-del-torneo-clausura-ente-river-y-rosario-central-1_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "469fb258ed8a",
-   "titulo": "Falcón Pérez anuncia la decisión desde el VAR de anular el gol de Enzo Copetti para Rosario Central contra River",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/falcon-perez-anuncia-la-decision-desde-el-var-de-anular-el-gol-de-enzo-copetti-para-rosario-central-contra-river-id1011236.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-12T23:45:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011236/falcon-perez-anuncia-la-decision-desde-el-var-de-anular-el-gol-de-enzo-copetti-para-rosario-central-contra-river-1_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c861bd3659ad",
-   "titulo": "Las polémicas en Central-River: los goles anulados a Copetti y Almada en la final",
-   "resumen": "Los dos gritos fueron invalidados tras revisiones del VAR que determinaron que hubo posiciones adelantadas en ambas jugadas",
-   "link": "https://www.rosario3.com/deportes/la-gran-polemica-en-central-river-le-anularon-un-gol-a-copetti-por-un-supuesto-roce-previo-en-ovando-20261212-0025.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-12T23:41:43.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797118475769/sites/rosario3/img/2026/12/12/polemica_ovando.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6bd619a76a97",
-   "titulo": "La gran polémica de la final: gol anulado a Enzo Copetti por un offside discutible de Ignacio Ovando",
-   "resumen": "El delantero canalla ya había reclamado un penal unos segundos antes y enseguida marcó de cabeza, pero el VAR vio una posición adelantada milimétrica",
-   "link": "https://www.lacapital.com.ar/ovacion/la-gran-polemica-la-final-gol-anulado-enzo-copetti-un-offside-discutible-ignacio-ovando-n10297251.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-12T23:36:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/ed888e8f06a8cd5ab21b5fc82116fb57/adjuntos/203/imagenes/103/589/0103589306/1200x675/smart/image-4.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "83587774ac7a",
-   "titulo": "Del festejo de gol por la gente de Rosario Central... al festejo de la gente de River por la anulación del gol",
-   "resumen": "",
-   "link": "https://www.ole.com.ar/rosario-central/festejo-gol-gente-rosario-central-festejo-gente-river-anulacion-gol_3_WOeWLTkDZl.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T23:32:38.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "0414dd434cd7",
-   "titulo": "El gol que le anularon a Central",
-   "resumen": "<p>Video: ESPN</p>",
-   "link": "https://www.ole.com.ar/rosario-central/gol-anularon-central_3_8nG1Bhk7cq.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T23:27:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.jwplayer.com/v2/media/JSzEfkDi/poster.jpg?width=1920",
-   "revisada": 2
-  },
-  {
-   "id": "d405f12f35ad",
-   "titulo": "¿Fue offside? El VAR intervino y anuló el gol de Copetti en Rosario Central vs. River",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17633790/video-gol-anulado-copetti-var-ovando-rosario-central-vs-river-en-vivo-final-torneo-clausura-2026",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-12T23:27:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "bd5a6aaada70",
-   "titulo": "¿Qué pasó en el gol anulado de Rosario Central en la final del Clausura?",
-   "resumen": "Copetti hizo el 1-0, pero un casi imperceptible desvío previo en Ovando lo dejó en posición adelantada. El VAR se tomó seis minutos y lo anuló gracias al offside semiautomático.",
-   "link": "https://www.ole.com.ar/futbol-primera/paso-gol-anulado-rosario-central-copetti-final-clausura-river_0_BqsLIv2Gel.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-12T23:26:56.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/f0IMO_9oe_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ec445eee3b29",
-   "titulo": "Rosario Central iguala sin goles ante River en una final de alta intensidad",
-   "resumen": "Después de un partido disputadísimo en el que el VAR anuló un gol por lado, en la tanda de remates desde los doce pasos el Millonario se impuso al Canalla por 4 a 2.",
-   "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-iguala-sin-goles-la-final-ante-river-el-var-le-anulo-un-gol-a-copetti_621552",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-12T23:25:28.000Z",
-   "etiqueta": null,
-   "imagen": "https://images-tools.cadena3.com/tools/r/a1fb3052-0c83-4d2b-bd67-6506452a969e.jpg?width=1200&height=740",
-   "revisada": 2
-  },
-  {
-   "id": "ac39a5e243ff",
-   "titulo": "Rosario Central iguala sin goles la final ante River: el VAR le anuló un gol a Copetti",
-   "resumen": "Después de un partido disputadísimo en el que el VAR anuló un gol por lado, en la tanda de remates desde los doce pasos el Millonario se impuso al Canalla por 4 a 2.",
-   "link": "https://www.cadena3.com/noticia/estadio-3/rosario-central-iguala-sin-goles-la-final-ante-river-el-var-le-anulo-un-gol-a-copetti_621552",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-12T23:25:28.000Z",
-   "etiqueta": null,
-   "imagen": "https://images-tools.cadena3.com/tools/r/a1fb3052-0c83-4d2b-bd67-6506452a969e.jpg?width=1200&height=740",
    "revisada": 2
   }
  ]
