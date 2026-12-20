@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-20T02:01:27.839Z",
+ "actualizado": "2026-12-20T07:45:29.985Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,31 +78,31 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 19
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 16
+   "cantidad": 15
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
@@ -126,6 +126,17 @@
    "fecha": "2026-12-20T00:45:30.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/18/1012184/asi-fue-la-victoria-de-rosario-central-ante-estudiantes_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "aecde8201a4e",
+   "titulo": "Volvió el famoso River: una exhibición de fútbol ante Belgrano para quedarse con el Trofeo de Campeones y dar dos vueltas olímpicas en siete días",
+   "resumen": "Fue 4-0 con goles de Driussi, Almada, Montiel y Correa. Venía de vencer a Central y adueñarse del Torneo Clausura. Se clasificó para la Supercopa Argentina y a la Supercopa Internacional, donde se cruzará con Boca.",
+   "link": "https://www.clarin.com/deportes/river-vs-belgrano-trofeo-campeones-vivo-formaciones-horario-ver-vivo_0_TfWcmvFhwh.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-20T00:30:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.clarin.com/img/2026/12/20/qYKXD_a5l_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -657,6 +668,17 @@
    "revisada": 2
   },
   {
+   "id": "15d1af781d30",
+   "titulo": "Rosario Central busca asegurar la continuidad de Almirón",
+   "resumen": "",
+   "link": "https://paloygol.com.ar/contenido/20966/rosario-central-busca-asegurar-la-continuidad-de-almiron",
+   "fuente": "PaloyGol.com.ar",
+   "fecha": "2026-12-17T13:15:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "60557cbaebfd",
    "titulo": "Rosario Central renueva el Gigante de Arroyito: recambio de césped, nuevos bancos de suplentes y avances en la tercera bandeja",
    "resumen": "Aprovechando el receso, el club retiró el campo de juego tras una temporada de 25 partidos como local. La nueva superficie llegará desde Mendoza en camiones refrigerados y también colocarán una escalera mecánica.",
@@ -800,6 +822,17 @@
    "revisada": 2
   },
   {
+   "id": "cb5beca6744e",
+   "titulo": "El Tati Buljubasich volvió a Rosario Central como director deportivo",
+   "resumen": "Presentado por Gonzalo Belloso y Carolina Cristinziano, asume el cargo canalla tras 16 años en Universidad Católica y una vida marcada por pruebas extremas.El nuevo Director Deportivo de Rosario Cen.....",
+   "link": "https://es-us.noticias.yahoo.com/deportes/cri%C3%B3-padres-sali%C3%B3-campe%C3%B3n-river-025000188.html",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-16T02:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://s.yimg.com/lo/mysterio/api/f677294e2c8f783ce9495b8d41a3447beb3512a061e767c3d45f304fd1d15a27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ftodofutbol_cl_905%2F7be7c34364b091eb41a29db8d3caff0d.png",
+   "revisada": 2
+  },
+  {
    "id": "a963b9ea86e2",
    "titulo": "Almirón recibió una oferta de renovación de Rosario Central para 2027 y pidió tiempo",
    "resumen": "El entrenador debe responder en los próximos días a la propuesta, mientras su contrato vence el 31 de diciembre y Central prepara el plantel para 2027.",
@@ -819,6 +852,17 @@
    "fecha": "2026-12-15T22:30:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.ambito.com/p/9b99612fadd16ee1eb966e52f946cfc0/adjuntos/239/imagenes/043/831/0043831953/1200x675/smart/gol-anulado-copetti-vs-river-var.webp",
+   "revisada": 2
+  },
+  {
+   "id": "998fc5a9f6c5",
+   "titulo": "La Liga Profesional corrigió la distancia del offside de Copetti en la final entre Rosario Central y River",
+   "resumen": "La entidad reconoció que hubo un error de tipeo en el informe del VAR y aclaró que el delantero estaba 80 milímetros adelantado, es decir, ocho centímetros y no ocho milímetros. La jugada había generado polémica tras la anulación de un gol del Canalla en la final del Torneo Clausura.",
+   "link": "https://www.rosarionuestro.com/la-liga-profesional-corrigio-la-distancia-del-offside-de-copetti-en-la-final-entre-rosario-central-y-river",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-12-15T21:38:49.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdnartic.ar/Z1HaW6WJJQ2mWE3_hAHy6pEbIvo=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/12/copetti_offside.webp",
    "revisada": 2
   },
   {
@@ -995,6 +1039,17 @@
    "fecha": "2026-12-15T13:25:35.000Z",
    "etiqueta": null,
    "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/6bc43881-9bd9-44b2-8a20-9675c118adf4.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "090f5afa5b0a",
+   "titulo": "Alineaciones Rosario Central vs Barracas Central, Liga Profesional Argentina 2026",
+   "resumen": "Consulta las alineaciones confirmadas del partido entre Rosario Central vs Barracas Central de Liga Profesional Argentina 2026 que tiene lugar hoy a las 21:00",
+   "link": "https://as.com/resultados/futbol/argentina/2026/directo/cuartos_a_1_6b03d0a8f238f36/alineaciones/",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-15T12:57:19.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://static.prisa.com/aside/resizer/resize/img/sports/football/lives/4278_4794.png?width=675&height=675",
    "revisada": 2
   },
   {
@@ -1626,6 +1681,28 @@
    "revisada": 2
   },
   {
+   "id": "ff9ceb4f9acf",
+   "titulo": "Un astrólogo apostó por Rosario Central en la final contra River y terminó en el centro de las cargadas",
+   "resumen": "Juan Cruz Sirius había dado una leve ventaja al Canalla, pero River se quedó con el título y el astrólogo fue blanco de cargadas en las redes sociales.",
+   "link": "https://www.minutouno.com/deportes/un-astrologo-aposto-rosario-central-la-final-contra-river-y-termino-el-centro-las-cargadas-n6355381",
+   "fuente": "MinutoUno",
+   "fecha": "2026-12-13T18:07:36.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/ee991ce7e6a53900c915884856d97663/adjuntos/150/imagenes/043/819/0043819096/river-central.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "859d1418d75b",
+   "titulo": "River le ganó a Rosario Central y es el nuevo campeón del Torneo Clausura",
+   "resumen": "",
+   "link": "https://mediosrioja.com.ar/river-le-gano-a-rosario-central-y-es-el-nuevo-campeon-del-torneo-clausura/",
+   "fuente": "Medios Rioja",
+   "fecha": "2026-12-13T17:09:45.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "4b13caad2adb",
    "titulo": "River campeón en La Plata: venció a Rosario Central por penales y se quedó con el Clausura",
    "resumen": "River se consagró campeón del Torneo Clausura 2026 en La Plata, luego de vencer a Rosario Central por 4-2 en los penales. La final, disputada en el Estadio",
@@ -1659,6 +1736,17 @@
    "revisada": 2
   },
   {
+   "id": "2cd61eaded1d",
+   "titulo": "River le ganó a Rosario Central por penales y se consagró campeón del Torneo Clausura",
+   "resumen": "",
+   "link": "https://www.libertaddigital.com.ar/66767-river-le-gano-a-rosario-central-por-penales-y-se-consagro-campeon-del-torneo-clausura",
+   "fuente": "www.libertaddigital.com.ar",
+   "fecha": "2026-12-13T16:05:06.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "1112df33485b",
    "titulo": "River venció a Rosario Central por penales y se consagró campeón del Torneo Clausura",
    "resumen": "El Debate Pregón te brinda noticias e información fehaciente, las 24 hs. del día, de Gualeguay, la región y el país.",
@@ -1689,6 +1777,28 @@
    "fecha": "2026-12-13T15:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://lh3.googleusercontent.com/d/1U0HfLhRJFkbWpWbsETi9fvsz9nubF73p",
+   "revisada": 2
+  },
+  {
+   "id": "4bf2fa183ee7",
+   "titulo": "Las sequías que rompió River con su consagración ante Rosario Central",
+   "resumen": "Las sequías que rompió River con su consagración ante Rosario Central",
+   "link": "https://www.radiogol.com.ar/futbol/las-sequias-que-rompio-river-con-su-consagracion-ante-rosario-central-238803/",
+   "fuente": "Radio Gol",
+   "fecha": "2026-12-13T14:39:24.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/asi-levanto-river-el-trofeo-despues-de-ganar-el-torneo-clausura-1_862x485.webp",
+   "revisada": 2
+  },
+  {
+   "id": "99e55c24ada4",
+   "titulo": "Rosario Central y una racha que parece no tener fin: nunca le ganó una final a River ni a Boca",
+   "resumen": "El Canalla cayó por penales en la definición del Torneo Clausura y profundizó una estadística negativa que arrastra desde hace más de un siglo.",
+   "link": "https://www.diariopanorama.com/noticia/576109/rosario-central-racha-parece-no-tener-fin-nunca-le-gano-final-river-ni-boca",
+   "fuente": "Diario Panorama",
+   "fecha": "2026-12-13T14:26:20.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/13/rosario-central-576109-112629.jpg",
    "revisada": 2
   },
   {
@@ -1736,6 +1846,17 @@
    "revisada": 2
   },
   {
+   "id": "ff5bee26a316",
+   "titulo": "River Plate derrota en penales a Rosario Central y es campeón del Torneo Clausura de Argentina",
+   "resumen": "El Millonario sumó su primera conquista del año de la mano de Leonardo Ponzio como entrenador y con el portero juvenil Santiago Beltrán como gran figura.",
+   "link": "https://www.eluniverso.com/deportes/futbol/river-plate-derrota-en-penales-a-rosario-central-y-es-campeon-del-torneo-clausura-de-argentina-nota/",
+   "fuente": "El Universo",
+   "fecha": "2026-12-13T13:27:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.eluniverso.com/resizer/v2/HEFVE6F6CZDAPBAXRU7SBNV2IM.jpg?auth=1b58b9b6563afc610fa93949a9fe4c24611f41f1b0d499a0cf810140e43861a5&width=1005&height=670&quality=75&smart=true",
+   "revisada": 2
+  },
+  {
    "id": "1a7ceb0683b3",
    "titulo": "River campeón del Torneo Clausura 2026: venció a Rosario Central por penales y Leonardo Ponzio seguirá como DT",
    "resumen": "El Millonario se impuso 4-2 en la definición desde los doce pasos, después de igualar sin goles durante los 120 minutos de la final disputada en La Plata. El entrenador, que había asumido de manera interina, confirmó su continuidad para 2027 tras la consagración.",
@@ -1755,6 +1876,17 @@
    "fecha": "2026-12-13T13:03:49.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.infobae.com/resizer/v2/IIAHWRCAJVGMHJMLGO6ALOXJZA.jpg?auth=d0d40741955f19a9323dd54031884b9b1bba2b56ad571e1459c3a5a919395c62&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "76c9c843f098",
+   "titulo": "River campeón del Clausura 2026: venció a Rosario Central por penales y volvió a festejar",
+   "resumen": "El Millonario se impuso por 4 a 2 en la definición desde los doce pasos, tras igualar sin goles durante los 120 minutos. Santiago Beltrán fue la gran figura de la final y Thiago Almada convirtió el penal decisivo.",
+   "link": "https://www.stopenlinea.com.ar/noticias/2026/12/13/103129-river-campeon-del-clausura-2026-vencio-a-rosario-central-por-penales-y-volvio-a-festejar",
+   "fuente": "Stop en línea",
+   "fecha": "2026-12-13T12:39:39.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://cdn3.stopenlinea.com.ar/s3i233/2026/12/stopenlinea/images/02/90/10/2901029_ea6dc955643c5af5d94128865ef9cf80325d7dbceacce9431b328585eab8971c/lg.webp?_v=v3-39",
    "revisada": 2
   },
   {
@@ -1964,380 +2096,6 @@
    "fecha": "2026-12-13T09:15:00.000Z",
    "etiqueta": "liga",
    "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "99e55c24ada4",
-   "titulo": "Rosario Central y una racha que parece no tener fin: nunca le ganó una final a River ni a Boca",
-   "resumen": "El Canalla cayó por penales en la definición del Torneo Clausura y profundizó una estadística negativa que arrastra desde hace más de un siglo.",
-   "link": "https://www.diariopanorama.com/noticia/576109/rosario-central-racha-parece-no-tener-fin-nunca-le-gano-final-river-ni-boca",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-12-13T06:27:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/13/rosario-central-576109-112629.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "44b6849a25c4",
-   "titulo": "Nicolás Otamendi no saludó a Chiqui Tapia en la premiación de River y Di María esquivó a Stefano Di Carlo",
-   "resumen": "El capitán millonario se mostró frío con el presidente de la AFA durante la entrega de medallas en La Plata; el líder de Rosario Central evitó al titular de la institución de Núñez",
-   "link": "https://www.lanacion.com.ar/deportes/nicolas-otamendi-no-saludo-a-chiqui-tapia-en-la-premiacion-de-river-y-el-dirigente-recibio-silbidos-nid13122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-13T06:02:59.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/chiqui-tapia-y-nicolas-otamendi-protagonizaron-un-75BA3NSREVCERDEVDVTWZ7TSBQ.jpg?auth=e5354663f96ba07648562b7c4c6c0e627b71652eeaa76dee37edc02de7bcb930&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "b9519c7c662f",
-   "titulo": "El VAR salvó a River y a Central: los goles anulados en la final del Clausura",
-   "resumen": "Copetti y Almada habían anotado en el Único de La Plata pero la tecnología detectó dos offsides previos.",
-   "link": "https://www.elgrafico.com.ar/articulo/primera-division/104472/el-var-salvo-a-river-y-a-central-los-goles-anulados-en-la-final-del-clausura",
-   "fuente": "El Gráfico",
-   "fecha": "2026-12-13T05:42:57.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/f1/90/f190786d2790e52fec7a68e96dc23d106f300213.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "2cd61eaded1d",
-   "titulo": "River le ganó a Rosario Central por penales y se consagró campeón del Torneo Clausura 2026",
-   "resumen": "River venció 4-2 a Rosario Central por penales tras empatar 0-0 y se consagró campeón del Torneo Clausura 2026. Beltrán fue la figura.",
-   "link": "https://www.cfin.com.ar/futbol/river-campeon-torneo-clausura-2026-rosario-central/",
-   "fuente": "CFIN Noticias",
-   "fecha": "2026-12-13T05:14:10.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.cfin.com.ar/wp-content/uploads/2026/12/rivercampeon-2026.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9e043fc31007",
-   "titulo": "River Plate derrota por penales a Rosario Central y es campeón del Clausura argentino",
-   "resumen": "",
-   "link": "https://apnews.com/article/argentina-torneo-final-river-plate-rosario-central-33020e6d7363bf5c1b0f5d4faf6722bd",
-   "fuente": "AP News",
-   "fecha": "2026-12-13T05:01:00.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "ab8ebce3d244",
-   "titulo": "La reacción de Ángel Correa al título de River ante Rosario Central",
-   "resumen": "Angelito, reconocido hincha del Canalla, vivi&oacute; una final especial en la consagraci&oacute;n del Millonario en el torneo Clausura.",
-   "link": "https://www.tycsports.com/river-plate/reaccion-angel-correa-titulo-river-ante-rosario-central-id775157.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T04:08:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011295/penales-correa_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "52d540c0a80c",
-   "titulo": "River campeón: con argumentos, ganó el título que más deseaba y necesitaba",
-   "resumen": "Venció en la final a Rosario Central 4-2 por penales luego de empatar 0-0 en los más de 120 minutos y se consagró en el Torneo Clausura; jugará la Copa Libertadores 2027",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-con-argumentos-gano-el-titulo-que-mas-deseaba-y-necesitaba-nid12122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-13T04:00:27.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/nicolas-otamendi-levanta-la-copa-del-clausura-DVT52VW6VBBEVFERGO7FVPU6UQ.JPG?auth=5ebf1b82265c164e23ec538b9cfe34cb309b51579075ec8bf6f6244f7b39d027&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "16dbd6c01832",
-   "titulo": "Los memes tras el título de River: desde Beltrán superhéroe a las miles de cargadas a Chiqui Tapia por el estado del campo de juego",
-   "resumen": "El arquero de River fue el centro de atención en las redes, tras ser la gran figura de la final al atajar dos de los penales frente a Central. Los máximos cañones apuntaron al Presidente de AFA y a la \"desorganización\" que tuvo la final del torneo Clausura en La Plata",
-   "link": "https://www.clarin.com/deportes/memes-titulo-river-beltran-superheroe-miles-cargadas-chiqui-tapia-estado-campo-juego_0_1oJUuM2mu5.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-13T03:58:06.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/images/2026/12/13/nNYHlmbvp_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e47f8b553a07",
-   "titulo": "15 fotos del festejo de los hinchas de River Plate en el Obelisco tras la obtención del Torneo Clausura",
-   "resumen": "Un grupo de simpatizantes se acercó al centro porteño para celebrar el título que consiguió el Millonario ante Rosario Central",
-   "link": "https://www.infobae.com/deportes/2026/12/13/15-fotos-del-festejo-de-los-hinchas-de-river-plate-en-el-obelisco-tras-la-obtencion-del-torneo-clausura/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T03:54:13.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/4BFSS67J2FGXLPJWHCMHZM3S3M.jpg?auth=1d25d079adc10f58efe7885894b5e13e425a30a75f92cbbaa3822d4064ff2dae&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "68c7dcd20efd",
-   "titulo": "El penal convertido de Ángel Correa para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-penal-convertido-de-angel-correa-para-river-contra-rosario-central-id1011292.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T03:38:46.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011292/el-penal-convertido-de-angel-correa-para-river-contra-rosario-central_416x234.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c33505e1c676",
-   "titulo": "Los mejores memes de la final del Torneo Clausura que River le ganó a Rosario Central con Ponzio y Beltrán en el foco",
-   "resumen": "Los usuarios reaccionaron en las redes sociales tras la consagración del Millonario en los penales",
-   "link": "https://www.infobae.com/deportes/2026/12/13/los-mejores-memes-de-la-final-del-torneo-clausura-que-river-le-gano-a-rosario-central-con-ponzio-y-beltran-en-el-foco/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T03:23:59.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/6UK46N3HCJFCNB4J56SQ6MXL4U.jpg?auth=181d108da27515518f9a0677f9534f215898e44502a23c9e07a61fc51bfa5fbf&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "335de5f340eb",
-   "titulo": "River le ganó por penales a Rosario Central y se consagró campeón del Torneo Clausura",
-   "resumen": "No se sacaron ventajas en el tiempo reglamentario (ni el alargue) y hubo un gol por bando anulado a instancias del VAR. En la definición, los de Ponzio se impusieron por 4 a 2.",
-   "link": "https://www.cadena3.com/noticia/la-cadena-del-gol/river-le-gano-por-penales-a-rosario-central-y-se-consagro-campeon-del-torneo-clausura_621143",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-13T03:22:47.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://images-tools.cadena3.com/tools/r/847f6ce0-88be-4195-ae5b-6c2d90e7b658.jpg?width=1200&height=740",
-   "revisada": 2
-  },
-  {
-   "id": "cda779b83cd0",
-   "titulo": "Un campeón que elevó su vara al final y acompaña a Central en la Copa Libertadores",
-   "resumen": "Leonardo Ponzio tomó el mando de River luego del mal paso de Coudet y su interinato finalizó con el título y la continuidad",
-   "link": "https://www.lacapital.com.ar/ovacion/un-campeon-que-elevo-su-vara-al-final-y-acompana-central-la-copa-libertadores-n10297269.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-13T03:09:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://media.lacapital.com.ar/p/a4eb301abd4b148c703c3ce582991636/adjuntos/203/imagenes/103/589/0103589496/1200x675/smart/image-10.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a4557bca3a4f",
-   "titulo": "Ángel Di María y un gesto que empañó la gran final que jugó Central: evitó saludar al presidente de River en la premiación",
-   "resumen": "Fideo fue uno de los más claros en el Canalla y vivió un duelo especial con Otamendi. Aguantó hasta donde pudo y antes del alargue tuvo que pedir el cambio, extenuado. Tras recibir su medalla de subcampeón se abrazó con Tapia pero evitó a Di Carlo.",
-   "link": "https://www.clarin.com/deportes/angel-di-maria-gesto-empano-gran-final-jugo-central-evito-saludar-presidente-river-premiacion_0_hdsy0eUqY2.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-13T03:06:18.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/images/2026/12/13/igOP9l5iJ_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4ea6fcd2b576",
-   "titulo": "🏆 River Plate derrotó a Rosario Central en penales y levantó el título argentino",
-   "resumen": "",
-   "link": "https://www.facebook.com/diario.expreso/posts/river-plate-derrot%C3%B3-a-rosario-central-en-penales-y-levant%C3%B3-el-t%C3%ADtulo-argentino/1618488270308778/",
-   "fuente": "Facebook",
-   "fecha": "2026-12-13T02:59:03.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "209a8b02d2f2",
-   "titulo": "Correa y su final aparte: festejo medido y saludo a los jugadores de Rosario Central",
-   "resumen": "Ángel jugó los 120 minutos reglamentarios contra el club de sus amores y pateó el primer penal de la tanda definitoria. Con un gran respeto, el delantero tocó la cima del fútbol argentino.",
-   "link": "https://www.ole.com.ar/futbol-primera/correa-angel-river-rosario-central-final-torneo-clausura_0_QoBEdHAXPT.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:56:16.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/V7Vgju6tY_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "da3fdceefd6a",
-   "titulo": "La salvada de Giovanni González para evitar el gol de Rosario Central contra River",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-id1011284.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T02:40:26.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011284/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-1_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "5ad5ee6c8b98",
-   "titulo": "El 1x1 de River campeón del Clausura: la revancha de Beltrán, la jerarquía de Otamendi y apenas dos puntos bajos",
-   "resumen": "Con buenos rendimientos, el equipo de Ponzio tuvo picos altos en la final. Fue mejor que Rosario Central, pero precisó de los penales para festejar. Allí se lució el arquero, que atajó dos remates y terminó siendo la gran figura.",
-   "link": "https://www.clarin.com/deportes/1x1-river-campeon-clausura-revancha-beltran-jerarquia-otamendi-apenas-puntos-bajos_0_dX8WhaT6XU.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-13T02:37:37.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/images/2026/12/13/fnh_Uogd__2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d4f345179bde",
-   "titulo": "Espíndola, la figura de 18 años: los elogios de Ponzio y Almada y \"hace un año miraba los partidos desde casa\"",
-   "resumen": "Con apenas cinco partidos en la Primera de River, el volante central fue determinante en el sprint final de los playoffs que valió un título. \"Todavía no caigo\", dijo el pibe.",
-   "link": "https://www.ole.com.ar/futbol-primera/santiago-espindola-18-anos-almada-ponzio-river_0_1h9VWTewmp.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:37:25.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/a5IeXx4P5_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9e1ad2643e75",
-   "titulo": "Video: las dos intervenciones clave del VAR semiautomático en la final entre River y Rosario Central",
-   "resumen": "En la consagración del CARP frente al Canalla, la nueva tecnología tuvo dos intervenciones muy importantes para anularles goles a ambos equipos.",
-   "link": "https://www.ole.com.ar/futbol-primera/varsemiautomatico-intervenciones-clave-goles-anulados-river-rosariocentral-final_0_sDOM6d3vlS.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:35:38.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/1H3SolLyX_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8e0af25a979f",
-   "titulo": "El picante posteo de River con una chicana para Boca tras el título: \"Feliz día...\"",
-   "resumen": "El Millonario venció a Rosario Central y aprovechó la fecha especial de su eterno rival para lanzar una gastada que revolucionó por completo las redes sociales.",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-posteo-boca-dia-hincha-titulo-campeon-torneo-clausura_0_p5EKDjOsgn.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:32:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/DnUrRZdYP_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "859d1418d75b",
-   "titulo": "River le ganó a Rosario Central y es el nuevo campeón del Torneo Clausura",
-   "resumen": "",
-   "link": "https://laverdadonline.com/river-le-gano-a-rosario-central-y-es-el-nuevo-campeon-del-torneo-clausura/",
-   "fuente": "La Verdad Junín",
-   "fecha": "2026-12-13T02:30:59.000Z",
-   "etiqueta": "liga",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "b1f65d40abd2",
-   "titulo": "River campeón del Clausura 2026 y una paternidad histórica ante Rosario Central que volvió a quedar en evidencia",
-   "resumen": "River venció a Rosario Central en La Plata, conquistó el Clausura 2026 y estiró a cuatro su racha de finales ganadas ante el Canalla.",
-   "link": "https://www.losandes.com.ar/deportes/river-campeon-del-clausura-2026-y-una-paternidad-historica-rosario-central-que-volvio-quedar-evidencia-n6017702",
-   "fuente": "Los Andes",
-   "fecha": "2026-12-13T02:26:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.losandes.com.ar/p/730bead9d5a5689dcb6817fa0cc1919b/adjuntos/368/imagenes/100/775/0100775558/1200x675/smart/portalupa.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "927a57c8a232",
-   "titulo": "Penal decisivo y desahogo de Almada: \"Escuchaba que vine a River por la plata y no es así\" y \"esto no se paga con nada\"",
-   "resumen": "El Guayo metió el remate consagratorio ante Rosario Central: de lo que le dijo a Nico Otamendi a su respuesta a algunas críticas.",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-thiago-almada-gol-penal-decisivo-millones-plata-mierda_0_K8VPzaneIf.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:16:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/dG5pzqXbM_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f6f5512d9c9d",
-   "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
-   "resumen": "El Millonario se consagró en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata al derrotar a Rosario Central por penales",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-river-en-el-torneo-nid12122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-13T02:15:25.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/final-torneo-clausura-river-plate-se-enfrenta-a-F2HAKQNDOBA2ZFD6YBWIQ7YJ6A.jpg?auth=a62e832728883958aa47b298fe23c8ab2cd61f3de7b768340e0eeaf753fa9cb5&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "e00c824ffd06",
-   "titulo": "Las 31 mejores fotos de la final del Torneo Clausura entre River Plate y Rosario Central",
-   "resumen": "Las postales de la definición del Millonario contra el Canalla en el estadio Único Diego Armando Maradona de La Plata",
-   "link": "https://www.infobae.com/fotos/2026/12/13/las-31-mejores-fotos-de-la-final-del-torneo-clausura-entre-river-plate-y-rosario-central/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T02:13:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/R2E52BHQFRGWJBUAR2BJNXUEWQ.JPG?auth=cdf7b40362e2f2f900904117ad50f5eef1c131222656999b162c2b1566bfa925&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "5540fa4198f8",
-   "titulo": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Torneo Clausura",
-   "resumen": "El Millonario venció a Rosario Central en la final de La Plata y alcanzó su 73° corona oficial. Fue su 38ª liga en la era profesional del fútbol",
-   "link": "https://www.infobae.com/deportes/2026/12/13/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-torneo-clausura/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T02:11:08.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/PAPZLIDCXBEUFCWALEY5KM37NQ.JPG?auth=d9eb9ca3bd2bf5551dc00361dd154096a152b3aa19e3e779fc365dcbd0910ee8&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "859dad9210e2",
-   "titulo": "La salvada de Giovanni González que valió un campeonato para River ante Rosario Central",
-   "resumen": "Sobre el cierre del segundo suplementario, se escap&oacute; Copetti tras desairar a Rivero y se cruz&oacute; el reemplazante de Montiel cuando Campaz se relam&iacute;a.",
-   "link": "https://www.tycsports.com/river-plate/salvada-giovanni-gonzalez-que-valio-campeonato-para-river-ante-rosario-central-id775155.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T02:11:04.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011289/giovanni-gonzalez-salvada_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "059568bde1cc",
-   "titulo": "La cifra que embolsó River Plate tras consagrarse campeón del Torneo Clausura",
-   "resumen": "Los dirigidos por Leonardo Ponzio vencieron en los penales a Rosario Central en La Plata y festejaron un nuevo título",
-   "link": "https://www.infobae.com/deportes/2026/12/13/la-millonaria-cifra-que-se-aseguro-river-plate-tras-consagrarse-campeon-del-torneo-clausura/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T02:09:12.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/VNVAUEJOXZASNKKQNMALY5FUSE.JPG?auth=4d5c631a4014ede4a243f324b9d241275a12ed435e37b449724c239d7385194d&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "3fcf99439c0b",
-   "titulo": "El emotivo festejo de Leonardo Ponzio tras consagrarse campeón del Torneo Clausura con River Plate",
-   "resumen": "El técnico del Millonario disfrutó la consagración junto a todo el plantel, después de imponerse ante Rosario Central en los penales 4-2",
-   "link": "https://www.infobae.com/deportes/2026/12/13/el-emotivo-festejo-de-leonardo-ponzio-tras-consagrarse-campeon-del-torneo-clausura-con-river-plate/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T02:06:39.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/3NQT3WCCWJFADLEWCVU7LX6CKM.JPG?auth=385fb105957156c2e21df0e60172dd29e9b6ce95d5a00f17c028a4b9f6a35fef&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "cd059519e0b3",
-   "titulo": "Graves incidentes en River vs. Central: represión y gases a los hinchas",
-   "resumen": "En la antesala de la final donde el Millonario se impondr&iacute;a por penales, la polic&iacute;a golpe&oacute; y gase&oacute; a los simpatizantes riverplatenses que se agolparon ante el cierre de uno de los accesos a las populares.",
-   "link": "https://www.tycsports.com/river-plate/graves-incidentes-en-river-vs-central-represion-y-gases-a-los-hinchas-id775128.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T02:06:38.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011189/hubo-incidentes-en-el-ingreso-de-los-hinchas-de-river-al-unico-1_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "cbef8f7144c6",
-   "titulo": "River campeón: los famosos que celebraron el triunfo del Millonario ante Rosario Central en las redes sociales",
-   "resumen": "Nico Vázquez, Wanda Nara, Rocío Oliva y Joaquín Levinton fueron algunos de los famosos que compartieron su alegría en las redes sociales tras el triunfo de River Plate.",
-   "link": "https://www.minutouno.com/espectaculos/river-campeon-los-famosos-que-celebraron-el-triunfo-del-millonario-rosario-central-las-redes-sociales-n6355305",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-13T02:04:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/b10cb2b807d32a1054267847679db605/adjuntos/150/imagenes/043/831/0043831073/1200x675/smart/los-famosos-celebrando-el-triunfo-river-plate.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f4b078c1a250",
-   "titulo": "Cuando la derrota no es fracaso: Central perdió y cerró el 2026 con un título",
-   "resumen": "El Canalla jugó un partido dramático y perdió por penales con River, con sus figuras afuera en el tiempo extra. Un año intenso y cerca de más gloria",
-   "link": "https://www.lacapital.com.ar/ovacion/cuando-la-derrota-no-es-fracaso-central-perdio-y-cerro-el-2026-un-titulo-n10297221.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-13T02:02:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/eb175efeaf66c0200482aac20b988e91/adjuntos/203/imagenes/103/589/0103589466/1200x675/smart/image-3.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "018356c1ac08",
-   "titulo": "Otamendi, luego de gritar campeón con River: \"Es un sueño del que no quiero despertar\"",
-   "resumen": "El General tuvo una final soñada ante Rosario Central y se besó el escudo cuando marcó su penal. \"Quiero seguir ganando, vamos por buen camino\", avisó.",
-   "link": "https://www.ole.com.ar/river-plate/river-rosario-central-torneo-clausura-campeon-nicolas-otamendi-primer-titulo_0_bRnJkYbQyY.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T02:01:49.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/BrxAJOuPz_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
