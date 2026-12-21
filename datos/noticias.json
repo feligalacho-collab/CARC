@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-21T13:04:36.018Z",
+ "actualizado": "2026-12-21T21:37:53.501Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 9
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 13
+   "cantidad": 12
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 13
+   "cantidad": 15
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,183 @@
   }
  ],
  "noticias": [
+  {
+   "id": "42b93b662f3f",
+   "titulo": "Paulo Ferrari deja Rosario Central y podría sumarse a River Plate",
+   "resumen": "El Loncho dejará la coordinación de las divisiones inferiores canallas después de una temporada histórica. Aunque su llegada al club de Núñez aparece como una posibilidad concreta, todavía no se conoce qué función ocuparía.",
+   "link": "https://sinmordaza.com/noticia/529511-paulo-ferrari-deja-rosario-central-y-podria-sumarse-a-river-plate.html",
+   "fuente": "Sin Mordaza",
+   "fecha": "2026-12-21T21:17:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://sinmordaza.com/wp-content/uploads/2026/12/los-detalles-sobre-la-llegada-de-ferrari-a-river-1_416x234.webp",
+   "revisada": 2
+  },
+  {
+   "id": "0e1697d8b698",
+   "titulo": "Qué pasa con Jorge Almirón en Central: rechazó una oferta desde México y la dirigencia espera su respuesta",
+   "resumen": "La oferta de renovación está sobre la mesa y en el Canalla hay optimismo de que el entrenador, que no aceptó la propuesta de Tigres, continúe al frente del equipo. Ahora, todo queda en el deseo del DT.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-mercado-pases_0_DyCENxaqwK.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-21T19:59:14.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b2c00350f9ce",
+   "titulo": "Nuestro Club recibió el Perfomance Lab Rosario 2026",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=QgTIKdWAlGI",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-21T19:49:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://i.ytimg.com/vi/QgTIKdWAlGI/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
+   "id": "7b4021adafb3",
+   "titulo": "Ponzio habló con Paulo Ferrari para sumarlo al cuerpo técnico de River",
+   "resumen": "El León convocó a un ex jugador del club y con experiencia como DT en Central para sumarlo como colaborador en su proyecto a largo plazo en Núñez.",
+   "link": "https://www.ole.com.ar/river-plate/river-leonardoponzio-pauloferrari-rosariocentral-jonatanmaidana-arielrojas_0_NfVdm3cwEp.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-21T19:45:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/21/YIIk0U0fd_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "21580d9cfee5",
+   "titulo": "Sorteo de la Copa Argentina: Central y Newell's conocerán a sus rivales en el certamen federal",
+   "resumen": "La Copa Argentina tendrá su sorteo este martes 22 en el Predio Lionel Andrés Messi de la AFA. Están definidos los 64 equipos clasificados",
+   "link": "https://www.lacapital.com.ar/ovacion/sorteo-la-copa-argentina-central-y-newells-conoceran-sus-rivales-el-certamen-federal-n10298821.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-21T18:53:47.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/a1a9e36c1c2f50889648d6a9888f0215/adjuntos/203/imagenes/103/605/0103605227/trofeo-copa-argentina-495066-131657.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1df183b1415e",
+   "titulo": "El ex-River que se va de Rosario Central para sumarse al cuerpo técnico de Ponzio",
+   "resumen": "El Loncho dejar&aacute; su cargo como coordinador de Inferiores en el Canalla y pegar&aacute; la vuelta a N&uacute;&ntilde;ez, en principio para completar el armado del staff del Le&oacute;n en 2027. ",
+   "link": "https://www.tycsports.com/river-plate/paulo-ferrari-se-va-de-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-ponzio-en-river-id775986.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-21T18:04:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2025/10/15/892591/paulo-ferrari_862x485.webp",
+   "revisada": 2
+  },
+  {
+   "id": "5c89ff8efb88",
+   "titulo": "Paulo Ferrari deja Rosario Central y se une al cuerpo técnico de Ponzio (mobile)",
+   "resumen": "El exjugador, que dirigía las inferiores del Central, renuncia para incorporarse al plantel técnico de Leonardo Ponzio, que ya sumó a Ariel Rojas y Jonatan Maidana, con miras a armar el cuerpo técnico del León para 2027.",
+   "link": "https://mnews.com.ar/deportes/188373-Paulo-Ferrari-deja-Rosario-Central-y-se-une-al-cuerpo-tecnico-de-Ponzio",
+   "fuente": "Mnews diario digital",
+   "fecha": "2026-12-21T18:02:40.000Z",
+   "etiqueta": null,
+   "imagen": "https://mnews.com.ar/resizer.asp?archivo=2026/22%5F20261221150201%5Fpaulo%2Dferrari%2D862x485%2Ejpg&width=1200&height=630",
+   "revisada": 2
+  },
+  {
+   "id": "8f1b0755f0c7",
+   "titulo": "Paro de la CGT: cómo impactó en Rosario la primera medida parcial de la central obrera",
+   "resumen": "El paro de la CGT en Rosario tuvo alta adhesión, pero pocas medidas de fuerza. A las 18 se reúnen los gremios locales en la Plaza Pringles. Sindicatos como UTA y Gastronómicos no fueron al paro",
+   "link": "https://www.lacapital.com.ar/la-ciudad/paro-la-cgt-como-impacto-rosario-la-primera-medida-parcial-la-central-obrera-n10298814.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-21T17:51:49.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/d4e84be1ad192fcedbf7e36e4bd30d8b/adjuntos/203/imagenes/103/605/0103605127/1200x675/smart/paro-cgt-2112.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "85c4345b91ce",
+   "titulo": "Malestar en Rosario: Paulo Ferrari dejó su puesto en las inferiores de Central para sumarse a la estructura de River",
+   "resumen": "El ex zaguero, con pasado en el “Millonario”, cerró su ciclo en las juveniles del cuadro “albiazul”. Su partida a pocos días de la definición del Torneo Clausura despertó la indignación y dejó un importante hueco en la estructura del “Canalla”.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/malestar-en-rosario--paulo-ferrari-dejo-su-puesto-en-las-inferiores-de-central-para-sumarse-a-la-estructura-de-river_a6b296235cf4e82f01386d36c",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-21T17:50:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b296235cf4e82f01386d36c/facebook?v=298ed82d011d8ae71689c693f2762dd2&s=1231953c771b6fa7a7828197e813d828",
+   "revisada": 2
+  },
+  {
+   "id": "34841eaf58b6",
+   "titulo": "Paulo Ferrari se va de Central y se acerca al cuerpo técnico de River en 2027",
+   "resumen": "El exfutbolista dejar&aacute; su cargo como coordinador de Inferiores de Rosario Central y regresar&aacute; a la instituci&oacute;n de N&uacute;&ntilde;ez.",
+   "link": "https://www.diariohuarpe.com/nota/paulo-ferrari-dejara-rosario-central-y-podria-sumarse-al-cuerpo-tecnico-de-river-20261221135900",
+   "fuente": "Diario Huarpe",
+   "fecha": "2026-12-21T17:03:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://pxbcdn.diariohuarpe.com/huarpe/122026/1797872558023.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "eaace85c472b",
+   "titulo": "Detención del líder de Los Menores: “Es un golpe duro para la banda, pero no hay que dar un milímetro porque la tarea no está terminada”",
+   "resumen": "Lo dijo el secretario de Gestión Institucional del Ministerio de Justicia y Seguridad, Federico Angelini, al dar detalles de la caída del jefe de la organización narco, Matías Gazzani. Destacó el trabajo articulado con Nación. Además recordó que el operativo lo llevó adelante la Central de…",
+   "link": "https://elciudadanoweb.com/detencion-del-lider-de-los-menores-es-un-golpe-duro-para-la-banda-pero-no-hay-que-dar-un-milimetro-porque-la-tarea-no-esta-terminada/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-21T14:10:51.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.56.58-AM.webp",
+   "revisada": 2
+  },
+  {
+   "id": "7d3cd55ae5a0",
+   "titulo": "Un ex River dejó su cargo en las inferiores de Rosario Central para sumarse al cuerpo técnico de Ponzio",
+   "resumen": "El exdefensor cerró su etapa en las inferiores del Canalla y se incorporará al proyecto que encabeza Leonardo Ponzio.",
+   "link": "https://www.mdzol.com/deportes/2026/12/21/un-ex-river-dejo-su-cargo-en-las-inferiores-de-rosario-central-para-sumarse-al-cuerpo-tecnico-de-ponzio-2003736.html",
+   "fuente": "MDZ Online",
+   "fecha": "2026-12-21T13:08:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.bing.com/th?id=ONUT.GUYQoNxFdQHFaLWdIP_ojw&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "8cc138c66742",
+   "titulo": "Un histórico de Rosario Central se va a River y podría sumarse al equipo de Ponzio",
+   "resumen": "Paulo Ferrari dejará la coordinación de las divisiones inferiores del Canalla después de una etapa con buenos resultados. Recibió el llamado de Leonardo Ponzio y su próximo destino estaría en Núñez, a ...",
+   "link": "https://viapais.com.ar/rosario/historico-rosario-central-va-river-podria-sumarse-equipo-ponzio_0_wxI8TGkEle.html",
+   "fuente": "Vía País",
+   "fecha": "2026-12-21T12:17:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://viapais.com.ar/images/2026/12/21/iF8RxN6QrV_1200x675.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1884292ed0e9",
+   "titulo": "Ponzio suma a una figura de Rosario Central al River 2027: \"Traición\"",
+   "resumen": "En el día de de hoy se reveló que una figura de Rosario Central pegó el portazo para sumarse a River tras el llamado de Leonardo Ponzio.",
+   "link": "https://urgente24.com/golazo24/ponzio-suma-una-figura-rosario-central-al-river-2027-traicion-n639024",
+   "fuente": "Urgente24",
+   "fecha": "2026-12-21T12:11:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.urgente24.com/p/a18c40df96f6930db5ee84ad99b9556b/adjuntos/319/imagenes/003/526/0003526422/1200x675/594x308:614x328/leonardo-ponzio-river-plate-rosario-central.png",
+   "revisada": 2
+  },
+  {
+   "id": "33ec9fa51165",
+   "titulo": "Qué pasa con Almirón en Rosario Central: la decisión sobre su continuidad y el guiño que ilusiona a Belloso",
+   "resumen": "La oferta de renovación está sobre la mesa y en el Canalla hay optimismo de que el entrenador, que rechazó a Tigres de México, continúe al frente del equipo. Ahora, todo queda en el deseo del DT.",
+   "link": "https://www.ole.com.ar/previews-mode/1797883132/DyCENxaqwK.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-21T12:00:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "45f0c92aaf3a",
+   "titulo": "Rosario Central recibió la primera jornada del LATAM Perfomance Lab 1.0",
+   "resumen": "En el cierre de este año, el Club Atlético Rosario Central abrió las puertas del Salón Centenario del Estadio Gigante de Arroyito para albergar la primera jornada del LATAM Performance Lab 1.0, una ...",
+   "link": "https://rosariocentral.com/noticia/rosario-central-recibio-la-primera-jornada-del-latam-perfomance-lab-1-0/",
+   "fuente": "Club Atlético Rosario Central",
+   "fecha": "2026-12-21T11:23:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/LEA1174-scaled.jpg",
+   "revisada": 2
+  },
   {
    "id": "79bc0f7503c7",
    "titulo": "Central: a la espera del sí de Almirón, los que vuelven de sus préstamos",
@@ -118,6 +295,39 @@
    "revisada": 2
   },
   {
+   "id": "295902804f32",
+   "titulo": "Como ante Rosario Central, el destacable gesto de Ángel Correa con los jugadores de Belgrano tras el título de River",
+   "resumen": "El delantero saludó a varios jugadores del Pirata después de la victoria del Millonario en el Trofeo de Campeones. Había hecho lo mismo tras la consagración en el Clausura contra el Canalla. Ángel Cor ...",
+   "link": "https://www.msn.com/es-ar/deportes/general/como-ante-rosario-central-el-destacable-gesto-de-%C3%A1ngel-correa-con-los-jugadores-de-belgrano-tras-el-t%C3%ADtulo-de-river/ar-AA2k3vF9",
+   "fuente": "La Página Millonaria on MSN",
+   "fecha": "2026-12-21T08:48:57.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.fcoBgHTgDpfDcdw2JCkDLA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "45f7a05b05e8",
+   "titulo": "Sorpresa en Central: Paulo Ferrari deja la coordinación de inferiores y suena en otro club",
+   "resumen": "El exdefensor canalla no seguirá al frente de las divisiones inferiores auriazules y todo indica que se sumaría a la estructura de River. Su salida genera malestar entre los directivos canallas. Este ...",
+   "link": "https://www.rosario3.com/deportes/sorpresa-en-central-paulo-ferrari-deja-la-coordinacion-de-inferiores-y-suena-en-otro-club-20261221-0030.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-21T06:50:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://www.rosario3.com/__export/1797864514293/sites/rosario3/img/2021/10/29/ferrari.jpg_1357154289.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "245fc742a5a1",
+   "titulo": "Central refuerza la vidriera: Ovando, Ibarra y Campaz son prioridades para irse",
+   "resumen": "El canalla necesita casi con urgencia de una venta voluptuosa para acomodar la economía del plantel profesional, uno de los más caros del país. Hay ofertas nacionales y extranjeras.",
+   "link": "https://11noticias.com/deportes/central-refuerza-la-vidriera-ovando-ibarra-y-campaz-son-prioridades-para-irse_54310",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-21T05:53:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/5a7a3990c4f5667b.webp",
+   "revisada": 2
+  },
+  {
    "id": "de1664145874",
    "titulo": "#dónde ver Rosario Central vs Huracán",
    "resumen": "d�nde ver Rosario Central vs Hurac�n",
@@ -126,6 +336,17 @@
    "fecha": "2026-12-21T04:52:50.000Z",
    "etiqueta": null,
    "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
+   "revisada": 2
+  },
+  {
+   "id": "867e8380cb98",
+   "titulo": "Sorpresa en Rosario Central: Paulo Ferrari se va del club y podría sumarse a River",
+   "resumen": "El Loncho dejará su cargo como coordinador de las divisiones inferiores del Canalla y su próximo destino estaría en River Plate. La decisión genera sorpresa y malestar en la institución rosarina, dond ...",
+   "link": "https://www.infocielo.com/santa-fe/sorpresa-en-rosario-central-paulo-ferrari-se-va-del-club-y-podria-sumarse-a-river",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-21T04:12:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/loncho-ferrari-fue-despedido-por-los-dirigentes-de-rosario-central-fotobaires-3ES2VLEE4ODHH5SXMWLBE2O7BM.jpg",
    "revisada": 2
   },
   {
@@ -1174,6 +1395,17 @@
    "revisada": 2
   },
   {
+   "id": "751e6e403300",
+   "titulo": "Rosario Central busca asegurar la continuidad de Jorge Almirón como técnico del club",
+   "resumen": "",
+   "link": "https://www.corrienteshoy.com/nacionales/rosario-central-busca-asegurar-la-continuidad-de-jorge-almiron-como-tecnico-del-club.htm",
+   "fuente": "Corrientes Hoy",
+   "fecha": "2026-12-15T20:26:15.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "6625d53fedf5",
    "titulo": "Se formó en el fútbol de Funes, pasó por Rosario Central y ahora celebra un ascenso en San Nicolás",
    "resumen": "Agustín Colman fue una de las figuras del ascenso de Paraná de San Nicolás al Torneo Argentino del Interior. Disputó 16 partidos en la competencia.",
@@ -1645,94 +1877,6 @@
    "fecha": "2026-12-14T22:21:21.000Z",
    "etiqueta": "liga",
    "imagen": "https://media.tycsports.com/files/2026/12/12/1011286/rosario-central-final-torneo-clausura_862x485.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "b0c24c797c45",
-   "titulo": "Castrilli, Closs, Azzaro y más: qué dijo el mundo del fútbol de las polémicas de River vs. Central",
-   "resumen": "¿Hubo algún perjudicado en la final del Clausura? ¿Estuvo bien anulado el gol de Copetti? ¿Y el de Thiago Almada? Acá, todas las voces, todas. ",
-   "link": "https://www.ole.com.ar/river-plate/closs-azzaro-gaston-edul-penal-goles-anulados-offside-river-rosario-central_0_PVD0RdRIR2.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T21:29:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/14/SW66PSzio_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "59b6c4afc085",
-   "titulo": "Sorpresa en el folcore por la canción que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026",
-   "resumen": "Cuál es la canción de folklore que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/sorpresa-folcore-cancion-cantaron-jugadores-river-salir-campeon-vs-rosario-central-torneo-clausura-2026-20261214163819",
-   "fuente": "El Destape",
-   "fecha": "2026-12-14T19:39:38.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797263593442.jpg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "b316c805ef02",
-   "titulo": "Cómo es y cuánto sale la pintura con la que se habría retocado el césped de la final entre Rosario Central y River",
-   "resumen": "",
-   "link": "https://news.agrofy.com.ar/noticia/217199/es-cuanto-sale-pintura-se-habria-retocado-cesped-final-rosario-central-river",
-   "fuente": "Agrofy News",
-   "fecha": "2026-12-14T18:54:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "b7ed81dfb139",
-   "titulo": "¡De no creer! AFA confirmó de cuánto fue el fuera de juego de Copetti en la final entre Rosario Central y River",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17640587/polemica-final-rosario-central-vs-river-fuera-de-juego-copetti",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-14T18:29:37.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "235c2cc41385",
-   "titulo": "Stefano Di Carlo, presidente de River Plate: “Este torneo es el más importante después de la Copa Libertadores”",
-   "resumen": "El titular del Millonario hizo un balance de su gestión tras lograr el título del Torneo Clausura luego de vencer a Rosario Central",
-   "link": "https://www.infobae.com/deportes/2026/12/14/stefano-di-carlo-presidente-de-river-plate-este-torneo-es-el-mas-importante-despues-de-la-copa-libertadores/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-14T18:28:22.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.infobae.com/resizer/v2/ZPADFOJCMRCXDJKU4JQJ53DKR4.jpg?auth=685a9fdac86b05bfb5cadd31883ef8153117bd92484fac853681dec18d5c3e21&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "51b270b4680a",
-   "titulo": "River mira el mercado de pases y apunta a un ex-Central como posible refuerzo",
-   "resumen": "El Millonario se coronó campeón del torneo Clausura y empezó la planificación del 2027, con la Libertadores en la mira y un exdelantero del Canalla en su radar",
-   "link": "https://www.lacapital.com.ar/ovacion/river-mira-el-mercado-pases-y-apunta-un-ex-central-como-posible-refuerzo-n10297504.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-14T17:18:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://media.lacapital.com.ar/p/dc45684612837db1d00afa915105b751/adjuntos/203/imagenes/103/591/0103591808/1200x675/smart/leonardo-ponzio-river-campeon.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "60c2af0fb7a9",
-   "titulo": "No se vio: el gesto de Leo Ponzio con los jugadores de Rosario Central tras ganarles la final con River",
-   "resumen": "En medio de los festejos de River por ganar el Torneo Clausura 2026, el DT tuvo un gran gesto para con el rival. Mirá el video.",
-   "link": "https://lapaginamillonaria.com/torneo-clausura/no-se-vio-el-gesto-de-leo-ponzio-con-los-jugadores-de-rosario-central-tras-ganarles-la-final-con-river",
-   "fuente": "La Página Millonaria",
-   "fecha": "2026-12-14T16:16:32.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/14124619/GettyImages-2309587085-e1797263241444-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "741dc0d85149",
-   "titulo": "La Liga Profesional dio a conocer por cuánto estaba adelantado Enzo Copetti en el gol anulado a Rosario Central",
-   "resumen": "La organización publicó una nota en la que ofreció el detalle de esa controvertida jugada",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/la-liga-profesional-dio-a-conocer-por-cuanto-estaba-adelantado-enzo-copetti-en-el-gol-anulado-a-nid14122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-14T13:22:50.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/var-ZJBS3EEPTRBJTFHXK3URC4LRGA.jpg?auth=943c9b34d4e017235561c07e28f0653c595f8752157fae3dccbf1e09db6339c4&width=1200&height=800&quality=70&smart=true",
    "revisada": 2
   }
  ]
