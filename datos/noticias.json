@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-21T00:05:44.938Z",
+ "actualizado": "2026-12-21T05:17:53.862Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -54,19 +54,19 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 16
+   "cantidad": 13
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
@@ -382,6 +382,17 @@
    "revisada": 2
   },
   {
+   "id": "57cae35bae99",
+   "titulo": "Así está la tabla histórica de títulos del fútbol argentino hoy, tras la final entre River y Rosario Central",
+   "resumen": "El ranking de los trofeos oficiales conseguidos por cada club, con consagraciones nacionales e internacionales, en profesionalismo y amateurismo.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/asi-esta-tabla-historica-titulos-futbol-argentino-hoy-final-river-rosario-central-20261219214100",
+   "fuente": "El Destape",
+   "fecha": "2026-12-19T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797107620171.jpeg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
    "id": "558508146edc",
    "titulo": "La palomita de Poy y el cuento de Fontanarrosa: la historia de una canallada inolvidable",
    "resumen": "El 19 de diciembre de 1971, hace 55 años, se produjo el mítico gol que abrió las puertas al primer título de Rosario Central. También dio vida al inolvidable relato del “Negro”",
@@ -646,6 +657,17 @@
    "revisada": 2
   },
   {
+   "id": "4a3304866adf",
+   "titulo": "Rosario Central campeón: Martina Clerc fue protagonista del regreso de las Guerreras a Primera",
+   "resumen": "",
+   "link": "https://www.eltiempodepergamino.com.ar/26957-deportes-rosario-central-campeon-martina-clerc-fue-protagonista-del-regreso-de-las-guerreras-a-primera",
+   "fuente": "El Tiempo de Pergamino",
+   "fecha": "2026-12-18T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.eltiempodepergamino.com.ar/catalogo/noticias/26957/837896256_972093928596917_2821559921725511663_n.jpg",
+   "revisada": 2
+  },
+  {
    "id": "d3a7685e6fef",
    "titulo": "La postura de Rosario Central sobre la continuidad de Jorge Almirón tras perder la final con River",
    "resumen": "En el ‘Canalla’ hubo dudas sobre el futuro del entrenador. La dirigencia dejó en claro qué piensa sobre el trabajo que hizo en la temporada.",
@@ -753,6 +775,17 @@
    "fecha": "2026-12-17T18:31:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.cronica.com.ar/files/image/1747/1747963/6b242426276fc_600_315!.jpg?s=971819b52df95c663a3cb14f4d82eac1&d=1797707462",
+   "revisada": 2
+  },
+  {
+   "id": "94a1edbd0f76",
+   "titulo": "Watch CA Rosario Central vs CA Independiente",
+   "resumen": "",
+   "link": "https://www.fubo.tv/welcome/matches/EP015987115939?irad=366904&irmp=221109&subId1=tomsguide-us-5671308196373563117&subId3=bw-10215f3a-477a%5B25d9b188%5Bh_tg_00276%5Bf97b5a%5B",
+   "fuente": "Fubo",
+   "fecha": "2026-12-17T17:51:16.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -1138,6 +1171,17 @@
    "fecha": "2026-12-15T17:30:20.000Z",
    "etiqueta": "liga",
    "imagen": "https://tn.com.ar/resizer/v2/la-liga-profesional-informo-un-error-de-tipeo-en-los-datos-del-offside-de-copetti-foto-lpfreuter-SIT5U6O76BFYPILFFOJPZ2KEOQ.jpg?auth=6bfe834028ad6611864aaad8f7f3385a5b57ca61eaf85be801cbf4208a46a3d7&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "b212cceb1213",
+   "titulo": "El error que admitió la Liga Profesional en el gol anulado a Rosario Central en la final contra River",
+   "resumen": "Por medio de una publicación en redes sociales, la organización aclaró la decisión tomada por el VAR semiautomático en la jugada que terminaba con el cabezazo de Enzo Copetti y era el 1-0 parcial para el Canalla.",
+   "link": "https://www.c5n.com/deportes/el-error-que-admitio-la-liga-profesional-el-gol-anulado-rosario-central-la-final-contra-river-n257109",
+   "fuente": "C5N",
+   "fecha": "2026-12-15T17:28:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.c5n.com/p/7516b2b5993043292ff315ff6de1be27/adjuntos/326/imagenes/000/414/0000414579/1200x675/smart/gol-copetti-river-central.avif",
    "revisada": 2
   },
   {
@@ -1670,6 +1714,17 @@
    "revisada": 2
   },
   {
+   "id": "3412da19396b",
+   "titulo": "Revelaron por cuántos milímetros fue anulado el gol de Copetti en la final entre River y Rosario Central",
+   "resumen": "La Liga Profesional reveló que el gol de Copetti en la final entre Rosario Central y River fue anulado por una posición adelantada de ocho milímetros.",
+   "link": "https://www.elonce.com/deportes/revelaron-por-cuantos-milimetros-fue-anulado-el-gol-de-copetti-en-la-final-entre-river-y-rosario-central.htm",
+   "fuente": "Elonce.com",
+   "fecha": "2026-12-14T11:50:53.000Z",
+   "etiqueta": null,
+   "imagen": "https://elonce-media.elonce.com/fotos/2026/12/14/m_1797249303_77476.webp",
+   "revisada": 2
+  },
+  {
    "id": "2e860f61ffe0",
    "titulo": "Cuál es la canción de folklore que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026",
    "resumen": "Cuál es la canción de folklore que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026.",
@@ -1744,127 +1799,6 @@
    "fecha": "2026-12-14T07:50:00.000Z",
    "etiqueta": "liga",
    "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/CENTRAL-6b1df1b1b1178.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "62e4188c4b2f",
-   "titulo": "Gastón Ávila se despidió de Rosario Central: «Muchas gracias por este hermoso viaje»",
-   "resumen": "",
-   "link": "https://es-us.noticias.yahoo.com/deportes/gast%C3%B3n-%C3%A1vila-despidi%C3%B3-rosario-central-041400279.html",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-14T04:14:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "3412da19396b",
-   "titulo": "Revelaron por cuántos milímetros fue anulado el gol de Copetti en la final entre River y Rosario Central",
-   "resumen": "La Liga Profesional reveló que el gol de Copetti en la final entre Rosario Central y River fue anulado por una posición adelantada de ocho milímetros.",
-   "link": "https://www.elonce.com/deportes/revelaron-por-cuantos-milimetros-fue-anulado-el-gol-de-copetti-en-la-final-entre-river-y-rosario-central.htm",
-   "fuente": "Elonce.com",
-   "fecha": "2026-12-14T03:50:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elonce-media.elonce.com/fotos/2026/12/14/m_1797249303_77476.webp",
-   "revisada": 2
-  },
-  {
-   "id": "18a88791be25",
-   "titulo": "Di María agradeció a los hinchas de Rosario Central tras perder la final ante River",
-   "resumen": "El delantero hizo un balance de la temporada, agradeci� el acompa�amiento de los hinchas y destac� el compromiso del plantel. Adem�s, anticip� que el equipo tendr� nuevos objetivos el pr�ximo a�o.",
-   "link": "https://www.launion.digital/deportes/di-maria-agradecio-hinchas-rosario-central-tras-perder-final-river-n247960",
-   "fuente": "La Unión Digital",
-   "fecha": "2026-12-14T02:52:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.launion.digital/2026/12/6b1f6a5076b59.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "069b83508f2d",
-   "titulo": "Una figura de Rosario Central anunció su salida del club después de la derrota ante River: “Llegó el momento que no esperaba”",
-   "resumen": "Gastón Ávila publicó una emotiva carta en sus redes sociales después de la final del Torneo Clausura. Agradeció el cariño de los hinchas y dejó abierta la posibilidad de regresar.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/13/una-figura-de-rosario-central-anuncio-su-salida-del-club-despues-de-la-derrota-ante-river-llego-el-momento-que-no-esperaba/",
-   "fuente": "TN",
-   "fecha": "2026-12-14T02:51:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://tn.com.ar/resizer/v2/rosario-central-empezo-a-sufrir-sus-primeras-bajas-tras-la-derrota-contra-river-en-la-final-del-torneo-clausura-foto-fotobaires-HMCHXQUN25HOXLWW54VW5TUTWA.png?auth=99c5f0b3b6071655c9794f913dc5b7cf81d616059313dc770547db381ad4dd22&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "2ed67fd6ce57",
-   "titulo": "La Liga Profesional reveló por cuántos milímetros fue anulado el gol de Copetti en River-Rosario Central",
-   "resumen": "El VAR semiautom&aacute;tico detect&oacute; un offside m&iacute;nimo y anul&oacute; el 1-0 canalla durante el complemento en La Plata.",
-   "link": "https://www.tycsports.com/river-plate/liga-profesional-revelo-milimetrica-distancia-fue-anulado-gol-copetti-final-river-rosario-central-id775238.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T02:03:05.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011236/falcon-perez-anuncia-la-decision-desde-el-var-de-anular-el-gol-de-enzo-copetti-para-rosario-central-contra-river-1_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "134c4bf1dafb",
-   "titulo": "Argentina: River vence a Rosario Central en penales y gana el Torneo Clausura",
-   "resumen": "River se coronó campeón del Torneo Clausura al imponerse 4-2 a Rosario Central en la tanda de penales, después de empatar 0-0 durante los 120 minutos en el Estadio Único de La Plata.El título llega…",
-   "link": "https://prensamercosur.org/2026/12/13/argentina-river-vence-a-rosario-central-en-penales-y-gana-el-torneo-clausura/",
-   "fuente": "Prensa Mercosur",
-   "fecha": "2026-12-14T01:06:41.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elsolnoticias.com.ar/wp-content/uploads/2026/12/10-A.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "62575b3f9e74",
-   "titulo": "La figura de Rosario Central que se despidió entre lágrimas tras perder la final con River",
-   "resumen": "El Gato, una de las grandes figuras del Canalla esta temporada, deber&aacute; regresar a Ajax, due&ntilde;o de su pase, pero prometi&oacute; volver.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/la-despedida-entre-lagrimas-de-gaston-avila-de-rosario-central-id775234.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T00:59:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/13/1011429/gaston-avila_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "85e3211f074f",
-   "titulo": "River vs. Rosario Central, informe confidencial: por qué el césped del estadio de La Plata fue un desastre y el trasfondo de la foto entre Tapia y Kicillof",
-   "resumen": "Detrás del deterioro del estadio platense confluyeron errores de cálculo, malas decisiones agronómicas y la negativa a trabajar durante los domingos y feriados.El marcado contraste con el estado que lució durante el Mundial Sub 20 dejó en evidencia el impacto de la desidia organizativa.",
-   "link": "https://www.clarin.com/deportes/river-vs-rosario-central-informe-confidencial-cesped-estadio-plata-desastre-trasfondo-foto-tapia-kicillof_0_of5j0UhIiA.html",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-14T00:52:33.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/14/adj08hNqz_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "597fc6558824",
-   "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
-   "resumen": "Tras la caída por penales ante River, la comisión directiva comandada por Belloso y el cuerpo técnico deben resolver qué harán en 2027.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T00:18:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b6e0134bef54",
-   "titulo": "Tiempos de definiciones en Rosario Central: se termina el contrato de Jorge Almirón, ¿sigue?",
-   "resumen": "Tras la caída por penales ante River, la Comisión Directiva comandada por Belloso y el cuerpo técnico deben resolver qué harán en 2027.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T00:17:32.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a74f2aefaaf7",
-   "titulo": "Gastón Ávila cerró su segundo ciclo en Rosario Central y vuelve al Ajax",
-   "resumen": "El defensor Gastón Ávila confirmó su salida de Rosario Central después de una temporada en la que recuperó protagonismo y se convirtió en uno de los futbolistas destacados del equipo de Jorge Almirón.",
-   "link": "https://www.infocielo.com/santa-fe/gaston-avila-cerro-su-segundo-ciclo-en-rosario-central-y-vuelve-al-ajax",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-14T00:07:47.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/SaveInta.com_940180504_18658602340029012_3699606685344174852_n-1024x683.jpg",
    "revisada": 2
   }
  ]
