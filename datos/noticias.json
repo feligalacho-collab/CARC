@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-21T05:17:53.862Z",
+ "actualizado": "2026-12-21T13:04:36.018Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "La Nación",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 14
+   "cantidad": 13
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "79bc0f7503c7",
+   "titulo": "Central: a la espera del sí de Almirón, los que vuelven de sus préstamos",
+   "resumen": "En el Canalla hay optimismo para que se acuerde la continuidad del entrenador por un año más. Además varios jugadores deben retornar tras sus cesiones a otros clubes",
+   "link": "https://www.lacapital.com.ar/ovacion/central-la-espera-del-si-almiron-los-que-vuelven-sus-prestamos-n10298673.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-21T09:10:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/39c35bfcf3a7586ac36f21c5ce84c050/adjuntos/203/imagenes/103/603/0103603566/1200x675/smart/image-2026-12-20t200121005.png",
+   "revisada": 2
+  },
+  {
+   "id": "de1664145874",
+   "titulo": "#dónde ver Rosario Central vs Huracán",
+   "resumen": "d�nde ver Rosario Central vs Hurac�n",
+   "link": "https://www.somosjujuy.com.ar/tags/donde-ver-rosario-central-vs-huracan-t33427",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-21T04:52:50.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
+   "revisada": 2
+  },
+  {
+   "id": "0d493589c2d7",
+   "titulo": "#Rosario Central vs Boca",
+   "resumen": "Rosario Central vs Boca",
+   "link": "https://www.somosjujuy.com.ar/tags/rosario-central-vs-boca-t38120",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-21T03:53:44.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
+   "revisada": 2
+  },
   {
    "id": "88ed2d6e1032",
    "titulo": "Paro de la CGT y ATE este lunes: uno por uno, los servicios afectados en Rosario",
@@ -555,6 +588,28 @@
    "fecha": "2026-12-18T19:10:19.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/07/4IFwTkVaP_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "bb58a2a98028",
+   "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
+   "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-river-plate-torneo-clausura-final_0_cM9xxsc9gi.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-18T18:00:01.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/10/CLaR783A6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e99aec27b861",
+   "titulo": "River vs. Rosario Central, la IA y su veredicto sobre quién será el campeón del Clausura",
+   "resumen": "Tres modelos virtuales analizaron la gran definición que se viene en La Plata y anticipó quién llega como favorito.",
+   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-analisis-ia-final-clausura-2026-gemini-chatgpt-copilot_0_FRJml7goEv.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-18T17:29:55.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/11/BkGpQ2Elr_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -1075,6 +1130,17 @@
    "revisada": 2
   },
   {
+   "id": "98ab1dd2da5e",
+   "titulo": "El venadense José María Buljubasich es el nuevo director deportivo de Rosario Central -",
+   "resumen": "El exarquero José María “Tati” Buljubasich, oriundo de Venado Tuerto, con un largo recorrido en el fútbol profesional y una exitosa experiencia como director deportivo en el fútbol chileno, fue presentado esta tarde en el Club Atlético Rosario Central para ejercer esa función, retornando después de ",
+   "link": "https://www.venado24.com.ar/venadotuerto/el-venadense-jose-maria-buljubasich-es-el-nuevo-director-deportivo-de-rosario-central/",
+   "fuente": "Venado 24",
+   "fecha": "2026-12-15T23:03:15.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.venado24.com.ar/archivos24//uploads/2026/12/buljabasich-central.jpg",
+   "revisada": 2
+  },
+  {
    "id": "a751d05ac804",
    "titulo": "Ractificación de la LPF: tras un \"error de tipeo\", dieron a conocer la verdadera distancia del offside de Rosario Central",
    "resumen": "La Liga Profesional reveló la distancia exacta por la que fue anulado el gol de Enzo Copetti en La Plata. El sistema semiautomático detectó un offside de apenas ochenta milímetros, en una definición que tuvo 28 cámaras adicionales, 41.528 espectadores, 30 puntos de rating y un movimiento económico d",
@@ -1361,6 +1427,17 @@
    "revisada": 2
   },
   {
+   "id": "048900d0aec5",
+   "titulo": "Jaminton Campaz rompió el silencio tras fallar su penal ante River: el mensaje para Rosario Central",
+   "resumen": "El colombiano se expresó en redes sociales después de la derrota en la final del Clausura y pidió disculpas por su remate atajado por Santiago Beltrán.",
+   "link": "https://www.minutouno.com/deportes/jaminton-campaz-rompio-el-silencio-fallar-su-penal-river-el-mensaje-rosario-central-n6355943",
+   "fuente": "MinutoUno",
+   "fecha": "2026-12-15T11:45:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/c4a9405a849fe23bd4066cd6cf3ca22a/adjuntos/150/imagenes/043/834/0043834316/1200x675/678x353:698x373/campaz.jpg",
+   "revisada": 2
+  },
+  {
    "id": "32fc928736a6",
    "titulo": "Liga Profesional reconoció un error sobre el gol anulado a Rosario Central en la final ante River",
    "resumen": "La Liga Profesional del Fútbol Argentino realizó una publicación en la cual aclaró la información brindada sobre el gol anulado a Rosario Central por fuera de juego de Enzo Copetti en la final del Tor ...",
@@ -1402,6 +1479,17 @@
    "fecha": "2026-12-15T09:10:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/805e01249eb965b78d96c48acc027cee/adjuntos/203/imagenes/103/592/0103592405/ja.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "0e2e16bd0bd8",
+   "titulo": "River y Rosario Central protagonizarán una final apasionante en La Plata",
+   "resumen": "El Millonario y el Canalla se enfrentarán este sábado desde las 19 en La Plata, en busca de la consagración. River intentará cerrar el año con un título.",
+   "link": "https://www.unoentrerios.com.ar/ovacion/river-y-rosario-central-protagonizaran-una-final-apasionante-la-plata-n10297113.html",
+   "fuente": "Uno Entre Rios",
+   "fecha": "2026-12-15T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/cfe73f3732544da427ba75cb02dcf380/adjuntos/205/imagenes/103/587/0103587903/central-river-di-maria-correa.jpg",
    "revisada": 2
   },
   {
@@ -1645,160 +1733,6 @@
    "fecha": "2026-12-14T13:22:50.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.lanacion.com.ar/resizer/v2/var-ZJBS3EEPTRBJTFHXK3URC4LRGA.jpg?auth=943c9b34d4e017235561c07e28f0653c595f8752157fae3dccbf1e09db6339c4&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "e99aec27b861",
-   "titulo": "River vs. Rosario Central, la IA y su veredicto sobre quién será el campeón del Clausura",
-   "resumen": "Tres modelos virtuales analizaron la gran definición que se viene en La Plata y anticipó quién llega como favorito.",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-analisis-ia-final-clausura-2026-gemini-chatgpt-copilot_0_FRJml7goEv.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T12:58:50.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/BkGpQ2Elr_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e82fb454cd39",
-   "titulo": "Un jugador de Rosario Central se despidió del club tras perder con River",
-   "resumen": "El defensor public&oacute; una emotiva carta despu&eacute;s de la derrota en la final del Torneo Clausura.",
-   "link": "https://www.diariohuarpe.com/nota/gaston-avila-anuncio-su-salida-de-rosario-central-y-debera-volver-al-ajax-20261214095500",
-   "fuente": "Diario Huarpe",
-   "fecha": "2026-12-14T12:57:51.000Z",
-   "etiqueta": null,
-   "imagen": "https://pxbcdn.diariohuarpe.com/huarpe/122026/1797253047030.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c827744ba22f",
-   "titulo": "Un ex árbitro de AFA explicó el gol que el VAR no le convalidó a Copetti en River vs. Rosario Central",
-   "resumen": "Un ex árbitro de AFA explicó el gol que el VAR no le convalidó a Enzo Copetti en River vs. Rosario Central. Por qué anularon el gol de Copetti.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/ex-arbitro-afa-explico-gol-var-no-le-convalido-copetti-river-vs-rosario-central-20261214093523",
-   "fuente": "El Destape",
-   "fecha": "2026-12-14T12:37:17.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797207732170/gol-copetti-jpg..jpg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "bb58a2a98028",
-   "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
-   "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-river-plate-torneo-clausura-final_0_cM9xxsc9gi.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T12:35:48.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/10/CLaR783A6_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "086cfc20a700",
-   "titulo": "Di María mira al 2027 y Ávila se despidió de los hinchas canallas",
-   "resumen": "Tras la derrota ante River en el Torneo Clausura, los dos futbolistas publicaron emotivas despedidas y balances en sus redes. El Gato confirmó que dejará el club y Fideo renovó el compromiso de cara a 2027.",
-   "link": "https://www.rosarioplus.com/en-juego/rosario-central/di-maria-mira-al-2027-y-avila-se-despidio-de-los-hinchas-canallas_a6b1fdfff1d4d3b00936eb5ca",
-   "fuente": "RosarioPlus",
-   "fecha": "2026-12-14T12:31:37.000Z",
-   "etiqueta": null,
-   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b1fdfff1d4d3b00936eb5ca/facebook?v=344c4e95db9bafdf513aaa6f2b5d2af2&s=ee177e7b927967c6caa3c68dafe9a008",
-   "revisada": 2
-  },
-  {
-   "id": "cd8d8e80dff2",
-   "titulo": "Gastón Ávila se despidió de Central: \"Dios y el camino nos va a volver a cruzar\"",
-   "resumen": "Luego de disputar la final del Clausura, el defensor realizó un posteo en sus redes sociales antes de emprender su regreso a Ajax tras finalizar su préstamo",
-   "link": "https://www.lacapital.com.ar/ovacion/gaston-avila-se-despidio-central-dios-y-el-camino-nos-va-volver-cruzar-n10297412.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-14T12:25:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/4a2ffe4e5f79172c8c9e54bf959bada0/adjuntos/203/imagenes/103/574/0103574144/1200x675/smart/avioacml.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "3412da19396b",
-   "titulo": "Revelaron por cuántos milímetros fue anulado el gol de Copetti en la final entre River y Rosario Central",
-   "resumen": "La Liga Profesional reveló que el gol de Copetti en la final entre Rosario Central y River fue anulado por una posición adelantada de ocho milímetros.",
-   "link": "https://www.elonce.com/deportes/revelaron-por-cuantos-milimetros-fue-anulado-el-gol-de-copetti-en-la-final-entre-river-y-rosario-central.htm",
-   "fuente": "Elonce.com",
-   "fecha": "2026-12-14T11:50:53.000Z",
-   "etiqueta": null,
-   "imagen": "https://elonce-media.elonce.com/fotos/2026/12/14/m_1797249303_77476.webp",
-   "revisada": 2
-  },
-  {
-   "id": "2e860f61ffe0",
-   "titulo": "Cuál es la canción de folklore que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026",
-   "resumen": "Cuál es la canción de folklore que cantaron los jugadores de River tras salir campeón vs. Rosario Central en el Torneo Clausura 2026.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/sorpresa-folcore-cancion-cantaron-jugadores-river-salir-campeon-vs-rosario-central-torneo-clausura-2026-20261214163819",
-   "fuente": "El Destape",
-   "fecha": "2026-12-14T11:38:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797263593442.jpg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "d362a09e7f75",
-   "titulo": "Ángel Di María analizó el año de Rosario Central tras perder la final con River: “La vida por los colores”",
-   "resumen": "Fideo subió un posteo en su cuenta de Instagram, repasó la temporada y palpitó el 2027 con mucha ambición.",
-   "link": "https://bolavip.com/ar/futbolargentino/angel-di-maria-analizo-el-ano-de-rosario-central-tras-perder-la-final-con-river-la-vida-por-los-colores",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-14T11:35:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/10/11182208/Angel-Di-Maria-autor-de-un-gol-de-Rosario-Central-ante-Independiente-Rivadavia-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "7ae0ac70f4fb",
-   "titulo": "Ocho milímetros que valieron un título: la tecnología del VAR, los números y el impacto en la final entre River y Rosario Central",
-   "resumen": "La Liga Profesional reveló la distancia exacta por la que fue anulado el gol de Enzo Copetti en La Plata. El sistema semiautomático detectó un offside de apenas ocho milímetros, en una definición que tuvo 28 cámaras adicionales, 41.528 espectadores, 30 puntos de rating y un movimiento económico de $",
-   "link": "https://www.ambito.com/deportes/ocho-milimetros-que-valieron-un-titulo-la-tecnologia-del-var-los-numeros-y-el-impacto-la-final-river-y-rosario-central-n6355506",
-   "fuente": "Ambito",
-   "fecha": "2026-12-14T11:01:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.ambito.com/p/9b99612fadd16ee1eb966e52f946cfc0/adjuntos/239/imagenes/043/831/0043831953/1200x675/smart/gol-anulado-copetti-vs-river-var.webp",
-   "revisada": 2
-  },
-  {
-   "id": "5a10da9fcd31",
-   "titulo": "Los más y los menos de Central: todo lo que dejó la campaña canalla en el Torneo Clausura",
-   "resumen": "Los de Arroyito tuvieron un gran campeonato en el que se quedaron a las puertas del título; en el semestre además lograron un título y otro subcampeonato",
-   "link": "https://www.rosario3.com/deportes/los-mas-y-los-menos-de-central-todo-lo-que-dejo-la-campana-canalla-en-el-torneo-clausura-20261213-0033.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-14T10:28:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.rosario3.com/__export/1797203140552/sites/rosario3/img/2026/12/12/central_river_final_-1-.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a0a1a41d4a61",
-   "titulo": "Central y ese mundo de sensaciones que hoy gobierna la bronca, pero que encontrará equilibrio",
-   "resumen": "El Canalla protagonizó un gran 2026 que se fue va con un trago amargo por no haber podido incorporar una mayor cuota de alegría",
-   "link": "https://www.lacapital.com.ar/ovacion/central-y-ese-mundo-sensaciones-que-hoy-gobierna-la-bronca-pero-que-encontrara-equilibrio-n10297326.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-14T09:10:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/1c8fe5e2a5b20ed3c417aa7f7ac4443f/adjuntos/203/imagenes/103/589/0103589837/cen.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "2c0fc9daaff3",
-   "titulo": "Santiago Beltrán, íntimo con Clarín: el secreto en los penales, su futuro en River y el deseo de recibirse en la UBA",
-   "resumen": "El arquero de 22 años fue determinante al atajar dos penales en la consagración del Torneo Clausura frente a Central. Mientras reparte sus días entre los entrenamientos y la carrera de Economía en la UBA, expresó su deseo de disputar la próxima Copa Libertadores.",
-   "link": "https://www.clarin.com/deportes/santiago-beltran-intimo-clarin-secreto-penales-futuro-river-deseo-recibirse-uba_0_doh6beaUzY.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-14T08:46:28.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.clarin.com/images/2026/12/14/03F-juW8G_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cc1af92296e0",
-   "titulo": "Rosario Central perdió por penales ante River y no pudo ser campeón del Clausura",
-   "resumen": "El Canalla empat&oacute; 0-0 ante River durante los 120 minutos, pero cay&oacute; 4-2 en los penales y no pudo quedarse con el t&iacute;tulo. El equipo de N&uacute;&ntilde;ez se consagr&oacute; campe&oacute;n y obtuvo la clasificaci&oacute;n a la Copa Libertadores 2027.",
-   "link": "https://rosario.mitelefe.com/deportes/rosario-central-perdio-por-penales-ante-river-y-no-pudo-ser-campeon-del-clausura-pid2574507",
-   "fuente": "Telefe Rosario",
-   "fecha": "2026-12-14T07:50:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/CENTRAL-6b1df1b1b1178.jpg",
    "revisada": 2
   }
  ]
