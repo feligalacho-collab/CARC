@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-20T20:58:19.719Z",
+ "actualizado": "2026-12-21T00:05:44.938Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 84
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 16
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 14
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "Rosario Central",
@@ -107,6 +107,17 @@
  ],
  "noticias": [
   {
+   "id": "88ed2d6e1032",
+   "titulo": "Paro de la CGT y ATE este lunes: uno por uno, los servicios afectados en Rosario",
+   "resumen": "Bajada: Por un lado, la central obrera impulsa un cese de actividades de cuatro horas entre las 10 y las 14, mientras que el gremio de estatales cumple una huelga de 24 horas. Cómo funcionarán el transporte, los bancos, la salud y la administración pública La entrada Paro de la CGT y ATE este…",
+   "link": "https://elciudadanoweb.com/paro-de-la-cgt-y-ate-este-lunes-uno-por-uno-los-servicios-afectados-en-rosario/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-20T21:24:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/12/timthumb-3.webp",
+   "revisada": 2
+  },
+  {
    "id": "b03eb25c271e",
    "titulo": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes en Rosario",
    "resumen": "La central obrera convocó a un cese de actividades de cuatro horas, mientras que el gremio de estatales realizará una huelga nacional durante toda la jornada",
@@ -115,6 +126,17 @@
    "fecha": "2026-12-20T20:10:39.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "7683f4a646d4",
+   "titulo": "Estudiantes definió el futuro de Franco Domínguez Ávila tras la polémica foto con el piluso de Rosario Central",
+   "resumen": "Luego de quedar relegado por la polémica foto con Rosario Central, el delantero vuelve a estar en los planes de Estudiantes de cara a la próxima temporada.",
+   "link": "https://www.0221.com.ar/estudiantes/estudiantes-definio-el-futuro-franco-dominguez-avila-la-polemica-foto-el-piluso-rosario-central-n139275",
+   "fuente": "0221",
+   "fecha": "2026-12-20T18:43:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.0221.com.ar/p/6d148911a10b187c712704364f7d5286/adjuntos/357/imagenes/100/284/0100284363/1200x630/2307x1234:2327x1254/entrenamiento-estudiantes-pretemporada-dominguez-avila.jpeg",
    "revisada": 2
   },
   {
@@ -225,6 +247,17 @@
    "fecha": "2026-12-19T22:42:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://media.lacapital.com.ar/p/60df45f621bf507e7b4ed6371733c55b/adjuntos/203/imagenes/103/602/0103602537/sabalero__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "47e29612be8b",
+   "titulo": "River venció a Rosario Central por penales en una intensa final y es el campeón del Torneo Clausura",
+   "resumen": "River se coronó este sábado como el nuevo campeón del fútbol argentino al adueñarse del Torneo Clausura 2026: tras empatar 0-0 con alargue incluido, superó por 4-2 por penales a Rosario Central en el estadio Único de La Plata. El conjunto de Leonardo Ponzio fue más durante 120 minutos intensos en lo",
+   "link": "https://nortemisionero.com.ar/deportes/river-vencio-a-rosario-central-por-penales-en-una-intensa-final-y-es-el-campeon-del-torneo-clausura/",
+   "fuente": "Norte Misionero",
+   "fecha": "2026-12-19T21:02:15.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://nortemisionero.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-21.53.32-1000x600.jpeg",
    "revisada": 2
   },
   {
@@ -500,6 +533,17 @@
    "fecha": "2026-12-18T19:28:09.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.clarin.com/img/2026/12/18/feQViR7PZ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "0d4902485363",
+   "titulo": "¿Por qué Independiente Rivadavia y Gimnasia La Plata esperan un triunfo de Rosario Central en la final del Clausura?",
+   "resumen": "La Lepra de Mendoza y el Tripero estarán atentos a lo que suceda con los rosarinos ante River. ",
+   "link": "https://www.ole.com.ar/futbol-primera/final-clausura-river-rosario-central-hincha-independiente-rivadavia-gimnasia_0_ThY6yLbtz5.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-18T19:10:19.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/07/4IFwTkVaP_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -789,6 +833,17 @@
    "revisada": 2
   },
   {
+   "id": "ce48fc5f7cf8",
+   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
+   "resumen": "",
+   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
+   "fuente": "Radio Buenos Aires AM 1350",
+   "fecha": "2026-12-17T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "2410c7baf743",
    "titulo": "Un club del exterior quiere a Jorge Almirón mientras define su continuidad en Rosario Central",
    "resumen": "El entrenador finaliza su contrato con el Canalla a fin de año y despertó el interés de un importante equipo del fútbol mexicano.",
@@ -797,6 +852,17 @@
    "fecha": "2026-12-17T04:51:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/11/jorge-almiron-575943-210158.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "f4c164ce0cd5",
+   "titulo": "Boca va a la carga por una figura de Rosario Central para jugar la Copa Libertadores",
+   "resumen": "Rosario Central fijó en cerca de 7 millones de dólares el valor para negociar por el volante, cuyo contrato vence en diciembre de 2027 y tiene una cláusula de rescisión de 10 millones.",
+   "link": "https://elintransigente.com/2026/12/16/franco-ibarra-boca-va-carga-figura-rosario-central-jugar-copa-libertadores/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-17T00:40:11.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/image-361.webp?fit=1200%2C675&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -1516,6 +1582,17 @@
    "revisada": 2
   },
   {
+   "id": "60c2af0fb7a9",
+   "titulo": "No se vio: el gesto de Leo Ponzio con los jugadores de Rosario Central tras ganarles la final con River",
+   "resumen": "En medio de los festejos de River por ganar el Torneo Clausura 2026, el DT tuvo un gran gesto para con el rival. Mirá el video.",
+   "link": "https://lapaginamillonaria.com/torneo-clausura/no-se-vio-el-gesto-de-leo-ponzio-con-los-jugadores-de-rosario-central-tras-ganarles-la-final-con-river",
+   "fuente": "La Página Millonaria",
+   "fecha": "2026-12-14T16:16:32.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/14124619/GettyImages-2309587085-e1797263241444-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "741dc0d85149",
    "titulo": "La Liga Profesional dio a conocer por cuánto estaba adelantado Enzo Copetti en el gol anulado a Rosario Central",
    "resumen": "La organización publicó una nota en la que ofreció el detalle de esa controvertida jugada",
@@ -1788,149 +1865,6 @@
    "fecha": "2026-12-14T00:07:47.000Z",
    "etiqueta": null,
    "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/SaveInta.com_940180504_18658602340029012_3699606685344174852_n-1024x683.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "18bb3c07bb74",
-   "titulo": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
-   "resumen": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".",
-   "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-14T00:02:28.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/eiw9o4MBs_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "64033de00925",
-   "titulo": "Di María rompió el silencio tras perder con Rosario Central la final ante River del Clausura: “Solo tengo palabras de agradecimiento”",
-   "resumen": "En su cuenta de Instagram, Fideo hizo un balance de la temporada del Canalla, valor&oacute; el sacrificio de sus compa&ntilde;eros y les dej&oacute; un mensaje a los hinchas. \"Qu&eacute;dense tranquilos que vamos a seguir dejando la vida\", prometi&oacute;.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/di-maria-rompio-el-silencio-tras-perder-con-rosario-central-la-final-ante-river-del-clausura--id775216.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T23:33:54.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/13/1011397/angel-di-maria_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "902bbe918330",
-   "titulo": "La despedida de Gastón Ávila de Rosario Central",
-   "resumen": "El zaguero confirmó su regreso al Ajax, dueño de su pase, tras pasar un año en el Canalla. \"Dios y el camino nos van volver a cruzar\", afirmó en un posteo.",
-   "link": "https://www.ole.com.ar/rosario-central/gastonavila-rosariocentral-ajax-paisesbajos_0_9dWujmtBwc.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T23:27:07.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/12/rCL0sn0Vl_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "68639ad1a43c",
-   "titulo": "Tras el subcampeonato, cuándo vuelve Rosario Central a la competencia",
-   "resumen": "El Canalla cerró su calendario oficial de 2026 luego de caer por penales ante River en la definición del Torneo Clausura y comienza a proyectar la pretemporada de cara a las competencias del próximo año",
-   "link": "https://www.rosario3.com/deportes/tras-el-subcampeonato-cuando-vuelve-rosario-central-a-la-competencia-20261213-0034.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-13T23:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797204174643/sites/rosario3/img/2026/12/13/rc_di_maria.jpg_1838792380.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4f179d240b8c",
-   "titulo": "Gastón Ávila se despidió de Rosario Central y dejó abierta la puerta a un regreso: “Hasta pronto”",
-   "resumen": "El defensor publicó una carta para agradecerles a los hinchas tras finalizar su préstamo en el Canalla. Ahora deberá volver al Ajax de Países Bajos, dueño de su pase.",
-   "link": "https://www.rosarionuestro.com/gaston-avila-se-despidio-de-rosario-central-y-dejo-abierta-la-puerta-a-un-regreso-hasta-pronto",
-   "fuente": "Rosario Nuestro",
-   "fecha": "2026-12-13T23:05:14.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdnartic.ar/EhWXxKLe0M7NdeNxqKIUsirchsE=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/10/gaston_avila_central.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c9d9d67be07d",
-   "titulo": "Gastón Ávila se despidió de Rosario Central con un emotivo mensaje: “Hasta pronto”",
-   "resumen": "El defensor Gastón Ávila publicó un emotivo mensaje de despedida para los hinchas de Rosario Central, luego de finalizar su préstamo en el club. Ahora, deberá regresar al Ajax de Países Bajos…",
-   "link": "https://radiofonica.com/gaston-avila-se-despidio-de-rosario-central-con-un-emotivo-mensaje-hasta-pronto/",
-   "fuente": "Radiofonica 100.7",
-   "fecha": "2026-12-13T22:37:25.000Z",
-   "etiqueta": null,
-   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/9e5983c2-77da-4671-ac06-365c9e74aa80.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0154240b8555",
-   "titulo": "Con un emotivo mensaje en sus redes sociales, Gastón Ávila se despidió de Central y confirmó su regreso al Ajax",
-   "resumen": "Tras disputar la final del Torneo Clausura ante River y cerrar un gran 2026 con 40 partidos y ocho goles, el defensor de 25 años agradeció el apoyo de los hinchas canallas, prometió volver en el futuro y se prepara para reincorporarse al club neerlandés cuando finalice su préstamo el 31 de…",
-   "link": "https://elciudadanoweb.com/con-un-emotivo-mensaje-en-sus-redes-sociales-gaston-avila-se-despidio-de-central-y-confirmo-su-regreso-al-ajax/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-13T22:07:41.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/avilaaaa.webp",
-   "revisada": 2
-  },
-  {
-   "id": "bdb9f2fbe90d",
-   "titulo": "La final de Andrada vs. Rosario Central (@egrodriguez_)",
-   "resumen": "La final de Andrada vs. Rosario Central (@egrodriguez_).",
-   "link": "https://www.tycsports.com/video/river-plate/la-final-de-andrada-vs-rosario-central-egrodriguez_-id1011372.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-13T22:07:15.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/13/1011372/la-final-de-andrada-vs-rosario-central-egrodriguez__1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "38ab014f93d1",
-   "titulo": "Un antecedente al gol anulado a Copetti: a Croacia en el Mundial ante Portugal: ¿qué diferencia hubo?",
-   "resumen": "La polémica por el supuesto desvío de la pelota en Ovando en el tanto de Rosario Central generó el recuerdo de una situación similar en un tanto invalidado a los croatas, cuando quedaron eliminados ante Portugal.",
-   "link": "https://www.ole.com.ar/futbol-primera/copetti-rosariocentral-river-lucasnovelli-joskogvardiol-croacia_0_jJtlegeKoQ.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-13T21:51:18.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/13/9F9bCgH71_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e36c4ee0f30a",
-   "titulo": "Gastón Ávila se despidió de Rosario Central con una emotiva carta",
-   "resumen": "El defensor publicó un mensaje en sus redes sociales para agradecer el cariño de los hinchas canallas…",
-   "link": "https://redboing.com/gaston-avila-se-despidio-de-rosario-central-con-una-emotiva-carta/",
-   "fuente": "RedBoing",
-   "fecha": "2026-12-13T21:41:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://redboing.com/wp-content/uploads/2026/10/avila-festejo-vs-sarmiento.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "75c0d937c72a",
-   "titulo": "Los límites del nuevo VAR y una desconfianza que ni la tecnología logra revertir en el fútbol argentino",
-   "resumen": "El gol anulado a Central ante River abrió una doble discusión: qué recursos tienen los árbitros y cuánto cuesta incorporar el sistema de la FIFA",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/los-limites-del-nuevo-var-y-una-desconfianza-que-ni-la-tecnologia-logra-revertir-en-el-futbol-nid13122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-13T21:38:40.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/final-del-torneo-clausura-de-futbol-river-plate-TLQ2VTPUBBB2DDIERJX42YVOZQ.jpg?auth=bb291fca9e38e9d126882b613b6284ae224e9f8516736f577d840dda064b716c&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "2e1b73158a66",
-   "titulo": "Falleció Helio Gallo, histórico pianista y referente indiscutido del jazz rosarino",
-   "resumen": "El pianista, compositor y referente indiscutido del jazz en Rosario, Helio Gallo, murió dejando una huella profunda tras más de siete décadas dedicadas a la música. Figura central de la escena local y protagonista de proyectos artísticos que cruzaron generaciones, su partida marca el cierre de…",
-   "link": "https://elciudadanoweb.com/fallecio-helio-gallo-historico-pianista-y-referente-indiscutido-del-jazz-rosarino/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-13T21:35:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/jazz-referente-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "078f8306f120",
-   "titulo": "“Momentos”: el álbum de Otamendi con la intimidad de los festejos de River Plate campeón del Torneo Clausura",
-   "resumen": "El defensor publicó fotos y videos desde el vestuario y el micro. Las postales junto a Thiago Almada, Ángel Correa y Enzo Francescoli tras obtener el título ante Rosario Central",
-   "link": "https://www.infobae.com/deportes/2026/12/13/momentos-el-album-de-otamendi-con-la-intimidad-de-los-festejos-de-river-plate-campeon-del-torneo-clausura/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T21:23:33.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/Z6OEMOEID5FB5EBACDTKTKUEYM.jpg?auth=ce6656a91696185285bd38c327a056bc4ac13e125b11f90b2ef4daf70a67e594&smart=true&width=1200&height=630&quality=85",
    "revisada": 2
   }
  ]
