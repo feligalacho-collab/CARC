@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-22T02:51:25.752Z",
+ "actualizado": "2026-12-22T09:37:08.101Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 85
+   "cantidad": 86
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 18
+   "cantidad": 17
   },
   {
    "fuente": "Google Noticias",
@@ -115,6 +115,17 @@
    "fecha": "2026-12-22T01:25:47.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/21/1012793/jorge-almiron_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "0f6f2779155b",
+   "titulo": "Paulo Ferrari deja Rosario Central y se sumaría al cuerpo técnico de Leonardo Ponzio en River",
+   "resumen": "El Loncho decidió no renovar su vínculo como coordinador de las divisiones inferiores del Canalla y regresaría a Núñez para integrar el equipo de trabajo que prepara el León de cara a la temporada 2027. Se sumaría a Ariel Rojas y Jonatan Maidana.",
+   "link": "https://www.0264noticias.com.ar/noticias/2026/12/21/121663-paulo-ferrari-deja-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-leonardo-ponzio-en-river",
+   "fuente": "0264Noticias",
+   "fecha": "2026-12-22T00:37:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://0264noticias-s3.cdn.net.ar/s3i233/2026/12/0264noticias/images/02/91/27/2912703_c1d1273745b1ad1ace58e841fe1ffdc96452782166334798a0364267bcc94422/lg.webp?_v=v3-181",
    "revisada": 2
   },
   {
@@ -203,6 +214,28 @@
    "fecha": "2026-12-21T23:18:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a0299a51f29b",
+   "titulo": "Rosario Central acelera las obras en su nuevo predio NCA",
+   "resumen": "Rosario Central avanza con las obras de su nuevo predio NCA, un proyecto que busca ampliar y fortalecer la infraestructura deportiva e institucional de la entidad. A través de imágenes difundidas oficialmente, el club mostró el estado de los trabajos, que ya presentan un importante grado de desarrol",
+   "link": "https://www.on24.com.ar/locales/rosario-central-acelera-las-obras-en-su-nuevo-predio-nca/",
+   "fuente": "Portal ON24",
+   "fecha": "2026-12-21T22:30:10.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.on24.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-211007.png",
+   "revisada": 2
+  },
+  {
+   "id": "db12afbd2165",
+   "titulo": "Boca consultó por Igancio Ovando y Rosario Central se negó con una cifra millonaria",
+   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029, y el club no quiere venderlo a otro equipo del fútbol argentino.",
+   "link": "https://elintransigente.com/2026/12/22/boca-consulto-igancio-ovando-rosario-central-nego-cifra-millonaria/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-21T22:01:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ovando.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -1671,6 +1704,17 @@
    "revisada": 2
   },
   {
+   "id": "898c542e09f7",
+   "titulo": "Rosario Central, en búsqueda de la continuidad de Almirón: “Es el técnico idóneo para seguir con este proceso”",
+   "resumen": "Tras la ca&iacute;da ante River en la definici&oacute;n del Torneo Clausura, Jos&eacute; Mar&iacute;a Buljubasich, nuevo director deportivo del Canalla, asegur&oacute; que la instituci&oacute;n intentar&aacute; darle continuidad al ciclo del entrenador con pasado en Boca.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-jorge-almiron-entrenador--id775412.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-15T18:26:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/15/1011727/jose-maria-buljubasich_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
    "id": "8bcdc54b4152",
    "titulo": "Rosario Central tomó una decisión con el futuro de Almirón",
    "resumen": "Rosario Central le ofreció a Jorge Almirón renovar su contrato como entrenador del primer equipo para la próxima temporada. La dirigencia Canalla, encabezada por Gonzalo Belloso, valora el trabajo del ...",
@@ -1932,61 +1976,6 @@
    "fecha": "2026-12-15T10:08:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.infobae.com/resizer/v2/FX4KSE4LGVBJJLCSLCBWM4LXDE.JPG?auth=a2ed28b958b7b88117a705ef9fc2e2349b76d82957f55f9d497e040065eb562e&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "a908663e59b6",
-   "titulo": "Central: el balance de la gestión de Jorge Almirón y el futuro del DT en Arroyito",
-   "resumen": "La dirigencia de Central tendrá que charlar con Almirón para decidir los próximos pasos, ya que el contrato concluye a fines de este 2026",
-   "link": "https://www.lacapital.com.ar/ovacion/central-el-balance-la-gestion-jorge-almiron-y-el-futuro-del-dt-arroyito-n10297587.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-15T09:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/805e01249eb965b78d96c48acc027cee/adjuntos/203/imagenes/103/592/0103592405/ja.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0e2e16bd0bd8",
-   "titulo": "River y Rosario Central protagonizarán una final apasionante en La Plata",
-   "resumen": "El Millonario y el Canalla se enfrentarán este sábado desde las 19 en La Plata, en busca de la consagración. River intentará cerrar el año con un título.",
-   "link": "https://www.unoentrerios.com.ar/ovacion/river-y-rosario-central-protagonizaran-una-final-apasionante-la-plata-n10297113.html",
-   "fuente": "Uno Entre Rios",
-   "fecha": "2026-12-15T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/cfe73f3732544da427ba75cb02dcf380/adjuntos/205/imagenes/103/587/0103587903/central-river-di-maria-correa.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "898c542e09f7",
-   "titulo": "Rosario Central, en búsqueda de la continuidad de Almirón: “Es el técnico idóneo para seguir con este proceso”",
-   "resumen": "Tras la caída ante River en la definición del Torneo Clausura, José María Buljubasich, nuevo director deportivo del Canalla, aseguró que la institución intentará darle continuidad al ciclo del entrena ...",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-jorge-almiron-entrenador--id775412.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-15T06:59:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/15/1011727/jose-maria-buljubasich_862x485.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "c24015e05f39",
-   "titulo": "Stefano Di Carlo, presidente de River: “El torneo argentino es el más importante después de la Copa Libertadores”",
-   "resumen": "El dirigente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó qué pasó con Ángel Di María, que le negó el saludo",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/stefano-di-carlo-presidente-de-river-el-torneo-argentino-es-el-mas-importante-despues-de-la-copa-nid15122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-15T05:53:38.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/stefano-di-carlo-presidente-de-river-plate-QEWVBJCU5ZBCFBJEKWA4UNFZW4.jpg?auth=920c71ca29ac8c15ef2375c6c7205cb99ab63fcf32b0e9b0dcfae14d6ad1064b&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "2c6cc7f5c099",
-   "titulo": "River y Rosario Central definen en La Plata el campeón del Torneo Clausura",
-   "resumen": "River y Rosario Central jugarán este sábado desde las 19 en el estadio Único Diego Armando Maradona-Tricampeones del Mundo de La Plata, por la gran final del To...",
-   "link": "https://www.bhinfo.com.ar/noticia/30888-River_y_Rosario_Central_definen_en_La_Plata_el_campeon_del_Torneo_Clausura-06112026",
-   "fuente": "BHInfo",
-   "fecha": "2026-12-15T04:47:04.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdn.bhinfo.com.ar/uploads/images/6f38aa11-4ba7-4f4a-b7a2-09e8ee32b166.jpeg",
    "revisada": 2
   }
  ]
