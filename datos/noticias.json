@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-21T21:37:53.501Z",
+ "actualizado": "2026-12-22T02:51:25.752Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -42,31 +42,31 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 0
   },
   {
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 85
   },
   {
    "fuente": "Google Noticias",
@@ -90,13 +90,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 18
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
@@ -107,6 +107,116 @@
  ],
  "noticias": [
   {
+   "id": "d32c269b8804",
+   "titulo": "Rosario Central oficializó la continuidad de Jorge Almirón: hasta cuándo firmó",
+   "resumen": "Despu&eacute;s de haber finalizado en 2026 siendo finalista del Torneo Clausura 2026, el entrenador extendi&oacute; su contrato con el Canalla por una temporada y continuar&aacute; al mando del plantel profesional. ",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/jorge-almiron-rosario-central-renovacion-de-contrato-id776041.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-22T01:25:47.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/21/1012793/jorge-almiron_1440x810.webp?v=1",
+   "revisada": 2
+  },
+  {
+   "id": "3331e83789c6",
+   "titulo": "Central confirmó la renovación de Jorge Almirón",
+   "resumen": "Luego de una tensa espera, las redes oficiales del Canalla anunciaron que el entrenador se quedará en Arroyito por un año más. La continuidad del proyecto deportivo.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-angel-di-maria_0_tGUzzrrLtU.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-22T00:23:56.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8a631a9f8f77",
+   "titulo": "Rosario Central, por el mismo camino: Almirón seguirá siendo el entrenador",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/video/clip/_/id/17666768/rosario-central-por-el-mismo-camino-almiron-seguira-siendo-el-entrenador",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T00:11:52.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "aa686065e39a",
+   "titulo": "Fin de la novela DT 2027: Central confirmó la continuidad de Almirón",
+   "resumen": "Central anunció la continuidad de Jorge Almirón como DT. Un 2027 donde el club buscará seguir creciendo y jugará la Copa Libertadores",
+   "link": "https://www.lacapital.com.ar/ovacion/fin-la-novela-dt-2027-central-confirmo-la-continuidad-almiron-n10298887.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T00:11:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://media.lacapital.com.ar/p/1aae5c2e008feea6efbe0e1589f8362b/adjuntos/203/imagenes/103/605/0103605875/dddd.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "3e5582a83822",
+   "titulo": "Jorge Almirón renovó su contrato con Rosario Central",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17666749/jorge-almiron-renovo-contrato-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T00:09:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "27a58c2f2e7e",
+   "titulo": "Newell’s presentó al Toto Berizzo: el regreso de un discípulo de Bielsa acompañado por un histórico de Rosario Central",
+   "resumen": "El entrenador de 57 años última los detalles de su contrato para suceder a Frank Darío Kudelka en el club donde se formó como futbolista. Su histórico colaborador, campeón de la Copa Conmebol de 1995 con Rosario Central, no lo acompañaría en esta nueva etapa.",
+   "link": "https://www.clarin.com/deportes/newells-presento-toto-berizzo-regreso-discipulo-bielsa-acompanado-historico-rosario-central_0_nVkES34mry.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-21T23:58:10.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.clarin.com/img/2026/12/21/5T7w-Becs_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "59ad4927bc34",
+   "titulo": "Panorama auriazul: Central seguirá con Jorge Almirón al mando",
+   "resumen": "El entrenador continuará a cargo del primer equipo durante el 2027. Luego de tomarse unos días el técnico aceptó la renovación de contrato que le propuso la dirigencia auriazul La entrada Panorama auriazul: Central seguirá con Jorge Almirón al mando se publicó primero en El Ciudadano .",
+   "link": "https://elciudadanoweb.com/panorama-auriazul-central-seguira-con-jorge-almiron-al-mando/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-21T23:47:11.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Almiron-Central-Aeropuerto-JuanJoseGarcia.webp",
+   "revisada": 2
+  },
+  {
+   "id": "a876d55f5b5c",
+   "titulo": "Jorge Almirón renovó su contrato con Rosario Central por una temporada más",
+   "resumen": "La extensión del vínculo por un año representa una señal de continuidad para el cuerpo técnico y el plantel, de cara a los próximos compromisos deportivos.",
+   "link": "https://www.cadena3.com/noticia/estadio-3/jorge-almiron-renovo-su-contrato-con-rosario-central-por-una-temporada-mas_623807",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-21T23:44:42.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://images-tools.cadena3.com/tools/r/90a458cd-d91a-475e-9ebc-5075d13d5874.jpg?width=1200&height=675",
+   "revisada": 2
+  },
+  {
+   "id": "42b4074c3751",
+   "titulo": "Newell's y Central conocerán este martes el fixture para 2027: cómo será el nuevo formato del fútbol argent...",
+   "resumen": "La AFA realizará el sorteo del fixture de la Liga Profesional desde las 11 en el predio Lionel Messi. La principal novedad será el regreso al formato de todos contra todos, con 30 equipos y dos campeones durante la temporada. También se definirán los cruces de la Copa Argentina",
+   "link": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-21T23:18:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8f5f12995902",
+   "titulo": "Sorpresa y disgusto en Central: Ferrari se va de Arroyito y trabajaría con Ponzio en River",
+   "resumen": "Paulo Ferrari dejará sus funciones en el Canalla y se sumaría a la estructura del fútbol de River en el equipo de trabajo de Leonardo Ponzio",
+   "link": "https://www.lacapital.com.ar/ovacion/sorpresa-y-disgusto-central-ferrari-se-va-arroyito-y-trabajaria-ponzio-river-n10298866.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-21T21:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
+   "revisada": 2
+  },
+  {
    "id": "42b93b662f3f",
    "titulo": "Paulo Ferrari deja Rosario Central y podría sumarse a River Plate",
    "resumen": "El Loncho dejará la coordinación de las divisiones inferiores canallas después de una temporada histórica. Aunque su llegada al club de Núñez aparece como una posibilidad concreta, todavía no se conoce qué función ocuparía.",
@@ -115,6 +225,17 @@
    "fecha": "2026-12-21T21:17:56.000Z",
    "etiqueta": null,
    "imagen": "https://sinmordaza.com/wp-content/uploads/2026/12/los-detalles-sobre-la-llegada-de-ferrari-a-river-1_416x234.webp",
+   "revisada": 2
+  },
+  {
+   "id": "144e9fa14701",
+   "titulo": "Boca preguntó por Ignacio Ovando: la postura de Rosario Central ante el interés xeneize",
+   "resumen": "El Xeneize busca reforzar su defensa y volvió a consultar por el joven zaguero del Canalla. Sin embargo, desde Rosario no tienen intenciones de venderlo a otro equipo del fútbol argentino y lo cotizaron en una cifra cercana a los diez millones de dólares.",
+   "link": "https://infodelestero.com/2026/12/21/boca-pregunto-por-ignacio-ovando-la-postura-de-rosario-central-ante-el-interes-xeneize",
+   "fuente": "Info del Estero",
+   "fecha": "2026-12-21T20:25:12.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.sanity.io/images/wp253i6j/production/7ce94ac03b1054ecc4969e2de4b90c038667162c-1200x740.jpg?rect=0,51,1200,630&w=1200&h=630",
    "revisada": 2
   },
   {
@@ -207,6 +328,17 @@
    "revisada": 2
   },
   {
+   "id": "a68bd871da8d",
+   "titulo": "Paulo Ferrari se va de Rosario Central y se sumaría al cuerpo técnico de Ponzio en River",
+   "resumen": "Paulo Ferrari se va de Rosario Central y se sumaría al cuerpo técnico de Ponzio en River",
+   "link": "https://www.radiogol.com.ar/futbol/paulo-ferrari-se-va-de-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-ponzio-en-river-239792/",
+   "fuente": "Radio Gol",
+   "fecha": "2026-12-21T17:15:24.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/paulo-ferrari-river_862x485.webp",
+   "revisada": 2
+  },
+  {
    "id": "34841eaf58b6",
    "titulo": "Paulo Ferrari se va de Central y se acerca al cuerpo técnico de River en 2027",
    "resumen": "El exfutbolista dejar&aacute; su cargo como coordinador de Inferiores de Rosario Central y regresar&aacute; a la instituci&oacute;n de N&uacute;&ntilde;ez.",
@@ -218,6 +350,50 @@
    "revisada": 2
   },
   {
+   "id": "51916eebcb31",
+   "titulo": "Jorge Almirón renovó por un año más con Central y continuará como técnico canalla en 2027",
+   "resumen": "Mediante un anuncio en redes sociales la institución de Arroyito comunicó la decisión del entrenador que seguirá ligado al conjunto auriazul de cara a la temporada que viene con la Copa Libertadores c ...",
+   "link": "https://www.conclusion.com.ar/deportes/jorge-almiron-renovo-por-un-ano-mas-con-central-y-continuara-como-tecnico-canalla-en-2027/12/2026/",
+   "fuente": "conclusion",
+   "fecha": "2026-12-21T16:53:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Almiron-Central-1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "c04f26a6ee7f",
+   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón para la temporada 2027",
+   "resumen": "El entrenador extendió su contrato por una temporada más y dirigirá al Canalla durante 2027, un año en el que el equipo disputará la Copa Libertadores, los torneos locales, la Copa Argentina y la Reco ...",
+   "link": "https://www.rosario3.com/deportes/rosario-central-confirmo-la-continuidad-de-jorge-almiron-para-la-temporada-2027-20261221-0077.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-21T16:42:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "61ad2a1e94e9",
+   "titulo": "Jugó en River y dejará Rosario Central para sumarse al cuerpo técnico de Ponzio en el 2027",
+   "resumen": "Un ex River dejará Rosario Central para sumarse al cuerpo técnico de Leonardo Ponzio en el Millonario en el 2027 ...",
+   "link": "https://www.diariouno.com.ar/ovacion/futbol/jugo-river-y-dejara-rosario-central-sumarse-al-cuerpo-tecnico-ponzio-el-2027-n1628153",
+   "fuente": "Diario UNO",
+   "fecha": "2026-12-21T16:27:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.diariouno.com.ar/p/59599b9125313eff8904a8e0da569eba/adjuntos/298/imagenes/009/852/0009852848/1200x675/smart/leonardo-ponzio.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "34d04c89ff8c",
+   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón",
+   "resumen": "En medio de mucha incertidumbre y un interés real de Tigres de México, Central confirmó la continuidad de Jorge Almirón ...",
+   "link": "https://www.vermouth-deportivo.com.ar/rosario-central-confirmo-la-continuidad-de-jorge-almiron/",
+   "fuente": "Vermouth Deportivo",
+   "fecha": "2026-12-21T14:46:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/Jorge-Almiron.webp",
+   "revisada": 2
+  },
+  {
    "id": "eaace85c472b",
    "titulo": "Detención del líder de Los Menores: “Es un golpe duro para la banda, pero no hay que dar un milímetro porque la tarea no está terminada”",
    "resumen": "Lo dijo el secretario de Gestión Institucional del Ministerio de Justicia y Seguridad, Federico Angelini, al dar detalles de la caída del jefe de la organización narco, Matías Gazzani. Destacó el trabajo articulado con Nación. Además recordó que el operativo lo llevó adelante la Central de…",
@@ -226,6 +402,28 @@
    "fecha": "2026-12-21T14:10:51.000Z",
    "etiqueta": null,
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.56.58-AM.webp",
+   "revisada": 2
+  },
+  {
+   "id": "873619765a72",
+   "titulo": "El defensor que busca Boca y que Rosario Central no quiere venderle",
+   "resumen": "El Xeneize consultó por el defensor de 19 años, aunque el Canalla fijó su cotización en 10 millones de dólares y dejó en claro que no lo transferirá a otro equipo argentino. Ante esa postura, Boca ana ...",
+   "link": "https://www.elliberal.com.ar/nota/101852/2026/12/el-defensor-que-busca-boca-y-que-rosario-central-no-quiere-venderle",
+   "fuente": "El Liberal",
+   "fecha": "2026-12-21T13:49:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/21/alta/2238379.webp",
+   "revisada": 2
+  },
+  {
+   "id": "8e835e1b9f4e",
+   "titulo": "Jorge Almirón renovó con Rosario Central y seguirá como entrenador del Canalla en 2027",
+   "resumen": "Rosario Central confirmó la continuidad de Jorge Almirón como entrenador del primer equipo. El técnico extendió su contrato por una temporada más y seguirá al frente del Canalla durante 2027.",
+   "link": "https://radiofonica.com/jorge-almiron-renovo-con-rosario-central-y-seguira-como-entrenador-del-canalla-en-2027/",
+   "fuente": "Radiofonica",
+   "fecha": "2026-12-21T13:10:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/970e8d0d-2a94-4324-9450-f44adcda9d27.jpg",
    "revisada": 2
   },
   {
@@ -281,6 +479,17 @@
    "fecha": "2026-12-21T11:23:00.000Z",
    "etiqueta": null,
    "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/LEA1174-scaled.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "515ecedd00b6",
+   "titulo": "Boca preguntó por Ignacio Ovando y Rosario Central se negó a venderlo dentro del país",
+   "resumen": "El Canalla, que cotizó al zaguero en diez millones de dólares, no negociará con clubes argentinos ya que no quiere reforzar a potenciales rivales por títulos.",
+   "link": "https://www.tycsports.com/boca-juniors/boca-pregunto-ignacio-ovando-rosario-central-se-nego-venderlo-id776028.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-21T10:37:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/15/1011682/ignacio-ovando_1440x810.webp",
    "revisada": 2
   },
   {
@@ -1417,6 +1626,18 @@
    "revisada": 2
   },
   {
+   "id": "4c34568f5d2e",
+   "titulo": "Presentación de José María Buljubasich como nuevo Director Deportivo de Rosario Central",
+   "resumen": "",
+   "link": "https://www.youtube.com/watch?v=3vOn3vM-pqQ",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-15T19:39:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://i.ytimg.com/vi/3vOn3vM-pqQ/hqdefault.jpg",
+   "tipo": "video",
+   "revisada": 2
+  },
+  {
    "id": "f1b190136abd",
    "titulo": "La Liga Profesional reconoció un error en el VAR de River-Rosario Central y aclaró la polémica por el gol anulado a Copetti",
    "resumen": "La LPF admitió una equivocación en la información difundida sobre el fuera de juego del delantero de Rosario Central. La diferencia pasó de 8 milímetros a 8 centímetros.",
@@ -1578,6 +1799,17 @@
    "fuente": "ESPN Argentina",
    "fecha": "2026-12-15T15:52:00.000Z",
    "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "5af8fcb076e9",
+   "titulo": "El mensaje de Campaz después de la derrota de Rosario Central en la final del Clausura",
+   "resumen": "",
+   "link": "https://www.ellitoral.com/deportes/jamintoncampaz-rosariocentral-riverplate-torneoclausura-final-penales-santiagobeltran_0_lKUwZcBUWR.html",
+   "fuente": "El Litoral",
+   "fecha": "2026-12-15T15:02:40.000Z",
+   "etiqueta": "liga",
    "imagen": null,
    "revisada": 2
   },
@@ -1755,128 +1987,6 @@
    "fecha": "2026-12-15T04:47:04.000Z",
    "etiqueta": "liga",
    "imagen": "https://cdn.bhinfo.com.ar/uploads/images/6f38aa11-4ba7-4f4a-b7a2-09e8ee32b166.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "4c34568f5d2e",
-   "titulo": "Conferencia de prensa desde la Sede Fundacional",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=3vOn3vM-pqQ",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-15T02:29:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://i.ytimg.com/vi/3vOn3vM-pqQ/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "9f85d7eb7a75",
-   "titulo": "Campaz le pidió perdón a los hinchas de Rosario Central por el penal errado en la final ante River",
-   "resumen": "",
-   "link": "https://www.directvsports.com/futbol/campaz-le-pidio-perdon-a-los-hinchas-de-rosario-central-por-el-penal-errado-en-la-final-ante-river-20261214-0036.html",
-   "fuente": "DSports",
-   "fecha": "2026-12-15T01:49:16.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "16ab5740bbb9",
-   "titulo": "Campaz les ofreció disculpas a los hinchas de Rosario Central",
-   "resumen": "El Cafetero pidió perdón por el penal que le atajó Santiago Beltrán en la definición en la final del torneo Clausura.",
-   "link": "https://www.ole.com.ar/rosario-central/campaz-penal-disculpas-rosariocentral-river_0_8gZ2LQHk2w.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-15T01:41:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/15/TixbWDYfX_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9f7208e14917",
-   "titulo": "El duro mensaje de una figura de Rosario Central a los hinchas tras la derrota ante River en el Torneo Clausura: “Perdón a todos”",
-   "resumen": "Jaminton Campaz hizo una publicación en Instagram en la que les pidió disculpas a los hinchas. Qué dijo sobre el futuro.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/14/el-duro-mensaje-de-una-figura-de-rosario-central-a-los-hinchas-tras-la-derrota-ante-river-en-el-torneo-clausura-perdon-a-todos/",
-   "fuente": "TN",
-   "fecha": "2026-12-15T01:38:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://tn.com.ar/resizer/v2/rosario-central-perdio-contra-river-la-final-del-torneo-clausura-foto-reuter-UHO64MNVIZBMLPIUSJJ4V22YPM.png?auth=b1d89b25aa3395ef8bc4f2166231306097794462d42bbdf5b9bdf9eae503ec37&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "f6377754cc97",
-   "titulo": "Campaz ofreció disculpas en Rosario Central por el penal fallado en la final",
-   "resumen": "La derrota por penales de Rosario Central en la final ante River Plate, por el Torneo Clausura 2026, pegó duro en el plantel rosarino. En sus redes sociales, este lunes Jáminton Campaz les ofreció dis ...",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17641680/campaz-ofrecio-disculpas-rosario-central-penal-fallado-final-river-clausura",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-15T01:37:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.VSr4G1FXGzdBQZRxsqyz4Q&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "5af8fcb076e9",
-   "titulo": "El mensaje de Campaz después de la derrota de Rosario Central en la final del Clausura",
-   "resumen": "El delantero colombiano se expresó a través de sus redes sociales luego de la derrota del Canalla en la definición del Torneo Clausura. \"Perdón a todos por el penal que erré\", escribió, aunque también ...",
-   "link": "https://www.ellitoral.com/deportes/jamintoncampaz-rosariocentral-riverplate-torneoclausura-final-penales-santiagobeltran_0_lKUwZcBUWR.html",
-   "fuente": "El Litoral",
-   "fecha": "2026-12-14T23:02:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.bing.com/th?id=ONUT.weFF4AfQnoc5dDw3ehD2UA&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "03892b8102e9",
-   "titulo": "Creció la cantidad de locales comerciales vacíos en el centro de Rosario y alcanzó el nivel más alto en cinco años",
-   "resumen": "Un relevamiento de la Federación Gremial del Comercio e Industria detectó 368 comercios desocupados en el área central de Rosario. La tasa de vacancia llegó al 9,1% y registró un aumento interanual del 25% La entrada Creció la cantidad de locales comerciales vacíos en el centro de Rosario y…",
-   "link": "https://elciudadanoweb.com/crecio-la-cantidad-de-locales-comerciales-vacios-en-el-centro-de-rosario-y-alcanzo-el-nivel-mas-alto-en-cinco-anos/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-14T22:28:05.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/locales-crisis-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "ffd6479514f8",
-   "titulo": "El remate de Sebastián Driussi atajado por Axel Werner para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-remate-de-sebastian-driussi-atajado-por-axel-werner-para-river-contra-rosario-central-id1011221.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T22:25:32.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011221/el-remate-de-sebastian-driussi-atajado-por-axel-werner-para-river-contra-rosario-central_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "e8d6ede6efc2",
-   "titulo": "El remate de Ángel Correa para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-remate-de-angel-correa-para-river-contra-rosario-central-id1011231.html?vct={seek_to_second_number}",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T22:25:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011231/el-remate-de-angel-correa-para-river-contra-rosario-central_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "7c40d6797235",
-   "titulo": "El remate de Thiago Almada para River contra Rosario Central",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/el-remate-de-thiago-almada-para-river-contra-rosario-central-id1011253.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T22:25:03.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011253/el-remate-de-thiago-almada-para-river-contra-rosario-central_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d809badd1da0",
-   "titulo": "Los puntajes de Rosario Central vs. River por el Torneo Clausura",
-   "resumen": "El Canalla no pudo desde los doce pasos y perdi&oacute; 4-2 por penales ante River tras empatar sin goles en la final disputada en La Plata. ",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/puntajes-rosario-central-vs-river-torneo-clausura-id775153.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-14T22:21:21.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011286/rosario-central-final-torneo-clausura_862x485.webp?v=1",
    "revisada": 2
   }
  ]
