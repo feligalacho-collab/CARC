@@ -1,46 +1,252 @@
 {
  "tema": "rosario-central",
  "actual": {
-  "id": "401938808",
-  "liga": "arg.1",
-  "torneo": "Liga Profesional",
-  "fase": "Clausura · Final",
-  "fecha": "2026-12-12T22:00Z",
-  "estado": "final",
+  "id": "401950240",
+  "liga": "arg.copa",
+  "torneo": "Copa Argentina",
+  "fase": "32avos de final",
+  "fecha": "2027-01-20T20:00Z",
+  "estado": "programado",
   "reloj": "",
-  "detalle": "FT-Pens",
-  "estadio": "Estadio Único Diego Armando Maradona",
+  "detalle": "TBD",
+  "estadio": "",
   "local": {
    "id": "17",
    "nombre": "Central",
    "completo": "Rosario Central",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-   "goles": 0,
-   "penales": 2
+   "goles": null,
+   "penales": null
   },
   "visitante": {
-   "id": "16",
-   "nombre": "River Plate",
-   "completo": "River Plate",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-   "goles": 0,
-   "penales": 4
+   "id": "11942",
+   "nombre": "Douglas Haig",
+   "completo": "Douglas Haig",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11942.png",
+   "goles": null,
+   "penales": null
   },
-  "goles": [],
-  "tv": {
-   "canales": [
-    "ESPN Premium",
-    "TNT Sports"
-   ],
-   "fuentes": [
-    "C5N",
-    "La Nación",
-    "TyC Sports"
-   ],
-   "revisado": "2026-12-12T22:59:19.153Z"
-  }
+  "goles": []
  },
- "proximos": [],
+ "proximos": [
+  {
+   "id": "401950240",
+   "liga": "arg.copa",
+   "torneo": "Copa Argentina",
+   "fase": "32avos de final",
+   "fecha": "2027-01-20T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "11942",
+    "nombre": "Douglas Haig",
+    "completo": "Douglas Haig",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11942.png",
+    "goles": null,
+    "penales": null
+   },
+   "goles": []
+  },
+  {
+   "id": "401949750",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-01-24T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17702",
+    "nombre": "Riestra",
+    "completo": "Deportivo Riestra",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17702.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401949786",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-01-31T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "10158",
+    "nombre": "Sarmiento (J)",
+    "completo": "Sarmiento (Junín)",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10158.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401949800",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-02-07T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "9785",
+    "nombre": "Atl Tucumán",
+    "completo": "Atlético Tucumán",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9785.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401949760",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-02-14T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "14",
+    "nombre": "Newell's",
+    "completo": "Newell's Old Boys",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/14.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401949884",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-02-21T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "235",
+    "nombre": "Banfield",
+    "completo": "Banfield",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/235.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401950034",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-02-28T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "2975",
+    "nombre": "Instituto",
+    "completo": "Instituto (Córdoba)",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   }
+  },
+  {
+   "id": "401949835",
+   "liga": "arg.1",
+   "torneo": "Liga Profesional",
+   "fase": "Apertura",
+   "fecha": "2027-03-07T20:00Z",
+   "estado": "programado",
+   "reloj": "",
+   "detalle": "TBD",
+   "estadio": "",
+   "local": {
+    "id": "17",
+    "nombre": "Central",
+    "completo": "Rosario Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "goles": null,
+    "penales": null
+   },
+   "visitante": {
+    "id": "16",
+    "nombre": "River Plate",
+    "completo": "River Plate",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+    "goles": null,
+    "penales": null
+   }
+  }
+ ],
  "ultimos": [
   {
    "id": "401938808",
@@ -58,7 +264,7 @@
     "completo": "Rosario Central",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
     "goles": 0,
-    "penales": 2
+    "penales": null
    },
    "visitante": {
     "id": "16",
@@ -66,9 +272,8 @@
     "completo": "River Plate",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
     "goles": 0,
-    "penales": 4
-   },
-   "goles": []
+    "penales": null
+   }
   },
   {
    "id": "401937487",
@@ -499,5 +704,5 @@
    }
   ]
  },
- "actualizado": "2026-12-13T09:54:54.105Z"
+ "actualizado": "2026-12-22T21:54:49.739Z"
 }

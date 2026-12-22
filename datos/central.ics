@@ -37,4 +37,124 @@ LOCATION:Estadio Único Diego Armando Maradona
 DESCRIPTION:Liga Profesional · Clausura · Final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
 URL:https://feligalacho-collab.github.io/CARC/#partidos
 END:VEVENT
+BEGIN:VEVENT
+UID:401950240@central-al-dia
+DTSTAMP:20270120T200000Z
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:⚽ Central vs Douglas Haig
+LOCATION:
+DESCRIPTION:Copa Argentina · 32avos de final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949750@central-al-dia
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:⚽ Riestra vs Central
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949786@central-al-dia
+DTSTAMP:20270131T200000Z
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+SUMMARY:⚽ Central vs Sarmiento (J)
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949800@central-al-dia
+DTSTAMP:20270207T200000Z
+DTSTART:20270207T200000Z
+DTEND:20270207T220000Z
+SUMMARY:⚽ Central vs Atl Tucumán
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949760@central-al-dia
+DTSTAMP:20270214T200000Z
+DTSTART:20270214T200000Z
+DTEND:20270214T220000Z
+SUMMARY:⚽ Newell's vs Central
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949884@central-al-dia
+DTSTAMP:20270221T200000Z
+DTSTART:20270221T200000Z
+DTEND:20270221T220000Z
+SUMMARY:⚽ Central vs Banfield
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401950034@central-al-dia
+DTSTAMP:20270228T200000Z
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:⚽ Instituto vs Central
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:401949835@central-al-dia
+DTSTAMP:20270307T200000Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:⚽ Central vs River Plate
+LOCATION:
+DESCRIPTION:Liga Profesional · Apertura\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
+URL:https://feligalacho-collab.github.io/CARC/#partidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 1 hora juega Central
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

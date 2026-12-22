@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-22T17:10:50.787Z",
+ "actualizado": "2026-12-22T21:54:48.909Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "ESPN",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 19
   },
   {
    "fuente": "Google Noticias",
@@ -95,8 +95,8 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -107,6 +107,226 @@
  ],
  "noticias": [
   {
+   "id": "74b2ca7c5acb",
+   "titulo": "Rosario Central vs. Sarmiento (J) (31 de Ene., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949786/sarmiento-junin-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:15.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "065f7af62786",
+   "titulo": "Riestra vs. Rosario Central (24 de Ene., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949750/rosario-central-deportivo-riestra",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:14.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "9323c6f5b2c5",
+   "titulo": "Rosario Central vs. Ind. Rivadavia (11 de Abr., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949885/independiente-rivadavia-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:12.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "5b637e97568b",
+   "titulo": "Rosario Central vs. Huracán (9 de May., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950075/huracan-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:11.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "c98972668635",
+   "titulo": "Rosario Central vs. Platense (21 de Mar., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949865/platense-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:10.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "f177ec5420e5",
+   "titulo": "Vélez vs. Rosario Central (4 de Abr., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949871/rosario-central-velez-sarsfield",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:09.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "ad37479636e4",
+   "titulo": "Un histórico se va de Rosario Central y Ponzio lo llamó para ir a River",
+   "resumen": "El exjugador, que deja la coordinación de inferiores por el vencimiento de su contrato, fue convocado por el actual integrante del cuerpo técnico para sumarse en 2027.",
+   "link": "https://elintransigente.com/2026/12/22/historico-va-rosario-central-ponzio-llamo-ir-river/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-22T20:45:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Rosario20Central-4.webp?fit=1600%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "c81d48fcd4e4",
+   "titulo": "Copa Argentina 2027: así quedaron los cruces de Newell's y Rosario Central",
+   "resumen": "La Lepra tendrá como primer rival a Cañuelas, mientras que el Canalla se medirá con Douglas Haig de Pergamino. También se conoció el cuadro completo de los 32avos de final.   ",
+   "link": "https://www.cadena3.com/noticia/estadio-3/copa-argentina-2027-asi-quedaron-los-cruces-de-newells-y-rosario-central_624062",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-22T19:53:40.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://images-tools.cadena3.com/tools/r/897fe8d4-e7ae-4287-bce1-975f7440c6d8.jpg?width=1200&height=686",
+   "revisada": 2
+  },
+  {
+   "id": "4c6daf9977c9",
+   "titulo": "Talleres vs. Rosario Central (2 de May., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949846/rosario-central-talleres-cordoba",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T19:45:24.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "cd164f6c1003",
+   "titulo": "Newell's vs. Rosario Central (14 de Feb., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949760/rosario-central-newells-old-boys",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T19:44:37.000Z",
+   "etiqueta": "clasico",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "ad6af812b341",
+   "titulo": "Dep. Madryn vs. Rosario Central (18 de Abr., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950059/rosario-central-deportivo-madryn",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T19:40:40.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "8cb965599bea",
+   "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950036/rosario-central-independiente",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T19:26:38.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "5f54a3d7f188",
+   "titulo": "Watch River Plate vs CA Rosario Central",
+   "resumen": "Watch the River Plate vs CA Rosario Central game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks. Stream...",
+   "link": "https://www.fubo.tv/welcome/matches/EP015987116213",
+   "fuente": "Fubo",
+   "fecha": "2026-12-22T18:38:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=636F56&bg=695658&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OXJaM0poY0dndmRHVmhiVjlzYjJkdmN5OVNiM05oY21sdlgwTmxiblJ5WVd3dWNHNW5QM2M5T1RZd0ptZzlNVEE0TUNad1lXUTlNVEU1Sm5CaFpDMTBiM0E5TWpnMkpuQmhaQzFpYjNSMGIyMDlNamcySm5SeWFXMDlZV3h3YUdFbVptbDBQV1pwYkd3bVptbHNiRU52Ykc5eVBUQXdNREF3TURBdyZtYXJrLXg9MCZtYXJrLXBhZD0wJm1hcms2ND1hSFIwY0hNNkx5OXBiV2R6TG1aMVltOHVkSFl2Y3k5bmNtRmpaVzV2ZEdVdllYTnpaWFJ6TDNRMk5qZ3pYMnhmYURFMVgyRmlMbkJ1Wno5M1BUazJNQ1pvUFRFd09EQW1jR0ZrUFRFeE9TWndZV1F0ZEc5d1BUSTROaVp3WVdRdFltOTBkRzl0UFRJNE5pWjBjbWx0UFdGc2NHaGhKbVpwZEQxbWFXeHNKbVpwYkd4RGIyeHZjajB3TURBd01EQXdNQQ&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
+   "revisada": 2
+  },
+  {
+   "id": "9e22821ee593",
+   "titulo": "Copa Argentina 2027: Central contra Douglas Haig y Newell's frente a Cañuelas",
+   "resumen": "Esos serán los cruces de los equipos rosarinos por los 32avos de final de la Copa Argentina. Los antecedentes de ambos partidos",
+   "link": "https://www.lacapital.com.ar/ovacion/copa-argentina-2027-central-contra-douglas-haig-y-newells-frente-canuelas-n10299030.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T18:37:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/2b36c94792b2f2dbc9c1cd0d5d43d413/adjuntos/203/imagenes/103/607/0103607708/1200x675/smart/image.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "afcd7bac4e56",
+   "titulo": "¿Cuál es el camino que tendrán Central y Newell’s para que se pueda dar un Clásico en la final de la Copa Argentina?",
+   "resumen": "En la primera fase, el Canalla enfrentará a Douglas Haig, que compite en el Federal A y la Lepra a Cañuelas, que participa de la Primera C La entrada ¿Cuál es el camino que tendrán Central y Newell’s para que se pueda dar un Clásico en la final de la Copa Argentina? se publicó primero en El…",
+   "link": "https://elciudadanoweb.com/cual-es-el-camino-que-tendran-central-y-newells-para-que-se-pueda-dar-un-clasico-en-la-final-de-la-copa-argentina-2/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-22T18:30:36.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/12/copa-argerntina.webp",
+   "revisada": 2
+  },
+  {
+   "id": "86fd90959249",
+   "titulo": "Se sorteó la Copa Argentina 2027, Central debuta ante Douglas Haig y Newell's va contra Cañuelas: cómo qued...",
+   "resumen": "La copa nacional tendrá a 64 equipos que jugarán cruces mano a mano empezando en 32avos de final. En caso de empate, los clasificados se definirán en tanda de penales",
+   "link": "http://ecos365.rosario3.com/deportes/se-sorteo-la-copa-argentina-2027-central-debuta-ante-douglas-haig-y-newells-va-contra-canuelas-20261222-0039.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-22T18:19:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.rosario3.com/__export/1797963251082/sites/rosario3/img/2026/12/22/copa-argeinta.jpg_928314580.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "f9e9ed6852ef",
+   "titulo": "Newell's busca reducir la sanción a Lucas Carrizo para que pueda jugar contra Central el clásico del Apertura",
+   "resumen": "El jugador recibió cuatro fechas de suspensión por los incidentes al final del partido con Gimnasia y no podría jugar el clásico",
+   "link": "https://www.lacapital.com.ar/ovacion/newells-busca-reducir-la-sancion-lucas-carrizo-que-pueda-jugar-contra-central-el-clasico-del-apertura-n10299021.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T18:16:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/3184d9e7a338b0d00cddea268b5a83de/adjuntos/203/imagenes/103/513/0103513258/lucas-carrizo-newells-union.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "d815afb13258",
+   "titulo": "Rosario Central renovó con Jorge Almirón y apuesta fuerte a la Copa Libertadores 2027",
+   "resumen": "El Canalla aseguró la continuidad de su entrenador hasta diciembre de 2027, pese al interés de Tigres de México.",
+   "link": "https://www.lt9.com.ar/rosario-central-renovo-con-jorge-almiron-y-apuesta-fuerte-a-la-copa-libertadores-2027/",
+   "fuente": "lt9.com.ar",
+   "fecha": "2026-12-22T17:43:50.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.lt9.com.ar/wp-content/uploads/2026/12/1200x675-2026-12-22T143947.330.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "35cbf92eec10",
+   "titulo": "Los rivales de Central en el torneo Apertura 2027: programa confirmado",
+   "resumen": "El Canalla ya confirmó la continuidad de Jorge Almirón como entrenador y afrontará la triple competencia durante el próximo año",
+   "link": "https://www.lacapital.com.ar/ovacion/los-rivales-central-el-torneo-apertura-2027-programa-confirmado-n10299003.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T17:15:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "18cc1a465b68",
+   "titulo": "Fixture definido: Central y Newell’s ya saben cómo será su camino en la temporada 2027, con el Clásico en una fecha especial",
+   "resumen": "La Lepra iniciará contra Barracas como local en el Coloso, mientras que el Canalla visitará a Riestra en el Bajo Flores. La ciudad se paralizará el 14 de febrero, día de los enamorados, donde se medirán rojinegros y auriazules en el Parque Independencia. Nuevo formato para la competencia La…",
+   "link": "https://elciudadanoweb.com/fixture-definido-central-y-newells-ya-saben-como-sera-su-camino-en-la-temporada-2027-con-el-clasico-en-una-fecha-especial/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-22T16:47:36.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/09/CLASICO.webp",
+   "revisada": 2
+  },
+  {
    "id": "d6c52e0c4285",
    "titulo": "Clásicos confirmados: Newell's y Central ya conocen el fixture de la Liga Profesional 2027",
    "resumen": "Con el cronograma en mano, la Lepra y el Canalla ya saben cuándo se disputarán los clásicos rosarinos de 2027. Todos los detalles, en esta nota",
@@ -115,6 +335,17 @@
    "fecha": "2026-12-22T16:04:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://media.lacapital.com.ar/p/303042060787706218cb1062094e1fa8/adjuntos/203/imagenes/103/522/0103522364/ibarra-central-guch-newells-clasico-rosarino.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "bc16c73d9a05",
+   "titulo": "rosario central depor - Temas",
+   "resumen": "",
+   "link": "https://www.cadena3.com/pagina/tag/rosario-central-depor",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-22T15:51:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.cadena3.com/img/conductores-placas/generica.jpg",
    "revisada": 2
   },
   {
@@ -184,6 +415,17 @@
    "revisada": 2
   },
   {
+   "id": "c9ce299099c8",
+   "titulo": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina",
+   "resumen": "Este martes se llevó a cabo el sorteo de la Copa Argentina para su edición 2027 donde se definieron cada uno de los partidos de 32º de final. Rosario Central y Douglas Haig fueron nuevamente ...",
+   "link": "https://es-us.noticias.yahoo.com/deportes/rosario-central-douglas-haig-volver%C3%A1n-183800659.html",
+   "fuente": "Yahoo Noticias en Español",
+   "fecha": "2026-12-22T10:38:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/825da2754690b5dfcf6e8e7ed0d26af246f692731f1ed2ad42040622aa520ce8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F174916813a67883904563c329cb6ea81_up.jpg",
+   "revisada": 2
+  },
+  {
    "id": "59ea2c0cbf65",
    "titulo": "Boca preguntó por Ignacio Ovando y Rosario Central le dio una demoledora respuesta",
    "resumen": "El Xeneize, tras que se trabe la llegada de Francisco �lvarez, le consult� al Canalla por el central, que le dio una respuesta contundente.",
@@ -192,6 +434,17 @@
    "fecha": "2026-12-22T09:31:53.000Z",
    "etiqueta": null,
    "imagen": "https://www.cronica.com.ar/files/image/1749/1749737/6b2a494617eb1_600_315!.jpg?s=48fd8c97427defc909ccf60e8c822e11&d=1797933628",
+   "revisada": 2
+  },
+  {
+   "id": "54bc4d1a7a8c",
+   "titulo": "Gonzalo Belloso, entre la autocrítica y la ambición de Rosario Central: \"Lo que el hincha nos exige es pelear arriba\"",
+   "resumen": "El presidente del Canalla reconoció el golpe de haber perdido dos torneos sobre el final, pero remarcó la obligación de seguir siendo protagonistas en diálogo con DSports Radio. Además, reveló el mens ...",
+   "link": "https://www.directvsports.com/futbol/gonzalo-belloso-entre-la-autocritica-y-la-ambicion-de-rosario-central-lo-que-el-hincha-nos-exige-es-pelear-arriba-20261222-0025.html",
+   "fuente": "DSPORTS",
+   "fecha": "2026-12-22T09:24:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.vuhkpjScBFyXf-DJ8ioWYA&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -225,6 +478,17 @@
    "fecha": "2026-12-22T04:52:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.minutouno.com/p/29b7cf0b72a98e149bcb5ccf117c1245/adjuntos/150/imagenes/043/848/0043848187/1200x675/976x397:996x417/ignacio-ovando-2.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "62b4f6be4d6d",
+   "titulo": "Jorge Almirón acordó su continuidad en Rosario Central",
+   "resumen": "Pese a la derrota en la definición del Torneo Clausura 2026, el Canalla tomó una contundente decisión con el DT que había recibido una propuesta del fútbol mexicano ...",
+   "link": "https://www.lt10.com.ar/noticia/517114--jorge-almiron-acordo-su-continuidad-en-rosario-central",
+   "fuente": "LT10",
+   "fecha": "2026-12-22T02:41:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.lt10.com.ar/multimedia/in1797947019655.jpeg",
    "revisada": 2
   },
   {
@@ -1736,6 +2000,17 @@
    "revisada": 2
   },
   {
+   "id": "c6886643f7df",
+   "titulo": "De Firmat y Venado Tuerto a nuevo Director Deportivo de Rosario Central",
+   "resumen": "",
+   "link": "https://diariolaguia.com.ar/de-firmat-y-venado-tuerto-a-nuevo-director-deportivo-de-rosario-central/",
+   "fuente": "https://diariolaguia.com.ar/",
+   "fecha": "2026-12-15T23:16:28.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "98ab1dd2da5e",
    "titulo": "El venadense José María Buljubasich es el nuevo director deportivo de Rosario Central -",
    "resumen": "El exarquero José María “Tati” Buljubasich, oriundo de Venado Tuerto, con un largo recorrido en el fútbol profesional y una exitosa experiencia como director deportivo en el fútbol chileno, fue presentado esta tarde en el Club Atlético Rosario Central para ejercer esa función, retornando después de ",
@@ -1755,183 +2030,6 @@
    "fecha": "2026-12-15T22:30:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.ambito.com/p/9b99612fadd16ee1eb966e52f946cfc0/adjuntos/239/imagenes/043/831/0043831953/1200x675/smart/gol-anulado-copetti-vs-river-var.webp",
-   "revisada": 2
-  },
-  {
-   "id": "061a398c8bb1",
-   "titulo": "Gol anulado a Central: la LPF rectificó y al final eran ocho centímetros",
-   "resumen": "La Liga Profesional publicó un fe de erratas este martes.",
-   "link": "https://www.pagina12.com.ar/2026/12/15/gol-anulado-a-central-la-lpf-rectifico-y-al-final-eran-ocho-centimetros/",
-   "fuente": "Página|12",
-   "fecha": "2026-12-15T21:41:27.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.pagina12.com.ar/resizer/v2/CY7BQN6RCJBL7FGZWJRPHFCPB4.JPG?smart=true&auth=9a30f4e9ac050c6f89c289d6c290d8c59db47bfb0cb7130f13621c4d89cd99ca&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "998fc5a9f6c5",
-   "titulo": "La Liga Profesional corrigió la distancia del offside de Copetti en la final entre Rosario Central y River",
-   "resumen": "La entidad reconoció que hubo un error de tipeo en el informe del VAR y aclaró que el delantero estaba 80 milímetros adelantado, es decir, ocho centímetros y no ocho milímetros. La jugada había generado polémica tras la anulación de un gol del Canalla en la final del Torneo Clausura.",
-   "link": "https://www.rosarionuestro.com/la-liga-profesional-corrigio-la-distancia-del-offside-de-copetti-en-la-final-entre-rosario-central-y-river",
-   "fuente": "Rosario Nuestro",
-   "fecha": "2026-12-15T21:38:49.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://cdnartic.ar/Z1HaW6WJJQ2mWE3_hAHy6pEbIvo=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/12/copetti_offside.webp",
-   "revisada": 2
-  },
-  {
-   "id": "751e6e403300",
-   "titulo": "Rosario Central busca asegurar la continuidad de Jorge Almirón como técnico del club",
-   "resumen": "",
-   "link": "https://www.corrienteshoy.com/nacionales/rosario-central-busca-asegurar-la-continuidad-de-jorge-almiron-como-tecnico-del-club.htm",
-   "fuente": "Corrientes Hoy",
-   "fecha": "2026-12-15T20:26:15.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "6625d53fedf5",
-   "titulo": "Se formó en el fútbol de Funes, pasó por Rosario Central y ahora celebra un ascenso en San Nicolás",
-   "resumen": "Agustín Colman fue una de las figuras del ascenso de Paraná de San Nicolás al Torneo Argentino del Interior. Disputó 16 partidos en la competencia.",
-   "link": "https://infofunes.com.ar/deportes/se-formo-en-el-futbol-de-funes--paso-por-rosario-central-y-ahora-celebra-un-ascenso-en-san-nicolas_a6b215c69d642ae6fefbccf3b",
-   "fuente": "InfoFunes",
-   "fecha": "2026-12-15T20:17:42.000Z",
-   "etiqueta": null,
-   "imagen": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b215c69d642ae6fefbccf3b/facebook?v=aa56bfeda28730465e6adb068b6721b4&s=64394bb0a7763a4e779556a0099a3708",
-   "revisada": 2
-  },
-  {
-   "id": "7b6adcf27405",
-   "titulo": "El exarquero que vuelve a Rosario Central después de 16 años en Chile y su primera misión",
-   "resumen": "José María Buljubasich fue presentado como director deportivo de Rosario Central y quiere que Jorge Almirón siga como DT: su contrato vence el 31 de diciembre.",
-   "link": "https://www.minutouno.com/deportes/el-exarquero-que-vuelve-rosario-central-despues-16-anos-chile-y-su-primera-mision-n6356208",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-15T20:01:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/13b1bdede59ebc868b683307cb8ae431/adjuntos/150/imagenes/043/836/0043836572/1200x675/smart/tati-buljubasich.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4c34568f5d2e",
-   "titulo": "Presentación de José María Buljubasich como nuevo Director Deportivo de Rosario Central",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=3vOn3vM-pqQ",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-15T19:39:06.000Z",
-   "etiqueta": null,
-   "imagen": "https://i.ytimg.com/vi/3vOn3vM-pqQ/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "f1b190136abd",
-   "titulo": "La Liga Profesional reconoció un error en el VAR de River-Rosario Central y aclaró la polémica por el gol anulado a Copetti",
-   "resumen": "La LPF admitió una equivocación en la información difundida sobre el fuera de juego del delantero de Rosario Central. La diferencia pasó de 8 milímetros a 8 centímetros.",
-   "link": "https://www.lavoz.com.ar/deportes/liga-profesional-reconocio-error-var-river-rosario-central-aclaro-polemica-gol-anulado-copetti_0_4wsKQLrR7E.html",
-   "fuente": "La Voz del Interior",
-   "fecha": "2026-12-15T19:10:03.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lavoz.com.ar/2026/12/12/IUrwFa0vwG_1300x867.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c439d0f6fbc1",
-   "titulo": "AFA reconoció un error sobre el gol anulado a Rosario Central en la final con River",
-   "resumen": "La Liga Profesional del Fútbol Argentino realizó una publicación en la cual aclaró la información brindada sobre el gol anulado a Rosario Central por fuera de juego de Enzo Copetti en la final del Torneo Clausura 2026.\r\n",
-   "link": "https://442.perfil.com/noticias/futbol/liga-profesional-reconocio-un-error-sobre-el-gol-anulado-a-rosario-central-en-la-final-ante-river.phtml",
-   "fuente": "Perfil",
-   "fecha": "2026-12-15T18:53:07.000Z",
-   "etiqueta": null,
-   "imagen": "https://fotos.perfil.com/2026/12/15/trim/1140/641/var-semiautomatico-en-rosario-central-vs-river-2376735.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4db830c50cee",
-   "titulo": "Buljubasich: \"No es fácil llegar a un club que está haciendo las cosas bien\"",
-   "resumen": "El exarquero canalla fue presentado como nuevo director deportivo, cargo que ocupó durante 16 años en Universidad Católica de Chile",
-   "link": "https://www.lacapital.com.ar/ovacion/buljubasich-no-es-facil-llegar-un-club-que-esta-haciendo-las-cosas-bien-n10297730.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-15T18:51:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/df9be53d01f3a8956116468d8081f5dc/adjuntos/203/imagenes/103/594/0103594051/tati.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "898c542e09f7",
-   "titulo": "Rosario Central, en búsqueda de la continuidad de Almirón: “Es el técnico idóneo para seguir con este proceso”",
-   "resumen": "Tras la ca&iacute;da ante River en la definici&oacute;n del Torneo Clausura, Jos&eacute; Mar&iacute;a Buljubasich, nuevo director deportivo del Canalla, asegur&oacute; que la instituci&oacute;n intentar&aacute; darle continuidad al ciclo del entrenador con pasado en Boca.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-jorge-almiron-entrenador--id775412.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-15T18:26:06.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/15/1011727/jose-maria-buljubasich_862x485.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "8bcdc54b4152",
-   "titulo": "Rosario Central tomó una decisión con el futuro de Almirón",
-   "resumen": "Rosario Central le ofreció a Jorge Almirón renovar su contrato como entrenador del primer equipo para la próxima temporada. La dirigencia Canalla, encabezada por Gonzalo Belloso, valora el trabajo del ...",
-   "link": "https://urgente24.com/rosario-central-oferta-renovacion-jorge-almiron",
-   "fuente": "Urgente24",
-   "fecha": "2026-12-15T18:11:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.urgente24.com/p/f3e62ab5712e22ef07aa18eac1397a1b/adjuntos/319/imagenes/003/524/0003524753/1200x675/303x297:323x317/jorge-almiron-rosario-central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6fc32c247abb",
-   "titulo": "El delantero colombiano Jaminton Campaz se disculpó con los hinchas de Rosario Central tras fallar su penalti ante River Plate por la Liga de Argentina: “Trago amargo”",
-   "resumen": "El mediocampista colombiano asumió la responsabilidad tras la atajada de Santiago Beltrán en la tanda decisiva, una acción que contribuyó al triunfo 4-2 del cuadro millonario en la final del torneo",
-   "link": "https://www.infobae.com/colombia/deportes/2026/12/15/el-delantero-colombiano-jaminton-campaz-se-disculpo-con-los-hinchas-de-rosario-central-tras-fallar-su-penalti-ante-river-plate-por-la-liga-de-argentina-trago-amargo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15T18:08:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/FX4KSE4LGVBJJLCSLCBWM4LXDE.JPG?auth=a2ed28b958b7b88117a705ef9fc2e2349b76d82957f55f9d497e040065eb562e&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "37110258e2b6",
-   "titulo": "El dato del VAR que la Liga Profesional tuvo que corregir tres días después de la final entre River y Rosario Central: \"Fue un error de tipeo\"",
-   "resumen": "La organización confirmó que el delantero estaba en fuera de juego por ocho centímetros y no por ocho milímetros, como había anunciado anteriormente. ",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/15/la-liga-profesional-corrigio-un-error-en-el-informe-del-var-sobre-el-gol-anulado-a-rosario-central-ante-river/",
-   "fuente": "TN",
-   "fecha": "2026-12-15T17:30:20.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://tn.com.ar/resizer/v2/la-liga-profesional-informo-un-error-de-tipeo-en-los-datos-del-offside-de-copetti-foto-lpfreuter-SIT5U6O76BFYPILFFOJPZ2KEOQ.jpg?auth=6bfe834028ad6611864aaad8f7f3385a5b57ca61eaf85be801cbf4208a46a3d7&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "b212cceb1213",
-   "titulo": "El error que admitió la Liga Profesional en el gol anulado a Rosario Central en la final contra River",
-   "resumen": "Por medio de una publicación en redes sociales, la organización aclaró la decisión tomada por el VAR semiautomático en la jugada que terminaba con el cabezazo de Enzo Copetti y era el 1-0 parcial para el Canalla.",
-   "link": "https://www.c5n.com/deportes/el-error-que-admitio-la-liga-profesional-el-gol-anulado-rosario-central-la-final-contra-river-n257109",
-   "fuente": "C5N",
-   "fecha": "2026-12-15T17:28:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.c5n.com/p/7516b2b5993043292ff315ff6de1be27/adjuntos/326/imagenes/000/414/0000414579/1200x675/smart/gol-copetti-river-central.avif",
-   "revisada": 2
-  },
-  {
-   "id": "6f8fd68e5d4e",
-   "titulo": "La AFA corrigió el dato sobre el offside de Enzo Copetti en el gol anulado a Rosario Central en la final ante River",
-   "resumen": "El organismo reconoció un error de tipeo en la publicación original: la distancia era diez veces mayor a la informada originalmente",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/la-afa-corrigio-el-dato-sobre-el-offside-de-enzo-copetti-en-el-gol-anulado-a-rosario-central-en-la-nid15122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-15T17:22:32.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/var-ZJBS3EEPTRBJTFHXK3URC4LRGA.jpg?auth=943c9b34d4e017235561c07e28f0653c595f8752157fae3dccbf1e09db6339c4&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "08ee07cbb418",
-   "titulo": "La aclaración de la Liga Profesional por el “error de tipeo” en el informe del VAR sobre el gol anulado a Copetti en la final entre River y Central",
-   "resumen": "El ente organizador del Torneo Clausura que coronó al Millonario en La Plata hizo una corrección en las redes sociales respecto a la posición adelantada del delantero del Canalla",
-   "link": "https://www.infobae.com/deportes/2026/12/15/la-aclaracion-de-la-liga-profesional-por-el-error-de-tipeo-en-el-informe-del-var-sobre-el-gol-anulado-a-copetti-en-la-final-entre-river-y-central/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15T17:22:01.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.infobae.com/resizer/v2/ZRIN7XB6WJDABMP754MCAGYKJE.jpg?auth=756bb2edf93caa79e4ec009a651d932540056e3b371387d5c25fe361a73851fa&smart=true&width=1200&height=630&quality=85",
    "revisada": 2
   }
  ]
