@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-23T07:54:46.116Z",
+ "actualizado": "2026-12-23T15:16:04.327Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 81
+   "cantidad": 80
   },
   {
    "fuente": "Google Noticias",
@@ -90,22 +90,132 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 12
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 8
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
+  {
+   "id": "8fea77181fd2",
+   "titulo": "Gonzalo Belloso reveló el mensaje que recibió de Ángel Di María tras el sorteo del fixture 2027",
+   "resumen": "El presidente de Central contó que el delantero le hizo hincapié en que el primer clásico del año ante Newell's coincidirá con la fecha de su cumpleaños",
+   "link": "https://www.lacapital.com.ar/ovacion/gonzalo-belloso-revelo-el-mensaje-que-recibio-angel-di-maria-el-sorteo-del-fixture-2027-n10299109.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-23T12:12:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/31fe6fcf94ac488e837e6ef8bc27288e/adjuntos/203/imagenes/102/878/0102878534/belloso.JPG",
+   "revisada": 2
+  },
+  {
+   "id": "c12b0cf3323c",
+   "titulo": "Fatu Broun con Olé: del \"nerviosismo\" de seguir a Rosario Central por TV a \"El Diego creó el aura\"",
+   "resumen": "El ex arquero Canalla contó la reliquia de Maradona que tiene viene guardada, bancó a Di María en su última polémica y habló de River y de Correa... ",
+   "link": "https://www.ole.com.ar/rosario-central/entrevista-fatura-broun-rosario-central-river-final_0_SXqLoHNYan.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-23T11:14:20.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/11/9f4pkrmql_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a94b9611a3ea",
+   "titulo": "Rosario Central vs Argentinos Juniors",
+   "resumen": "undefined-Clausura",
+   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-argentinos-juniors-2027-09-05",
+   "fuente": "beIN SPORTS",
+   "fecha": "2026-12-23T11:06:13.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
+   "revisada": 2
+  },
+  {
+   "id": "1f1b439acd6d",
+   "titulo": "Rosario Central vs Sarmiento",
+   "resumen": "undefined-Apertura",
+   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-sarmiento-2027-01-31",
+   "fuente": "beIN SPORTS",
+   "fecha": "2026-12-23T11:02:36.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
+   "revisada": 2
+  },
+  {
+   "id": "fec5f0d752bc",
+   "titulo": "Defensa y Justicia vs Rosario Central",
+   "resumen": "undefined-Clausura",
+   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/defensa-y-justicia-vs-rosario-central-2027-07-11",
+   "fuente": "beIN SPORTS",
+   "fecha": "2026-12-23T11:00:47.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
+   "revisada": 2
+  },
+  {
+   "id": "c7c39646f7ec",
+   "titulo": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
+   "resumen": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
+   "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-23T09:10:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
+   "revisada": 2
+  },
+  {
+   "id": "5a87c4ff3411",
+   "titulo": "El \"kilometraje\" del fútbol argentino en 2027: cuáles son los equipos de Primera más y menos perjudicados por el fixture",
+   "resumen": "El formato \"todos contra todos\" dejó recorridos desiguales para los 30 clubes. Deportivo Madryn, recién ascendido, deberá hacer más de 37 mil kilómetros. En el AMBA, Barracas Central será el más exigido de la temporada.",
+   "link": "https://www.clarin.com/deportes/kilometraje-futbol-argentino-2027-equipos-primera-perjudicados-fixture_0_yyMnozF3BS.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-23T09:01:51.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.clarin.com/img/2026/12/22/U5qm-0bI9_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d839d7006da9",
+   "titulo": "Rosario Central recupera al héroe del título de 2023 y Jorge Almirón deberá definir su futuro",
+   "resumen": "Maximiliano Lovera regresará del fútbol colombiano y Jorge Almirón tendrá que decidir qué lugar ocupará en el plantel de Rosario Central durante la temporada 2027.",
+   "link": "https://elintransigente.com/2026/12/23/rosario-central-recupera-heroe-titulo-2023-jorge-almiron-debera-definir-futuro/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-23T03:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Almiron-4.webp",
+   "revisada": 2
+  },
+  {
+   "id": "9b5560903525",
+   "titulo": "Douglas Haig enfrentará a Rosario Central en los 32avos de final de la Copa Argentina 2027",
+   "resumen": "El sorteo realizado este martes determinó que el Fogonero tendrá un exigente debut frente al Canalla. Será el tercer cruce entre ambos en los últimos años y una oportunidad de revancha para el conjunt ...",
+   "link": "https://www.primeraplana.com.ar/94839-deportes-douglas-haig-enfrentara-a-rosario-central-en-los-32avos-de-final-de-la-copa-argentina-2027",
+   "fuente": "primeraplana",
+   "fecha": "2026-12-23T02:51:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.primeraplana.com.ar/catalogo/noticias/94839/936088606_1485898993744187_7921869954559561959_n.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "9772ad0b5b6f",
+   "titulo": "Di María le escribió al presidente de Rosario Central apenas conoció la fecha del clásico con Newell’s",
+   "resumen": "El sorteo de la Liga Profesional dejó una coincidencia de calendario para el clásico rosarino de 2027, que enfrentará a Rosario Central y Newell’s.",
+   "link": "https://elintransigente.com/2026/12/23/di-maria-le-escribio-presidente-rosario-central-apenas-conocio-fecha-clasico-newell/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-23T00:41:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Di-Maria-Rosario-Central-1200x800-1.webp",
+   "revisada": 2
+  },
   {
    "id": "f14173f2cf90",
    "titulo": "Rosario Central comenzará la pretemporada el 4 de enero: quiénes terminan sus contratos y quiénes deben volver",
@@ -478,6 +588,17 @@
    "fecha": "2026-12-22T13:03:25.000Z",
    "etiqueta": "mercado",
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/09/laucha-portada-min-scaled-1.webp",
+   "revisada": 2
+  },
+  {
+   "id": "72d93d598c44",
+   "titulo": "Pese al interés del exterior, Jorge Almirón acordó su continuidad en Rosario Central para 2027",
+   "resumen": "Strong",
+   "link": "https://www.mundopoder.com/2026/12/22/pese-al-interes-del-exterior--jorge-almiron-acordo-su-continuidad-en-rosario-central-para-2027",
+   "fuente": "Mundo Poder",
+   "fecha": "2026-12-22T12:13:19.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.mundopoder.com/contenido/noticias/original/2026/12/22/1797941618.webp",
    "revisada": 2
   },
   {
@@ -1989,6 +2110,17 @@
    "revisada": 2
   },
   {
+   "id": "e6dad4de040b",
+   "titulo": "Cayó un joven miembro de “Los Menores” e integrante de la barra brava de Rosario Central",
+   "resumen": "Ian Daniel Palavecino fue capturado este martes por pedido de un fiscal provincial que lo tiene sindicado como integrante de la presunta asociación ilícita. Se sospecha administraba búnkeres de la organización",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-joven-miembro-de-los-menores-y-la-barra-brava-de-rosario-central/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T18:05:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/IN5J3K4PYFGWTLLVMKT4IZQPMM.jpeg?auth=cc00d6bddf35dca91697f57c24e7d579760549240244d0942449f190f41f6ae4&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
    "id": "da3fdceefd6a",
    "titulo": "La salvada de Giovanni González para evitar el gol de Rosario Central contra River",
    "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
@@ -1997,94 +2129,6 @@
    "fecha": "2026-12-16T16:26:48.000Z",
    "etiqueta": null,
    "imagen": "https://media.tycsports.com/files/2026/12/12/1011284/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-1_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "f6ce5119a235",
-   "titulo": "Cayó el hijo del “Gordo” Palavecino, integrante de Los Menores y de la barra brava de Rosario Central",
-   "resumen": "Ian, de 22 años, fue capturado este martes en un operativo de la Tropa de Operaciones Especiales en Viamonte al 6900. Es quien, para los investigadores, había comenzado a “tomar vuelo” propio, por fuera de la banda. Su padre, que integró la lista de “Los más buscados” de Santa Fe, fue detenido en di",
-   "link": "https://www.rosario3.com/policiales/cayo-el-hijo-del-gordo-palavecino-integrante-de-los-menores-y-de-la-barra-brava-de-rosario-central-20261216-0024.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-16T14:56:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797431276517/sites/rosario3/img/2026/12/16/ian_palavecino.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f1b9c01d6316",
-   "titulo": "Cayó un integrante de La Banda de los Menores: lo vinculan con la barra de Rosario Central",
-   "resumen": "Se trata de Ian Daniel P., de 22 años, quien tenía pedido de captura. Ya son 12 los detenidos vinculados a la organización narco de Rosario.",
-   "link": "https://www.minutouno.com/sociedad/cayo-un-integrante-la-banda-los-menores-lo-vinculan-la-barra-rosario-central-n6356484",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-16T14:40:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/9ef168d77c242b857479811d49383d1f/adjuntos/150/imagenes/043/837/0043837813/banda-los-menores.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9ec95f2341f8",
-   "titulo": "Rosario Central quiere que Almirón siga como DT en 2027: “Aspiramos a lo mejor”",
-   "resumen": "Tati Buljubasich, flamante Director Deportivo del Canalla, se refirió al futuro del entrenador que comandó al equipo durante toda la temporada 2026.",
-   "link": "https://bolavip.com/ar/futbolargentino/rosario-central-quiere-que-almiron-siga-como-dt-en-2027-aspiramos-a-lo-mejor",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-16T13:20:37.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/08182750/GettyImages-2275541021-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "ef9a0b410f0f",
-   "titulo": "Almirón analiza la chance de renovar con Central, pero apareció Tigres interesado en el DT",
-   "resumen": "El nuevo director deportivo, José María Buljubasich, dejó en claro que el club pretende la continuidad de Almirón y le ofreció un contrato por una temporada más. En el medio, el club azteca lo tiene en la mira",
-   "link": "https://www.lacapital.com.ar/ovacion/almiron-analiza-la-chance-renovar-central-pero-aparecio-tigres-interesado-el-dt-n10297812.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-16T11:35:36.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/7cb9dad8cdc2298536be37f58ed0035d/adjuntos/203/imagenes/103/460/0103460425/dtttt.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "aa7bef68b3bb",
-   "titulo": "Copa Libertadores 2027: los posibles rivales de Rosario Central y cómo se perfilan los bombos para el sorte...",
-   "resumen": "El Canalla tendrá su lugar en el bombo 2 de la próxima edición del torneo continental y ya puede empezar a imaginar qué equipos podrían tocarle en la fase de grupos. Palmeiras y Flamengo aparecen entre los adversarios más complicados, mientras que también hay alternativas de menor exigencia. El sort",
-   "link": "https://www.rosario3.com/deportes/copa-libertadores-2027-los-posibles-rivales-de-rosario-central-y-como-se-perfilan-los-bombos-para-el-sorteo-20261215-0037.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-16T10:32:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.rosario3.com/__export/1797346179543/sites/rosario3/img/2026/12/15/di_maria_central_-2-.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e6dad4de040b",
-   "titulo": "Cayó un joven miembro de “Los Menores” e integrante de la barra brava de Rosario Central",
-   "resumen": "Ian Daniel Palavecino fue capturado este martes por pedido de un fiscal provincial que lo tiene sindicado como integrante de la presunta asociación ilícita. Se sospecha administraba búnkeres de la org",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-joven-miembro-de-los-menores-y-la-barra-brava-de-rosario-central/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T10:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/IN5J3K4PYFGWTLLVMKT4IZQPMM.jpeg?auth=cc00d6bddf35dca91697f57c24e7d579760549240244d0942449f190f41f6ae4&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "48ec6a321143",
-   "titulo": "Brilló en Rosario Central, jugó en Inglaterra y España y ahora River lo quiere para 2027",
-   "resumen": "River tiene en carpeta a Facundo Buonanotte para reforzar el plantel en 2027, pero antes debe destrabar su salida del Elche y del Brighton.",
-   "link": "https://www.minutouno.com/deportes/brillo-rosario-central-jugo-inglaterra-y-espana-y-ahora-river-lo-quiere-2027-n6356629",
-   "fuente": "minutouno.com",
-   "fecha": "2026-12-16T08:34:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/8a8a2acca72dbc5f5fd5140c7ac078ce/adjuntos/150/imagenes/043/838/0043838779/1200x675/smart/facundo-buonanotte.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c12b0cf3323c",
-   "titulo": "Fatu Broun con Olé: del \"nerviosismo\" de seguir a Rosario Central por TV a \"El Diego creó el aura\"",
-   "resumen": "El ex arquero Canalla contó la reliquia de Maradona que tiene viene guardada, bancó a Di María en su última polémica y habló de River y de Correa... ",
-   "link": "https://www.ole.com.ar/rosario-central/entrevista-fatura-broun-rosario-central-river-final_0_SXqLoHNYan.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-16T08:21:55.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/9f4pkrmql_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
