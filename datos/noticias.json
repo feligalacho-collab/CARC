@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-23T01:49:50.454Z",
+ "actualizado": "2026-12-23T07:54:46.116Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 3
   },
   {
    "fuente": "El Ciudadano",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 80
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
@@ -101,8 +101,8 @@
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
@@ -126,6 +126,17 @@
    "fecha": "2026-12-22T22:15:00.000Z",
    "etiqueta": "libertadores",
    "imagen": "https://media.lacapital.com.ar/p/e1d88cdb2285861ab11b0eea02ad9bab/adjuntos/203/imagenes/103/608/0103608025/dimar.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e1b4f18e9f4a",
+   "titulo": "Rosario Central vs. Sarmiento (J) (Jan 31, 2027) Live Score",
+   "resumen": "",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401949786/sarmiento-junin-rosario-central",
+   "fuente": "ESPN",
+   "fecha": "2026-12-22T21:56:33.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2011,6 +2022,17 @@
    "revisada": 2
   },
   {
+   "id": "9ec95f2341f8",
+   "titulo": "Rosario Central quiere que Almirón siga como DT en 2027: “Aspiramos a lo mejor”",
+   "resumen": "Tati Buljubasich, flamante Director Deportivo del Canalla, se refirió al futuro del entrenador que comandó al equipo durante toda la temporada 2026.",
+   "link": "https://bolavip.com/ar/futbolargentino/rosario-central-quiere-que-almiron-siga-como-dt-en-2027-aspiramos-a-lo-mejor",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-16T13:20:37.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/08182750/GettyImages-2275541021-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "ef9a0b410f0f",
    "titulo": "Almirón analiza la chance de renovar con Central, pero apareció Tigres interesado en el DT",
    "resumen": "El nuevo director deportivo, José María Buljubasich, dejó en claro que el club pretende la continuidad de Almirón y le ofreció un contrato por una temporada más. En el medio, el club azteca lo tiene en la mira",
@@ -2063,50 +2085,6 @@
    "fecha": "2026-12-16T08:21:55.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/11/9f4pkrmql_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9ec95f2341f8",
-   "titulo": "Rosario Central quiere que Almirón siga como DT en 2027: “Aspiramos a lo mejor”",
-   "resumen": "Tati Buljubasich, flamante Director Deportivo del Canalla, se refirió al futuro del entrenador que comandó al equipo durante toda la temporada 2026. Rosario Central cerró un año positivo pese al cache ...",
-   "link": "https://www.msn.com/es-ar/deportes/futbol/rosario-central-quiere-que-almir%C3%B3n-siga-como-dt-en-2027-aspiramos-a-lo-mejor/ar-AA2jGZww",
-   "fuente": "Bolavip Argentina on MSN",
-   "fecha": "2026-12-16T05:20:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.cvsX8a8mYvhdB6uO_J4pnQ&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "b0ea425013eb",
-   "titulo": "Rosario Central vs Barracas Central: estadísticas y datos en directo | Liga Profesional Argentina 2026",
-   "resumen": "Consulta todos los datos y estadísticas del partido entre Rosario Central vs Barracas Central de Liga Profesional Argentina 2026. Mapas de calor, estrategia y análisis en vivo",
-   "link": "https://as.com/resultados/futbol/argentina/2026/directo/cuartos_a_1_6b03d0a8f238f36/estadisticas/",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-16T04:53:28.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://static.prisa.com/aside/resizer/resize/img/sports/football/lives/4278_4794.png?width=675&height=675",
-   "revisada": 2
-  },
-  {
-   "id": "60f4ccf0ac37",
-   "titulo": "Arroyito: una chica fue baleada en la cabeza y arrestaron a su novio",
-   "resumen": "La víctima tiene 23 años y, según trascendió, su pareja afirmó que intentó quitarse la vida",
-   "link": "https://www.lacapital.com.ar/policiales/arroyito-una-chica-fue-baleada-la-cabeza-y-arrestaron-su-novio-n10297808.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-16T02:55:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/b33154ce2589a378b15fa6a52fec31a0/adjuntos/203/imagenes/103/594/0103594680/policiales-by_mbustamante-010.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cb5beca6744e",
-   "titulo": "El Tati Buljubasich volvió a Rosario Central como director deportivo",
-   "resumen": "Presentado por Gonzalo Belloso y Carolina Cristinziano, asume el cargo canalla tras 16 años en Universidad Católica y una vida marcada por pruebas extremas.El nuevo Director Deportivo de Rosario Cen.....",
-   "link": "https://es-us.noticias.yahoo.com/deportes/cri%C3%B3-padres-sali%C3%B3-campe%C3%B3n-river-025000188.html",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-16T02:50:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://s.yimg.com/lo/mysterio/api/f677294e2c8f783ce9495b8d41a3447beb3512a061e767c3d45f304fd1d15a27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ftodofutbol_cl_905%2F7be7c34364b091eb41a29db8d3caff0d.png",
    "revisada": 2
   }
  ]
