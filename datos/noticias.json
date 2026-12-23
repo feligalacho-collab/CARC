@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-23T15:16:04.327Z",
+ "actualizado": "2026-12-23T20:43:17.957Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 7
   },
   {
    "fuente": "El Ciudadano",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Infobae",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 80
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 21
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 10
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,204 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8f426cdc31e4",
+   "titulo": "Ángel Correa sorprendió al visitar una tienda de Rosario Central en Funes durante sus vacaciones y recibió un mensaje especial: \"Te esperamos\"",
+   "resumen": "El delantero de River aprovechó su tiempo de descanso para regresar a Santa Fe y pasó por un comercio que vende indumentaria de la Academia. La foto con un empleado del local se viralizó en las redes sociales.",
+   "link": "https://tn.com.ar/deportes/futbol/2026/12/23/angel-correa-sorprendio-al-visitar-una-tienda-de-rosario-central-en-funes-durante-sus-vacaciones-el-mensaje-especial-que-recibio/",
+   "fuente": "TN",
+   "fecha": "2026-12-23T20:15:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://tn.com.ar/resizer/v2/angel-correa-visitio-un-local-de-rosario-central-en-funes-video-ig-pasioncanaya1889-LU26267N35GMZGZ2D2TQFIXZWE.jpg?auth=24cfc0f4fcd67a38684d246e582b95f6407f1f839996db4819180b78ebe94b20&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "b6aa2a369a3a",
+   "titulo": "Central y la cuenta regresiva hacia la medianoche: se viene el festejo de un nuevo cumpleaños",
+   "resumen": "La sede fundacional será una vez más el epicentro de la celebración canalla por parte de los hinchas que desde hace muchos años se autoconvocan",
+   "link": "https://www.lacapital.com.ar/ovacion/central-y-la-cuenta-regresiva-la-medianoche-se-viene-el-festejo-un-nuevo-cumpleanos-n10299233.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-23T18:32:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/c90d489fa636ea7c72d408487bbf29d9/adjuntos/203/imagenes/103/609/0103609980/cumple2.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "11e19a955c36",
+   "titulo": "C. Córdoba (SE) vs. Rosario Central (18 de Jul., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951148/rosario-central-central-cordoba-santiago-del-estero",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "75d8dc7be2a8",
+   "titulo": "Rosario Central vs. Barracas (4 de Jul., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951179/barracas-central-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "1631c35d5c35",
+   "titulo": "Lanús vs. Rosario Central (1 de Ago., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951125/rosario-central-lanus",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "0f8309ca9961",
+   "titulo": "Rosario Central vs. Argentinos (5 de Sep., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951067/argentinos-juniors-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "1467d8cdf3ca",
+   "titulo": "Godoy Cruz vs. Rosario Central (10 de Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951023/rosario-central-godoy-cruz-antonio-tomba",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "e3588476bc4f",
+   "titulo": "Belgrano vs. Rosario Central (31 de Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950992/rosario-central-belgrano-cordoba",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "f96f6281c418",
+   "titulo": "Rosario Central vs. Gimnasia LP (17 de Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951009/gimnasia-la-plata-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:50.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "7e64fb828c4c",
+   "titulo": "Def. y Jus. vs. Rosario Central (11 de Jul., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951169/rosario-central-defensa-y-justicia",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:49.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "1cd8726a1831",
+   "titulo": "Racing vs. Rosario Central (29 de Ago., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951085/rosario-central-racing-club",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:49.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "64be8303613b",
+   "titulo": "Tigre vs. Rosario Central (12 de Sep., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951054/rosario-central-tigre",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:49.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "2f5de51528d1",
+   "titulo": "Rosario Central vs. San Lorenzo (7 de Nov., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950980/san-lorenzo-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:41:49.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "dd53e3f6da39",
+   "titulo": "Central crió un distinto: cómo ven a Ignacio Ovando a la distancia y de cara al mercado de pases",
+   "resumen": "Un periodista turco especializado en transferencias ponderó las virtudes del central canalla e hizo referencia a la chance de que clubes europeos vengan por él",
+   "link": "https://www.lacapital.com.ar/ovacion/central-crio-un-distinto-como-ven-ignacio-ovando-la-distancia-y-cara-al-mercado-pases-n10299212.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-23T17:18:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b83216e68593",
+   "titulo": "Rosario Central vs. Newell's (25 de Jul., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951132/newells-old-boys-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T17:13:43.000Z",
+   "etiqueta": "clasico",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "a442941a7912",
+   "titulo": "Rosario Central vs. Boca (22 de Ago., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951096/boca-juniors-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-23T16:54:47.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "e5ad59d2edef",
+   "titulo": "Cuando Boca le ganó a Rosario Central una final en la cancha de River",
+   "resumen": "El 23 de diciembre de 1970, el equipo dirigido por José María Silvero se consagró campeón del Nacional tras ganar 2-1 en tiempo suplementario.",
+   "link": "https://www.cadena3.com/noticia/deportes/cuando-boca-le-gano-a-rosario-central-una-final-en-la-cancha-de-river_624315",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-23T16:54:30.000Z",
+   "etiqueta": null,
+   "imagen": "https://images-tools.cadena3.com/tools/r/631459f3-ca9f-41da-bed9-2af6f8cdfec3.jpg?width=1200&height=718",
+   "revisada": 2
+  },
+  {
+   "id": "f07ef6b4e2ed",
+   "titulo": "Increíble coincidencia en el fixture del Apertura: el clásico Newell's - Central el día del cumple de Di María",
+   "resumen": "El primer derbi rosarino del 2027 quedó pautado para el 14 de febrero, cuando Angelito cumplirá 39 años. Está invicto desde su regreso y le hizo dos goles en 3 PJ.",
+   "link": "https://www.ole.com.ar/rosario-central/increible-coincidencia-fixture-calendario-sorteo-apertura-clasico-newells-rosario-central-dia-cumpleanos-dimaria_0_RTFGDcfn3S.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-23T16:44:45.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.ole.com.ar/images/2026/12/23/AB-oLp5-y_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "8fea77181fd2",
    "titulo": "Gonzalo Belloso reveló el mensaje que recibió de Ángel Di María tras el sorteo del fixture 2027",
@@ -173,6 +371,17 @@
    "revisada": 2
   },
   {
+   "id": "679800e340ce",
+   "titulo": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's recién un mes más tarde",
+   "resumen": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
+   "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-recien-un-mes-mas-tarde-n10298847.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-23T09:10:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
+   "revisada": 2
+  },
+  {
    "id": "5a87c4ff3411",
    "titulo": "El \"kilometraje\" del fútbol argentino en 2027: cuáles son los equipos de Primera más y menos perjudicados por el fixture",
    "resumen": "El formato \"todos contra todos\" dejó recorridos desiguales para los 30 clubes. Deportivo Madryn, recién ascendido, deberá hacer más de 37 mil kilómetros. En el AMBA, Barracas Central será el más exigido de la temporada.",
@@ -181,6 +390,28 @@
    "fecha": "2026-12-23T09:01:51.000Z",
    "etiqueta": null,
    "imagen": "https://www.clarin.com/img/2026/12/22/U5qm-0bI9_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8a14f6ecae79",
+   "titulo": "Rosario Central celebra sus 137 años con ula tradicional fiesta en la sede fundacional",
+   "resumen": "El pueblo canalla se reunirá este miércoles 23 de diciembre para conmemorar un nuevo aniversario de la institución. El encuentro será desde las 21 en Alberdi 23 bis, el lugar donde nació el club. La c ...",
+   "link": "https://11noticias.com/deportes/rosario-central-celebra-sus-137-anos-con-ula-tradicional-fiesta-en-la-sede-fundacional_54368",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-23T08:56:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/14911ff8305fcec1.webp",
+   "revisada": 2
+  },
+  {
+   "id": "04a92037f452",
+   "titulo": "Central empieza a rearmar el plantel de Almirón y debe resolver el futuro de varios jugadores",
+   "resumen": "Con la continuidad del entrenador confirmada, el Canalla comienza a planificar una temporada que tendrá varias competencias, incluida la Copa Libertadores. Maximiliano Lovera, Tomás O’Connor, Alan Rod ...",
+   "link": "https://11noticias.com/deportes/central-empieza-a-rearmar-el-plantel-de-almiron-y-debe-resolver-el-futuro-de-varios-jugadores_54367",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-23T08:43:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/04d547b57eb7e7cc.webp",
    "revisada": 2
   },
   {
@@ -2096,39 +2327,6 @@
    "fecha": "2026-12-16T22:26:11.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/07/24/o7oiptHqJ_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4e5de799d321",
-   "titulo": "Barracas Central y Boca, los únicos equipos sin expulsados en la Liga Profesional: la tabla de \"castigos\" con clubes cercanos a Chiqui Tapia",
-   "resumen": "Un repaso por las estadísticas de los Torneos Apertura y Clausura entregó esa peculiaridad. Lanús e Instituto, íntimamente relacionados al presidente de la AFA, los siguen en esa clasificación.",
-   "link": "https://www.clarin.com/deportes/barracas-central-boca-unicos-equipos-expulsados-liga-profesional-tabla-castigos-clubes-cercanos-chiqui-tapia_0_9oNWrgHaE5.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-16T19:17:01.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/img/2026/12/16/9t8pMlqDo_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e6dad4de040b",
-   "titulo": "Cayó un joven miembro de “Los Menores” e integrante de la barra brava de Rosario Central",
-   "resumen": "Ian Daniel Palavecino fue capturado este martes por pedido de un fiscal provincial que lo tiene sindicado como integrante de la presunta asociación ilícita. Se sospecha administraba búnkeres de la organización",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-joven-miembro-de-los-menores-y-la-barra-brava-de-rosario-central/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T18:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/IN5J3K4PYFGWTLLVMKT4IZQPMM.jpeg?auth=cc00d6bddf35dca91697f57c24e7d579760549240244d0942449f190f41f6ae4&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "da3fdceefd6a",
-   "titulo": "La salvada de Giovanni González para evitar el gol de Rosario Central contra River",
-   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
-   "link": "https://www.tycsports.com/video/river-plate/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-id1011284.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-16T16:26:48.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/12/1011284/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-1_1440x810.webp",
    "revisada": 2
   }
  ]
