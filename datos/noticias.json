@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-22T21:54:48.909Z",
+ "actualizado": "2026-12-23T01:49:50.454Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 81
+   "cantidad": 80
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 21
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 14
+   "cantidad": 15
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "f14173f2cf90",
+   "titulo": "Rosario Central comenzará la pretemporada el 4 de enero: quiénes terminan sus contratos y quiénes deben volver",
+   "resumen": "El plantel retomará los entrenamientos bajo las órdenes de Jorge Almirón y tendrá varias situaciones por resolver de cara a la temporada 2027. Hay futbolistas que regresan de sus préstamos y otros cuyos vínculos con el club llegan a su fin.",
+   "link": "https://www.rosarionuestro.com/rosario-central-comenzara-la-pretemporada-el-4-de-enero-quienes-terminan-sus-contratos-y-quienes-deben-volver",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-12-22T22:55:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdnartic.ar/CELnr8zA3q_157JTP3UUwYJA8gA=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/01/central_almiron.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "5c7e2f03a5dc",
+   "titulo": "Central ya tiene la fecha para arrancar la pretemporada de cara a un exigente 2027",
+   "resumen": "El cuerpo técnico canalla fijó el lunes 4 de enero para el regreso a los trabajos. El primer semestre tendrá el torneo Apertura y la Copa Libertadores",
+   "link": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-la-fecha-arrancar-la-pretemporada-cara-un-exigente-2027-n10299066.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T22:15:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://media.lacapital.com.ar/p/e1d88cdb2285861ab11b0eea02ad9bab/adjuntos/203/imagenes/103/608/0103608025/dimar.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8e33b7934356",
+   "titulo": "Copa Argentina 2027: Central enfrentará a Douglas Haig y Newell s debutará ante Cañuelas",
+   "resumen": "",
+   "link": "https://t.co/NwlLRJXVsi",
+   "fuente": "Howl.link",
+   "fecha": "2026-12-22T21:52:45.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "448b3d22ba4a",
+   "titulo": "Rosario Central vs. Banfield (21 Feb., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ec/futbol/partido/_/juegoId/401949884/banfield-rosario-central",
+   "fuente": "ESPN Ecuador",
+   "fecha": "2026-12-22T21:39:59.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
   {
    "id": "74b2ca7c5acb",
    "titulo": "Rosario Central vs. Sarmiento (J) (31 de Ene., 2027) Resultados en Vivo",
@@ -151,6 +195,17 @@
    "revisada": 2
   },
   {
+   "id": "f68a1177f449",
+   "titulo": "Rosario Central vs. Banfield (21 de Feb., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949884/banfield-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:13:11.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "c98972668635",
    "titulo": "Rosario Central vs. Platense (21 de Mar., 2027) Resultados en Vivo",
    "resumen": "",
@@ -168,6 +223,17 @@
    "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949871/rosario-central-velez-sarsfield",
    "fuente": "ESPN Argentina",
    "fecha": "2026-12-22T21:13:09.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "7f1b5d569905",
+   "titulo": "Rosario Central vs. Douglas Haig (20 de Ene., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950240/douglas-haig-rosario-central",
+   "fuente": "ESPN Argentina",
+   "fecha": "2026-12-22T21:03:42.000Z",
    "etiqueta": null,
    "imagen": null,
    "revisada": 2
@@ -239,6 +305,17 @@
    "revisada": 2
   },
   {
+   "id": "a1cedf57e062",
+   "titulo": "Douglas Haig y Rosario Central repetirán el cruce de 2024 en la Copa Argentina",
+   "resumen": "El sorteo se realizó en el Predio Lionel Andrés Messi y determinó que el representante pergaminense tendrá como primer desafío al conjunto rosarino.",
+   "link": "https://diarionucleo.com/mas-deportivo/futbol/293518-douglas-haig-rosario-central-repetiran-cruce-2024-/",
+   "fuente": "Diario Núcleo",
+   "fecha": "2026-12-22T19:03:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://diarionucleo.com/media/cache/e4/3d/rosaario-central-douglas-e4d225.jpg",
+   "revisada": 2
+  },
+  {
    "id": "5f54a3d7f188",
    "titulo": "Watch River Plate vs CA Rosario Central",
    "resumen": "Watch the River Plate vs CA Rosario Central game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks. Stream...",
@@ -254,6 +331,17 @@
    "titulo": "Copa Argentina 2027: Central contra Douglas Haig y Newell's frente a Cañuelas",
    "resumen": "Esos serán los cruces de los equipos rosarinos por los 32avos de final de la Copa Argentina. Los antecedentes de ambos partidos",
    "link": "https://www.lacapital.com.ar/ovacion/copa-argentina-2027-central-contra-douglas-haig-y-newells-frente-canuelas-n10299030.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T18:37:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://media.lacapital.com.ar/p/2b36c94792b2f2dbc9c1cd0d5d43d413/adjuntos/203/imagenes/103/607/0103607708/1200x675/smart/image.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "3ba9c51e50bf",
+   "titulo": "Copa Argentina 2027: Central contra Douglas Haig y Newell's frente a Cañuelas en el debut",
+   "resumen": "Esos serán los cruces de los equipos rosarinos por los 32avos de final de la Copa Argentina. Los antecedentes de ambos partidos",
+   "link": "https://www.lacapital.com.ar/ovacion/copa-argentina-2027-central-contra-douglas-haig-y-newells-frente-canuelas-el-debut-n10299030.html",
    "fuente": "La Capital",
    "fecha": "2026-12-22T18:37:00.000Z",
    "etiqueta": "copa-argentina",
@@ -360,6 +448,17 @@
    "revisada": 2
   },
   {
+   "id": "1590b0ec52db",
+   "titulo": "Malestar en Newell’s por la sanción de AFA a Lucas Carrizo que choca con el clásico ante Rosario Central",
+   "resumen": "La Liga Profesional de Fútbol confirmó las fechas del próximo torneo local y la resolución sobre el clásico rosarino generó polémica en Newell's. Tras la confirmación del fixture de la Liga Profesiona ...",
+   "link": "https://www.msn.com/es-ar/noticias/otras/malestar-en-newell-s-por-la-sanci%C3%B3n-de-afa-a-lucas-carrizo-que-choca-con-el-cl%C3%A1sico-ante-rosario-central/ar-AA2k8Nf3",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-22T15:03:19.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.bing.com/th?id=ONUT.otiCeEgT0fCAG9-Tz8Pgsg&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
    "id": "edb5b00e7796",
    "titulo": "Veinte entradas por partido: el circuito de tickets de protocolo de Rosario Central que manejaba una facción de Los Menores",
    "resumen": "Una investigación del Ministerio Público de la Acusación reveló que “la Empresa”, una célula criminal ligada a la banda narcocriminal, tenía asegurado un cupo fijo de localidades para los encuentros del Canalla. Audios, mensajes y transferencias exponen cómo se repartían y revendían los tickets,…",
@@ -368,6 +467,17 @@
    "fecha": "2026-12-22T13:03:25.000Z",
    "etiqueta": "mercado",
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/09/laucha-portada-min-scaled-1.webp",
+   "revisada": 2
+  },
+  {
+   "id": "5ee02098b505",
+   "titulo": "El exdelantero de Newell's que se inició en el remo, era \"patadura\" y tuvo un hermano que jugó en Central",
+   "resumen": "Aldo Osorio, quien tuvo un breve paso por la Lepra, confesó en el ciclo \"¿Qué es de tu vida?\" de La Capital que en sus inicios se había aburrido del fútbol y que \"los buenos eran mis hermanos\"",
+   "link": "https://www.lacapital.com.ar/ovacion/el-exdelantero-newells-que-se-inicio-el-remo-era-patadura-y-tuvo-un-hermano-que-jugo-central-n10296955.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-22T11:59:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/ec680628529cd738f594a1b9ed073de9/adjuntos/203/imagenes/103/607/0103607766/1200x675/smart/aldo-osorio.jpeg",
    "revisada": 2
   },
   {
@@ -423,6 +533,17 @@
    "fecha": "2026-12-22T10:38:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://s.yimg.com/lo/mysterio/api/825da2754690b5dfcf6e8e7ed0d26af246f692731f1ed2ad42040622aa520ce8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F174916813a67883904563c329cb6ea81_up.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "6e342feaa4c6",
+   "titulo": "“Cae en mi cumple”: el llamado inmediato de Di María a Belloso apenas se sorteó el Central-Newell’s de 2027",
+   "resumen": "Apenas finalizó el sorteo de la Liga Profesional en Ezeiza, el campeón del mundo le escribió al presidente de Rosario Central para planificar el año.",
+   "link": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/104631/cae-en-mi-cumple-el-llamado-inmediato-de-di-maria-a-belloso-apenas-se-sorteo-el-central-newells-de-2027",
+   "fuente": "El Gráfico",
+   "fecha": "2026-12-22T09:34:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/81/37/8137a8a43f4362bc409c6f3e0373a263a60e3d6b.JPG",
    "revisada": 2
   },
   {
@@ -1986,50 +2107,6 @@
    "fecha": "2026-12-16T02:50:00.000Z",
    "etiqueta": null,
    "imagen": "https://s.yimg.com/lo/mysterio/api/f677294e2c8f783ce9495b8d41a3447beb3512a061e767c3d45f304fd1d15a27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ftodofutbol_cl_905%2F7be7c34364b091eb41a29db8d3caff0d.png",
-   "revisada": 2
-  },
-  {
-   "id": "a963b9ea86e2",
-   "titulo": "Almirón recibió una oferta de renovación de Rosario Central para 2027 y pidió tiempo",
-   "resumen": "El entrenador debe responder en los próximos días a la propuesta, mientras su contrato vence el 31 de diciembre y Central prepara el plantel para 2027.",
-   "link": "https://elintransigente.com/2026/12/16/almiron-recibio-oferta-renovacion-rosario-central-2027-pidio-tiempo/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-16T01:40:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/Jorge20AlmirC3B3n.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "c6886643f7df",
-   "titulo": "De Firmat y Venado Tuerto a nuevo Director Deportivo de Rosario Central",
-   "resumen": "",
-   "link": "https://diariolaguia.com.ar/de-firmat-y-venado-tuerto-a-nuevo-director-deportivo-de-rosario-central/",
-   "fuente": "https://diariolaguia.com.ar/",
-   "fecha": "2026-12-15T23:16:28.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "98ab1dd2da5e",
-   "titulo": "El venadense José María Buljubasich es el nuevo director deportivo de Rosario Central -",
-   "resumen": "El exarquero José María “Tati” Buljubasich, oriundo de Venado Tuerto, con un largo recorrido en el fútbol profesional y una exitosa experiencia como director deportivo en el fútbol chileno, fue presentado esta tarde en el Club Atlético Rosario Central para ejercer esa función, retornando después de ",
-   "link": "https://www.venado24.com.ar/venadotuerto/el-venadense-jose-maria-buljubasich-es-el-nuevo-director-deportivo-de-rosario-central/",
-   "fuente": "Venado 24",
-   "fecha": "2026-12-15T23:03:15.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.venado24.com.ar/archivos24//uploads/2026/12/buljabasich-central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a751d05ac804",
-   "titulo": "Ractificación de la LPF: tras un \"error de tipeo\", dieron a conocer la verdadera distancia del offside de Rosario Central",
-   "resumen": "La Liga Profesional reveló la distancia exacta por la que fue anulado el gol de Enzo Copetti en La Plata. El sistema semiautomático detectó un offside de apenas ochenta milímetros, en una definición que tuvo 28 cámaras adicionales, 41.528 espectadores, 30 puntos de rating y un movimiento económico d",
-   "link": "https://www.ambito.com/deportes/ocho-milimetros-que-valieron-un-titulo-la-tecnologia-del-var-los-numeros-y-el-impacto-la-final-river-y-rosario-central-n6355506",
-   "fuente": "Ambito",
-   "fecha": "2026-12-15T22:30:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.ambito.com/p/9b99612fadd16ee1eb966e52f946cfc0/adjuntos/239/imagenes/043/831/0043831953/1200x675/smart/gol-anulado-copetti-vs-river-var.webp",
    "revisada": 2
   }
  ]
