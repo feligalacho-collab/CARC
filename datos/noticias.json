@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-24T06:48:33.503Z",
+ "actualizado": "2026-12-24T14:26:34.370Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -54,19 +54,19 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -84,13 +84,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 36
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Google Noticias",
@@ -101,11 +101,198 @@
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
+  {
+   "id": "8e6db8fa5801",
+   "titulo": "Rosario (Central) Sin Secretos: del tiempo en el que se alteró la paleta de colores",
+   "resumen": "La colorimetría nos permite conocer que si mezclamos los colores primarios azul y amarillo vamos a obtener uno secundario el verde Ahora bien en esta ciudad un “Green” inglés influyó para la creación de una identidad tan deportiva como ferroviaria",
+   "link": "https://www.conclusion.com.ar/la-ciudad/rosario-central-sin-secretos-del-tiempo-en-el-que-se-altero-la-paleta-de-colores/12/2026/",
+   "fuente": "Diario Digital Conclusión",
+   "fecha": "2026-12-24T14:16:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/rosario-central.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1110d9d6562c",
+   "titulo": "Central y otro festejo multitudinario por un nuevo cumpleaños",
+   "resumen": "Una multitud de hinchas se congregó frente a la sede fundacional, a la espera de la hora cero, para celebrar el aniversario 137 del club de Arroyito",
+   "link": "https://www.lacapital.com.ar/ovacion/central-y-otro-festejo-multitudinario-un-nuevo-cumpleanos-n10299356.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-24T13:19:51.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/e7ca9e2c2d8adb4d19836c3415f161cb/adjuntos/203/imagenes/103/611/0103611305/cunple.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "238616465a9d",
+   "titulo": "Rosario Central cumple 137 años: de los talleres ferroviarios al fútbol argentino",
+   "resumen": "El club nació el 24 de diciembre de 1889, fundado por trabajadores del Ferrocarril Central Argentino. Cómo se convirtió en una institución abierta a toda la ciudad.",
+   "link": "https://www.cadena3.com/noticia/futbol/rosario-central-cumple-137-anos-de-los-talleres-ferroviarios-al-futbol-argentino_624563",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-24T13:17:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://images-tools.cadena3.com/tools/r/cee103c3-6907-4333-bc48-b7818cced3c2.jpg?width=1200&height=901",
+   "revisada": 2
+  },
+  {
+   "id": "e459d2476e83",
+   "titulo": "La visita de Correa a una tienda de Rosario Central durante sus vacaciones",
+   "resumen": "<p>Video: @pasioncanaya.funes</p>",
+   "link": "https://www.ole.com.ar/river-plate/visita-correa-tienda-rosario-central-vacaciones_3_Eb9zykZFbW.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T13:01:43.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.jwplayer.com/v2/media/769UGV9V/poster.jpg?width=1920",
+   "revisada": 2
+  },
+  {
+   "id": "882fc1a5fdb3",
+   "titulo": "El exjugador de Central al que le rescindieron el contrato de manera anticipada",
+   "resumen": "Ignacio Malcorra, con pasado Canalla, se quedó con el pase en el poder tras la decisión de la dirigencia de Unión de interrumpir el vínculo. A los 39 años, ahora busca club",
+   "link": "https://www.lacapital.com.ar/ovacion/el-exjugador-central-al-que-le-rescindieron-el-contrato-manera-anticipada-n10299337.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-24T12:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/0beb255358e1f3d9c610dd2b476d560c/adjuntos/203/imagenes/103/611/0103611232/1200x675/smart/malcorra.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "158cca8bf3ca",
+   "titulo": "Rosario Central cumple 137 años con festejos de sus hinchas en la sede fundacional",
+   "resumen": "Los simpatizantes celebraron el aniversario este jueves en Avenida Alberdi 23 bis con fuegos artificiales, banderas y c&aacute;nticos, a pesar de la lluvia de la madrugada. El club fue fundado el 24 de diciembre de 1889. ",
+   "link": "https://rosario.mitelefe.com/deportes/rosario-central-cumple-137-anos-con-festejos-de-sus-hinchas-en-la-sede-fundacional-pid2575523",
+   "fuente": "Telefe Rosario",
+   "fecha": "2026-12-24T12:50:19.000Z",
+   "etiqueta": null,
+   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-24-at-06-47-47-6b2d150b49e1d.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "9cbad3e81739",
+   "titulo": "Ángel Correa, en modo vacaciones: visita a una tienda de Central y presentación de su vino",
+   "resumen": "El #10 de River disfruta de unas semanas de descanso en Rosario y aprovecha para hacer cosas que la diaria de competencia no le permite.",
+   "link": "https://www.ole.com.ar/river-plate/river-angel-correa-visita-tienda-rosario-central-vino-presentacion-vacaciones_0_kRAkUz1iNo.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T12:48:51.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/24/OQ6zWfAeh_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "dc7751214db1",
+   "titulo": "Rosario Central cumple 137 años: el multitudinario festejo de sus hinchas",
+   "resumen": "Como cada año, los hinchas del Canalla se autoconvocaron a su sede fundacional para un show de fuegos artificiales y aliento para el conjunto rosarino.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-festejo-137anos_0_Fjuopf60sV.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T12:39:59.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/24/JEuvHdPPQ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "17eade5fac7c",
+   "titulo": "Rosario Central celebró su 137° aniversario",
+   "resumen": "<p>Miles de hinchas se autoconvocaron a la sede fundacional para recibir el 24 de diciembre. (Video X/@Florenciadistef)</p>",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-celebro-137-aniversario_3_sfhpOT9KtK.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T12:34:32.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.jwplayer.com/v2/media/D8fn5jVR/poster.jpg?width=1920",
+   "revisada": 2
+  },
+  {
+   "id": "e064ec820181",
+   "titulo": "Los festejos de Rosario Central en su aniversario",
+   "resumen": "<p>El Canalla festejó los 137. (Video: X/@info_1889)</p>",
+   "link": "https://www.ole.com.ar/rosario-central/festejos-rosario-central-aniversario_3_wMkX70qcrd.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T12:30:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.jwplayer.com/v2/media/EqHqSVw8/poster.jpg?width=1920",
+   "revisada": 2
+  },
+  {
+   "id": "4a3b39fb62b4",
+   "titulo": "Rosario Central festejó sus 137 años con una importante convocatoria a pesar de la lluvia",
+   "resumen": "El club auriazul reunió a su hinchada esta madrugada, quien le puso color y cánticos a un nuevo aniversario en la sede fundacional, en Alberdi al 23 bis.",
+   "link": "https://www.rosarionuestro.com/rosario-central-festejo-sus-137-anos-con-una-importante-convocatoria-a-pesar-de-la-lluvia",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-12-24T12:06:29.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdnartic.ar/5FqQ0fPWkC2hxp627f4g6MELdoU=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/12/rosario_central_aniversario_2026.webp",
+   "revisada": 2
+  },
+  {
+   "id": "60d18c02d300",
+   "titulo": "Rosario Central cumple 137 años: la fiesta canalla en Arroyito y la historia de su fundación en 1889",
+   "resumen": "Una vez más, Rosario Central celebró su cumpleaños a lo grande. En la noche del 23 y las primeras horas de este 24 de diciembre, decenas de miles de hinchas se reunieron frente a la sede ...",
+   "link": "https://radiofonica.com/rosario-central-cumple-137-anos-la-fiesta-canalla-en-arroyito-y-la-historia-de-su-fundacion-en-1889/",
+   "fuente": "Radiofonica",
+   "fecha": "2026-12-24T05:24:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/HaRZGi5XcAAug1C.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "46203f55079a",
+   "titulo": "Las imágenes de los festejos del aniversario 137º de Rosario Central bajo la lluvia",
+   "resumen": "Rosario Central festejó este jueves 24 de diciembre sus 137 años de historia. Como cada año, los hinchas se juntaron en Arroyito para recibir el aniversario con fuegos artificiales, banderas y ...",
+   "link": "https://www.rosario3.com/deportes/las-imagenes-de-los-festejos-del-aniversario-137-de-rosario-central-bajo-la-lluvia-20261224-0016.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-24T04:57:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1798115540332/sites/rosario3/img/2026/12/24/central_-1-.jpg_2106848869.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "84f176e54f27",
+   "titulo": "Paulo Ferrari explicó su salida de Rosario Central para sumarse al cuerpo técnico de River",
+   "resumen": "El excoordinador de las divisiones inferiores del Canalla respondió a las críticas que recibió por su decisión de incorporarse al proyecto de Leonardo Ponzio.",
+   "link": "https://www.minutouno.com/deportes/paulo-ferrari-explico-su-salida-rosario-central-sumarse-al-cuerpo-tecnico-river-n6359388",
+   "fuente": "minutouno.com",
+   "fecha": "2026-12-24T04:16:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.minutouno.com/p/814879ea286c56d49095d7467e078b29/adjuntos/150/imagenes/043/853/0043853962/1200x675/713x311:733x331/paulo-ferrari.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "32bbdc4a96a8",
+   "titulo": "Rosario Central anunció la renovación del contrato de Jorge Almirón",
+   "resumen": "El “Canalla” oficializó la continuidad del DT campeón de la Supercopa Internacional por una temporada más. Viene de ser subcampeón de la Liga Profesional y del Torneo Clausura, y jugará la Libertadore ...",
+   "link": "https://ariesonline.com.ar/contenido/220027/rosario-central-anuncio-la-renovacion-del-contrato-de-jorge-almiron",
+   "fuente": "AriesOnLine",
+   "fecha": "2026-12-24T04:16:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.mn5iMBzvz5db7Qc1h5cVsg&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "40343a2ef2cc",
+   "titulo": "Paulo Ferrari reveló cuándo lo llamó Ponzio para sumarse a su cuerpo técnico en River y habló de su salida de Rosario Central",
+   "resumen": "El ex lateral derecho estaba trabajando en Rosario Central y su partida generó malestar, por lo que debió salir a aclarar cómo se dio todo. Leonardo Ponzio anunció cambios en su cuerpo técnico tras fi ...",
+   "link": "https://www.msn.com/es-ar/deportes/general/paulo-ferrari-revel%C3%B3-cu%C3%A1ndo-lo-llam%C3%B3-ponzio-para-sumarse-a-su-cuerpo-t%C3%A9cnico-en-river-y-habl%C3%B3-de-su-salida-de-rosario-central/ar-AA2kgHys",
+   "fuente": "La Página Millonaria on MSN",
+   "fecha": "2026-12-24T03:59:10.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.0HKF8gbN1aj05na4W0JwvQ&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "1e2cb9eba5a5",
+   "titulo": "\"Hice todo bien\", se defendió Paulo Ferrari tras pasar de Rosario Central a River",
+   "resumen": "El exdefensor dejó su cargo de coordinador de inferiores de Rosario Central para sumarse al cuerpo técnico de River, lo que desató la furia en Arroyito ...",
+   "link": "https://www.diariouno.com.ar/ovacion/futbol/hice-todo-bien-se-defendio-paulo-ferrari-pasar-rosario-central-river-n1629101",
+   "fuente": "Diario UNO",
+   "fecha": "2026-12-24T03:50:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://media.diariouno.com.ar/p/854a44f7deb668d623e0f8a389d16785/adjuntos/298/imagenes/009/868/0009868064/1200x675/smart/paulo-ferrari.jpg",
+   "revisada": 2
+  },
   {
    "id": "9cdced6d5b8b",
    "titulo": "Ferrari habló de su salida de Central y su llegada a River para trabajar con Ponzio: \"Hubo desinformación que me dolió, se dijeron pavadas\"",
@@ -115,6 +302,28 @@
    "fecha": "2026-12-24T02:11:31.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/24/77OTkVVG1_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "71bd2f8134d5",
+   "titulo": "Boca consultó por Ignacio Ovando y Rosario Central rechazó venderlo al país",
+   "resumen": "Rosario Central fijó una cotización cercana a los 10 millones de dólares por Ignacio Ovando, defensor de 19 años que Boca consultó por segunda vez.",
+   "link": "https://elintransigente.com/2026/12/24/boca-consulto-ignacio-ovando-rosario-central-rechazo-venderlo-pais/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T02:09:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ignacio20Ovando.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "6b500d773188",
+   "titulo": "Rosario Central avisó a Di Carlo que pretende dos borrados de Ponzio",
+   "resumen": "El club rosarino todavía no presentó ofertas formales por los dos futbolistas, y River evaluará una transferencia definitiva o una cesión con cargo según las condiciones económicas.",
+   "link": "https://elintransigente.com/2026/12/24/rosario-central-aviso-di-carlo-pretende-dos-borrados-ponzio/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-23T23:55:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/river-camiseta-3-5.webp?fit=1600%2C900&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -1659,6 +1868,17 @@
    "revisada": 2
   },
   {
+   "id": "ce48fc5f7cf8",
+   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
+   "resumen": "El relator de Radio 2 de Rosario habló en Radio Buenos Aires AM 1350 sobre la repercusión de sus comentarios durante la definición del campeonato. Aclaró que hubo una confusión de apenas unos segundos durante el festejo de un gol de Boca y contó cómo recibió insultos y amenazas después de que se vir",
+   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
+   "fuente": "Radio Buenos Aires AM 1350",
+   "fecha": "2026-12-20T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
+   "revisada": 2
+  },
+  {
    "id": "069751817735",
    "titulo": "Rechazó a Tigres y Rosario Central ya sueña con renovarlo: «El técnico idóneo»",
    "resumen": "Jorge Almirón no dirigirá a Tigres, que cerró con el brasileño Tiago Nunes. Su contrato con Central vence el 31 de diciembre y la dirigencia espera su respuesta este domingo o el lunes.",
@@ -1744,6 +1964,17 @@
    "fecha": "2026-12-19T20:54:25.000Z",
    "etiqueta": null,
    "imagen": "https://www.perspectivasur.com/archivos/noticias/fotografias/183217_3.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "da3fdceefd6a",
+   "titulo": "La salvada de Giovanni González para evitar el gol de Rosario Central contra River",
+   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
+   "link": "https://www.tycsports.com/video/river-plate/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-id1011284.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-19T20:19:30.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/12/1011284/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-1_1440x810.webp",
    "revisada": 2
   },
   {
@@ -2305,72 +2536,6 @@
    "fecha": "2026-12-17T14:54:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.lacapital.com.ar/p/4fc4a73caa026e3c8a245df32d02328d/adjuntos/203/imagenes/103/597/0103597628/1200x675/smart/reformas-gigante-arroyito-central.png",
-   "revisada": 2
-  },
-  {
-   "id": "a58e9860a434",
-   "titulo": "El ex-Central que vuelve al fútbol tras contar sus problemas de ludopatía",
-   "resumen": "Jonatan Gómez fue anunciado como refuerzo de Centro Sportivo Alagoano (Brasil), equipo en el que jugó en 2019. \"Un placer regresar al club más grande de Alagoas\", dijo el volante en un video",
-   "link": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-contar-sus-problemas-ludopatia-n10298033.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-17T14:21:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/9af0d990f36bdd4060b85ff997b6f58f/adjuntos/203/imagenes/103/597/0103597185/1200x675/smart/jonatan-gomez.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "23ae3efd087f",
-   "titulo": "El ex-Central que vuelve al fútbol tras revelar sus problemas de ludopatía",
-   "resumen": "Jonatan Gómez fue anunciado como refuerzo de Centro Sportivo Alagoano (Brasil), equipo en el que jugó en 2019. \"Un placer regresar al club más grande de Alagoas\", dijo el volante en un video",
-   "link": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-revelar-sus-problemas-ludopatia-n10298033.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-17T14:21:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/9af0d990f36bdd4060b85ff997b6f58f/adjuntos/203/imagenes/103/597/0103597185/1200x675/smart/jonatan-gomez.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "911a9fe23d6b",
-   "titulo": "El equipo del exterior que quiere a Almirón y está atento a su futuro en Rosario Central",
-   "resumen": "El equipo mexicano est&aacute; en la b&uacute;squeda de un entrenador luego de que se hayan ca&iacute;do dos de las opciones principales.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/almiron-es-pretendido-por-tigres-mientras-define-su-futuro-en-central-id775562.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-17T14:16:57.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "15d1af781d30",
-   "titulo": "Rosario Central busca asegurar la continuidad de Almirón",
-   "resumen": "",
-   "link": "https://paloygol.com.ar/contenido/20966/rosario-central-busca-asegurar-la-continuidad-de-almiron",
-   "fuente": "PaloyGol.com.ar",
-   "fecha": "2026-12-17T13:15:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "60557cbaebfd",
-   "titulo": "Rosario Central renueva el Gigante de Arroyito: recambio de césped, nuevos bancos de suplentes y avances en la tercera bandeja",
-   "resumen": "Aprovechando el receso, el club retiró el campo de juego tras una temporada de 25 partidos como local. La nueva superficie llegará desde Mendoza en camiones refrigerados y también colocarán una escalera mecánica.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/rosario-central-renueva-el-gigante-de-arroyito--recambio-de-cesped--nuevos-bancos-de-suplentes-y-avances-en-la-tercera-bandeja_a6b23d0e60c6f6aa5622f6a8d",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-17T12:21:16.000Z",
-   "etiqueta": null,
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23d0e60c6f6aa5622f6a8d/facebook?v=b181ea79eb5f034ac641c3423c4de4b9&s=0027429558c11812cd0804faa7e0b1d1",
-   "revisada": 2
-  },
-  {
-   "id": "ce48fc5f7cf8",
-   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
-   "resumen": "",
-   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
-   "fuente": "Radio Buenos Aires AM 1350",
-   "fecha": "2026-12-17T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
    "revisada": 2
   }
  ]
