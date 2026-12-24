@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-24T00:49:36.022Z",
+ "actualizado": "2026-12-24T06:48:33.503Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -48,7 +48,7 @@
    "fuente": "Infobae",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "La Nación",
@@ -96,16 +96,27 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
+  {
+   "id": "9cdced6d5b8b",
+   "titulo": "Ferrari habló de su salida de Central y su llegada a River para trabajar con Ponzio: \"Hubo desinformación que me dolió, se dijeron pavadas\"",
+   "resumen": "El ex futbolista dejó su cargo de coordinador de las divisiones inferoriores del Canalla para sumarse al cuerpo técnico del León.",
+   "link": "https://www.ole.com.ar/river-plate/paulo-ferrari-hablo-salida-central-llegada-river-trabajar-ponzio_0_DbWUiEhjwt.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T02:11:31.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/24/77OTkVVG1_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "c742e658f236",
    "titulo": "El detalle que descubrió Di María en el fixture 2027 sobre el clásico entre Newell's y Rosario Central",
@@ -115,6 +126,17 @@
    "fecha": "2026-12-23T21:58:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "2542c49499c0",
+   "titulo": "Belgrano vs. Rosario Central (31 Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.pa/futbol/partido/_/juegoId/401950992/rosario-central-belgrano-cordoba",
+   "fuente": "ESPN Panamá",
+   "fecha": "2026-12-23T21:26:42.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -137,6 +159,17 @@
    "fecha": "2026-12-23T19:27:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://laopinionline.ar/api/og/douglas-volvera-a-medirse-con-rosario-central-en-su-regreso-a-la-copa-argentina.jpg?v=1798054061502",
+   "revisada": 2
+  },
+  {
+   "id": "a0b58a377ec6",
+   "titulo": "Paulo Ferrari atacó la polémica tras su salida de Rosario Central para sumarse al cuerpo técnico de Ponzio en River: “Se dijeron pavadas”",
+   "resumen": "En medio de la polémica en Rosario por la repentina salida de Paulo Ferrari, el exjugador apuntó contra sus detractores y reiteró su felicidad de sumarse al cuerpo técnico de River. Poco después de qu ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/paulo-ferrari-atac%C3%B3-la-pol%C3%A9mica-tras-su-salida-de-rosario-central-para-sumarse-al-cuerpo-t%C3%A9cnico-de-ponzio-en-river-se-dijeron-pavadas/ar-AA2keWmf",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-23T19:08:45.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.xbF-_6DK60Zmalrvr_BMFQ&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -316,6 +349,17 @@
    "revisada": 2
   },
   {
+   "id": "155747a84057",
+   "titulo": "Paulo Ferrari habló tras su salida de Central y explicó por qué se fue a River: \"Me dolió que se dijeran pavadas\"",
+   "resumen": "El exdefensor canalla habló en exclusiva en Radio 2 y se refirió a las repercusiones que generó su salida de Rosario Central para sumarse al cuerpo técnico de Leonardo Ponzio en River. 'Entiendo al hi ...",
+   "link": "https://www.rosario3.com/deportes/paulo-ferrari-hablo-tras-su-salida-de-central-y-explico-por-que-se-fue-a-river-me-dolio-que-se-dijeran-pavadas-20261223-0072.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-23T16:53:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1798073223968/sites/rosario3/img/2026/12/23/ferrari.jpg_928314581.jpg",
+   "revisada": 2
+  },
+  {
    "id": "f07ef6b4e2ed",
    "titulo": "Increíble coincidencia en el fixture del Apertura: el clásico Newell's - Central el día del cumple de Di María",
    "resumen": "El primer derbi rosarino del 2027 quedó pautado para el 14 de febrero, cuando Angelito cumplirá 39 años. Está invicto desde su regreso y le hizo dos goles en 3 PJ.",
@@ -324,6 +368,28 @@
    "fecha": "2026-12-23T16:44:45.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.ole.com.ar/images/2026/12/23/AB-oLp5-y_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "b9436b5a5e93",
+   "titulo": "Douglas Haig volverá a enfrentarse a Rosario Central",
+   "resumen": "Se sortearon los 32avos de final de la Copa Argentina 2027 y Douglas Haig se medirá frente a Rosario Central. El conjunto pergaminense tendrá la oportunidad de tomar revancha.",
+   "link": "https://www.soloascenso.com.ar/notas/douglas-haig/douglas-haig-volvera-a-enfrentarse-a-rosario-central/235438",
+   "fuente": "soloascenso",
+   "fecha": "2026-12-23T15:37:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.soloascenso.com.ar/Noticias/ndouglashaigpergamino.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "db84e9e6889d",
+   "titulo": "Paulo Ferrari y su salida de Rosario Central rumbo a River: \"Yo hice todo bien\"",
+   "resumen": "El excoordinador de Inferiores del Canalla se defendió del malestar que generó su decisión en el público: \"Hubo desinformación que me dolió, se dijeron pavadas\".",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/paulo-ferrari-y-su-salida-rosario-central-rumbo-river-yo-hice-todo-bien-id776279.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-23T14:34:00.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://media.tycsports.com/files/2026/12/23/1013225/paulo-ferrari_862x485.webp?v=1",
    "revisada": 2
   },
   {
@@ -2305,17 +2371,6 @@
    "fecha": "2026-12-17T08:00:00.000Z",
    "etiqueta": null,
    "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "2410c7baf743",
-   "titulo": "Un club del exterior quiere a Jorge Almirón mientras define su continuidad en Rosario Central",
-   "resumen": "El entrenador finaliza su contrato con el Canalla a fin de año y despertó el interés de un importante equipo del fútbol mexicano.",
-   "link": "https://www.diariopanorama.com/noticia/576568/club-exterior-quiere-jorge-almiron-mientras-define-continuidad-rosario-central",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-12-17T04:51:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/11/jorge-almiron-575943-210158.jpg",
    "revisada": 2
   }
  ]

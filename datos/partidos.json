@@ -66,7 +66,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Guillermo Laza",
    "local": {
     "id": "17702",
     "nombre": "Riestra",
@@ -93,7 +93,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Gigante de Arroyito",
    "local": {
     "id": "17",
     "nombre": "Central",
@@ -120,7 +120,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Gigante de Arroyito",
    "local": {
     "id": "17",
     "nombre": "Central",
@@ -147,7 +147,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Marcelo Bielsa",
    "local": {
     "id": "14",
     "nombre": "Newell's",
@@ -174,7 +174,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Gigante de Arroyito",
    "local": {
     "id": "17",
     "nombre": "Central",
@@ -201,7 +201,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Monumental Presidente Perón",
    "local": {
     "id": "2975",
     "nombre": "Instituto",
@@ -228,7 +228,7 @@
    "estado": "programado",
    "reloj": "",
    "detalle": "TBD",
-   "estadio": "",
+   "estadio": "Gigante de Arroyito",
    "local": {
     "id": "17",
     "nombre": "Central",
@@ -704,5 +704,5 @@
    }
   ]
  },
- "actualizado": "2026-12-23T20:43:18.772Z"
+ "actualizado": "2026-12-24T06:48:34.448Z"
 }
