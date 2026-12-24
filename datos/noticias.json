@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-24T14:26:34.370Z",
+ "actualizado": "2026-12-24T20:04:57.097Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 0
   },
   {
    "fuente": "La Capital",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -54,13 +54,13 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -84,19 +84,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 36
+   "cantidad": 37
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 10
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d116606399dc",
+   "titulo": "Secuestraron el auto y el celular del hijo del presidente de Rosario Central en una investigación por juego clandestino",
+   "resumen": "Matías Belloso, de 26 años, no está imputado en la causa que tramita en la Justicia federal. Sus abogados acordaron con la Fiscalía la entrega voluntaria del teléfono, pero no autorizaron el acceso a su contenido. Los detalles de la presentación judicial",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/secuestraron-el-auto-y-el-celular-del-hijo-del-presidente-de-rosario-central-en-una-investigacion-por-juego-clandestino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T19:39:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infobae.com/resizer/v2/FCXTCE7HUNGZTKLZN3IJUK34YQ.PNG?auth=205a4c7745f218563c1525e531b0097555ebce6f59f11caba132aba5c294874f&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "bb93b733b043",
+   "titulo": "Paulo Ferrari tras su salida de Central: \"Estoy dolido, se dijeron muchas pavadas\"",
+   "resumen": "El Loncho dio su versión sobre cómo fueron los hechos y contó que la decisión de dejar el Canalla se la comunicó a Belloso en noviembre",
+   "link": "https://www.lacapital.com.ar/ovacion/paulo-ferrari-su-salida-central-estoy-dolido-se-dijeron-muchas-pavadas-n10299402.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-24T16:07:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/aa4fc2acb03978d959c642778d5c540c/adjuntos/203/imagenes/103/611/0103611746/loncho.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "2f9a730013d4",
+   "titulo": "Multitudinario festejo Canalla bajo la lluvia: Rosario Central celebró sus 137 años frente a la Sede Fundacional",
+   "resumen": "Los socios del canalla recordaron un nuevo aniversario del nacimiento del club. Cerca de la medianoche se largó un diluvio, pero la gente se quedó en la avenida Alberdi.",
+   "link": "https://redboing.com/bajo-la-lluvia-el-pueblo-de-central-celebro-los-137-anos-del-club-en-la-sede-fundacional/",
+   "fuente": "RedBoing",
+   "fecha": "2026-12-24T15:13:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://redboing.com/wp-content/uploads/2026/12/festejos-137anos-rosario-central.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1d91cda8c30b",
+   "titulo": "El escudo perdido de 1919: la insignia que lució Octavio Díaz y los orígenes visuales de Rosario Central",
+   "resumen": "Una fotografía de 1919 revela el antecedente más antiguo del que se tiene registro de un escudo de Rosario Central. Lo encontramos en una imagen sobre la camiseta del arquero Octavio Díaz. A partir del análisis de ampliación digital de la foto, la física de las placas ortocromáticas de la época…",
+   "link": "https://elciudadanoweb.com/el-escudo-perdido-de-1919-la-insignia-que-lucio-octavio-diaz-y-los-origenes-visuales-de-rosario-central/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-24T14:44:20.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/central-1919.webp",
+   "revisada": 2
+  },
   {
    "id": "8e6db8fa5801",
    "titulo": "Rosario (Central) Sin Secretos: del tiempo en el que se alteró la paleta de colores",
@@ -124,6 +168,17 @@
    "link": "https://www.lacapital.com.ar/ovacion/central-y-otro-festejo-multitudinario-un-nuevo-cumpleanos-n10299356.html",
    "fuente": "La Capital",
    "fecha": "2026-12-24T13:19:51.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/e7ca9e2c2d8adb4d19836c3415f161cb/adjuntos/203/imagenes/103/611/0103611305/cunple.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "98af780e1d05",
+   "titulo": "Central y otro festejo multitudinario de sus socios e hinchas por un nuevo cumpleaños del club",
+   "resumen": "Una multitud se congregó frente a la sede fundacional del Canalla, a la espera de la hora cero, para celebrar el aniversario 137 del club de Arroyito",
+   "link": "https://www.lacapital.com.ar/ovacion/central-y-otro-festejo-multitudinario-sus-socios-e-hinchas-un-nuevo-cumpleanos-del-club-n10299356.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-24T13:19:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/e7ca9e2c2d8adb4d19836c3415f161cb/adjuntos/203/imagenes/103/611/0103611305/cunple.jpg",
    "revisada": 2
@@ -155,6 +210,17 @@
    "titulo": "El exjugador de Central al que le rescindieron el contrato de manera anticipada",
    "resumen": "Ignacio Malcorra, con pasado Canalla, se quedó con el pase en el poder tras la decisión de la dirigencia de Unión de interrumpir el vínculo. A los 39 años, ahora busca club",
    "link": "https://www.lacapital.com.ar/ovacion/el-exjugador-central-al-que-le-rescindieron-el-contrato-manera-anticipada-n10299337.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-24T12:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/0beb255358e1f3d9c610dd2b476d560c/adjuntos/203/imagenes/103/611/0103611232/1200x675/smart/malcorra.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "0321d6f7fda6",
+   "titulo": "El exjugador de Central al que le rescindieron el contrato antes de que terminara",
+   "resumen": "Ignacio Malcorra, con pasado Canalla, se quedó con el pase en el poder tras la decisión de Unión de interrumpir el vínculo. A los 39 años, ahora busca club",
+   "link": "https://www.lacapital.com.ar/ovacion/el-exjugador-central-al-que-le-rescindieron-el-contrato-antes-que-terminara-n10299337.html",
    "fuente": "La Capital",
    "fecha": "2026-12-24T12:52:00.000Z",
    "etiqueta": null,
@@ -228,6 +294,50 @@
    "revisada": 2
   },
   {
+   "id": "02b15d80eeaa",
+   "titulo": "En la previa de Navidad, Ángel Correa fue visto en una tienda de ropa de Rosario Central",
+   "resumen": "El delantero de River regresó a Santa Fe durante sus vacaciones y pasó por un comercio que vende indumentaria del “Canalla”. La fotografía junto a un empleado del establecimiento se difundió rápidamen ...",
+   "link": "https://www.dobleamarilla.com.ar/liga-/en-la-previa-de-navidad--angel-correa-fue-visto-en-una-tienda-de-ropa-de-rosario-central_a6b2d6f838d0bc79a6863cc29",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-24T11:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2d6f838d0bc79a6863cc29/facebook?v=120382278116a7dd7e8798af477cb3fa&s=e1c8159f69ee2aa275175adaf92a9829",
+   "revisada": 2
+  },
+  {
+   "id": "b06225613aec",
+   "titulo": "Tomás Adoryan convirtió un golazo y Banfield empató 1-1 con Rosario Central, por el Torneo Clausura 2026",
+   "resumen": "Tomás Adoryan convirtió un golazo y Banfield empató 1-1 con Rosario Central ...",
+   "link": "https://www.tycsports.com/video/liga-profesional-de-futbol/tomas-adoryan-convirtio-un-golazo-y-banfield-empato-1-1-con-rosario-central-por-el-torneo-clausura-2026-id993246.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-24T10:57:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://media.tycsports.com/files/2026/10/05/993246/tomas-adoryan-y-un-golazo-para-que-banfield-derrote-1-0-a-rosario-central-3_1440x810.webp",
+   "revisada": 2
+  },
+  {
+   "id": "3e73907c5a3f",
+   "titulo": "Secuestraron el celular y el auto de Matías Belloso, hijo del presidente de Rosario Central",
+   "resumen": "El vehículo fue secuestrado el pasado martes por Gendarmería Nacional. Al día siguiente, el joven se presentó junto con sus abogados a entregar el celular. La investigación la impulsa la Procelac y es ...",
+   "link": "https://www.rosario3.com/policiales/secuestraron-el-celular-y-el-auto-de-matias-belloso-hijo-del-presidente-de-rosario-central-20261224-0042.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-24T09:20:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1793146694636/sites/rosario3/img/2026/10/27/tribunales_federales.jpg_1825222445.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "db09f497321f",
+   "titulo": "Rosario Central inició sondeos por dos figuras de River y Ponzio avaló sus salidas",
+   "resumen": "Rosario Central inició contactos para incorporar a los dos futbolistas en 2027 y evalúa compras definitivas o cesiones con cargos significativos para reforzar su plantel.",
+   "link": "https://elintransigente.com/2026/12/24/rosario-central-inicio-sondeos-dos-figuras-river-ponzio-avalo-salidas/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T08:18:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2023/11/River-Central-4.jpg?fit=1210%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "60d18c02d300",
    "titulo": "Rosario Central cumple 137 años: la fiesta canalla en Arroyito y la historia de su fundación en 1889",
    "resumen": "Una vez más, Rosario Central celebró su cumpleaños a lo grande. En la noche del 23 y las primeras horas de este 24 de diciembre, decenas de miles de hinchas se reunieron frente a la sede ...",
@@ -236,6 +346,17 @@
    "fecha": "2026-12-24T05:24:00.000Z",
    "etiqueta": null,
    "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/HaRZGi5XcAAug1C.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a5e0eb1ee631",
+   "titulo": "Rosario Central celebró sus 137 años con una multitudinaria fiesta bajo la lluvia y fuegos artificiales",
+   "resumen": "Los hinchas canallas coparon las calles de Arroyito y se reunieron frente a la sede fundacional para recibir un nuevo aniversario del club. Hubo banderas, cánticos y un espectáculo de pirotecnia que i ...",
+   "link": "https://www.somosjujuy.com.ar/deportes/rosario-central-celebro-sus-137-anos-una-multitudinaria-fiesta-lluvia-fuegos-artificiales-n129167",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-24T05:05:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.somosjujuy.com.ar/2026/12/6b2d440bea56e.png",
    "revisada": 2
   },
   {
@@ -344,6 +465,17 @@
    "link": "https://www.espn.com.pa/futbol/partido/_/juegoId/401950992/rosario-central-belgrano-cordoba",
    "fuente": "ESPN Panamá",
    "fecha": "2026-12-23T21:26:42.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "d61a7e5c8ce0",
+   "titulo": "Lanús vs. Rosario Central (1 Ago., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.pa/futbol/partido/_/juegoId/401951125/rosario-central-lanus",
+   "fuente": "ESPN Panamá",
+   "fecha": "2026-12-23T20:15:22.000Z",
    "etiqueta": null,
    "imagen": null,
    "revisada": 2
@@ -2470,72 +2602,6 @@
    "fecha": "2026-12-17T20:59:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "50597b4c6f61",
-   "titulo": "Central en el mercado de pases: Facundo Mallo interesa en Nacional de Montevideo",
-   "resumen": "El zaguero es pretendido por el club uruguayo, que debe afrontar la Fase 1 de la próxima Copa Libertadores. Tiene contrato con el Canalla hasta fines de 2027",
-   "link": "https://www.lacapital.com.ar/ovacion/central-el-mercado-pases-facundo-mallo-interesa-nacional-montevideo-n10298160.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-17T19:47:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "25bf36de74ad",
-   "titulo": "Copa Libertadores 2027: se sorteó la fase previa y Rosario Central espera al 17 de marzo",
-   "resumen": "Se definieron los cruces de las tres instancias preliminares. El Canalla, ya clasificado a la fase de grupos, conocer&aacute; a sus rivales de zona el pr&oacute;ximo 17 de marzo. ",
-   "link": "https://rosario.mitelefe.com/deportes/copa-libertadores-2027-se-sorteo-la-fase-previa-y-rosario-central-espera-al-17-de-marzo-pid2574942",
-   "fuente": "Telefe Rosario",
-   "fecha": "2026-12-17T19:38:35.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-17-163627-6b243a3b486b2.png",
-   "revisada": 2
-  },
-  {
-   "id": "ecb179c0034d",
-   "titulo": "Con Rosario Central a la espera, un equipo del exterior viene a la carga por Jorge Almirón",
-   "resumen": "Mientras el Canalla ya le hizo una oferta contractual, al entrenador de San Miguel lo quieren de otro pa�s.",
-   "link": "https://www.cronica.com.ar/depo/actualidad/con-rosario-central-a-la-espera-un-equipo-del-exterior-viene-a-la-carga-por-jorge-almiron/",
-   "fuente": "Crónica",
-   "fecha": "2026-12-17T18:31:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.cronica.com.ar/files/image/1747/1747963/6b242426276fc_600_315!.jpg?s=971819b52df95c663a3cb14f4d82eac1&d=1797707462",
-   "revisada": 2
-  },
-  {
-   "id": "94a1edbd0f76",
-   "titulo": "Watch CA Rosario Central vs CA Independiente",
-   "resumen": "",
-   "link": "https://www.fubo.tv/welcome/matches/EP015987115939?irad=366904&irmp=221109&subId1=tomsguide-us-5671308196373563117&subId3=bw-10215f3a-477a%5B25d9b188%5Bh_tg_00276%5Bf97b5a%5B",
-   "fuente": "Fubo",
-   "fecha": "2026-12-17T17:51:16.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "a0eca444e04a",
-   "titulo": "El jugador que regresa a Central como campeón tras el préstamo por un año",
-   "resumen": "Dio la vuelta olímpica en Colombia con la camiseta de Independiente Santa Fe. Puede pelear un puesto en el Canalla o salir cedido nuevamente",
-   "link": "https://www.lacapital.com.ar/ovacion/el-jugador-que-regresa-central-como-campeon-el-prestamo-un-ano-n10298118.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-17T17:41:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/0bad8bc49ac5f6c4db7d54e8f8b1bd8b/adjuntos/203/imagenes/103/597/0103597778/inde.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e5f9140f25e8",
-   "titulo": "Central anunció importantes reformas en el Gigante de Arroyito para la temporada 2027",
-   "resumen": "El Canalla informó que comenzaron las obras para la renovación del césped del estadio y la colocación de la escalera mecánica para la tercera bandeja",
-   "link": "https://www.lacapital.com.ar/ovacion/central-anuncio-importantes-reformas-el-gigante-arroyito-la-temporada-2027-n10298091.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-17T14:54:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/4fc4a73caa026e3c8a245df32d02328d/adjuntos/203/imagenes/103/597/0103597628/1200x675/smart/reformas-gigante-arroyito-central.png",
    "revisada": 2
   }
  ]
