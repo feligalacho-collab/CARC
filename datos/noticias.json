@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-23T20:43:17.957Z",
+ "actualizado": "2026-12-24T00:49:36.022Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "La Capital",
@@ -54,19 +54,19 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 9
   },
   {
    "fuente": "Rosario Central",
@@ -107,6 +107,17 @@
  ],
  "noticias": [
   {
+   "id": "c742e658f236",
+   "titulo": "El detalle que descubrió Di María en el fixture 2027 sobre el clásico entre Newell's y Rosario Central",
+   "resumen": "Ángel Di María notó que el primer clásico rosarino de 2027 está previsto para el 14 de febrero, su cumpleaños, y le escribió al presidente de Central.",
+   "link": "https://www.minutouno.com/deportes/el-detalle-que-descubrio-di-maria-el-fixture-2027-el-clasico-newells-y-rosario-central-n6359259",
+   "fuente": "MinutoUno",
+   "fecha": "2026-12-23T21:58:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
+   "revisada": 2
+  },
+  {
    "id": "8f426cdc31e4",
    "titulo": "Ángel Correa sorprendió al visitar una tienda de Rosario Central en Funes durante sus vacaciones y recibió un mensaje especial: \"Te esperamos\"",
    "resumen": "El delantero de River aprovechó su tiempo de descanso para regresar a Santa Fe y pasó por un comercio que vende indumentaria de la Academia. La foto con un empleado del local se viralizó en las redes sociales.",
@@ -115,6 +126,17 @@
    "fecha": "2026-12-23T20:15:04.000Z",
    "etiqueta": null,
    "imagen": "https://tn.com.ar/resizer/v2/angel-correa-visitio-un-local-de-rosario-central-en-funes-video-ig-pasioncanaya1889-LU26267N35GMZGZ2D2TQFIXZWE.jpg?auth=24cfc0f4fcd67a38684d246e582b95f6407f1f839996db4819180b78ebe94b20&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "4931f85151a9",
+   "titulo": "Douglas volverá a medirse con Rosario Central en su regreso a la Copa Argentina",
+   "resumen": "El sorteo definió que el “Rojinegro” chocará con el “Canalla” en 32avos. de final de la edición 2027. Será su novena presencia en el cuadro principal y reeditará el duelo de 2024.",
+   "link": "https://laopinionline.ar/articulo/douglas-volvera-a-medirse-con-rosario-central-en-su-regreso-a-la-copa-argentina",
+   "fuente": "La Opinión | Pergamino",
+   "fecha": "2026-12-23T19:27:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://laopinionline.ar/api/og/douglas-volvera-a-medirse-con-rosario-central-en-su-regreso-a-la-copa-argentina.jpg?v=1798054061502",
    "revisada": 2
   },
   {
@@ -2294,39 +2316,6 @@
    "fecha": "2026-12-17T04:51:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/11/jorge-almiron-575943-210158.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f4c164ce0cd5",
-   "titulo": "Boca va a la carga por una figura de Rosario Central para jugar la Copa Libertadores",
-   "resumen": "Rosario Central fijó en cerca de 7 millones de dólares el valor para negociar por el volante, cuyo contrato vence en diciembre de 2027 y tiene una cláusula de rescisión de 10 millones.",
-   "link": "https://elintransigente.com/2026/12/16/franco-ibarra-boca-va-carga-figura-rosario-central-jugar-copa-libertadores/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-17T00:40:11.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/image-361.webp?fit=1200%2C675&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "2549ae35b22c",
-   "titulo": "Rosario Central quiere retener a Jorge Almirón y empieza a definir el plantel para 2027",
-   "resumen": "José María Buljubasich, nuevo director deportivo del Canalla, ya le transmitió al entrenador su deseo de que continúe al frente del equipo. Mientras la dirigencia busca resolver su renovación, también deberá decidir el futuro de seis futbolistas cuyos contratos vencen a fin de año.",
-   "link": "https://www.rosarionuestro.com/rosario-central-quiere-retener-a-jorge-almiron-y-empieza-a-definir-el-plantel-para-2027",
-   "fuente": "Rosario Nuestro",
-   "fecha": "2026-12-16T22:59:21.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdnartic.ar/13grgqGc6poblYgwKCEY6ybTw1g=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/05/jorge_almiron.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0dc253730a24",
-   "titulo": "La particular mirada de Riquelme sobre el VAR en la definición del Clausura",
-   "resumen": "Consultado por el gol anulado a Central, Román dio su visión sobre la tecnología y reflexionó respecto al disfrute de los árbitros en los partidos.",
-   "link": "https://www.ole.com.ar/boca-juniors/particular-mirada-riquelme-var-definicion-clausura_0_RBHWQzvF9b.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-16T22:26:11.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/07/24/o7oiptHqJ_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
