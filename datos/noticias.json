@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-25T05:41:53.785Z",
+ "actualizado": "2026-12-25T12:36:43.019Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 36
   },
   {
    "fuente": "Google Noticias",
@@ -96,13 +96,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
@@ -2462,6 +2462,17 @@
    "revisada": 2
   },
   {
+   "id": "a31ab7abdcea",
+   "titulo": "Emiliano Vecchio, el ex Rosario Central que también peleó en una jaula y ahora enfrentará a Brian Sarmiento",
+   "resumen": "El mediocampista sorprendió al aceptar el desafío de participar en Párense de Manos IV. Su rival será el ex Newell's, pero detrás del cruce que trasladará el clásico rosarino al ring hay una historia poco conocida: su pasado en las artes marciales mixtas.",
+   "link": "https://viapais.com.ar/rosario/emiliano-vecchio-ex-rosario-central-peleo-jaula-ahora-enfrentara-brian-sarmiento_0_2UvBnrbL6x.html",
+   "fuente": "Vía País",
+   "fecha": "2026-12-18T18:12:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://viapais.com.ar/images/2026/12/09/owPHsGQcKu_1200x675.jpg",
+   "revisada": 2
+  },
+  {
    "id": "bb58a2a98028",
    "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
    "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
@@ -2517,6 +2528,17 @@
    "revisada": 2
   },
   {
+   "id": "d3a7685e6fef",
+   "titulo": "La postura de Rosario Central sobre la continuidad de Jorge Almirón tras perder la final con River",
+   "resumen": "En el ‘Canalla’ hubo dudas sobre el futuro del entrenador. La dirigencia dejó en claro qué piensa sobre el trabajo que hizo en la temporada.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/la-postura-de-rosario-central-sobre-la-continuidad-de-jorge-almiron-tras-perder-la-final-con-river_a6b23a1940c6f6aa5622dd0a0",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-18T13:58:01.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23a1940c6f6aa5622dd0a0/facebook?v=4885abd9ae0fc513f9825e34b53895f5&s=38eb83122406d89861b716bd38ae62ba",
+   "revisada": 2
+  },
+  {
    "id": "9a8fa9f90d67",
    "titulo": "El hincha viral de Rosario Central y Paris Saint-Germain unidos en un curioso posteo en redes",
    "resumen": "El título de la Copa Intercontinental del PSG generó un curioso meme. La cuenta oficial de Ligue 1 es que armó un posteo con el viral hincha de Rosario Central que gritó bicampeones. En el marco d...",
@@ -2547,61 +2569,6 @@
    "fecha": "2026-12-18T12:41:27.000Z",
    "etiqueta": null,
    "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/marco-ruben-1351575.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a31ab7abdcea",
-   "titulo": "Emiliano Vecchio, el ex Rosario Central que también peleó en una jaula y ahora enfrentará a Brian Sarmiento",
-   "resumen": "Emiliano Vecchio volverá a ser protagonista de una pelea, aunque esta vez no tendrá una pelota en los pies. El exjugador de Rosario Central se enfrentará a Brian Sarmiento en Párense de Manos IV, el e ...",
-   "link": "https://www.msn.com/es-ar/deportes/general/emiliano-vecchio-el-ex-rosario-central-que-tambi%C3%A9n-pele%C3%B3-en-una-jaula-y-ahora-enfrentar%C3%A1-a-brian-sarmiento/ar-AA2jSNat",
-   "fuente": "Vía País on MSN",
-   "fecha": "2026-12-18T10:12:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.6g0tGqIwRVQB-BkcObUmvg&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "1beeea1a0951",
-   "titulo": "Santiago Espíndola, el pibe que revolucionó a River en 45 días: de promesa desconocida a figura del campeón y dueño de un récord",
-   "resumen": "Tiene 18 años, es de Rojas y llegó al club luego de probarse en una posición inesperada. Se adueñó del mediocampo y sueña con seguir los pasos de Leonardo Ponzio. Su actuación en la final contra Rosario Central rompió una marca a nivel mundial.",
-   "link": "https://www.clarin.com/deportes/santiago-espindola-pibe-revoluciono-river-45-dias-promesa-desconocida-figura-campeon-dueno-record_0_d2VzmTTUzB.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-18T09:01:42.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/17/lBPbbhOMU_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b52748bed382",
-   "titulo": "Nacional de Uruguay sigue de cerca a Facundo Mallo y enciende las alarmas en Central",
-   "resumen": "El zaguero uruguayo posee contrato vigente con el Canalla hasta diciembre de 2027, pero aparece en el radar del Bolso para reforzar la defensa de cara a la Fase 1 de la próxima Copa Libertadores. Por ...",
-   "link": "https://www.rosario3.com/deportes/nacional-de-uruguay-sigue-de-cerca-a-facundo-mallo-y-enciende-las-alarmas-en-central-20261218-0040.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-18T08:23:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.rosario3.com/__export/1770381628355/sites/rosario3/img/2026/02/06/mallo-rc.jpg_421298246.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4a3304866adf",
-   "titulo": "Rosario Central campeón: Martina Clerc fue protagonista del regreso de las Guerreras a Primera",
-   "resumen": "",
-   "link": "https://www.eltiempodepergamino.com.ar/26957-deportes-rosario-central-campeon-martina-clerc-fue-protagonista-del-regreso-de-las-guerreras-a-primera",
-   "fuente": "El Tiempo de Pergamino",
-   "fecha": "2026-12-18T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.eltiempodepergamino.com.ar/catalogo/noticias/26957/837896256_972093928596917_2821559921725511663_n.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d3a7685e6fef",
-   "titulo": "La postura de Rosario Central sobre la continuidad de Jorge Almirón tras perder la final con River",
-   "resumen": "En el ‘Canalla’ hubo dudas sobre el futuro del entrenador. La dirigencia dejó en claro qué piensa sobre el trabajo que hizo en la temporada.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/la-postura-de-rosario-central-sobre-la-continuidad-de-jorge-almiron-tras-perder-la-final-con-river_a6b23a1940c6f6aa5622dd0a0",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-18T05:58:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23a1940c6f6aa5622dd0a0/facebook?v=4885abd9ae0fc513f9825e34b53895f5&s=38eb83122406d89861b716bd38ae62ba",
    "revisada": 2
   }
  ]
