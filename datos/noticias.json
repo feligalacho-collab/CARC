@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-25T18:57:40.482Z",
+ "actualizado": "2026-12-25T23:15:41.430Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "6e40ceb5f2ec",
+   "titulo": "Con Eduardo Berizzo al mando y la mira puesta en el mercado, Newell’s pone primera en una exigente pretemporada",
+   "resumen": "El plantel rojinegro regresa a los entrenamientos en Bella Vista con Lorenzo Faravelli como única cara nueva confirmada, mientras la dirigencia acelera las gestiones para sumar refuerzos de jerarquía antes del debut oficial ante Barracas Central y el tempranero clásico rosarino La entrada Con…",
+   "link": "https://elciudadanoweb.com/con-eduardo-berizzo-al-mando-y-la-mira-puesta-en-el-mercado-newells-pone-primera-en-una-exigente-pretemporada/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-25T21:13:52.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
+   "revisada": 2
+  },
   {
    "id": "5991e93b2d03",
    "titulo": "Central, después de Navidad: nueve días más de descanso antes de poner en marcha los motores",
@@ -118,6 +129,39 @@
    "revisada": 2
   },
   {
+   "id": "18f56c7d895e",
+   "titulo": "Rosario Central - Página 64",
+   "resumen": "El Canalla arrancó ganando gracias a Caraglio pero el Tomba se impuso por 2-1 con un doblete fenomenal de Leyes. Registrarse implica aceptar los Términos y Condiciones ...",
+   "link": "https://bolavip.com/ar/tema/rosario-central?page=64",
+   "fuente": "Bolavip",
+   "fecha": "2026-12-25T13:30:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.3aOrLjrN0vV6nZht_KFE_g&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "e2935c704f3c",
+   "titulo": "Aprovechando el receso por las fiestas y pensando en 2027, Rosario Central renovó el campo de juego del Gigante de Arroyito",
+   "resumen": "El “Canalla” anunció el final de las obras en el recinto de cara al inicio del Apertura 2027, cuando el recinto lucirá un césped renovado y mejorado. Detalles.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/aprovechando-el-receso-por-las-fiestas-y-pensando-en-2027--rosario-central-renovo-el-campo-de-juego-del-gigante-de-arroyito_a6b2ec33742a69a214c3a64e3",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-25T12:01:00.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2ec33742a69a214c3a64e3/facebook?v=39bfafde506a7943123eddda9b1523de&s=9e28dd7d934e88fdc800dc52ea67fa89",
+   "revisada": 2
+  },
+  {
+   "id": "30ea31d6ebd8",
+   "titulo": "Los viajes que les esperan a Central y Newell's: cuántos kilómetros recorrerán en 2027",
+   "resumen": "El fixture de la Liga Profesional ya permite dimensionar el recorrido que deberán afrontar los dos clubes de Rosario durante la próxima temporada del fútbol argentino. El Canalla acumulará 11.711 kiló ...",
+   "link": "https://www.rosario3.com/deportes/los-viajes-que-les-esperan-a-central-y-newells-cuantos-kilometros-recorreran-en-2027-20261224-0031.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-25T11:00:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
    "id": "2adda0916d6f",
    "titulo": "Investigan al hijo del presidente de Rosario Central por una causa de apuestas ilegales",
    "resumen": "Mat&iacute;as Belloso qued&oacute; bajo la lupa en una investigaci&oacute;n por presuntas apuestas ilegales y pr&eacute;stamos informales. La Justicia secuestr&oacute; su Jeep Compass y el joven entreg&oacute; voluntariamente su tel&eacute;fono. Hasta el momento, no est&aacute; imputado ni tiene una",
@@ -126,6 +170,17 @@
    "fecha": "2026-12-24T23:40:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/24/alta/2239058.webp",
+   "revisada": 2
+  },
+  {
+   "id": "0d4902485363",
+   "titulo": "¿Por qué Independiente Rivadavia y Gimnasia La Plata esperan un triunfo de Rosario Central en la final del Clausura?",
+   "resumen": "La Lepra de Mendoza y el Tripero estarán atentos a lo que suceda con los rosarinos ante River. ",
+   "link": "https://www.ole.com.ar/futbol-primera/final-clausura-river-rosario-central-hincha-independiente-rivadavia-gimnasia_0_ThY6yLbtz5.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T21:33:06.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.ole.com.ar/images/2026/12/07/4IFwTkVaP_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -2415,72 +2470,6 @@
    "fecha": "2026-12-19T00:19:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Palomita-de-Poy-1200x800-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "74a05ade693c",
-   "titulo": "Panorama auriazul: Central espera por la respuesta de Jorge Almirón",
-   "resumen": "En el club de Arroyito aguardan la comunicación del entrenador para confirmar la continuidad al frente del equipo. La misma podría llegar durante el fin de semana o el lunes La entrada Panorama auriazul: Central espera por la respuesta de Jorge Almirón se publicó primero en El Ciudadano .",
-   "link": "https://elciudadanoweb.com/panorama-auriazul-central-espera-por-la-respuesta-de-jorge-almiron/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-18T20:43:34.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc4-2.webp",
-   "revisada": 2
-  },
-  {
-   "id": "3b1a3ff9b1ac",
-   "titulo": "River proyecta refuerzos “bomba”: Cristian Medina y Nicolás Tagliafico",
-   "resumen": "También está en la mira el defensor central paraguayo Mauro Coronel y el arquero Bono; los que se irían",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/river-proyecta-refuerzos-bomba-cristian-medina-y-nicolas-tagliafico-nid18122026/",
-   "fuente": "La Nación",
-   "fecha": "2026-12-18T19:57:47.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/nicolas-tagliafico-con-la-medalla-de-subcampeon-ZSRERRHHYJCKJH25FCICCNWYZQ.png?auth=0d619b55491139ecb10fafe73123d265044e239cfff1088c2b69877f0924a3eb&width=1200&height=800&quality=70&smart=true",
-   "revisada": 2
-  },
-  {
-   "id": "7766a7903576",
-   "titulo": "Central niega haber recibido ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
-   "resumen": "Hay al menos otros dos equipos interesados en el volante: Olimpiakos y Vasco da Gama, aunque ninguno contactó al club de Arroyito",
-   "link": "https://www.lacapital.com.ar/ovacion/central-niega-haber-recibido-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-18T19:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0bc15a0f7756",
-   "titulo": "Central dice que no recibió ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
-   "resumen": "Hay al menos otros dos equipos interesados en el volante: Olimpiakos y Vasco da Gama, aunque ninguno contactó al club de Arroyito",
-   "link": "https://www.lacapital.com.ar/ovacion/central-dice-que-no-recibio-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-18T19:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "df6a83b01f08",
-   "titulo": "Newell’s eligió al Toto Berizzo: el regreso de un discípulo de Bielsa y la particular situación de Tito Bonano",
-   "resumen": "El entrenador de 57 años ultima los detalles de su contrato para suceder a Frank Darío Kudelka en el club donde se formó como futbolista. Su histórico colaborador, campeón de la Copa Conmebol de 1995 con Rosario Central, no lo acompañaría en esta nueva etapa.",
-   "link": "https://www.clarin.com/deportes/newells-eligio-toto-berizzo-regreso-discipulo-bielsa-particular-situacion-tito-bonano_0_tOWE213QMX.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-18T19:28:09.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.clarin.com/img/2026/12/18/feQViR7PZ_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0d4902485363",
-   "titulo": "¿Por qué Independiente Rivadavia y Gimnasia La Plata esperan un triunfo de Rosario Central en la final del Clausura?",
-   "resumen": "La Lepra de Mendoza y el Tripero estarán atentos a lo que suceda con los rosarinos ante River. ",
-   "link": "https://www.ole.com.ar/futbol-primera/final-clausura-river-rosario-central-hincha-independiente-rivadavia-gimnasia_0_ThY6yLbtz5.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T19:10:19.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/07/4IFwTkVaP_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
