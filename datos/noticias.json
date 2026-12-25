@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-25T12:36:43.019Z",
+ "actualizado": "2026-12-25T18:57:40.482Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 3
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 36
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "5991e93b2d03",
+   "titulo": "Central, después de Navidad: nueve días más de descanso antes de poner en marcha los motores",
+   "resumen": "El plantel canalla transita sus vacaciones hasta el 4 de enero, día en que iniciará la pretemporada de cara a un 2027 súper exigente",
+   "link": "https://www.lacapital.com.ar/ovacion/central-despues-navidad-nueve-dias-mas-descanso-antes-poner-marcha-los-motores-n10299429.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-25T17:52:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/f894ccd4a2c4f2c2a1c6cc3366b96871/adjuntos/203/imagenes/103/612/0103612123/cencml.jpeg",
+   "revisada": 2
+  },
   {
    "id": "2adda0916d6f",
    "titulo": "Investigan al hijo del presidente de Rosario Central por una causa de apuestas ilegales",
@@ -159,6 +170,17 @@
    "fecha": "2026-12-24T19:39:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.infobae.com/resizer/v2/FCXTCE7HUNGZTKLZN3IJUK34YQ.PNG?auth=205a4c7745f218563c1525e531b0097555ebce6f59f11caba132aba5c294874f&smart=true&width=1200&height=630&quality=85",
+   "revisada": 2
+  },
+  {
+   "id": "bb58a2a98028",
+   "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
+   "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-river-plate-torneo-clausura-final_0_cM9xxsc9gi.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T18:23:33.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/10/CLaR783A6_2000x1500__1.jpg",
    "revisada": 2
   },
   {
@@ -2459,116 +2481,6 @@
    "fecha": "2026-12-18T19:10:19.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.ole.com.ar/images/2026/12/07/4IFwTkVaP_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a31ab7abdcea",
-   "titulo": "Emiliano Vecchio, el ex Rosario Central que también peleó en una jaula y ahora enfrentará a Brian Sarmiento",
-   "resumen": "El mediocampista sorprendió al aceptar el desafío de participar en Párense de Manos IV. Su rival será el ex Newell's, pero detrás del cruce que trasladará el clásico rosarino al ring hay una historia poco conocida: su pasado en las artes marciales mixtas.",
-   "link": "https://viapais.com.ar/rosario/emiliano-vecchio-ex-rosario-central-peleo-jaula-ahora-enfrentara-brian-sarmiento_0_2UvBnrbL6x.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-18T18:12:23.000Z",
-   "etiqueta": null,
-   "imagen": "https://viapais.com.ar/images/2026/12/09/owPHsGQcKu_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "bb58a2a98028",
-   "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
-   "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-river-plate-torneo-clausura-final_0_cM9xxsc9gi.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T18:00:01.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/10/CLaR783A6_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "e99aec27b861",
-   "titulo": "River vs. Rosario Central, la IA y su veredicto sobre quién será el campeón del Clausura",
-   "resumen": "Tres modelos virtuales analizaron la gran definición que se viene en La Plata y anticipó quién llega como favorito.",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-analisis-ia-final-clausura-2026-gemini-chatgpt-copilot_0_FRJml7goEv.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T17:29:55.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/BkGpQ2Elr_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "266dc7ecca99",
-   "titulo": "Por qué River ya no prioriza tener un volante central",
-   "resumen": "La explosión de Espíndola cambió los planes de River en el mercado de pases.",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-ponzio-santiago-espindola_0_YyX4w1SuRp.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T16:32:49.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/11/29/Na-ziZz_n_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b136ba55131d",
-   "titulo": "Almirón no será DT de Tigres y Rosario Central se ilusiona con su continuidad",
-   "resumen": "Jorge Almirón no continuará con su futuro en Tigres de México como una posibilidad concreta. El entrenador argentino desestimó la propuesta del conjunto mexicano, que finalmente avanzó por la contrata ...",
-   "link": "https://santafedeportivo.com.ar/2026/12/19/almiron-no-sera-dt-de-tigres-y-rosario-central-se-ilusiona-con-su-continuidad/",
-   "fuente": "santafedeportivo.com.ar",
-   "fecha": "2026-12-18T16:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://santafedeportivo.com.ar/wp-content/uploads/2026/12/jorge-almiron_862x485-2.webp",
-   "revisada": 2
-  },
-  {
-   "id": "f52d320447d3",
-   "titulo": "River se consagró campeón del Clausura en los penales frente a Rosario Central: las fotos de una final inolvidable",
-   "resumen": "En el Estadio Único de La Plata",
-   "link": "https://www.clarin.com/fotogalerias/river-plate-vs-rosario-central-final-torneo-clausura-mejores-fotos-partido_5_BMiOwOSPp2.html",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-18T15:33:17.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.clarin.com/img/2026/12/13/dhLX9JyFB_1200x630__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d3a7685e6fef",
-   "titulo": "La postura de Rosario Central sobre la continuidad de Jorge Almirón tras perder la final con River",
-   "resumen": "En el ‘Canalla’ hubo dudas sobre el futuro del entrenador. La dirigencia dejó en claro qué piensa sobre el trabajo que hizo en la temporada.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/la-postura-de-rosario-central-sobre-la-continuidad-de-jorge-almiron-tras-perder-la-final-con-river_a6b23a1940c6f6aa5622dd0a0",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-18T13:58:01.000Z",
-   "etiqueta": null,
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23a1940c6f6aa5622dd0a0/facebook?v=4885abd9ae0fc513f9825e34b53895f5&s=38eb83122406d89861b716bd38ae62ba",
-   "revisada": 2
-  },
-  {
-   "id": "9a8fa9f90d67",
-   "titulo": "El hincha viral de Rosario Central y Paris Saint-Germain unidos en un curioso posteo en redes",
-   "resumen": "El título de la Copa Intercontinental del PSG generó un curioso meme. La cuenta oficial de Ligue 1 es que armó un posteo con el viral hincha de Rosario Central que gritó bicampeones. En el marco d...",
-   "link": "https://es-us.noticias.yahoo.com/deportes/hincha-viral-rosario-central-paris-135300540.html",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-18T13:53:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://s.yimg.com/lo/mysterio/api/36ce9591afb1af415d10a1d6faae20cea52054fdc1518f91c049770ff08801a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F1ef584d65cabbac46fb275de3319b375",
-   "revisada": 2
-  },
-  {
-   "id": "132b8c9c01d7",
-   "titulo": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
-   "resumen": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.",
-   "link": "https://www.ole.com.ar/futbol-internacional/america/nacional-montevideo-facundo-mallo-rosario-central_0_DtWjyrkMis.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T13:46:31.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.ole.com.ar/images/2024/08/13/qmRcaYvJU_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "5b803913fbbc",
-   "titulo": "Marco Ruben se retira del fútbol profesional: el histórico goleador de Rosario Central le pone punto final a su carrera",
-   "resumen": "Marco Ruben tomó la decisión de ponerle fin a su carrera como futbolista profesional. A los 40 años, el máximo artillero de la historia de Rosario Central decidió no continuar jugando, pese a que todavía tenía contrato vigente con la institución hasta el próximo 31 de diciembre.",
-   "link": "https://www.infocielo.com/santa-fe/marco-ruben-se-retira-del-futbol-profesional-el-historico-goleador-de-rosario-central-le-pone-punto-final-a-su-carrera",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-18T12:41:27.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/marco-ruben-1351575.jpg",
    "revisada": 2
   }
  ]
