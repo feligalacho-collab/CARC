@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-25T00:03:37.966Z",
+ "actualizado": "2026-12-25T05:41:53.785Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -77,14 +77,14 @@
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 35
+   "cantidad": 34
   },
   {
    "fuente": "Google Noticias",
@@ -96,16 +96,27 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
+  {
+   "id": "2adda0916d6f",
+   "titulo": "Investigan al hijo del presidente de Rosario Central por una causa de apuestas ilegales",
+   "resumen": "Mat&iacute;as Belloso qued&oacute; bajo la lupa en una investigaci&oacute;n por presuntas apuestas ilegales y pr&eacute;stamos informales. La Justicia secuestr&oacute; su Jeep Compass y el joven entreg&oacute; voluntariamente su tel&eacute;fono. Hasta el momento, no est&aacute; imputado ni tiene una",
+   "link": "https://www.elliberal.com.ar/nota/102196/2026/12/investigan-al-hijo-del-presidente-de-rosario-central-por-una-causa-de-apuestas-ilegales",
+   "fuente": "El Liberal",
+   "fecha": "2026-12-24T23:40:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/24/alta/2239058.webp",
+   "revisada": 2
+  },
   {
    "id": "8a1cd9291c86",
    "titulo": "Consecuencia del nuevo formato: Central y Newell’s, en 2027, volverán a jugar partidos oficiales con rivales que hace más de dos años que no enfrentan",
@@ -2591,61 +2602,6 @@
    "fecha": "2026-12-18T05:58:00.000Z",
    "etiqueta": null,
    "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23a1940c6f6aa5622dd0a0/facebook?v=4885abd9ae0fc513f9825e34b53895f5&s=38eb83122406d89861b716bd38ae62ba",
-   "revisada": 2
-  },
-  {
-   "id": "5de144818447",
-   "titulo": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
-   "resumen": "Pese a estar vinculados al fútbol, ambos se subirán al ring, donde también pondrán en juego la rivalidad Newell´s-Rosario Central",
-   "link": "https://www.infobae.com/deportes/2026/12/18/la-curiosa-historia-como-luchador-de-mma-de-emiliano-vecchio-rival-de-brian-sarmiento-en-parense-de-manos-voy-por-vos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T05:11:20.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "49583f373d9a",
-   "titulo": "Arruabarrena aclaró el retó a Flores y negó retarlo sin jugar ante Rosario Central",
-   "resumen": "El entrenador explicó que Flores quedó fuera del equipo titular ante Rosario Central por un motivo distinto a una penitencia tras la final contra Platense.",
-   "link": "https://elintransigente.com/2026/12/18/arruabarrena-aclaro-reto-flores-nego-retarlo-sin-jugar-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-18T04:50:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/11/Rodolfo20Arruabarrena2015.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "24bd92955935",
-   "titulo": "El volante ex Rosario Central que fue ofrecido y gusta en San Lorenzo para 2027",
-   "resumen": "El mediocampista de 23 años juega en Juventud de Las Piedras y su eventual llegada depende de que el club resuelva la inhibición y quede habilitado.",
-   "link": "https://elintransigente.com/2026/12/18/volante-ex-rosario-central-fue-ofrecido-gusta-san-lorenzo-2027/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-18T04:50:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/11/San20Lorenzo-11.webp",
-   "revisada": 2
-  },
-  {
-   "id": "96f319ae993a",
-   "titulo": "Este si el el Marco (Ruben) final",
-   "resumen": "El delantero resolvió no renovar su contrato con Rosario Central y, a los 40 años, se retira del fútbol por tercera vez consecutiva. Cumplió el sueño de jugar con Ángel Di María.",
-   "link": "https://www.ole.com.ar/rosario-central/marcoruben-angeldimaria-rosariocentral-river-copalibertadores_0_RiWeDtqs5C.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-18T01:11:58.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.ole.com.ar/images/2026/12/18/hxrjMP1Pg_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4860ba576903",
-   "titulo": "Qué es la Recopa de Campeones: el nuevo título de la AFA que jugarán Estudiantes, Rosario Central y Boca",
-   "resumen": "La AFA estrena en 2027 un triangular entre los campeones de la Copa Argentina, la Supercopa Argentina y la Supercopa Internacional. Tiene un sistema de puntos inédito y arranca con la revancha de la f ...",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/que-es-la-recopa-de-campeones-el-nuevo-titulo-de-la-afa-que-jugaran-estudiantes-rosario-central-y-boca-id775495.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-18T00:37:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.tycsports.com/files/2026/12/10/1010723/recopa-de-campeones_1440x810.webp",
    "revisada": 2
   }
  ]
