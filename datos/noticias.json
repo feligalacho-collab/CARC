@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-26T03:00:18.490Z",
+ "actualizado": "2026-12-26T09:28:36.631Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 34
+   "cantidad": 33
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Google Noticias",
@@ -2360,72 +2360,6 @@
    "fecha": "2026-12-19T11:19:42.000Z",
    "etiqueta": null,
    "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Palomita-de-Poy-1200x800-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "4e75269f6bd3",
-   "titulo": "En Central no dejan de aplaudir al goleador histórico: esta vez sí se retira Marco Ruben",
-   "resumen": "El emblemático nueve canalla cierra una era inolvidable en Arroyito. Títulos, idolatría y la pasión de volver a Central siempre por más",
-   "link": "https://www.lacapital.com.ar/ovacion/en-central-no-dejan-aplaudir-al-goleador-historico-esta-vez-si-se-retira-marco-ruben-n10298433.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-19T09:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/361607f983f9d16759694616bd98a10b/adjuntos/203/imagenes/103/600/0103600768/9.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "d4d0c5a16f43",
-   "titulo": "Almirón rechazó a Tigres y Rosario Central espera una señal para renovar",
-   "resumen": "El entrenador desestimó la oferta del club mexicano, que finalmente cerró a Tiago Nunes. Mientras, el Canalla busca abrochar su continuidad para 2027 ...",
-   "link": "https://www.lt10.com.ar/noticia/516913--almiron-rechazo-a-tigres-y-rosario-central-espera-una-senal-para-renovar",
-   "fuente": "LT10",
-   "fecha": "2026-12-19T08:14:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.lt10.com.ar/multimedia/in1797707727585.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "57cae35bae99",
-   "titulo": "Así está la tabla histórica de títulos del fútbol argentino hoy, tras la final entre River y Rosario Central",
-   "resumen": "El ranking de los trofeos oficiales conseguidos por cada club, con consagraciones nacionales e internacionales, en profesionalismo y amateurismo.",
-   "link": "https://www.eldestapeweb.com/centroatras/futbol/asi-esta-tabla-historica-titulos-futbol-argentino-hoy-final-river-rosario-central-20261219214100",
-   "fuente": "El Destape",
-   "fecha": "2026-12-19T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1797107620171.jpeg?&cw=1600&ch=900&ma=4",
-   "revisada": 2
-  },
-  {
-   "id": "558508146edc",
-   "titulo": "La palomita de Poy y el cuento de Fontanarrosa: la historia de una canallada inolvidable",
-   "resumen": "El 19 de diciembre de 1971, hace 55 años, se produjo el mítico gol que abrió las puertas al primer título de Rosario Central. También dio vida al inolvidable relato del “Negro”",
-   "link": "https://www.infobae.com/deportes/2026/12/19/la-palomita-de-poy-y-el-cuento-de-fontanarrosa-la-historia-de-una-canallada-inolvidable/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T06:06:30.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/ISRNHOHJ4JEQ7FS2YM2ML5JAQI.jpg?auth=bb69347ef8861799035cf45af989780a75f91f7acaf642ae31828a94ea28f71d&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "4e2f938ff4b2",
-   "titulo": "Ponzio la pidió y River prepara 10 millones por la figura de Central",
-   "resumen": "El defensor de 19 años renovó con Rosario Central hasta diciembre de 2029 y el club no quiere venderlo a otro equipo del fútbol argentino.",
-   "link": "https://elintransigente.com/2026/12/19/ponzio-pidio-river-prepara-10-millones-figura-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-19T04:08:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Leonardo20Ponzio.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "c523bc87c75b",
-   "titulo": "Di Carlo redactó una oferta por Ignacio Ovando y Rosario Central lo rechazó",
-   "resumen": "River prevé ofrecer 10 millones de dólares por el defensor de 19 años, pero Rosario Central prefiere conservarlo o evaluar propuestas del exterior.",
-   "link": "https://elintransigente.com/2026/12/19/di-carlo-redacto-oferta-ignacio-ovando-rosario-central-rechazo/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-19T04:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/09/di20carlo-river-10.webp?fit=1200%2C675&quality=95&ssl=1",
    "revisada": 2
   }
  ]
