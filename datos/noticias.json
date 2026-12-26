@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-26T09:28:36.631Z",
+ "actualizado": "2026-12-26T15:49:07.315Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "ESPN",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,25 +78,25 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 84
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 33
+   "cantidad": 31
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "5c853925655c",
+   "titulo": "Iván Acosta conducirá al Canalla: «Sentí que era el momento de un cambio y Central es una oportunidad inmejorable»",
+   "resumen": "\"La idea que tenemos es armar el mejor equipo posible, uno apto para disputar en simultáneo y a buen nivel dos competencias muy exigentes con son la Superliga y el Federal\", dijo La entrada Iván Acosta conducirá al Canalla: «Sentí que era el momento de un cambio y Central es una oportunidad…",
+   "link": "https://elciudadanoweb.com/ivan-acosta-conducira-al-canalla-senti-que-era-el-momento-de-un-cambio-y-central-es-una-oportunidad-inmejorable/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-26T15:19:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/5e88c1c0-54bc-4466-93a5-157595ae7920.webp",
+   "revisada": 2
+  },
+  {
+   "id": "3b9a41328be6",
+   "titulo": "Los top 10 de Central: Di María y Campaz están entre los más creativos de Sudamérica",
+   "resumen": "El capitán Canalla y el Bicho quedaron entre los futbolistas con mejor puntaje de 2026 dentro de un ranking de generación de jugadas de ataque",
+   "link": "https://www.lacapital.com.ar/ovacion/los-top-10-central-di-maria-y-campaz-estan-los-mas-creativos-sudamerica-n10299616.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-26T13:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "fab9b56a404b",
+   "titulo": "Central frente a un nuevo mercado de pases: cómo les fue a los últimos que llegaron como refuerzos",
+   "resumen": "La gran mayoría de los que arribaron al Canalla en el último receso estuvieron por debajo de las expectativas. Un antecedente para tener en cuenta",
+   "link": "https://www.lacapital.com.ar/ovacion/central-frente-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "096c0891a96c",
+   "titulo": "El dilema Lo Celso: el crack al que buscan varios clubes del fútbol argentino, pero casi nunca juega",
+   "resumen": "Zurdo, talentoso y con 30 años de edad, sería un refuerzo de lujo para cualquier equipo. Sin lugar en el Betis, suena en Boca, River y Rosario Central para jugar la Libertadores. El dato que genera dudas es su falta de rodaje por culpa de las lesiones.",
+   "link": "https://www.clarin.com/deportes/dilema-celso-crack-buscan-varios-clubes-futbol-argentino-juega_0_GZabFALzfB.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-26T09:00:37.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://www.clarin.com/img/2026/12/25/Vj8Ey1pcx_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "6e40ceb5f2ec",
    "titulo": "Con Eduardo Berizzo al mando y la mira puesta en el mercado, Newell’s pone primera en una exigente pretemporada",
@@ -404,6 +448,17 @@
    "revisada": 2
   },
   {
+   "id": "cd0a6d5e4b05",
+   "titulo": "Rosario Central cumple 137 años: el multitudinario festejo de sus hinchas :: Olé - ole.com.ar",
+   "resumen": "Como cada año, los hinchas del Canalla se autoconvocaron a su sede fundacional para un show de fuegos artificiales y aliento para el conjunto rosarino. ",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-festejo-137anos_0_Fjuopf60sV.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-24T12:39:59.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/24/JEuvHdPPQ_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "17eade5fac7c",
    "titulo": "Rosario Central celebró su 137° aniversario",
    "resumen": "<p>Miles de hinchas se autoconvocaron a la sede fundacional para recibir el 24 de diciembre. (Video X/@Florenciadistef)</p>",
@@ -478,6 +533,17 @@
    "fecha": "2026-12-24T08:18:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2023/11/River-Central-4.jpg?fit=1210%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "4a3304866adf",
+   "titulo": "Rosario Central campeón: Martina Clerc fue protagonista del regreso de las Guerreras a Primera",
+   "resumen": "",
+   "link": "https://www.eltiempodepergamino.com.ar/26957-deportes-rosario-central-campeon-martina-clerc-fue-protagonista-del-regreso-de-las-guerreras-a-primera",
+   "fuente": "El Tiempo de Pergamino",
+   "fecha": "2026-12-24T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.eltiempodepergamino.com.ar/catalogo/noticias/26957/837896256_972093928596917_2821559921725511663_n.jpg",
    "revisada": 2
   },
   {
@@ -2283,83 +2349,6 @@
    "fecha": "2026-12-19T15:55:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.rosario3.com/__export/1779237718165/sites/rosario3/img/2026/05/19/ruben.jpg_1823430097.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "12c8e8a37042",
-   "titulo": "Almirón no dirigirá a Tigres y crece la ilusión en Rosario Central por su continuidad",
-   "resumen": "El entrenador quedó descartado para asumir en el conjunto mexicano y se abrió una nueva posibilidad de que continúe al frente del Canalla.",
-   "link": "https://www.diariopanorama.com/noticia/576849/almiron-no-dirigira-tigres-crece-ilusion-rosario-central-continuidad",
-   "fuente": "Diario Panorama",
-   "fecha": "2026-12-19T15:25:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.diariopanorama.com/fotos/notas/2026/12/11/jorge-almiron-575943-210158.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ab1330c8f08d",
-   "titulo": "Almirón rechazó la oferta de Tigres y crece la expectativa en Rosario Central por su continuidad",
-   "resumen": "",
-   "link": "https://www.ellitoral.com/deportes/jorgealmiron-rosariocentral-tigres-tiagonunes-josemariabuljubasich-mexico-riverplate-torneoclausura_0_39Wz8gfhiT.html",
-   "fuente": "El Litoral",
-   "fecha": "2026-12-19T13:52:05.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "ac8bb754dec0",
-   "titulo": "Almirón no será DT de Tigres y crece la expectativa en Central por su posible renovación",
-   "resumen": "El entrenador desestim&oacute; la oferta del club mexicano, que finalmente cerr&oacute; a Tiago Nunes. Mientras, el Canalla busca abrochar su continuidad para 2027.",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/almiron-no-sera-dt-de-tigres-y-crece-la-expectativa-en-central-por-su-posible-renovacion-id775847.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-19T13:32:52.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.tycsports.com/files/2026/12/08/1010307/jorge-almiron_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "46ebc6fdafa1",
-   "titulo": "El conocido como Barrio Inglés de Rosario: arquitectura de avanzada, control patronal y misterios que desenterró la arqueología",
-   "resumen": "Levantado en 1889 por accionistas del Ferrocarril Central Argentino, el conjunto habitacional conserva la huella de una pequeña comunidad británica que moldeó el norte de la ciudad. En una recorrida por el predio junto al arqueólogo, historiador y arquitecto Gustavo Fernetti, repasó la historia…",
-   "link": "https://elciudadanoweb.com/el-conocido-como-barrio-ingles-de-rosario-arquitectura-de-avanzada-control-patronal-y-misterios-que-desenterro-la-arqueologia/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-19T13:00:24.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/DSC_0007-scaled.webp",
-   "revisada": 2
-  },
-  {
-   "id": "cfa8c1767e4f",
-   "titulo": "Vecchio ganó el clásico rosarino de Párense de Manos IV ante Brian Sarmiento",
-   "resumen": "El exfutbolista de Central cantó victoria en la pelea de boxeo con un fallo dividido, pero no quedó conforme y le ofreció la revancha al hincha de Newell's",
-   "link": "https://www.lacapital.com.ar/ovacion/vecchio-gano-el-clasico-rosarino-parense-manos-iv-brian-sarmiento-n10298459.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-19T12:17:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/0c7071c1e02eb6aa829d9f7e0c161a9d/adjuntos/203/imagenes/103/601/0103601152/brian-sarmiento-emiliano-vecchio-1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6d5fa0f5a187",
-   "titulo": "La Palomita de Poy: la historia del gol de Rosario Central que se festeja hace 55 años",
-   "resumen": "El 19 de diciembre de 1971, Aldo Pedro Poy se tir&oacute; de cabeza y le dio al Canalla una victoria ante Newell's que abri&oacute; el camino a su primer t&iacute;tulo. Desde entonces, los hinchas lo reviven cada a&ntilde;o en distintas ciudades del mundo. ",
-   "link": "https://www.tycsports.com/al-angulo/la-palomita-de-poy-la-historia-del-gol-de-rosario-central-que-se-festeja-hace-55-anos-id775557.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-19T11:20:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2021/12/17/373042/aldo-pedro-poy_862x485.jpg?v=5",
-   "revisada": 2
-  },
-  {
-   "id": "2c4776af7258",
-   "titulo": "El gol que cambió la historia de Rosario Central, inspiró a Fontanarrosa y cumple 55 años",
-   "resumen": "La conquista eliminó a Newell's, encaminó al Canalla hacia su primer campeonato y también inspiró al reconocido escritor rosarino Roberto Fontanarrosa.",
-   "link": "https://elintransigente.com/2026/12/19/gol-cambio-historia-rosario-central-inspiro-fontanarrosa-cumple-55-anos/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-19T11:19:42.000Z",
-   "etiqueta": null,
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Palomita-de-Poy-1200x800-1.webp",
    "revisada": 2
   }
  ]
