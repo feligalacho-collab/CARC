@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-25T23:15:41.430Z",
+ "actualizado": "2026-12-26T03:00:18.490Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
@@ -2341,6 +2341,28 @@
    "revisada": 2
   },
   {
+   "id": "6d5fa0f5a187",
+   "titulo": "La Palomita de Poy: la historia del gol de Rosario Central que se festeja hace 55 años",
+   "resumen": "El 19 de diciembre de 1971, Aldo Pedro Poy se tir&oacute; de cabeza y le dio al Canalla una victoria ante Newell's que abri&oacute; el camino a su primer t&iacute;tulo. Desde entonces, los hinchas lo reviven cada a&ntilde;o en distintas ciudades del mundo. ",
+   "link": "https://www.tycsports.com/al-angulo/la-palomita-de-poy-la-historia-del-gol-de-rosario-central-que-se-festeja-hace-55-anos-id775557.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-19T11:20:10.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2021/12/17/373042/aldo-pedro-poy_862x485.jpg?v=5",
+   "revisada": 2
+  },
+  {
+   "id": "2c4776af7258",
+   "titulo": "El gol que cambió la historia de Rosario Central, inspiró a Fontanarrosa y cumple 55 años",
+   "resumen": "La conquista eliminó a Newell's, encaminó al Canalla hacia su primer campeonato y también inspiró al reconocido escritor rosarino Roberto Fontanarrosa.",
+   "link": "https://elintransigente.com/2026/12/19/gol-cambio-historia-rosario-central-inspiro-fontanarrosa-cumple-55-anos/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-19T11:19:42.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Palomita-de-Poy-1200x800-1.webp",
+   "revisada": 2
+  },
+  {
    "id": "4e75269f6bd3",
    "titulo": "En Central no dejan de aplaudir al goleador histórico: esta vez sí se retira Marco Ruben",
    "resumen": "El emblemático nueve canalla cierra una era inolvidable en Arroyito. Títulos, idolatría y la pasión de volver a Central siempre por más",
@@ -2404,72 +2426,6 @@
    "fecha": "2026-12-19T04:05:00.000Z",
    "etiqueta": null,
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/09/di20carlo-river-10.webp?fit=1200%2C675&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "8cc80b7227f7",
-   "titulo": "El filoso dardo de Brian Sarmiento a Emiliano Vecchio tras perder en Párense de Manos IV: “17 kilos de más y no me pudiste noquear”",
-   "resumen": "El ex jugador de Newell’s se quejó por la diferencia física con el oriundo de Rosario Central",
-   "link": "https://www.infobae.com/deportes/2026/12/19/el-filoso-dardo-de-brian-sarmiento-a-emiliano-vecchio-tras-perder-en-parense-de-manos-iv-17-kilos-de-mas-y-no-me-pudiste-noquear/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T01:53:06.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.infobae.com/resizer/v2/DRJYSYUJCNERDJSQSO25QO2HM4.jpg?auth=581263aa75e850538a6c2c19273b7bba055a5c0f596bb82e60c2926fbe2b5a82&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "a1e9c3a39b2c",
-   "titulo": "Párense de Manos IV: Emiliano Vecchio le ganó a Brian Sarmiento en una pelea picante, con una patada polémica y una dura acusación final",
-   "resumen": "El ex Rosario Central y Racing se impuso en fallo dividido en la velada boxística organizada por Luquitas Rodríguez en la cancha de Platense. Sarmiento cuestionó la diferencia de peso y lanzó una catarata de insultos contra su rival: \"No me pudiste noquear\".",
-   "link": "https://www.clarin.com/deportes/parense-manos-iv-emiliano-vecchio-gano-brian-sarmiento-pelea-picante-patada-polemica-dura-acusacion-final_0_jDuxTLznBh.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-19T01:31:41.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/19/2JJJUGsGu_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d4c9361e91b8",
-   "titulo": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
-   "resumen": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
-   "link": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T01:17:15.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "1c6d2732db48",
-   "titulo": "Emiliano Vecchio boxeó a Brian Sarmiento, que contraatacó: \"Pedazo de garca, sin aliento\"",
-   "resumen": "En un duelo futbolero dentro del ring, y con la pica clásica por sus pasados en Newell's y Rosario Central, fue Vecchio quien se quedó con la victoria en Párense de Manos IV. Mirá el video de la pelea completa.",
-   "link": "https://www.ole.com.ar/boxeo/brian-sarmiento-boxeo-emiliano-vecchio-mejores-golpes-video-pelea-completa-parense-manos_0_LUZK1Jxkjv.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-19T01:07:21.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.ole.com.ar/images/2026/12/19/xpNBXD2KZ_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6d5fa0f5a187",
-   "titulo": "La Palomita de Poy: la historia del gol de Rosario Central que se festeja hace 55 años",
-   "resumen": "El 19 de diciembre de 1971, Aldo Pedro Poy se tiró de cabeza y le dio al Canalla una victoria ante Newell's que abrió el camino a su primer título. Desde entonces, los hinchas lo reviven cada año en d ...",
-   "link": "https://www.tycsports.com/al-angulo/la-palomita-de-poy-la-historia-del-gol-de-rosario-central-que-se-festeja-hace-55-anos-id775557.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-19T00:21:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.tycsports.com/files/2021/12/17/373042/aldo-pedro-poy_862x485.jpg?v=5",
-   "revisada": 2
-  },
-  {
-   "id": "2c4776af7258",
-   "titulo": "El gol que cambió la historia de Rosario Central, inspiró a Fontanarrosa y cumple 55 años",
-   "resumen": "La conquista eliminó a Newell's, encaminó al Canalla hacia su primer campeonato y también inspiró al reconocido escritor rosarino Roberto Fontanarrosa.",
-   "link": "https://elintransigente.com/2026/12/19/gol-cambio-historia-rosario-central-inspiro-fontanarrosa-cumple-55-anos/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-19T00:19:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Palomita-de-Poy-1200x800-1.webp",
    "revisada": 2
   }
  ]
