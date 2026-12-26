@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-26T15:49:07.315Z",
+ "actualizado": "2026-12-26T19:45:13.172Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "b13db31b38b7",
+   "titulo": "Central, en un nuevo mercado de pases: cómo les fue a los últimos que llegaron como refuerzos",
+   "resumen": "La gran mayoría de los que arribaron al Canalla en el último receso estuvieron por debajo de las expectativas. Un antecedente para tener en cuenta",
+   "link": "https://www.lacapital.com.ar/ovacion/central-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-26T18:04:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
+   "revisada": 2
+  },
   {
    "id": "5c853925655c",
    "titulo": "Iván Acosta conducirá al Canalla: «Sentí que era el momento de un cambio y Central es una oportunidad inmejorable»",
@@ -2327,28 +2338,6 @@
    "fecha": "2026-12-19T19:57:30.000Z",
    "etiqueta": "clasico",
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/palomita.webp",
-   "revisada": 2
-  },
-  {
-   "id": "147475715a61",
-   "titulo": "Marco Ruben pone fin a su ciclo en Rosario Central tras 108 goles y dos títulos",
-   "resumen": "A los 40 a&ntilde;os, el m&aacute;ximo goleador profesional de la historia canalla dejar&aacute; el plantel profesional luego de regresar en febrero de 2026 para conquistar la Supercopa Internacional junto a &Aacute;ngel Di Mar&iacute;a. ",
-   "link": "https://rosario.mitelefe.com/deportes/marco-ruben-pone-fin-a-su-ciclo-en-rosario-central-tras-108-goles-y-dos-titulos-pid2575099",
-   "fuente": "Telefe Rosario",
-   "fecha": "2026-12-19T16:20:53.000Z",
-   "etiqueta": null,
-   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-19-131805-6b26aee526fe3.png",
-   "revisada": 2
-  },
-  {
-   "id": "6611629b9c32",
-   "titulo": "El adiós definitivo de Marco Ruben: el goleador histórico de Central esta vez sí se retira",
-   "resumen": "El delantero canalla decidió dejar el fútbol profesional después de una trayectoria marcada por su identificación con Rosario Central. Se había retirado dos veces, pero volvió en ambas oportunidades: la última, en 2026, para compartir equipo con Ángel Di María",
-   "link": "https://www.rosario3.com/deportes/el-adios-definitivo-de-marco-ruben-el-goleador-historico-de-central-esta-vez-si-se-retira-20261219-0012.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-19T15:55:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1779237718165/sites/rosario3/img/2026/05/19/ruben.jpg_1823430097.jpg",
    "revisada": 2
   }
  ]
