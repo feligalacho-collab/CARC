@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-26T23:01:49.805Z",
+ "actualizado": "2026-12-27T02:21:12.062Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 31
+   "cantidad": 26
   },
   {
    "fuente": "Google Noticias",
@@ -137,6 +137,17 @@
    "fecha": "2026-12-26T15:19:11.000Z",
    "etiqueta": null,
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/5e88c1c0-54bc-4466-93a5-157595ae7920.webp",
+   "revisada": 2
+  },
+  {
+   "id": "925c1cafd969",
+   "titulo": "Rosario Central va por dos figuras de River",
+   "resumen": "\"El Canalla\" inició sondeos por Lucas Martínez Quarta y Rafael Santos Borré, dos futbolistas que no serían prioridad en el Millonario para 2027. Leonardo Ponzio habría dado el visto bueno para sus pos ...",
+   "link": "https://paloygol.com.ar/contenido/21016/rosario-central-va-por-dos-figuras-de-river",
+   "fuente": "paloygol.com.ar",
+   "fecha": "2026-12-26T15:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.GA_yA-QpIzJvbeFtutmibw&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -225,6 +236,17 @@
    "fecha": "2026-12-25T11:00:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "344e03266fc2",
+   "titulo": "Instituto vs. Rosario Central (28 de Feb., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ve/futbol/partido/_/juegoId/401950034/rosario-central-instituto-cordoba",
+   "fuente": "ESPN Venezuela",
+   "fecha": "2026-12-25T04:47:06.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2250,50 +2272,6 @@
    "fecha": "2026-12-20T02:58:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/almiron-rechazo-tigres-rosario-central-renovacion.jpg?fit=1600%2C900&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "9077f87c6938",
-   "titulo": "Jorge Almirón rechazó a Tigres y Rosario Central espera su respuesta para 2027",
-   "resumen": "El entrenador rechazó la propuesta de Tigres de México, que contrató a Tiago Nunes, mientras Rosario Central espera su respuesta para definir la continuidad en 2027.",
-   "link": "https://elintransigente.com/2026/12/20/jorge-almiron-rechazo-tigres-rosario-central-espera-respuesta-2027/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-20T02:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron-6.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "94e0feedf5f8",
-   "titulo": "Video: como ante Central, el buen gesto de Ángel Correa con los jugadores de Belgrano",
-   "resumen": "Una vez terminado el partido, el ofensivo nuevamente fue a saludar a los futbolistas rivales en lugar de ir a festejar. Mirá.",
-   "link": "https://www.ole.com.ar/futbol-primera/angelcorrea-gesto-jugadores-belgrano-river-campeon-trofeo-campeones_0_QweJyjtJfH.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-20T01:03:37.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/20/bifH9Tlqv_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a086c96a7e8d",
-   "titulo": "Así fue la victoria de Rosario Central ante Estudiantes",
-   "resumen": "As&iacute; fue la victoria de Rosario Central ante Estudiantes",
-   "link": "https://www.tycsports.com/video/river-plate/asi-fue-la-victoria-de-rosario-central-ante-estudiantes-id1012184.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-20T00:45:30.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/18/1012184/asi-fue-la-victoria-de-rosario-central-ante-estudiantes_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "aecde8201a4e",
-   "titulo": "Volvió el famoso River: una exhibición de fútbol ante Belgrano para quedarse con el Trofeo de Campeones y dar dos vueltas olímpicas en siete días",
-   "resumen": "Fue 4-0 con goles de Driussi, Almada, Montiel y Correa. Venía de vencer a Central y adueñarse del Torneo Clausura. Se clasificó para la Supercopa Argentina y a la Supercopa Internacional, donde se cruzará con Boca.",
-   "link": "https://www.clarin.com/deportes/river-vs-belgrano-trofeo-campeones-vivo-formaciones-horario-ver-vivo_0_TfWcmvFhwh.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-20T00:30:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.clarin.com/img/2026/12/20/qYKXD_a5l_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
