@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-27T15:51:25.582Z",
+ "actualizado": "2026-12-27T20:11:30.861Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 8
   },
   {
    "fuente": "El Ciudadano",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 23
+   "cantidad": 24
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 10
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,50 @@
   }
  ],
  "noticias": [
+  {
+   "id": "908222100dba",
+   "titulo": "Axel Werner y su ilusión para 2027 con Rosario Central",
+   "resumen": "Axel Werner cerró un 2026 de importantes desafíos y grandes actuaciones bajo los tres palos de Rosario Central. El arquero rafaelino fue uno de los protagonistas del equipo en la recta final de una temporada que dejó un título, la satisfacción de haber competido en los primeros planos del fútbol arg",
+   "link": "https://diariocastellanos.com.ar/deportes/2026/12/27/axel-werner-y-su-ilusion-para-2027-con-rosario-central.htm",
+   "fuente": "Diario Castellanos",
+   "fecha": "2026-12-27T20:02:20.000Z",
+   "etiqueta": null,
+   "imagen": "https://diariocastellanos.com.ar/wp-content/uploads/2026/12/Werner.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "740f7d9c6f48",
+   "titulo": "Central, sin apuro pero con un plan: las prioridades de Almirón en el mercado de pases",
+   "resumen": "El DT canalla ya tiene una idea clara, pero antes de los nombres, lo que intenta definir son los puestos a cubrir, para potenciar la base que ya hay",
+   "link": "https://www.lacapital.com.ar/ovacion/central-apuro-pero-un-plan-las-prioridades-almiron-el-mercado-pases-n10299738.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-27T19:19:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "7e59e7ac6c75",
+   "titulo": "Central renovó por completo el césped del Gigante de Arroyito: los secretos de un trabajo que llevó apenas ...",
+   "resumen": "La intervención incluyó la extracción completa de la carpeta anterior, la nivelación del terreno con tecnología láser y la colocación de 8.000 metros cuadrados de césped Bermuda. El objetivo es mejorar las condiciones de juego y el drenaje del campo, de cara al inicio de la temporada 2027",
+   "link": "https://www.rosario3.com/deportes/central-renovo-por-completo-el-cesped-del-gigante-de-arroyito-los-secretos-de-un-trabajo-que-llevo-apenas-ocho-dias-20261227-0023.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-27T17:32:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.rosario3.com/__export/1798392783745/sites/rosario3/img/2026/12/27/gigante_arroyito.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "8aebc8d30070",
+   "titulo": "El lindo gesto de Espíndola en su pueblo tras ser figura en el campeón",
+   "resumen": "El volante central de 18 años volvió a Rojas en sus vacaciones, visitó el tradicional almacén de Lili para regalar su camiseta firmada y compartir su felicidad con los vecinos.",
+   "link": "https://www.ole.com.ar/river-plate/river-espindola-rojas-ponzio_0_PmQGxG2xqe.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-27T16:01:14.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/27/2WmubeauM_2000x1500__1.jpg",
+   "revisada": 2
+  },
   {
    "id": "1704834fe040",
    "titulo": "Werner, del dolor por los títulos perdidos con River y Boca al Central 2027: \"Lo imagino jugando todas las finales\"",
@@ -2250,39 +2294,6 @@
    "fecha": "2026-12-20T20:13:15.000Z",
    "etiqueta": "mercado",
    "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b24322809c449463c27312b/facebook?v=4a6117a370b0dede4d0d3ff719da8225&s=725de1d57b866fb6b5eb49c51748d783",
-   "revisada": 2
-  },
-  {
-   "id": "b03eb25c271e",
-   "titulo": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes en Rosario",
-   "resumen": "La central obrera convocó a un cese de actividades de cuatro horas, mientras que el gremio de estatales realizará una huelga nacional durante toda la jornada",
-   "link": "https://www.lacapital.com.ar/la-ciudad/paro-la-cgt-y-ate-que-servicios-se-veran-afectados-este-lunes-rosario-n10298641.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-20T20:10:39.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "7683f4a646d4",
-   "titulo": "Estudiantes definió el futuro de Franco Domínguez Ávila tras la polémica foto con el piluso de Rosario Central",
-   "resumen": "Luego de quedar relegado por la polémica foto con Rosario Central, el delantero vuelve a estar en los planes de Estudiantes de cara a la próxima temporada.",
-   "link": "https://www.0221.com.ar/estudiantes/estudiantes-definio-el-futuro-franco-dominguez-avila-la-polemica-foto-el-piluso-rosario-central-n139275",
-   "fuente": "0221",
-   "fecha": "2026-12-20T18:43:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.0221.com.ar/p/6d148911a10b187c712704364f7d5286/adjuntos/357/imagenes/100/284/0100284363/1200x630/2307x1234:2327x1254/entrenamiento-estudiantes-pretemporada-dominguez-avila.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "37a9b7c8ac26",
-   "titulo": "El Chacho Coudet vuelve a dirigir en Europa luego de su frustrante paso por River",
-   "resumen": "El ex-Central regresa a dirigir al fútbol de España para ser el entrenador del Millonario",
-   "link": "https://www.lacapital.com.ar/ovacion/el-chacho-coudet-vuelve-dirigir-europa-luego-su-frustrante-paso-river-n10298623.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-20T16:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/b25c90748ab2aaed31c7f3ed60aa8390/adjuntos/203/imagenes/103/362/0103362637/2026-08-27-coudet.jpg",
    "revisada": 2
   }
  ]
