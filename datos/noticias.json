@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-27T02:21:12.062Z",
+ "actualizado": "2026-12-27T08:59:22.189Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 83
+   "cantidad": 84
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 26
+   "cantidad": 25
   },
   {
    "fuente": "Google Noticias",
@@ -665,6 +665,17 @@
    "fecha": "2026-12-24T03:50:00.000Z",
    "etiqueta": "inferiores",
    "imagen": "https://media.diariouno.com.ar/p/854a44f7deb668d623e0f8a389d16785/adjuntos/298/imagenes/009/868/0009868064/1200x675/smart/paulo-ferrari.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d1d37b135e96",
+   "titulo": "Qué pasó un 24 de diciembre: de la fundación de Rosario Central al cumpleaños de Ricky Martin y la muerte de Tita Merello",
+   "resumen": "En plena víspera de Navidad, la historia reúne hitos inolvidables del fútbol argentino, la cultura nacional y la música internacional",
+   "link": "https://la100.cienradios.com/efemerides/que-paso-un-24-de-diciembre-de-la-fundacion-de-rosario-central-al-cumpleanos-de-ricky-martin-y-la-muerte-de-tita-merello/",
+   "fuente": "La 100",
+   "fecha": "2026-12-24T03:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://la100.cienradios.com/resizer/v2/U3ZGLDQU2NCIHHNPVF77IZUK4Q.png?smart=true&auth=000c450e184f16c0bcbd9d202f1a11503f4b41f8572e9e1a9677d920ea04c6f9&width=1200&height=630",
    "revisada": 2
   },
   {
@@ -2250,28 +2261,6 @@
    "fecha": "2026-12-20T09:10:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ce48fc5f7cf8",
-   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
-   "resumen": "El relator de Radio 2 de Rosario habló en Radio Buenos Aires AM 1350 sobre la repercusión de sus comentarios durante la definición del campeonato. Aclaró que hubo una confusión de apenas unos segundos durante el festejo de un gol de Boca y contó cómo recibió insultos y amenazas después de que se vir",
-   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
-   "fuente": "Radio Buenos Aires AM 1350",
-   "fecha": "2026-12-20T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "069751817735",
-   "titulo": "Rechazó a Tigres y Rosario Central ya sueña con renovarlo: «El técnico idóneo»",
-   "resumen": "Jorge Almirón no dirigirá a Tigres, que cerró con el brasileño Tiago Nunes. Su contrato con Central vence el 31 de diciembre y la dirigencia espera su respuesta este domingo o el lunes.",
-   "link": "https://elintransigente.com/2026/12/20/almiron-rechazo-tigres-rosario-central-renovacion/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-20T02:58:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/almiron-rechazo-tigres-rosario-central-renovacion.jpg?fit=1600%2C900&quality=95&ssl=1",
    "revisada": 2
   }
  ]
