@@ -1,18 +1,18 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-27T08:59:22.189Z",
+ "actualizado": "2026-12-27T15:51:25.582Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 84
+   "cantidad": 83
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 25
+   "cantidad": 23
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 9
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,39 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1704834fe040",
+   "titulo": "Werner, del dolor por los títulos perdidos con River y Boca al Central 2027: \"Lo imagino jugando todas las finales\"",
+   "resumen": "El arquero terminó el año como una de las figuras del Canalla y dice que la calentura fue dando paso al reconocimiento: \"Hoy pesa más la valoración de ese orgullo\".",
+   "link": "https://www.ole.com.ar/rosario-central/werner-dolor-titulos-perdidos-river-boca-rosario-central-2027-imagino-jugando-todas-finales_0_6KnC6jplf3.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-27T14:50:32.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/11/29/pO0p1xYNf_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "04598e334662",
+   "titulo": "Axel Werner: \"Quedé remanija, quería que el año siguiera porque me sentía cada vez mejor\"",
+   "resumen": "El arquero canalla hizo un balance personal, pero también puso allá arriba la temporada que tuvo Central. “Peleamos todo hasta el final”, dijo",
+   "link": "https://www.lacapital.com.ar/ovacion/axel-werner-quede-remanija-queria-que-el-ano-siguiera-porque-me-sentia-cada-vez-mejor-n10299666.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-27T09:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/09ffe7ddf740cf650af30dcb031f46dd/adjuntos/203/imagenes/103/615/0103615203/werner4cml.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "c00273ac210a",
+   "titulo": "Giovani Lo Celso, el anhelo de Rosario Central, Boca y River que cuesta 10 millones",
+   "resumen": "El mediocampista argentino tiene contrato hasta 2028 en Betis, pero la dirigencia del equipo sevillano no ve con malos ojos una venta por sus escasos minutos. El nombre de Giovani Lo Celso es atractiv ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/giovani-lo-celso-el-anhelo-de-rosario-central-boca-y-river-que-cuesta-10-millones/ar-AA2kpCdu",
+   "fuente": "Bolavip on MSN",
+   "fecha": "2026-12-27T04:41:06.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.L8SPgIk1TVjh8FbE_NJQuQ&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
   {
    "id": "45db7a990e8d",
    "titulo": "Ovando es el mejor zaguero central sub-20 entre los que no juegan en las cinco grandes ligas de Europa",
@@ -786,6 +819,17 @@
    "fecha": "2026-12-23T18:32:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/c90d489fa636ea7c72d408487bbf29d9/adjuntos/203/imagenes/103/609/0103609980/cumple2.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "c8f1abffe603",
+   "titulo": "Rosario Central vs. Gimnasia LP (17 Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ec/futbol/partido/_/juegoId/401951009/gimnasia-la-plata-rosario-central",
+   "fuente": "ESPN Ecuador",
+   "fecha": "2026-12-23T18:10:21.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -2198,6 +2242,17 @@
    "revisada": 2
   },
   {
+   "id": "65d0103879b0",
+   "titulo": "El equipo del exterior que quiere frenar la renovación de Jorge Almirón en Rosario Central y llevarse al DT",
+   "resumen": "El entrenador del “Canalla” culmina el contrato a fines de este año y su futuro es una incógnita.",
+   "link": "https://www.dobleamarilla.com.ar/liga-/el-equipo-del-exterior-que-quiere-frenar-la-renovacion-de-jorge-almiron-en-rosario-central-y-llevarse-al-dt_a6b24322809c449463c27312b",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-20T20:13:15.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b24322809c449463c27312b/facebook?v=4a6117a370b0dede4d0d3ff719da8225&s=725de1d57b866fb6b5eb49c51748d783",
+   "revisada": 2
+  },
+  {
    "id": "b03eb25c271e",
    "titulo": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes en Rosario",
    "resumen": "La central obrera convocó a un cese de actividades de cuatro horas, mientras que el gremio de estatales realizará una huelga nacional durante toda la jornada",
@@ -2228,39 +2283,6 @@
    "fecha": "2026-12-20T16:10:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/b25c90748ab2aaed31c7f3ed60aa8390/adjuntos/203/imagenes/103/362/0103362637/2026-08-27-coudet.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "cddac921091e",
-   "titulo": "Cómo está el césped del Único de La Plata a 24 horas de la final entre River y Rosario Central",
-   "resumen": "En la antesala de la definición del Clausura, el estado del campo de juego encendió las alarmas tanto en el Millonario como en el Canalla. ",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-cesped-campo-juego-estadio-unico-plata-final-clausura-2026_0_FsITi8UYDt.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-20T14:50:29.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/GGy3-tV3R_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "65d0103879b0",
-   "titulo": "El equipo del exterior que quiere frenar la renovación de Jorge Almirón en Rosario Central y llevarse al DT",
-   "resumen": "Más allá de la regularidad en el juego, su gestión también quedó coronada con una vuelta olímpica. Almirón condujo a Rosario Central a la conquista de la Supercopa Internacional, imponiéndose con ...",
-   "link": "https://www.dobleamarilla.com.ar/liga-/el-equipo-del-exterior-que-quiere-frenar-la-renovacion-de-jorge-almiron-en-rosario-central-y-llevarse-al-dt_a6b24322809c449463c27312b",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-20T12:13:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b24322809c449463c27312b/facebook?v=4a6117a370b0dede4d0d3ff719da8225&s=725de1d57b866fb6b5eb49c51748d783",
-   "revisada": 2
-  },
-  {
-   "id": "37b10805e022",
-   "titulo": "Suspenso gigante: Almirón dilató demasiado la respuesta y Central necesita rápido un DT",
-   "resumen": "Crece la expectativa en el Canalla por la demora en la resolución de quién será el DT en 2027. Horas decisivas en Arroyito",
-   "link": "https://www.lacapital.com.ar/ovacion/suspenso-gigante-almiron-dilato-demasiado-la-respuesta-y-central-necesita-rapido-un-dt-n10298581.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-20T09:10:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
    "revisada": 2
   }
  ]
