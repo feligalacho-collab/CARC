@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-28T11:54:24.839Z",
+ "actualizado": "2026-12-28T21:43:42.158Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 79
+   "cantidad": 85
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 19
+   "cantidad": 18
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 8
   },
   {
    "fuente": "Google Noticias",
@@ -107,6 +107,50 @@
  ],
  "noticias": [
   {
+   "id": "a83c5ff2f22b",
+   "titulo": "Thiago Bartalini se despidió de Argentino y jugará en Cañuelas: \"Me voy en mi mejor momento\"",
+   "resumen": "El mediocampista con pasado en Rosario Central y último referente de los salaítos confirmó su salida de la institución del barrio Sarmiento",
+   "link": "https://www.lacapital.com.ar/ovacion/thiago-bartalini-se-despidio-argentino-y-jugara-canuelas-me-voy-mi-mejor-momento-n10299912.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-28T18:33:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/61d198efaac06ff78c349d2d98550192/adjuntos/203/imagenes/103/617/0103617757/1200x675/smart/image-2026-12-28t152029299.png",
+   "revisada": 2
+  },
+  {
+   "id": "c1f9f3eabc6b",
+   "titulo": "Casi 200 millones de euros en talento argentino: las joyas de Boca, River y Rosario Central que asoman en el radar del fútbol mundial",
+   "resumen": "Un estudio del Observatorio de Fútbol del CIES distinguió a 14 futbolistas nacionales entre los mejores Sub 20 de 68 ligas. Cuatro lideran sus respectivas especialidades y Ovando obtuvo la puntuación más alta de todo el informe.",
+   "link": "https://www.clarin.com/deportes/200-millones-euros-talento-argentino-joyas-boca-river-rosario-central-asoman-radar-futbol-mundial_0_fQyQm8092p.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-28T17:52:21.000Z",
+   "etiqueta": "inferiores",
+   "imagen": "https://www.clarin.com/img/2026/09/20/FmnZbPp3r_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "044408288bb0",
+   "titulo": "Newell's informó que Matías Cóccaro arrastra una lesión en el pie desde el clásico ante Central",
+   "resumen": "Según el parte médico, el delantero padece un edema óseo en el pie. Entrena diferenciado y su vuelta al trabajo normal dependerá de la evolución",
+   "link": "https://www.lacapital.com.ar/ovacion/newells-informo-que-matias-coccaro-arrastra-una-lesion-el-pie-el-clasico-central-n10299895.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-28T17:37:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/93ae99e7c2f59c35d0e79026f0118de5/adjuntos/203/imagenes/103/523/0103523374/lobosss1.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "0439a31e0470",
+   "titulo": "Newell’s publicó un parte médico de Matías Cóccaro: ¿qué le pasa al delantero y cuándo volverá a jugar?",
+   "resumen": "En el comunicado del club, se habla de una lesión sufrida en el Clásico ante Central y cómo fue su proceso de recuperación desde entonces. Una baja sensible para la ofensiva leprosa La entrada Newell’s publicó un parte médico de Matías Cóccaro: ¿qué le pasa al delantero y cuándo volverá a jugar?…",
+   "link": "https://elciudadanoweb.com/newells-publico-un-parte-medico-de-matias-coccaro-que-le-pasa-al-delantero-y-cuando-volvera-a-jugar/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-28T17:01:15.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/11/Matias-Coccaro-es-baja-ante-Instituto.webp",
+   "revisada": 2
+  },
+  {
    "id": "6396bdffd029",
    "titulo": "Central: los jugadores que se pusieron el \"tachito\" en la cabeza de cara a una posible venta",
    "resumen": "Después de un buen año desde lo futbolístico hay algunos futbolistas con los que el Canalla podría lograr una transferencia que oxigene las cuentas",
@@ -115,6 +159,39 @@
    "fecha": "2026-12-28T09:00:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "d03c11f67e48",
+   "titulo": "Los jugadores de Central que tienen el \"tachito\" para una posible venta",
+   "resumen": "Después de un buen año desde lo futbolístico hay algunos futbolistas con los que el Canalla podría lograr una transferencia que oxigene las cuentas",
+   "link": "https://www.lacapital.com.ar/ovacion/los-jugadores-central-que-tienen-el-tachito-una-posible-venta-n10299725.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-28T09:00:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1a52c06cc760",
+   "titulo": "Central, sin apuro pero con un plan: la zaga central es la prioridad",
+   "resumen": "Con Almirón ratificado y Buljubasich como mánager, el Canalla perdió a Ávila y a Julián Fernández. Debe decidir por Campaz, Ibarra, Ovando y los que quedan libres.",
+   "link": "https://www.rosarioplus.com/en-juego/rosario-central/central--sin-apuro-pero-con-un-plan--la-zaga-central-es-la-prioridad_a6b3278f481a76202176fe6e0",
+   "fuente": "RosarioPlus",
+   "fecha": "2026-12-28T07:24:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b3278f481a76202176fe6e0/facebook?v=557eb165f6034ad6e4d1612414c3b31e&s=de3896e5b9812b9392c707a8a217a823",
+   "revisada": 2
+  },
+  {
+   "id": "9ca8dc49b013",
+   "titulo": "Central renovó por completo el césped del Gigante de Arroyito en apenas ocho días",
+   "resumen": "El Canalla terminó los trabajos integrales sobre los 8.000 metros cuadrados del campo de juego de cara a la temporada 2027. La intervención incluyó la colocación de césped Bermuda, nivelación con tecn ...",
+   "link": "https://11noticias.com/deportes/central-renovo-por-completo-el-cesped-del-gigante-de-arroyito-en-apenas-ocho-dias_54407",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-28T07:13:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/7f5a166b5a8a2561.webp",
    "revisada": 2
   },
   {
@@ -1240,6 +1317,17 @@
    "revisada": 2
   },
   {
+   "id": "144e9fa14701",
+   "titulo": "Boca preguntó por Ignacio Ovando: la postura de Rosario Central ante el interés xeneize",
+   "resumen": "El Xeneize busca reforzar su defensa y volvió a consultar por el joven zaguero del Canalla. Sin embargo, desde Rosario no tienen intenciones de venderlo a otro equipo del fútbol argentino y lo cotizaron en una cifra cercana a los diez millones de dólares.",
+   "link": "https://infodelestero.com/2026/12/21/boca-pregunto-por-ignacio-ovando-la-postura-de-rosario-central-ante-el-interes-xeneize",
+   "fuente": "Info del Estero",
+   "fecha": "2026-12-23T11:33:03.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.sanity.io/images/wp253i6j/production/7ce94ac03b1054ecc4969e2de4b90c038667162c-1200x740.jpg?rect=0,51,1200,630&w=1200&h=630",
+   "revisada": 2
+  },
+  {
    "id": "c12b0cf3323c",
    "titulo": "Fatu Broun con Olé: del \"nerviosismo\" de seguir a Rosario Central por TV a \"El Diego creó el aura\"",
    "resumen": "El ex arquero Canalla contó la reliquia de Maradona que tiene viene guardada, bancó a Di María en su última polémica y habló de River y de Correa... ",
@@ -1944,6 +2032,17 @@
    "revisada": 2
   },
   {
+   "id": "c04f26a6ee7f",
+   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón para la temporada 2027",
+   "resumen": "El entrenador extendió su contrato por una temporada más y dirigirá al Canalla durante 2027, un año en el que el equipo disputará la Copa Libertadores, los torneos locales, la Copa Argentina y la Recopa de Campeones",
+   "link": "https://www.rosario3.com/deportes/rosario-central-confirmo-la-continuidad-de-jorge-almiron-para-la-temporada-2027-20261221-0077.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-22T00:42:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
+   "revisada": 2
+  },
+  {
    "id": "0f6f2779155b",
    "titulo": "Paulo Ferrari deja Rosario Central y se sumaría al cuerpo técnico de Leonardo Ponzio en River",
    "resumen": "El Loncho decidió no renovar su vínculo como coordinador de las divisiones inferiores del Canalla y regresaría a Núñez para integrar el equipo de trabajo que prepara el León de cara a la temporada 2027. Se sumaría a Ariel Rojas y Jonatan Maidana.",
@@ -2021,6 +2120,17 @@
    "revisada": 2
   },
   {
+   "id": "34d04c89ff8c",
+   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón",
+   "resumen": "Rosario Central confirmó a través de sus redes sociales que Jorge Almirón extendió su contrato por una temporada más y continuará como entrenador del Canalla durante 2027.",
+   "link": "https://www.infocielo.com/santa-fe/rosario-central-confirmo-la-continuidad-de-jorge-almiron",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-21T23:48:54.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/09/Jorge-Almiron-Rosario-Central.jpg",
+   "revisada": 2
+  },
+  {
    "id": "59ad4927bc34",
    "titulo": "Panorama auriazul: Central seguirá con Jorge Almirón al mando",
    "resumen": "El entrenador continuará a cargo del primer equipo durante el 2027. Luego de tomarse unos días el técnico aceptó la renovación de contrato que le propuso la dirigencia auriazul La entrada Panorama auriazul: Central seguirá con Jorge Almirón al mando se publicó primero en El Ciudadano .",
@@ -2084,293 +2194,6 @@
    "fecha": "2026-12-21T22:01:00.000Z",
    "etiqueta": null,
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ovando.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "8f5f12995902",
-   "titulo": "Sorpresa y disgusto en Central: Ferrari se va de Arroyito y trabajaría con Ponzio en River",
-   "resumen": "Paulo Ferrari dejará sus funciones en el Canalla y se sumaría a la estructura del fútbol de River en el equipo de trabajo de Leonardo Ponzio",
-   "link": "https://www.lacapital.com.ar/ovacion/sorpresa-y-disgusto-central-ferrari-se-va-arroyito-y-trabajaria-ponzio-river-n10298866.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-21T21:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "42b93b662f3f",
-   "titulo": "Paulo Ferrari deja Rosario Central y podría sumarse a River Plate",
-   "resumen": "El Loncho dejará la coordinación de las divisiones inferiores canallas después de una temporada histórica. Aunque su llegada al club de Núñez aparece como una posibilidad concreta, todavía no se conoce qué función ocuparía.",
-   "link": "https://sinmordaza.com/noticia/529511-paulo-ferrari-deja-rosario-central-y-podria-sumarse-a-river-plate.html",
-   "fuente": "Sin Mordaza",
-   "fecha": "2026-12-21T21:17:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://sinmordaza.com/wp-content/uploads/2026/12/los-detalles-sobre-la-llegada-de-ferrari-a-river-1_416x234.webp",
-   "revisada": 2
-  },
-  {
-   "id": "144e9fa14701",
-   "titulo": "Boca preguntó por Ignacio Ovando: la postura de Rosario Central ante el interés xeneize",
-   "resumen": "El Xeneize busca reforzar su defensa y volvió a consultar por el joven zaguero del Canalla. Sin embargo, desde Rosario no tienen intenciones de venderlo a otro equipo del fútbol argentino y lo cotizaron en una cifra cercana a los diez millones de dólares.",
-   "link": "https://infodelestero.com/2026/12/21/boca-pregunto-por-ignacio-ovando-la-postura-de-rosario-central-ante-el-interes-xeneize",
-   "fuente": "Info del Estero",
-   "fecha": "2026-12-21T20:25:12.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.sanity.io/images/wp253i6j/production/7ce94ac03b1054ecc4969e2de4b90c038667162c-1200x740.jpg?rect=0,51,1200,630&w=1200&h=630",
-   "revisada": 2
-  },
-  {
-   "id": "0e1697d8b698",
-   "titulo": "Qué pasa con Jorge Almirón en Central: rechazó una oferta desde México y la dirigencia espera su respuesta",
-   "resumen": "La oferta de renovación está sobre la mesa y en el Canalla hay optimismo de que el entrenador, que no aceptó la propuesta de Tigres, continúe al frente del equipo. Ahora, todo queda en el deseo del DT.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-mercado-pases_0_DyCENxaqwK.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-21T19:59:14.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b2c00350f9ce",
-   "titulo": "Nuestro Club recibió el Perfomance Lab Rosario 2026",
-   "resumen": "",
-   "link": "https://www.youtube.com/watch?v=QgTIKdWAlGI",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-21T19:49:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://i.ytimg.com/vi/QgTIKdWAlGI/hqdefault.jpg",
-   "tipo": "video",
-   "revisada": 2
-  },
-  {
-   "id": "7b4021adafb3",
-   "titulo": "Ponzio habló con Paulo Ferrari para sumarlo al cuerpo técnico de River",
-   "resumen": "El León convocó a un ex jugador del club y con experiencia como DT en Central para sumarlo como colaborador en su proyecto a largo plazo en Núñez.",
-   "link": "https://www.ole.com.ar/river-plate/river-leonardoponzio-pauloferrari-rosariocentral-jonatanmaidana-arielrojas_0_NfVdm3cwEp.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-21T19:45:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/21/YIIk0U0fd_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "45f0c92aaf3a",
-   "titulo": "Rosario Central recibió la primera jornada del LATAM Perfomance Lab 1.0",
-   "resumen": "Se trató de iniciativa internacional orientada a la ciencia y al rendimiento deportivo aplicado al fútbol.",
-   "link": "https://rosariocentral.com/noticia/rosario-central-recibio-la-primera-jornada-del-latam-perfomance-lab-1-0/",
-   "fuente": "Rosario Central",
-   "fecha": "2026-12-21T19:28:14.000Z",
-   "etiqueta": null,
-   "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/LEA1174-scaled.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "21580d9cfee5",
-   "titulo": "Sorteo de la Copa Argentina: Central y Newell's conocerán a sus rivales en el certamen federal",
-   "resumen": "La Copa Argentina tendrá su sorteo este martes 22 en el Predio Lionel Andrés Messi de la AFA. Están definidos los 64 equipos clasificados",
-   "link": "https://www.lacapital.com.ar/ovacion/sorteo-la-copa-argentina-central-y-newells-conoceran-sus-rivales-el-certamen-federal-n10298821.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-21T18:53:47.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.lacapital.com.ar/p/a1a9e36c1c2f50889648d6a9888f0215/adjuntos/203/imagenes/103/605/0103605227/trofeo-copa-argentina-495066-131657.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "1df183b1415e",
-   "titulo": "El ex-River que se va de Rosario Central para sumarse al cuerpo técnico de Ponzio",
-   "resumen": "El Loncho dejar&aacute; su cargo como coordinador de Inferiores en el Canalla y pegar&aacute; la vuelta a N&uacute;&ntilde;ez, en principio para completar el armado del staff del Le&oacute;n en 2027. ",
-   "link": "https://www.tycsports.com/river-plate/paulo-ferrari-se-va-de-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-ponzio-en-river-id775986.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-21T18:04:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2025/10/15/892591/paulo-ferrari_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "5c89ff8efb88",
-   "titulo": "Paulo Ferrari deja Rosario Central y se une al cuerpo técnico de Ponzio (mobile)",
-   "resumen": "El exjugador, que dirigía las inferiores del Central, renuncia para incorporarse al plantel técnico de Leonardo Ponzio, que ya sumó a Ariel Rojas y Jonatan Maidana, con miras a armar el cuerpo técnico del León para 2027.",
-   "link": "https://mnews.com.ar/deportes/188373-Paulo-Ferrari-deja-Rosario-Central-y-se-une-al-cuerpo-tecnico-de-Ponzio",
-   "fuente": "Mnews diario digital",
-   "fecha": "2026-12-21T18:02:40.000Z",
-   "etiqueta": null,
-   "imagen": "https://mnews.com.ar/resizer.asp?archivo=2026/22%5F20261221150201%5Fpaulo%2Dferrari%2D862x485%2Ejpg&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "8f1b0755f0c7",
-   "titulo": "Paro de la CGT: cómo impactó en Rosario la primera medida parcial de la central obrera",
-   "resumen": "El paro de la CGT en Rosario tuvo alta adhesión, pero pocas medidas de fuerza. A las 18 se reúnen los gremios locales en la Plaza Pringles. Sindicatos como UTA y Gastronómicos no fueron al paro",
-   "link": "https://www.lacapital.com.ar/la-ciudad/paro-la-cgt-como-impacto-rosario-la-primera-medida-parcial-la-central-obrera-n10298814.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-21T17:51:49.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/d4e84be1ad192fcedbf7e36e4bd30d8b/adjuntos/203/imagenes/103/605/0103605127/1200x675/smart/paro-cgt-2112.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "85c4345b91ce",
-   "titulo": "Malestar en Rosario: Paulo Ferrari dejó su puesto en las inferiores de Central para sumarse a la estructura de River",
-   "resumen": "El ex zaguero, con pasado en el “Millonario”, cerró su ciclo en las juveniles del cuadro “albiazul”. Su partida a pocos días de la definición del Torneo Clausura despertó la indignación y dejó un importante hueco en la estructura del “Canalla”.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/malestar-en-rosario--paulo-ferrari-dejo-su-puesto-en-las-inferiores-de-central-para-sumarse-a-la-estructura-de-river_a6b296235cf4e82f01386d36c",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-21T17:50:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b296235cf4e82f01386d36c/facebook?v=298ed82d011d8ae71689c693f2762dd2&s=1231953c771b6fa7a7828197e813d828",
-   "revisada": 2
-  },
-  {
-   "id": "a68bd871da8d",
-   "titulo": "Paulo Ferrari se va de Rosario Central y se sumaría al cuerpo técnico de Ponzio en River",
-   "resumen": "Paulo Ferrari se va de Rosario Central y se sumaría al cuerpo técnico de Ponzio en River",
-   "link": "https://www.radiogol.com.ar/futbol/paulo-ferrari-se-va-de-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-ponzio-en-river-239792/",
-   "fuente": "Radio Gol",
-   "fecha": "2026-12-21T17:15:24.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/paulo-ferrari-river_862x485.webp",
-   "revisada": 2
-  },
-  {
-   "id": "34841eaf58b6",
-   "titulo": "Paulo Ferrari se va de Central y se acerca al cuerpo técnico de River en 2027",
-   "resumen": "El exfutbolista dejar&aacute; su cargo como coordinador de Inferiores de Rosario Central y regresar&aacute; a la instituci&oacute;n de N&uacute;&ntilde;ez.",
-   "link": "https://www.diariohuarpe.com/nota/paulo-ferrari-dejara-rosario-central-y-podria-sumarse-al-cuerpo-tecnico-de-river-20261221135900",
-   "fuente": "Diario Huarpe",
-   "fecha": "2026-12-21T17:03:06.000Z",
-   "etiqueta": null,
-   "imagen": "https://pxbcdn.diariohuarpe.com/huarpe/122026/1797872558023.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "51916eebcb31",
-   "titulo": "Jorge Almirón renovó por un año más con Central y continuará como técnico canalla en 2027",
-   "resumen": "Mediante un anuncio en redes sociales la institución de Arroyito comunicó la decisión del entrenador que seguirá ligado al conjunto auriazul de cara a la temporada que viene con la Copa Libertadores c ...",
-   "link": "https://www.conclusion.com.ar/deportes/jorge-almiron-renovo-por-un-ano-mas-con-central-y-continuara-como-tecnico-canalla-en-2027/12/2026/",
-   "fuente": "conclusion",
-   "fecha": "2026-12-21T16:53:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Almiron-Central-1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c04f26a6ee7f",
-   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón para la temporada 2027",
-   "resumen": "El entrenador extendió su contrato por una temporada más y dirigirá al Canalla durante 2027, un año en el que el equipo disputará la Copa Libertadores, los torneos locales, la Copa Argentina y la Reco ...",
-   "link": "https://www.rosario3.com/deportes/rosario-central-confirmo-la-continuidad-de-jorge-almiron-para-la-temporada-2027-20261221-0077.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-21T16:42:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "61ad2a1e94e9",
-   "titulo": "Jugó en River y dejará Rosario Central para sumarse al cuerpo técnico de Ponzio en el 2027",
-   "resumen": "Un ex River dejará Rosario Central para sumarse al cuerpo técnico de Leonardo Ponzio en el Millonario en el 2027 ...",
-   "link": "https://www.diariouno.com.ar/ovacion/futbol/jugo-river-y-dejara-rosario-central-sumarse-al-cuerpo-tecnico-ponzio-el-2027-n1628153",
-   "fuente": "Diario UNO",
-   "fecha": "2026-12-21T16:27:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.diariouno.com.ar/p/59599b9125313eff8904a8e0da569eba/adjuntos/298/imagenes/009/852/0009852848/1200x675/smart/leonardo-ponzio.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "867e8380cb98",
-   "titulo": "Sorpresa en Rosario Central: Paulo Ferrari se va del club y podría sumarse a River",
-   "resumen": "El Loncho dejará su cargo como coordinador de las divisiones inferiores del Canalla y su próximo destino estaría en River Plate. La decisión genera sorpresa y malestar en la institución rosarina, donde venía de encabezar una temporada histórica en las juveniles.",
-   "link": "https://www.infocielo.com/santa-fe/sorpresa-en-rosario-central-paulo-ferrari-se-va-del-club-y-podria-sumarse-a-river",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-21T15:07:05.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/loncho-ferrari-fue-despedido-por-los-dirigentes-de-rosario-central-fotobaires-3ES2VLEE4ODHH5SXMWLBE2O7BM.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "34d04c89ff8c",
-   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón",
-   "resumen": "En medio de mucha incertidumbre y un interés real de Tigres de México, Central confirmó la continuidad de Jorge Almirón ...",
-   "link": "https://www.vermouth-deportivo.com.ar/rosario-central-confirmo-la-continuidad-de-jorge-almiron/",
-   "fuente": "Vermouth Deportivo",
-   "fecha": "2026-12-21T14:46:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/Jorge-Almiron.webp",
-   "revisada": 2
-  },
-  {
-   "id": "eaace85c472b",
-   "titulo": "Detención del líder de Los Menores: “Es un golpe duro para la banda, pero no hay que dar un milímetro porque la tarea no está terminada”",
-   "resumen": "Lo dijo el secretario de Gestión Institucional del Ministerio de Justicia y Seguridad, Federico Angelini, al dar detalles de la caída del jefe de la organización narco, Matías Gazzani. Destacó el trabajo articulado con Nación. Además recordó que el operativo lo llevó adelante la Central de…",
-   "link": "https://elciudadanoweb.com/detencion-del-lider-de-los-menores-es-un-golpe-duro-para-la-banda-pero-no-hay-que-dar-un-milimetro-porque-la-tarea-no-esta-terminada/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-21T14:10:51.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.56.58-AM.webp",
-   "revisada": 2
-  },
-  {
-   "id": "873619765a72",
-   "titulo": "El defensor que busca Boca y que Rosario Central no quiere venderle",
-   "resumen": "El Xeneize consultó por el defensor de 19 años, aunque el Canalla fijó su cotización en 10 millones de dólares y dejó en claro que no lo transferirá a otro equipo argentino. Ante esa postura, Boca ana ...",
-   "link": "https://www.elliberal.com.ar/nota/101852/2026/12/el-defensor-que-busca-boca-y-que-rosario-central-no-quiere-venderle",
-   "fuente": "El Liberal",
-   "fecha": "2026-12-21T13:49:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.elliberal.com.ar/img/publicaciones/2026/12/21/alta/2238379.webp",
-   "revisada": 2
-  },
-  {
-   "id": "8e835e1b9f4e",
-   "titulo": "Jorge Almirón renovó con Rosario Central y seguirá como entrenador del Canalla en 2027",
-   "resumen": "Rosario Central confirmó la continuidad de Jorge Almirón como entrenador del primer equipo. El técnico extendió su contrato por una temporada más y seguirá al frente del Canalla durante 2027.",
-   "link": "https://radiofonica.com/jorge-almiron-renovo-con-rosario-central-y-seguira-como-entrenador-del-canalla-en-2027/",
-   "fuente": "Radiofonica",
-   "fecha": "2026-12-21T13:10:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/970e8d0d-2a94-4324-9450-f44adcda9d27.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "7d3cd55ae5a0",
-   "titulo": "Un ex River dejó su cargo en las inferiores de Rosario Central para sumarse al cuerpo técnico de Ponzio",
-   "resumen": "El exdefensor cerró su etapa en las inferiores del Canalla y se incorporará al proyecto que encabeza Leonardo Ponzio.",
-   "link": "https://www.mdzol.com/deportes/2026/12/21/un-ex-river-dejo-su-cargo-en-las-inferiores-de-rosario-central-para-sumarse-al-cuerpo-tecnico-de-ponzio-2003736.html",
-   "fuente": "MDZ Online",
-   "fecha": "2026-12-21T13:08:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.bing.com/th?id=ONUT.GUYQoNxFdQHFaLWdIP_ojw&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "8cc138c66742",
-   "titulo": "Un histórico de Rosario Central se va a River y podría sumarse al equipo de Ponzio",
-   "resumen": "Paulo Ferrari dejará la coordinación de las divisiones inferiores del Canalla después de una etapa con buenos resultados. Recibió el llamado de Leonardo Ponzio y su próximo destino estaría en Núñez, a ...",
-   "link": "https://viapais.com.ar/rosario/historico-rosario-central-va-river-podria-sumarse-equipo-ponzio_0_wxI8TGkEle.html",
-   "fuente": "Vía País",
-   "fecha": "2026-12-21T12:17:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://viapais.com.ar/images/2026/12/21/iF8RxN6QrV_1200x675.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "1884292ed0e9",
-   "titulo": "Ponzio suma a una figura de Rosario Central al River 2027: \"Traición\"",
-   "resumen": "En el día de de hoy se reveló que una figura de Rosario Central pegó el portazo para sumarse a River tras el llamado de Leonardo Ponzio.",
-   "link": "https://urgente24.com/golazo24/ponzio-suma-una-figura-rosario-central-al-river-2027-traicion-n639024",
-   "fuente": "Urgente24",
-   "fecha": "2026-12-21T12:11:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.urgente24.com/p/a18c40df96f6930db5ee84ad99b9556b/adjuntos/319/imagenes/003/526/0003526422/1200x675/594x308:614x328/leonardo-ponzio-river-plate-rosario-central.png",
-   "revisada": 2
-  },
-  {
-   "id": "33ec9fa51165",
-   "titulo": "Qué pasa con Almirón en Rosario Central: la decisión sobre su continuidad y el guiño que ilusiona a Belloso",
-   "resumen": "La oferta de renovación está sobre la mesa y en el Canalla hay optimismo de que el entrenador, que rechazó a Tigres de México, continúe al frente del equipo. Ahora, todo queda en el deseo del DT.",
-   "link": "https://www.ole.com.ar/previews-mode/1797883132/DyCENxaqwK.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-21T12:00:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
    "revisada": 2
   }
  ]
