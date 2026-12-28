@@ -1,12 +1,12 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-27T23:46:22.631Z",
+ "actualizado": "2026-12-28T11:54:24.839Z",
  "fuentes": [
   {
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 79
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 24
+   "cantidad": 19
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "6396bdffd029",
+   "titulo": "Central: los jugadores que se pusieron el \"tachito\" en la cabeza de cara a una posible venta",
+   "resumen": "Después de un buen año desde lo futbolístico hay algunos futbolistas con los que el Canalla podría lograr una transferencia que oxigene las cuentas",
+   "link": "https://www.lacapital.com.ar/ovacion/central-los-jugadores-que-se-pusieron-el-tachito-la-cabeza-cara-una-posible-venta-n10299725.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-28T09:00:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "dffe3eb0be4c",
+   "titulo": "Cuestión Central: la renovación del canalla pasa por la zaga central y ya hay movimientos",
+   "resumen": "Sin Ávila, con Ovando y Mallo a las puertas de una salida este mercado de pases, Central debe reforzar el núcleo del equipo. Los antecedentes de campeón avalan esta necesidad. Ya hay algunos nombres.",
+   "link": "https://11noticias.com/deportes/cuestion-central-la-renovacion-del-canalla-pasa-por-la-zaga-central-y-ya-hay-movimientos_54393",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-28T02:02:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/828dba97f4f8f6f4.webp",
+   "revisada": 2
+  },
   {
    "id": "f14c81492f4c",
    "titulo": "Rosario Central renovó por completo el césped del Gigante de Arroyito",
@@ -338,6 +360,17 @@
    "revisada": 2
   },
   {
+   "id": "ce48fc5f7cf8",
+   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
+   "resumen": "El relator de Radio 2 de Rosario habló en Radio Buenos Aires AM 1350 sobre la repercusión de sus comentarios durante la definición del campeonato. Aclaró que hubo una confusión de apenas unos segundos durante el festejo de un gol de Boca y contó cómo recibió insultos y amenazas después de que se vir",
+   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
+   "fuente": "Radio Buenos Aires AM 1350",
+   "fecha": "2026-12-26T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
+   "revisada": 2
+  },
+  {
    "id": "6e40ceb5f2ec",
    "titulo": "Con Eduardo Berizzo al mando y la mira puesta en el mercado, Newell’s pone primera en una exigente pretemporada",
    "resumen": "El plantel rojinegro regresa a los entrenamientos en Bella Vista con Lorenzo Faravelli como única cara nueva confirmada, mientras la dirigencia acelera las gestiones para sumar refuerzos de jerarquía antes del debut oficial ante Barracas Central y el tempranero clásico rosarino La entrada Con…",
@@ -459,6 +492,17 @@
    "revisada": 2
   },
   {
+   "id": "c1802a2abc90",
+   "titulo": "Riquelme ofertó a Rosario Central por un defensor y le avisaron que se va a Europa por 20 millones",
+   "resumen": "Rosario Central tasó al defensor en cerca de 20 millones de dólares y solo aceptaría ofertas del exterior, mientras Boca busca cerrar la llegada de Francisco Álvarez.",
+   "link": "https://elintransigente.com/2026/12/24/riquelme-oferto-rosario-central-defensor-le-avisaron-va-europa-20-millones/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T20:00:02.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/riquelme-2.webp?fit=1600%2C976&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "d116606399dc",
    "titulo": "Secuestraron el auto y el celular del hijo del presidente de Rosario Central en una investigación por juego clandestino",
    "resumen": "Matías Belloso, de 26 años, no está imputado en la causa que tramita en la Justicia federal. Sus abogados acordaron con la Fiscalía la entrega voluntaria del teléfono, pero no autorizaron el acceso a su contenido. Los detalles de la presentación judicial",
@@ -478,6 +522,17 @@
    "fecha": "2026-12-24T18:23:33.000Z",
    "etiqueta": null,
    "imagen": "https://www.ole.com.ar/images/2026/12/10/CLaR783A6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "815c4fb05904",
+   "titulo": "#137 aniversario de Rosario Central",
+   "resumen": "137 aniversario de Rosario Central",
+   "link": "https://www.somosjujuy.com.ar/tags/137-aniversario-rosario-central-t40333",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-24T17:37:59.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
    "revisada": 2
   },
   {
@@ -852,6 +907,17 @@
    "fecha": "2026-12-24T02:09:00.000Z",
    "etiqueta": null,
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ignacio20Ovando.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "0691565a01de",
+   "titulo": "La fortuna que Rosario Central le pidió a Boca por Ignacio Ovando",
+   "resumen": "La dirigencia xeneize volvió a consultar por el defensor de 19 años, pero el club rosarino no quiere negociarlo con otro equipo argentino y lo cotizó cerca de 10 millones de dólares.",
+   "link": "https://elintransigente.com/2026/12/23/fortuna-rosario-central-le-pidio-boca-ignacio-ovando/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T01:20:09.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/image-513.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -1339,6 +1405,17 @@
    "revisada": 2
   },
   {
+   "id": "d0104322cd58",
+   "titulo": "Rosario Central vs. Banfield (Feb 21, 2027) Live Score",
+   "resumen": "",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401949884/banfield-rosario-central",
+   "fuente": "ESPN",
+   "fecha": "2026-12-22T21:54:53.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "8e33b7934356",
    "titulo": "Copa Argentina 2027: Central enfrentará a Douglas Haig y Newell s debutará ante Cañuelas",
    "resumen": "",
@@ -1346,6 +1423,28 @@
    "fuente": "Howl.link",
    "fecha": "2026-12-22T21:52:45.000Z",
    "etiqueta": "copa-argentina",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "f760bc2dbdad",
+   "titulo": "Rosario Central vs. Sarmiento (J) (31 Ene., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ec/futbol/partido/_/juegoId/401949786/sarmiento-junin-rosario-central",
+   "fuente": "ESPN Ecuador",
+   "fecha": "2026-12-22T21:47:17.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "d24f73cbb926",
+   "titulo": "Rosario Central vs. Ind. Rivadavia (11 Abr., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.ec/futbol/partido/_/juegoId/401949885/independiente-rivadavia-rosario-central",
+   "fuente": "ESPN Ecuador",
+   "fecha": "2026-12-22T21:44:35.000Z",
+   "etiqueta": null,
    "imagen": null,
    "revisada": 2
   },
@@ -2055,6 +2154,17 @@
    "revisada": 2
   },
   {
+   "id": "45f0c92aaf3a",
+   "titulo": "Rosario Central recibió la primera jornada del LATAM Perfomance Lab 1.0",
+   "resumen": "Se trató de iniciativa internacional orientada a la ciencia y al rendimiento deportivo aplicado al fútbol.",
+   "link": "https://rosariocentral.com/noticia/rosario-central-recibio-la-primera-jornada-del-latam-perfomance-lab-1-0/",
+   "fuente": "Rosario Central",
+   "fecha": "2026-12-21T19:28:14.000Z",
+   "etiqueta": null,
+   "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/LEA1174-scaled.jpg",
+   "revisada": 2
+  },
+  {
    "id": "21580d9cfee5",
    "titulo": "Sorteo de la Copa Argentina: Central y Newell's conocerán a sus rivales en el certamen federal",
    "resumen": "La Copa Argentina tendrá su sorteo este martes 22 en el Predio Lionel Andrés Messi de la AFA. Están definidos los 64 equipos clasificados",
@@ -2165,6 +2275,17 @@
    "revisada": 2
   },
   {
+   "id": "867e8380cb98",
+   "titulo": "Sorpresa en Rosario Central: Paulo Ferrari se va del club y podría sumarse a River",
+   "resumen": "El Loncho dejará su cargo como coordinador de las divisiones inferiores del Canalla y su próximo destino estaría en River Plate. La decisión genera sorpresa y malestar en la institución rosarina, donde venía de encabezar una temporada histórica en las juveniles.",
+   "link": "https://www.infocielo.com/santa-fe/sorpresa-en-rosario-central-paulo-ferrari-se-va-del-club-y-podria-sumarse-a-river",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-21T15:07:05.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/loncho-ferrari-fue-despedido-por-los-dirigentes-de-rosario-central-fotobaires-3ES2VLEE4ODHH5SXMWLBE2O7BM.jpg",
+   "revisada": 2
+  },
+  {
    "id": "34d04c89ff8c",
    "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón",
    "resumen": "En medio de mucha incertidumbre y un interés real de Tigres de México, Central confirmó la continuidad de Jorge Almirón ...",
@@ -2250,105 +2371,6 @@
    "fecha": "2026-12-21T12:00:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://www.ole.com.ar/images/2026/12/11/cKaDS4Et6_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "45f0c92aaf3a",
-   "titulo": "Rosario Central recibió la primera jornada del LATAM Perfomance Lab 1.0",
-   "resumen": "En el cierre de este año, el Club Atlético Rosario Central abrió las puertas del Salón Centenario del Estadio Gigante de Arroyito para albergar la primera jornada del LATAM Performance Lab 1.0, una ...",
-   "link": "https://rosariocentral.com/noticia/rosario-central-recibio-la-primera-jornada-del-latam-perfomance-lab-1-0/",
-   "fuente": "Club Atlético Rosario Central",
-   "fecha": "2026-12-21T11:23:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://rosariocentral.com/wp-content/uploads/2026/12/LEA1174-scaled.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "515ecedd00b6",
-   "titulo": "Boca preguntó por Ignacio Ovando y Rosario Central se negó a venderlo dentro del país",
-   "resumen": "El Canalla, que cotizó al zaguero en diez millones de dólares, no negociará con clubes argentinos ya que no quiere reforzar a potenciales rivales por títulos.",
-   "link": "https://www.tycsports.com/boca-juniors/boca-pregunto-ignacio-ovando-rosario-central-se-nego-venderlo-id776028.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-21T10:37:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/15/1011682/ignacio-ovando_1440x810.webp",
-   "revisada": 2
-  },
-  {
-   "id": "79bc0f7503c7",
-   "titulo": "Central: a la espera del sí de Almirón, los que vuelven de sus préstamos",
-   "resumen": "En el Canalla hay optimismo para que se acuerde la continuidad del entrenador por un año más. Además varios jugadores deben retornar tras sus cesiones a otros clubes",
-   "link": "https://www.lacapital.com.ar/ovacion/central-la-espera-del-si-almiron-los-que-vuelven-sus-prestamos-n10298673.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-21T09:10:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/39c35bfcf3a7586ac36f21c5ce84c050/adjuntos/203/imagenes/103/603/0103603566/1200x675/smart/image-2026-12-20t200121005.png",
-   "revisada": 2
-  },
-  {
-   "id": "295902804f32",
-   "titulo": "Como ante Rosario Central, el destacable gesto de Ángel Correa con los jugadores de Belgrano tras el título de River",
-   "resumen": "El delantero saludó a varios jugadores del Pirata después de la victoria del Millonario en el Trofeo de Campeones. Había hecho lo mismo tras la consagración en el Clausura contra el Canalla. Ángel Cor ...",
-   "link": "https://www.msn.com/es-ar/deportes/general/como-ante-rosario-central-el-destacable-gesto-de-%C3%A1ngel-correa-con-los-jugadores-de-belgrano-tras-el-t%C3%ADtulo-de-river/ar-AA2k3vF9",
-   "fuente": "La Página Millonaria on MSN",
-   "fecha": "2026-12-21T08:48:57.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.bing.com/th?id=ONUT.fcoBgHTgDpfDcdw2JCkDLA&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "45f7a05b05e8",
-   "titulo": "Sorpresa en Central: Paulo Ferrari deja la coordinación de inferiores y suena en otro club",
-   "resumen": "El exdefensor canalla no seguirá al frente de las divisiones inferiores auriazules y todo indica que se sumaría a la estructura de River. Su salida genera malestar entre los directivos canallas. Este ...",
-   "link": "https://www.rosario3.com/deportes/sorpresa-en-central-paulo-ferrari-deja-la-coordinacion-de-inferiores-y-suena-en-otro-club-20261221-0030.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-21T06:50:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://www.rosario3.com/__export/1797864514293/sites/rosario3/img/2021/10/29/ferrari.jpg_1357154289.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "245fc742a5a1",
-   "titulo": "Central refuerza la vidriera: Ovando, Ibarra y Campaz son prioridades para irse",
-   "resumen": "El canalla necesita casi con urgencia de una venta voluptuosa para acomodar la economía del plantel profesional, uno de los más caros del país. Hay ofertas nacionales y extranjeras.",
-   "link": "https://11noticias.com/deportes/central-refuerza-la-vidriera-ovando-ibarra-y-campaz-son-prioridades-para-irse_54310",
-   "fuente": "11Noticias",
-   "fecha": "2026-12-21T05:53:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/5a7a3990c4f5667b.webp",
-   "revisada": 2
-  },
-  {
-   "id": "de1664145874",
-   "titulo": "#dónde ver Rosario Central vs Huracán",
-   "resumen": "d�nde ver Rosario Central vs Hurac�n",
-   "link": "https://www.somosjujuy.com.ar/tags/donde-ver-rosario-central-vs-huracan-t33427",
-   "fuente": "Somos Jujuy",
-   "fecha": "2026-12-21T04:52:50.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
-   "revisada": 2
-  },
-  {
-   "id": "867e8380cb98",
-   "titulo": "Sorpresa en Rosario Central: Paulo Ferrari se va del club y podría sumarse a River",
-   "resumen": "El Loncho dejará su cargo como coordinador de las divisiones inferiores del Canalla y su próximo destino estaría en River Plate. La decisión genera sorpresa y malestar en la institución rosarina, dond ...",
-   "link": "https://www.infocielo.com/santa-fe/sorpresa-en-rosario-central-paulo-ferrari-se-va-del-club-y-podria-sumarse-a-river",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-21T04:12:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/loncho-ferrari-fue-despedido-por-los-dirigentes-de-rosario-central-fotobaires-3ES2VLEE4ODHH5SXMWLBE2O7BM.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0d493589c2d7",
-   "titulo": "#Rosario Central vs Boca",
-   "resumen": "Rosario Central vs Boca",
-   "link": "https://www.somosjujuy.com.ar/tags/rosario-central-vs-boca-t38120",
-   "fuente": "Somos Jujuy",
-   "fecha": "2026-12-21T03:53:44.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.somosjujuy.com.ar/sj/img/global/somos-jujuy_rrss.png",
    "revisada": 2
   }
  ]
