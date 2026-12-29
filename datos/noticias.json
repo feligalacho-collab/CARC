@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-28T21:43:42.158Z",
+ "actualizado": "2026-12-29T04:00:21.136Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -78,34 +78,45 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 85
+   "cantidad": 82
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 18
+   "cantidad": 0
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 6
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 4
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
+  {
+   "id": "e81453889096",
+   "titulo": "Central: repatriar a Giovani Lo Celso, un sueño compartido de directivos e hinchas canallas",
+   "resumen": "En Arroyito todos se ilusionan con volver a verlo en el club. El sábado pasó por la Ciudad Deportiva y almorzó con el presidente Gonzalo Belloso",
+   "link": "https://www.lacapital.com.ar/ovacion/central-repatriar-giovani-lo-celso-un-sueno-compartido-directivos-e-hinchas-canallas-n10299980.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-28T22:47:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/9e0aeefd5f3675bdd062e1ed3d9e7bf9/adjuntos/203/imagenes/103/618/0103618145/1200x675/smart/image-2026-12-28t194325615.png",
+   "revisada": 2
+  },
   {
    "id": "a83c5ff2f22b",
    "titulo": "Thiago Bartalini se despidió de Argentino y jugará en Cañuelas: \"Me voy en mi mejor momento\"",
@@ -115,6 +126,17 @@
    "fecha": "2026-12-28T18:33:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/61d198efaac06ff78c349d2d98550192/adjuntos/203/imagenes/103/617/0103617757/1200x675/smart/image-2026-12-28t152029299.png",
+   "revisada": 2
+  },
+  {
+   "id": "56800821b1b1",
+   "titulo": "Uvita Fernández y su situación en Belgrano: cómo sigue su relación con Zielinski y el interés de Rosario Central",
+   "resumen": "Fue una bomba, minutos después de la goleada con la que Belgrano perdió ante River en la final del Trofeo de Campeones en el Kempes, 4-0. Nicolás Fernández apuntó contra Ricardo Zielinski por el plant ...",
+   "link": "https://www.msn.com/es-ar/deportes/futbol/uvita-fern%C3%A1ndez-y-su-situaci%C3%B3n-en-belgrano-c%C3%B3mo-sigue-su-relaci%C3%B3n-con-zielinski-y-el-inter%C3%A9s-de-rosario-central/ar-AA2kv4Xl",
+   "fuente": "Vía País on MSN",
+   "fecha": "2026-12-28T18:15:25.000Z",
+   "etiqueta": "liga",
+   "imagen": "https://www.bing.com/th?id=ONUT.zlms1h-gXB8Izj-vH05Y_A&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -448,6 +470,17 @@
    "revisada": 2
   },
   {
+   "id": "80a185c8972f",
+   "titulo": "Deportivo Riestra vs Rosario Central 24/01/2027, Cuotas",
+   "resumen": "ARGENTINA: Liga Profesional - Apertura - Jornada 1",
+   "link": "https://www.flashscore.es/partido/futbol/deportivo-riestra-2iZ4q0z6/rosario-central-4QmJ2LNc/cuotas/",
+   "fuente": "Flashscore.es",
+   "fecha": "2026-12-25T23:32:24.000Z",
+   "etiqueta": null,
+   "imagen": "https://static.flashscore.com/res/image/data/Wr1x3UWg-W4FJ9MoL-tKzMrM58.png",
+   "revisada": 2
+  },
+  {
    "id": "6e40ceb5f2ec",
    "titulo": "Con Eduardo Berizzo al mando y la mira puesta en el mercado, Newell’s pone primera en una exigente pretemporada",
    "resumen": "El plantel rojinegro regresa a los entrenamientos en Bella Vista con Lorenzo Faravelli como única cara nueva confirmada, mientras la dirigencia acelera las gestiones para sumar refuerzos de jerarquía antes del debut oficial ante Barracas Central y el tempranero clásico rosarino La entrada Con…",
@@ -467,6 +500,17 @@
    "fecha": "2026-12-25T17:52:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/f894ccd4a2c4f2c2a1c6cc3366b96871/adjuntos/203/imagenes/103/612/0103612123/cencml.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "cb8152fc89d2",
+   "titulo": "Investigan al hijo del presidente de Rosario Central: le secuestraron el auto y entregó su celular",
+   "resumen": "Matías Belloso quedó vinculado a una investigación sobre préstamos informales y juego clandestino. Por ahora no está imputado.",
+   "link": "https://www.minutouno.com/deportes/investigan-al-hijo-del-presidente-rosario-central-le-secuestraron-el-auto-y-entrego-su-celular-n6359647",
+   "fuente": "MinutoUno",
+   "fecha": "2026-12-25T14:01:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/5fa41d20e7dbae4b50c93cd324f3588a/adjuntos/150/imagenes/043/855/0043855584/1200x675/849x370:869x390/matias-belloso-1-1.jpg",
    "revisada": 2
   },
   {
@@ -720,6 +764,17 @@
    "fecha": "2026-12-24T13:01:43.000Z",
    "etiqueta": null,
    "imagen": "https://cdn.jwplayer.com/v2/media/769UGV9V/poster.jpg?width=1920",
+   "revisada": 2
+  },
+  {
+   "id": "0cdec5d27973",
+   "titulo": "Rosario Central vs Boca Juniors",
+   "resumen": "Estadio Gigante de Arroyito-Clausura",
+   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-boca-juniors-2027-08-22",
+   "fuente": "beIN SPORTS",
+   "fecha": "2026-12-24T12:58:02.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
    "revisada": 2
   },
   {
@@ -1922,6 +1977,28 @@
    "revisada": 2
   },
   {
+   "id": "16f50c685a1d",
+   "titulo": "Rosario Central se plantó a la oferta de Riquelme por Ovando",
+   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029 y su cotización se estima entre 10 y 15 millones de dólares.",
+   "link": "https://elintransigente.com/2026/12/22/boca-rosario-central-planto-oferta-riquelme-ovando/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-22T10:52:52.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/rosario-central-camiseta.webp?fit=1600%2C900&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "a876d55f5b5c",
+   "titulo": "Jorge Almirón renovó su contrato con Rosario Central por una temporada más",
+   "resumen": "La extensión del vínculo por un año representa una señal de continuidad para el cuerpo técnico y el plantel, de cara a los próximos compromisos deportivos.",
+   "link": "https://www.cadena3.com/noticia/estadio-3/jorge-almiron-renovo-su-contrato-con-rosario-central-por-una-temporada-mas_623807",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-22T10:45:34.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://images-tools.cadena3.com/tools/r/90a458cd-d91a-475e-9ebc-5075d13d5874.jpg?width=1200&height=675",
+   "revisada": 2
+  },
+  {
    "id": "37809661a635",
    "titulo": "Continuidad asegurada: Rosario Central anunció la renovación del contrato de Jorge Almirón",
    "resumen": "El “Canalla” oficializó la continuidad del DT campeón de la Supercopa Internacional por una temporada más. Viene de ser subcampeón de la Liga Profesional y del Torneo Clausura, y jugará la Libertadores en 2027.",
@@ -1977,6 +2054,17 @@
    "revisada": 2
   },
   {
+   "id": "db12afbd2165",
+   "titulo": "Boca consultó por Igancio Ovando y Rosario Central se negó con una cifra millonaria",
+   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029, y el club no quiere venderlo a otro equipo del fútbol argentino.",
+   "link": "https://elintransigente.com/2026/12/22/boca-consulto-igancio-ovando-rosario-central-nego-cifra-millonaria/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-22T09:02:02.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ovando.webp?fit=1600%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "d0bd1847d98c",
    "titulo": "Rosario Central comunicó su decisión con Jorge Almirón tras perder la final ante River",
    "resumen": "Pese a la derrota en la definición del Torneo Clausura 2026, el Canalla tomó una contundente decisión con el DT que había recibido una propuesta del fútbol mexicano.",
@@ -2007,193 +2095,6 @@
    "fecha": "2026-12-22T04:52:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.minutouno.com/p/29b7cf0b72a98e149bcb5ccf117c1245/adjuntos/150/imagenes/043/848/0043848187/1200x675/976x397:996x417/ignacio-ovando-2.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "62b4f6be4d6d",
-   "titulo": "Jorge Almirón acordó su continuidad en Rosario Central",
-   "resumen": "Pese a la derrota en la definición del Torneo Clausura 2026, el Canalla tomó una contundente decisión con el DT que había recibido una propuesta del fútbol mexicano ...",
-   "link": "https://www.lt10.com.ar/noticia/517114--jorge-almiron-acordo-su-continuidad-en-rosario-central",
-   "fuente": "LT10",
-   "fecha": "2026-12-22T02:41:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.lt10.com.ar/multimedia/in1797947019655.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "d32c269b8804",
-   "titulo": "Rosario Central oficializó la continuidad de Jorge Almirón: hasta cuándo firmó",
-   "resumen": "Despu&eacute;s de haber finalizado en 2026 siendo finalista del Torneo Clausura 2026, el entrenador extendi&oacute; su contrato con el Canalla por una temporada y continuar&aacute; al mando del plantel profesional. ",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/jorge-almiron-rosario-central-renovacion-de-contrato-id776041.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-22T01:25:47.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/21/1012793/jorge-almiron_1440x810.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "c04f26a6ee7f",
-   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón para la temporada 2027",
-   "resumen": "El entrenador extendió su contrato por una temporada más y dirigirá al Canalla durante 2027, un año en el que el equipo disputará la Copa Libertadores, los torneos locales, la Copa Argentina y la Recopa de Campeones",
-   "link": "https://www.rosario3.com/deportes/rosario-central-confirmo-la-continuidad-de-jorge-almiron-para-la-temporada-2027-20261221-0077.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-22T00:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "0f6f2779155b",
-   "titulo": "Paulo Ferrari deja Rosario Central y se sumaría al cuerpo técnico de Leonardo Ponzio en River",
-   "resumen": "El Loncho decidió no renovar su vínculo como coordinador de las divisiones inferiores del Canalla y regresaría a Núñez para integrar el equipo de trabajo que prepara el León de cara a la temporada 2027. Se sumaría a Ariel Rojas y Jonatan Maidana.",
-   "link": "https://www.0264noticias.com.ar/noticias/2026/12/21/121663-paulo-ferrari-deja-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-leonardo-ponzio-en-river",
-   "fuente": "0264Noticias",
-   "fecha": "2026-12-22T00:37:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://0264noticias-s3.cdn.net.ar/s3i233/2026/12/0264noticias/images/02/91/27/2912703_c1d1273745b1ad1ace58e841fe1ffdc96452782166334798a0364267bcc94422/lg.webp?_v=v3-181",
-   "revisada": 2
-  },
-  {
-   "id": "3331e83789c6",
-   "titulo": "Central confirmó la renovación de Jorge Almirón",
-   "resumen": "Luego de una tensa espera, las redes oficiales del Canalla anunciaron que el entrenador se quedará en Arroyito por un año más. La continuidad del proyecto deportivo.",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-angel-di-maria_0_tGUzzrrLtU.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-22T00:23:56.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8a631a9f8f77",
-   "titulo": "Rosario Central, por el mismo camino: Almirón seguirá siendo el entrenador",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/video/clip/_/id/17666768/rosario-central-por-el-mismo-camino-almiron-seguira-siendo-el-entrenador",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-22T00:11:52.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "aa686065e39a",
-   "titulo": "Fin de la novela DT 2027: Central confirmó la continuidad de Almirón",
-   "resumen": "Central anunció la continuidad de Jorge Almirón como DT. Un 2027 donde el club buscará seguir creciendo y jugará la Copa Libertadores",
-   "link": "https://www.lacapital.com.ar/ovacion/fin-la-novela-dt-2027-central-confirmo-la-continuidad-almiron-n10298887.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T00:11:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://media.lacapital.com.ar/p/1aae5c2e008feea6efbe0e1589f8362b/adjuntos/203/imagenes/103/605/0103605875/dddd.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "3e5582a83822",
-   "titulo": "Jorge Almirón renovó su contrato con Rosario Central",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17666749/jorge-almiron-renovo-contrato-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-22T00:09:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "27a58c2f2e7e",
-   "titulo": "Newell’s presentó al Toto Berizzo: el regreso de un discípulo de Bielsa acompañado por un histórico de Rosario Central",
-   "resumen": "El entrenador de 57 años última los detalles de su contrato para suceder a Frank Darío Kudelka en el club donde se formó como futbolista. Su histórico colaborador, campeón de la Copa Conmebol de 1995 con Rosario Central, no lo acompañaría en esta nueva etapa.",
-   "link": "https://www.clarin.com/deportes/newells-presento-toto-berizzo-regreso-discipulo-bielsa-acompanado-historico-rosario-central_0_nVkES34mry.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-21T23:58:10.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.clarin.com/img/2026/12/21/5T7w-Becs_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "16f50c685a1d",
-   "titulo": "Rosario Central se plantó a la oferta de Riquelme por Ovando",
-   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029 y su cotización se estima entre 10 y 15 millones de dólares.",
-   "link": "https://elintransigente.com/2026/12/22/boca-rosario-central-planto-oferta-riquelme-ovando/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-21T23:52:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/rosario-central-camiseta.webp?fit=1600%2C900&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "34d04c89ff8c",
-   "titulo": "Rosario Central confirmó la continuidad de Jorge Almirón",
-   "resumen": "Rosario Central confirmó a través de sus redes sociales que Jorge Almirón extendió su contrato por una temporada más y continuará como entrenador del Canalla durante 2027.",
-   "link": "https://www.infocielo.com/santa-fe/rosario-central-confirmo-la-continuidad-de-jorge-almiron",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-21T23:48:54.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/09/Jorge-Almiron-Rosario-Central.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "59ad4927bc34",
-   "titulo": "Panorama auriazul: Central seguirá con Jorge Almirón al mando",
-   "resumen": "El entrenador continuará a cargo del primer equipo durante el 2027. Luego de tomarse unos días el técnico aceptó la renovación de contrato que le propuso la dirigencia auriazul La entrada Panorama auriazul: Central seguirá con Jorge Almirón al mando se publicó primero en El Ciudadano .",
-   "link": "https://elciudadanoweb.com/panorama-auriazul-central-seguira-con-jorge-almiron-al-mando/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-21T23:47:11.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Almiron-Central-Aeropuerto-JuanJoseGarcia.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a876d55f5b5c",
-   "titulo": "Jorge Almirón renovó su contrato con Rosario Central por una temporada más",
-   "resumen": "La extensión del vínculo por un año representa una señal de continuidad para el cuerpo técnico y el plantel, de cara a los próximos compromisos deportivos.",
-   "link": "https://www.cadena3.com/noticia/estadio-3/jorge-almiron-renovo-su-contrato-con-rosario-central-por-una-temporada-mas_623807",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-21T23:44:42.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://images-tools.cadena3.com/tools/r/90a458cd-d91a-475e-9ebc-5075d13d5874.jpg?width=1200&height=675",
-   "revisada": 2
-  },
-  {
-   "id": "518842b5a311",
-   "titulo": "Almirón rechazó la oferta de Tigres y seguirá un año más en Rosario Central",
-   "resumen": "El acuerdo extiende el vínculo hasta diciembre de 2027, tras una propuesta formal de Tigres de México y antes del inicio de la pretemporada del Canalla.",
-   "link": "https://elintransigente.com/2026/12/22/almiron-rechazo-oferta-tigres-seguira-ano-mas-rosario-central/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-21T23:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Almiron-6.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "42b4074c3751",
-   "titulo": "Newell's y Central conocerán este martes el fixture para 2027: cómo será el nuevo formato del fútbol argent...",
-   "resumen": "La AFA realizará el sorteo del fixture de la Liga Profesional desde las 11 en el predio Lionel Messi. La principal novedad será el regreso al formato de todos contra todos, con 30 equipos y dos campeones durante la temporada. También se definirán los cruces de la Copa Argentina",
-   "link": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-21T23:18:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_506286608.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a0299a51f29b",
-   "titulo": "Rosario Central acelera las obras en su nuevo predio NCA",
-   "resumen": "Rosario Central avanza con las obras de su nuevo predio NCA, un proyecto que busca ampliar y fortalecer la infraestructura deportiva e institucional de la entidad. A través de imágenes difundidas oficialmente, el club mostró el estado de los trabajos, que ya presentan un importante grado de desarrol",
-   "link": "https://www.on24.com.ar/locales/rosario-central-acelera-las-obras-en-su-nuevo-predio-nca/",
-   "fuente": "Portal ON24",
-   "fecha": "2026-12-21T22:30:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.on24.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-211007.png",
-   "revisada": 2
-  },
-  {
-   "id": "db12afbd2165",
-   "titulo": "Boca consultó por Igancio Ovando y Rosario Central se negó con una cifra millonaria",
-   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029, y el club no quiere venderlo a otro equipo del fútbol argentino.",
-   "link": "https://elintransigente.com/2026/12/22/boca-consulto-igancio-ovando-rosario-central-nego-cifra-millonaria/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-21T22:01:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ovando.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   }
  ]
