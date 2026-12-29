@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-29T04:00:21.136Z",
+ "actualizado": "2026-12-29T12:01:44.765Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Infobae",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,34 +78,56 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 82
+   "cantidad": 78
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 15
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": true,
-   "cantidad": 6
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
+  {
+   "id": "1f3a24bae4ef",
+   "titulo": "Kudelka quiere a Enzo Copetti en Talleres y Rosario Central no acepta préstamos",
+   "resumen": "El delantero llegó al Canalla en 2024 desde Charlotte FC y Talleres deberá negociar la compra de su pase, ya que Rosario Central descarta un préstamo.",
+   "link": "https://elintransigente.com/2026/12/29/kudelka-quiere-enzo-copetti-talleres-rosario-central-no-acepta-prestamos/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-29T00:21:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Copetti.webp?fit=1600%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "d919a4446700",
+   "titulo": "Rosario Central y la elevada vara que dejó en 2026",
+   "resumen": "Los Canallas se quedaron con la Supercopa Internacional y pelearon hasta el final la tabla Anuel y el Clausura. En 2027 jugarán nuevamente la Copa Libertadores.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-y-la-elevada-vara-que-dejo-en-2026-id776434.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-28T23:29:00.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://media.tycsports.com/files/2026/12/28/1013744/rosario-central-di-maria_862x485.webp",
+   "revisada": 2
+  },
   {
    "id": "e81453889096",
    "titulo": "Central: repatriar a Giovani Lo Celso, un sueño compartido de directivos e hinchas canallas",
@@ -115,6 +137,17 @@
    "fecha": "2026-12-28T22:47:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/9e0aeefd5f3675bdd062e1ed3d9e7bf9/adjuntos/203/imagenes/103/618/0103618145/1200x675/smart/image-2026-12-28t194325615.png",
+   "revisada": 2
+  },
+  {
+   "id": "b6a47f88f92a",
+   "titulo": "Deportivo Madryn vs. Rosario Central - Standings - April 18, 2027",
+   "resumen": "View the live standings for the Deportivo Madryn vs. Rosario Central game played on April 18, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-deportivo-madryn-vs-rosario-central-apr-18-2027-game-boxscore-1168216?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-28T19:10:53.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
    "revisada": 2
   },
   {
@@ -899,6 +932,17 @@
    "revisada": 2
   },
   {
+   "id": "ca377e1b5696",
+   "titulo": "Ni la lluvia pudo frenar la pasión canalla: Central celebró sus 137 años",
+   "resumen": "Ni el mal tiempo ni la lluvia pudieron detener la pasión auriazul. Los hinchas de Rosario Central se congregaron frente a la sede fundacional de avenida Alberdi para recibir la medianoche y celebrar los 137 años de vida de la institución.",
+   "link": "https://www.infocielo.com/santa-fe/ni-la-lluvia-pudo-frenar-la-pasion-canalla-central-celebro-sus-137-anos",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-24T10:15:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261224-WA0001.jpg",
+   "revisada": 2
+  },
+  {
    "id": "3e73907c5a3f",
    "titulo": "Secuestraron el celular y el auto de Matías Belloso, hijo del presidente de Rosario Central",
    "resumen": "El vehículo fue secuestrado el pasado martes por Gendarmería Nacional. Al día siguiente, el joven se presentó junto con sus abogados a entregar el celular. La investigación la impulsa la Procelac y es ...",
@@ -1361,6 +1405,17 @@
    "revisada": 2
   },
   {
+   "id": "f17aabf76acd",
+   "titulo": "Rosario Central saldó una deuda de 30 años con el club donde nació la leyenda de Ángel Di María",
+   "resumen": "La promesa que Rosario Central hizo hace 30 años, como parte del traspaso del joven Ángel Di María, finalmente se cumplió. Las 26 pelotas llegaron a El Torito, el club que sigue formando futuros talentos.",
+   "link": "https://ciudadano.news/deportes/rosario-central-saldo-una-deuda-30-anos-club-donde-nacio-leyenda-angel-di-maria-n88938",
+   "fuente": "Ciudadano News",
+   "fecha": "2026-12-23T13:22:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.ciudadano.news/2024/10/6713eb170ea7a.jpeg",
+   "revisada": 2
+  },
+  {
    "id": "8fea77181fd2",
    "titulo": "Gonzalo Belloso reveló el mensaje que recibió de Ángel Di María tras el sorteo del fixture 2027",
    "resumen": "El presidente de Central contó que el delantero le hizo hincapié en que el primer clásico del año ante Newell's coincidirá con la fecha de su cumpleaños",
@@ -1746,6 +1801,17 @@
    "revisada": 2
   },
   {
+   "id": "03b4b7dc51cb",
+   "titulo": "Riestra vs. Rosario Central (Jan 24, 2027) Live Score",
+   "resumen": "",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401949750/rosario-central-deportivo-riestra",
+   "fuente": "ESPN",
+   "fecha": "2026-12-22T19:40:11.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "8cb965599bea",
    "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
    "resumen": "",
@@ -1776,6 +1842,17 @@
    "fecha": "2026-12-22T18:38:00.000Z",
    "etiqueta": null,
    "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=636F56&bg=695658&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OXJaM0poY0dndmRHVmhiVjlzYjJkdmN5OVNiM05oY21sdlgwTmxiblJ5WVd3dWNHNW5QM2M5T1RZd0ptZzlNVEE0TUNad1lXUTlNVEU1Sm5CaFpDMTBiM0E5TWpnMkpuQmhaQzFpYjNSMGIyMDlNamcySm5SeWFXMDlZV3h3YUdFbVptbDBQV1pwYkd3bVptbHNiRU52Ykc5eVBUQXdNREF3TURBdyZtYXJrLXg9MCZtYXJrLXBhZD0wJm1hcms2ND1hSFIwY0hNNkx5OXBiV2R6TG1aMVltOHVkSFl2Y3k5bmNtRmpaVzV2ZEdVdllYTnpaWFJ6TDNRMk5qZ3pYMnhmYURFMVgyRmlMbkJ1Wno5M1BUazJNQ1pvUFRFd09EQW1jR0ZrUFRFeE9TWndZV1F0ZEc5d1BUSTROaVp3WVdRdFltOTBkRzl0UFRJNE5pWjBjbWx0UFdGc2NHaGhKbVpwZEQxbWFXeHNKbVpwYkd4RGIyeHZjajB3TURBd01EQXdNQQ&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
+   "revisada": 2
+  },
+  {
+   "id": "c9ce299099c8",
+   "titulo": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina",
+   "resumen": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina. Tal y como sucedió en 2024, Canallas y Fogoneros quedaron emparejados en el sorteo.",
+   "link": "https://www.vermouth-deportivo.com.ar/rosario-central-y-douglas-haig-volveran-a-enfrentarse-en-copa-argentina/",
+   "fuente": "Vermouth Deportivo",
+   "fecha": "2026-12-22T18:38:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/Rosario-Central-vs-Douglas-Haig.webp",
    "revisada": 2
   },
   {
@@ -1845,6 +1922,17 @@
    "revisada": 2
   },
   {
+   "id": "54bc4d1a7a8c",
+   "titulo": "Gonzalo Belloso, entre la autocrítica y la ambición de Rosario Central: \"Lo que el hincha nos exige es pele...",
+   "resumen": "",
+   "link": "https://www.directvsports.com/futbol/gonzalo-belloso-entre-la-autocritica-y-la-ambicion-de-rosario-central-lo-que-el-hincha-nos-exige-es-pelear-arriba-20261222-0025.html",
+   "fuente": "DSports",
+   "fecha": "2026-12-22T17:24:31.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "35cbf92eec10",
    "titulo": "Los rivales de Central en el torneo Apertura 2027: programa confirmado",
    "resumen": "El Canalla ya confirmó la continuidad de Jorge Almirón como entrenador y afrontará la triple competencia durante el próximo año",
@@ -1911,6 +1999,17 @@
    "revisada": 2
   },
   {
+   "id": "d0bd1847d98c",
+   "titulo": "Rosario Central comunicó su decisión con Jorge Almirón tras perder la final ante River",
+   "resumen": "",
+   "link": "https://www.mdzol.com/deportes/2026/12/22/rosario-central-comunico-su-decision-con-jorge-almiron-tras-perder-la-final-ante-river-2003859.html",
+   "fuente": "MDZ Online",
+   "fecha": "2026-12-22T13:18:40.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "edb5b00e7796",
    "titulo": "Veinte entradas por partido: el circuito de tickets de protocolo de Rosario Central que manejaba una facción de Los Menores",
    "resumen": "Una investigación del Ministerio Público de la Acusación reveló que “la Empresa”, una célula criminal ligada a la banda narcocriminal, tenía asegurado un cupo fijo de localidades para los encuentros del Canalla. Audios, mensajes y transferencias exponen cómo se repartían y revendían los tickets,…",
@@ -1922,6 +2021,17 @@
    "revisada": 2
   },
   {
+   "id": "81523b726fd9",
+   "titulo": "Boca busca a Ignacio Ovando, pero Rosario Central se plantó: cuál es la postura del club",
+   "resumen": "El Xeneize volvió a consultar por el defensor de 19 años, uno de los futbolistas que pretende Rodolfo Arruabarrena para reforzar la última línea.",
+   "link": "https://www.minutouno.com/deportes/boca-busca-ignacio-ovando-pero-rosario-central-se-planto-cual-es-la-postura-del-club-n6358509",
+   "fuente": "MinutoUno",
+   "fecha": "2026-12-22T12:51:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/29b7cf0b72a98e149bcb5ccf117c1245/adjuntos/150/imagenes/043/848/0043848187/1200x675/976x397:996x417/ignacio-ovando-2.jpg",
+   "revisada": 2
+  },
+  {
    "id": "72d93d598c44",
    "titulo": "Pese al interés del exterior, Jorge Almirón acordó su continuidad en Rosario Central para 2027",
    "resumen": "Strong",
@@ -1930,171 +2040,6 @@
    "fecha": "2026-12-22T12:13:19.000Z",
    "etiqueta": null,
    "imagen": "https://www.mundopoder.com/contenido/noticias/original/2026/12/22/1797941618.webp",
-   "revisada": 2
-  },
-  {
-   "id": "5ee02098b505",
-   "titulo": "El exdelantero de Newell's que se inició en el remo, era \"patadura\" y tuvo un hermano que jugó en Central",
-   "resumen": "Aldo Osorio, quien tuvo un breve paso por la Lepra, confesó en el ciclo \"¿Qué es de tu vida?\" de La Capital que en sus inicios se había aburrido del fútbol y que \"los buenos eran mis hermanos\"",
-   "link": "https://www.lacapital.com.ar/ovacion/el-exdelantero-newells-que-se-inicio-el-remo-era-patadura-y-tuvo-un-hermano-que-jugo-central-n10296955.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T11:59:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/ec680628529cd738f594a1b9ed073de9/adjuntos/203/imagenes/103/607/0103607766/1200x675/smart/aldo-osorio.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "b4b7003b3026",
-   "titulo": "entradas rosario central - Temas",
-   "resumen": "",
-   "link": "https://www.cadena3.com/pagina/tag/entradas-rosario-central",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-22T11:30:21.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.cadena3.com/img/conductores-placas/generica.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "325fce48dcff",
-   "titulo": "Jorge Almirón seguirá en Rosario Central después de rechazar una oferta de México",
-   "resumen": "",
-   "link": "https://lu17.com/contenido/162753/jorge-almiron-seguira-en-rosario-central-despues-de-rechazar-una-oferta-de-mexico",
-   "fuente": "LA17",
-   "fecha": "2026-12-22T11:30:00.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "57befd3d23f7",
-   "titulo": "Ponzio le robó un ayudante de campo a Rosario Central y despertó el enojo",
-   "resumen": "El exdefensor no renovó su vínculo con Rosario Central y se sumará al cuerpo técnico de River, aunque todavía no está definida su función dentro del equipo.",
-   "link": "https://elintransigente.com/2026/12/22/ponzio-le-robo-ayudante-campo-rosario-central-desperto-enojo/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-22T11:00:34.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ponzio-6.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "16f50c685a1d",
-   "titulo": "Rosario Central se plantó a la oferta de Riquelme por Ovando",
-   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029 y su cotización se estima entre 10 y 15 millones de dólares.",
-   "link": "https://elintransigente.com/2026/12/22/boca-rosario-central-planto-oferta-riquelme-ovando/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-22T10:52:52.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/rosario-central-camiseta.webp?fit=1600%2C900&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "a876d55f5b5c",
-   "titulo": "Jorge Almirón renovó su contrato con Rosario Central por una temporada más",
-   "resumen": "La extensión del vínculo por un año representa una señal de continuidad para el cuerpo técnico y el plantel, de cara a los próximos compromisos deportivos.",
-   "link": "https://www.cadena3.com/noticia/estadio-3/jorge-almiron-renovo-su-contrato-con-rosario-central-por-una-temporada-mas_623807",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-22T10:45:34.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://images-tools.cadena3.com/tools/r/90a458cd-d91a-475e-9ebc-5075d13d5874.jpg?width=1200&height=675",
-   "revisada": 2
-  },
-  {
-   "id": "37809661a635",
-   "titulo": "Continuidad asegurada: Rosario Central anunció la renovación del contrato de Jorge Almirón",
-   "resumen": "El “Canalla” oficializó la continuidad del DT campeón de la Supercopa Internacional por una temporada más. Viene de ser subcampeón de la Liga Profesional y del Torneo Clausura, y jugará la Libertadores en 2027.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/continuidad-asegurada--rosario-central-anuncio-la-renovacion-del-contrato-de-jorge-almiron_a6b2a4f82abc58023ca79eda1",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-22T10:43:32.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2a4f82abc58023ca79eda1/facebook?v=604e306dfee9bd44f0a4e0bf3d2fe87a&s=4444cfca482aa9511502a6f9ffaff8a4",
-   "revisada": 2
-  },
-  {
-   "id": "c9ce299099c8",
-   "titulo": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina",
-   "resumen": "Este martes se llevó a cabo el sorteo de la Copa Argentina para su edición 2027 donde se definieron cada uno de los partidos de 32º de final. Rosario Central y Douglas Haig fueron nuevamente ...",
-   "link": "https://es-us.noticias.yahoo.com/deportes/rosario-central-douglas-haig-volver%C3%A1n-183800659.html",
-   "fuente": "Yahoo Noticias en Español",
-   "fecha": "2026-12-22T10:38:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/825da2754690b5dfcf6e8e7ed0d26af246f692731f1ed2ad42040622aa520ce8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvermouth_deportivo_904%2F174916813a67883904563c329cb6ea81_up.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "6e342feaa4c6",
-   "titulo": "“Cae en mi cumple”: el llamado inmediato de Di María a Belloso apenas se sorteó el Central-Newell’s de 2027",
-   "resumen": "Apenas finalizó el sorteo de la Liga Profesional en Ezeiza, el campeón del mundo le escribió al presidente de Rosario Central para planificar el año.",
-   "link": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/104631/cae-en-mi-cumple-el-llamado-inmediato-de-di-maria-a-belloso-apenas-se-sorteo-el-central-newells-de-2027",
-   "fuente": "El Gráfico",
-   "fecha": "2026-12-22T09:34:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/81/37/8137a8a43f4362bc409c6f3e0373a263a60e3d6b.JPG",
-   "revisada": 2
-  },
-  {
-   "id": "59ea2c0cbf65",
-   "titulo": "Boca preguntó por Ignacio Ovando y Rosario Central le dio una demoledora respuesta",
-   "resumen": "El Xeneize, tras que se trabe la llegada de Francisco �lvarez, le consult� al Canalla por el central, que le dio una respuesta contundente.",
-   "link": "https://www.cronica.com.ar/depo/actualidad/boca-pregunto-por-ignacio-ovando-y-rosario-central-le-dio-una-demoledora-respuesta/",
-   "fuente": "Crónica",
-   "fecha": "2026-12-22T09:31:53.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.cronica.com.ar/files/image/1749/1749737/6b2a494617eb1_600_315!.jpg?s=48fd8c97427defc909ccf60e8c822e11&d=1797933628",
-   "revisada": 2
-  },
-  {
-   "id": "54bc4d1a7a8c",
-   "titulo": "Gonzalo Belloso, entre la autocrítica y la ambición de Rosario Central: \"Lo que el hincha nos exige es pelear arriba\"",
-   "resumen": "El presidente del Canalla reconoció el golpe de haber perdido dos torneos sobre el final, pero remarcó la obligación de seguir siendo protagonistas en diálogo con DSports Radio. Además, reveló el mens ...",
-   "link": "https://www.directvsports.com/futbol/gonzalo-belloso-entre-la-autocritica-y-la-ambicion-de-rosario-central-lo-que-el-hincha-nos-exige-es-pelear-arriba-20261222-0025.html",
-   "fuente": "DSPORTS",
-   "fecha": "2026-12-22T09:24:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.vuhkpjScBFyXf-DJ8ioWYA&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "db12afbd2165",
-   "titulo": "Boca consultó por Igancio Ovando y Rosario Central se negó con una cifra millonaria",
-   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029, y el club no quiere venderlo a otro equipo del fútbol argentino.",
-   "link": "https://elintransigente.com/2026/12/22/boca-consulto-igancio-ovando-rosario-central-nego-cifra-millonaria/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-22T09:02:02.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ovando.webp?fit=1600%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "d0bd1847d98c",
-   "titulo": "Rosario Central comunicó su decisión con Jorge Almirón tras perder la final ante River",
-   "resumen": "Pese a la derrota en la definición del Torneo Clausura 2026, el Canalla tomó una contundente decisión con el DT que había recibido una propuesta del fútbol mexicano.",
-   "link": "https://www.mdzol.com/deportes/2026/12/22/rosario-central-comunico-su-decision-con-jorge-almiron-tras-perder-la-final-ante-river-2003859.html",
-   "fuente": "MDZ Online",
-   "fecha": "2026-12-22T05:18:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.bing.com/th?id=ONUT.P2oiNd8Lsqo1BBwKST4K7g&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "0c2b14a77ffd",
-   "titulo": "Jorge Almirón renovó su contrato y seguirá como técnico de Rosario Central en 2027",
-   "resumen": "El club anunció este lunes la continuidad del entrenador, que extendió su vínculo tras una temporada de grandes resultados. Ahora deberá planificar la pretemporada, definir los refuerzos y preparar al ...",
-   "link": "https://11noticias.com/deportes/jorge-almiron-renovo-su-contrato-y-seguira-como-tecnico-de-rosario-central-en-2027_54330",
-   "fuente": "11Noticias",
-   "fecha": "2026-12-22T04:56:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/131a8ccad44fc4bc.webp",
-   "revisada": 2
-  },
-  {
-   "id": "81523b726fd9",
-   "titulo": "Boca busca a Ignacio Ovando, pero Rosario Central se plantó: cuál es la postura del club",
-   "resumen": "El Xeneize volvió a consultar por el defensor de 19 años, uno de los futbolistas que pretende Rodolfo Arruabarrena para reforzar la última línea.",
-   "link": "https://www.minutouno.com/deportes/boca-busca-ignacio-ovando-pero-rosario-central-se-planto-cual-es-la-postura-del-club-n6358509",
-   "fuente": "minutouno.com",
-   "fecha": "2026-12-22T04:52:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/29b7cf0b72a98e149bcb5ccf117c1245/adjuntos/150/imagenes/043/848/0043848187/1200x675/976x397:996x417/ignacio-ovando-2.jpg",
    "revisada": 2
   }
  ]
