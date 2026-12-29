@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-29T12:01:44.765Z",
+ "actualizado": "2026-12-29T19:45:16.904Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "fuente": "El Ciudadano",
@@ -54,7 +54,7 @@
    "fuente": "La Nación",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Bing Noticias",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -78,19 +78,19 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 78
+   "cantidad": 81
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 16
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "cantidad": 5
   },
   {
    "fuente": "Google Noticias",
@@ -106,6 +106,83 @@
   }
  ],
  "noticias": [
+  {
+   "id": "13597c02a55c",
+   "titulo": "Rosario Central vs San Lorenzo",
+   "resumen": "Estadio Gigante de Arroyito-Clausura",
+   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-san-lorenzo-2027-11-07",
+   "fuente": "beIN SPORTS",
+   "fecha": "2026-12-29T16:35:47.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
+   "revisada": 2
+  },
+  {
+   "id": "6912504d6558",
+   "titulo": "Australian Open 2027: los trabajos en el court central y los argentinos asegurados en el cuadro principal",
+   "resumen": "El 17 de enero se levantará el telón del primer Grand Slam de la temporada tenística; Alcaraz y Rybakina, los campeones defensores",
+   "link": "https://www.lanacion.com.ar/deportes/tenis/australian-open-2027-los-trabajos-en-el-court-central-y-los-argentinos-asegurados-en-el-cuadro-nid29122026/",
+   "fuente": "La Nación",
+   "fecha": "2026-12-29T14:41:27.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/pintura-y-trazado-de-lineas-en-el-court-central-3IY6T7QSEVAZJMJ2Y5SO74TDCE.jpg?auth=8d9227e86f2325840e7e64cc209e5b9b632418dd87cb2d8f886a9b0a0ed0275e&width=1200&height=800&quality=70&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "d8ded2a6ce58",
+   "titulo": "El futuro de Ignacio Ovando en Rosario Central",
+   "resumen": "El posteo del juvenil en Instagram gener&oacute; incertidumbre entre los hinchas en plena pretemporada, aunque el club no recibi&oacute; ofertas formales y el futbolista mantiene contrato vigente",
+   "link": "https://rosario.mitelefe.com/deportes/el-futuro-de-ignacio-ovando-en-rosario-central-pid2575851",
+   "fuente": "Telefe Rosario",
+   "fecha": "2026-12-29T13:36:52.000Z",
+   "etiqueta": null,
+   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-103636-6b33b773e766d.png",
+   "revisada": 2
+  },
+  {
+   "id": "3d5da90e03b1",
+   "titulo": "Tuvo el privilegio de jugar con Messi en Grandoli, le puso Lionel a su hijo y sueña con volver a verlo",
+   "resumen": "\"Jugamos de los 4 a los 7 años. Salimos campeones de todo\", recordó el exvolante central de Abanderado Grandoli Ezequiel Assales, quien además remarcó el fanatismo del capitán de Inter Miami: \"Messi es de Newell's. Sueño con sacarme una foto con él y mis hijos\".",
+   "link": "https://www.lacapital.com.ar/ovacion/tuvo-el-privilegio-jugar-messi-grandoli-le-puso-lionel-su-hijo-y-suena-volver-verlo-n10298308.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-29T12:45:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/c85f40ec2545b12312fd59eca4c7d076/adjuntos/203/imagenes/103/618/0103618620/1200x675/smart/ezequiel-assales-messi.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "7afad5f77b53",
+   "titulo": "Jugó en Central, Huracán y Barracas y es el segundo refuerzo de Madryn para el histórico debut en Primera",
+   "resumen": "El equipo de Luis García contrató a un delantero uruguayo con amplio recorrido en el fútbol argentino y experiencia internacional. ¿De quién se trata?",
+   "link": "https://www.ole.com.ar/futbol-primera/deportivo-madryn-presenta-segundo-refuerzo-primera-division_0_dgcweefEGP.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-29T12:15:18.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.ole.com.ar/images/2026/12/29/fK1V7QOe6_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "daac016904e3",
+   "titulo": "Giovani Lo Celso vuelve a sonar en Central: el almuerzo con Belloso en medio de su futuro incierto en Betis",
+   "resumen": "El volante rosarino tuvo un año con poca continuidad en el Real Betis de España, condicionado por las lesiones pero también por decisiones del técnico Manuel Pellegrini. El sábado compartió una comida ...",
+   "link": "https://www.rosario3.com/deportes/giovani-lo-celso-vuelve-a-sonar-en-central-el-almuerzo-con-belloso-en-medio-de-su-futuro-incierto-en-betis-20261229-0030.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-29T06:15:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1798553471747/sites/rosario3/img/2024/09/29/lo_celso_real_betis.jpeg_2106847138.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "b0ce18351684",
+   "titulo": "Instituto AC Cordoba vs. Rosario Central - Standings - February 28, 2027",
+   "resumen": "View the live standings for the Instituto AC Cordoba vs. Rosario Central game played on February 28, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-instituto-ac-cordoba-vs-rosario-central-feb-28-2027-game-boxscore-1168123?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-29T00:33:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
+   "revisada": 2
+  },
   {
    "id": "1f3a24bae4ef",
    "titulo": "Kudelka quiere a Enzo Copetti en Talleres y Rosario Central no acepta préstamos",
@@ -151,6 +228,17 @@
    "revisada": 2
   },
   {
+   "id": "7db5bb428f9f",
+   "titulo": "Rosario Central vs. Atlético Tucumán - Standings - February 07, 2027",
+   "resumen": "View the live standings for the Rosario Central vs. Atlético Tucumán game played on February 07, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-rosario-central-vs-atletico-tucuman-feb-07-2027-game-boxscore-1168084?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-28T18:40:07.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
+   "revisada": 2
+  },
+  {
    "id": "a83c5ff2f22b",
    "titulo": "Thiago Bartalini se despidió de Argentino y jugará en Cañuelas: \"Me voy en mi mejor momento\"",
    "resumen": "El mediocampista con pasado en Rosario Central y último referente de los salaítos confirmó su salida de la institución del barrio Sarmiento",
@@ -170,6 +258,17 @@
    "fecha": "2026-12-28T18:15:25.000Z",
    "etiqueta": "liga",
    "imagen": "https://www.bing.com/th?id=ONUT.zlms1h-gXB8Izj-vH05Y_A&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "810d6ad6c2f0",
+   "titulo": "Rosario Central vs. Banfield - Standings - February 21, 2027",
+   "resumen": "View the live standings for the Rosario Central vs. Banfield game played on February 21, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-rosario-central-vs-banfield-feb-21-2027-game-boxscore-1168114?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-28T18:02:21.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
    "revisada": 2
   },
   {
@@ -525,6 +624,17 @@
    "revisada": 2
   },
   {
+   "id": "8cb965599bea",
+   "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.mx/futbol/partido/_/juegoId/401950036/rosario-central-independiente",
+   "fuente": "ESPN México",
+   "fecha": "2026-12-25T19:10:07.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "5991e93b2d03",
    "titulo": "Central, después de Navidad: nueve días más de descanso antes de poner en marcha los motores",
    "resumen": "El plantel canalla transita sus vacaciones hasta el 4 de enero, día en que iniciará la pretemporada de cara a un 2027 súper exigente",
@@ -753,6 +863,17 @@
    "fecha": "2026-12-24T14:16:06.000Z",
    "etiqueta": null,
    "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/rosario-central.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "da3fdceefd6a",
+   "titulo": "La salvada de Giovanni González para evitar el gol de Rosario Central contra River",
+   "resumen": "Final del Torneo Clausura de la Liga Profesional 2026",
+   "link": "https://www.tycsports.com/video/river-plate/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river-id1013252.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-24T13:35:26.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/24/1013252/la-salvada-de-giovanni-gonzalez-para-evitar-el-gol-de-rosario-central-contra-river_1440x810.webp",
    "revisada": 2
   },
   {
@@ -1149,6 +1270,17 @@
    "fecha": "2026-12-23T20:15:04.000Z",
    "etiqueta": null,
    "imagen": "https://tn.com.ar/resizer/v2/angel-correa-visitio-un-local-de-rosario-central-en-funes-video-ig-pasioncanaya1889-LU26267N35GMZGZ2D2TQFIXZWE.jpg?auth=24cfc0f4fcd67a38684d246e582b95f6407f1f839996db4819180b78ebe94b20&width=1023",
+   "revisada": 2
+  },
+  {
+   "id": "ead426d9cb5f",
+   "titulo": "Central empieza a definir el plantel para 2027: qué pasa con Julián, Mallo y Ruben",
+   "resumen": "En la recta final de 2026, la dirigencia canalla deberá resolver varias cuestiones vinculadas al armado del plantel.  ",
+   "link": "https://www.cadena3.com/noticia/deportes-rosario/central-empieza-a-definir-el-plantel-para-2027-que-pasa-con-julian-mallo-y-ruben_624395",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-23T19:36:13.000Z",
+   "etiqueta": null,
+   "imagen": "https://images-tools.cadena3.com/tools/r/370be4cf-bb74-43b6-97e8-2c71e5c87527.jpg?width=1200&height=800",
    "revisada": 2
   },
   {
@@ -1658,6 +1790,17 @@
    "revisada": 2
   },
   {
+   "id": "5509a08a25ba",
+   "titulo": "Copa Argentina 2027: Central enfrentará a Douglas Haig y Newell’s debutará ante Cañuelas",
+   "resumen": "Rosario Central y Newell’s Old Boys ya conocen a sus primeros rivales en la Copa Argentina 2027. El sorteo se realizó este martes en el predio Lionel Andrés Messi de la AFA, en Ezeiza, y determinó los cruces correspondientes a los 32avos de final del certamen.",
+   "link": "https://www.infocielo.com/santa-fe/copa-argentina-2027-central-enfrentara-a-douglas-haig-y-newells-debutara-ante-canuelas",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-22T21:21:00.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/copa-argentina.jpg",
+   "revisada": 2
+  },
+  {
    "id": "74b2ca7c5acb",
    "titulo": "Rosario Central vs. Sarmiento (J) (31 de Ene., 2027) Resultados en Vivo",
    "resumen": "",
@@ -1776,270 +1919,6 @@
    "fecha": "2026-12-22T19:45:24.000Z",
    "etiqueta": null,
    "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "cd164f6c1003",
-   "titulo": "Newell's vs. Rosario Central (14 de Feb., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401949760/rosario-central-newells-old-boys",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-22T19:44:37.000Z",
-   "etiqueta": "clasico",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "ad6af812b341",
-   "titulo": "Dep. Madryn vs. Rosario Central (18 de Abr., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950059/rosario-central-deportivo-madryn",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-22T19:40:40.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "03b4b7dc51cb",
-   "titulo": "Riestra vs. Rosario Central (Jan 24, 2027) Live Score",
-   "resumen": "",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401949750/rosario-central-deportivo-riestra",
-   "fuente": "ESPN",
-   "fecha": "2026-12-22T19:40:11.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "8cb965599bea",
-   "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950036/rosario-central-independiente",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-22T19:26:38.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "a1cedf57e062",
-   "titulo": "Douglas Haig y Rosario Central repetirán el cruce de 2024 en la Copa Argentina",
-   "resumen": "El sorteo se realizó en el Predio Lionel Andrés Messi y determinó que el representante pergaminense tendrá como primer desafío al conjunto rosarino.",
-   "link": "https://diarionucleo.com/mas-deportivo/futbol/293518-douglas-haig-rosario-central-repetiran-cruce-2024-/",
-   "fuente": "Diario Núcleo",
-   "fecha": "2026-12-22T19:03:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://diarionucleo.com/media/cache/e4/3d/rosaario-central-douglas-e4d225.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "5f54a3d7f188",
-   "titulo": "Watch River Plate vs CA Rosario Central",
-   "resumen": "Watch the River Plate vs CA Rosario Central game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks. Stream...",
-   "link": "https://www.fubo.tv/welcome/matches/EP015987116213",
-   "fuente": "Fubo",
-   "fecha": "2026-12-22T18:38:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=636F56&bg=695658&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OXJaM0poY0dndmRHVmhiVjlzYjJkdmN5OVNiM05oY21sdlgwTmxiblJ5WVd3dWNHNW5QM2M5T1RZd0ptZzlNVEE0TUNad1lXUTlNVEU1Sm5CaFpDMTBiM0E5TWpnMkpuQmhaQzFpYjNSMGIyMDlNamcySm5SeWFXMDlZV3h3YUdFbVptbDBQV1pwYkd3bVptbHNiRU52Ykc5eVBUQXdNREF3TURBdyZtYXJrLXg9MCZtYXJrLXBhZD0wJm1hcms2ND1hSFIwY0hNNkx5OXBiV2R6TG1aMVltOHVkSFl2Y3k5bmNtRmpaVzV2ZEdVdllYTnpaWFJ6TDNRMk5qZ3pYMnhmYURFMVgyRmlMbkJ1Wno5M1BUazJNQ1pvUFRFd09EQW1jR0ZrUFRFeE9TWndZV1F0ZEc5d1BUSTROaVp3WVdRdFltOTBkRzl0UFRJNE5pWjBjbWx0UFdGc2NHaGhKbVpwZEQxbWFXeHNKbVpwYkd4RGIyeHZjajB3TURBd01EQXdNQQ&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
-   "revisada": 2
-  },
-  {
-   "id": "c9ce299099c8",
-   "titulo": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina",
-   "resumen": "Rosario Central y Douglas Haig volverán a enfrentarse en Copa Argentina. Tal y como sucedió en 2024, Canallas y Fogoneros quedaron emparejados en el sorteo.",
-   "link": "https://www.vermouth-deportivo.com.ar/rosario-central-y-douglas-haig-volveran-a-enfrentarse-en-copa-argentina/",
-   "fuente": "Vermouth Deportivo",
-   "fecha": "2026-12-22T18:38:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/Rosario-Central-vs-Douglas-Haig.webp",
-   "revisada": 2
-  },
-  {
-   "id": "9e22821ee593",
-   "titulo": "Copa Argentina 2027: Central contra Douglas Haig y Newell's frente a Cañuelas",
-   "resumen": "Esos serán los cruces de los equipos rosarinos por los 32avos de final de la Copa Argentina. Los antecedentes de ambos partidos",
-   "link": "https://www.lacapital.com.ar/ovacion/copa-argentina-2027-central-contra-douglas-haig-y-newells-frente-canuelas-n10299030.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T18:37:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.lacapital.com.ar/p/2b36c94792b2f2dbc9c1cd0d5d43d413/adjuntos/203/imagenes/103/607/0103607708/1200x675/smart/image.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "3ba9c51e50bf",
-   "titulo": "Copa Argentina 2027: Central contra Douglas Haig y Newell's frente a Cañuelas en el debut",
-   "resumen": "Esos serán los cruces de los equipos rosarinos por los 32avos de final de la Copa Argentina. Los antecedentes de ambos partidos",
-   "link": "https://www.lacapital.com.ar/ovacion/copa-argentina-2027-central-contra-douglas-haig-y-newells-frente-canuelas-el-debut-n10299030.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T18:37:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://media.lacapital.com.ar/p/2b36c94792b2f2dbc9c1cd0d5d43d413/adjuntos/203/imagenes/103/607/0103607708/1200x675/smart/image.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "afcd7bac4e56",
-   "titulo": "¿Cuál es el camino que tendrán Central y Newell’s para que se pueda dar un Clásico en la final de la Copa Argentina?",
-   "resumen": "En la primera fase, el Canalla enfrentará a Douglas Haig, que compite en el Federal A y la Lepra a Cañuelas, que participa de la Primera C La entrada ¿Cuál es el camino que tendrán Central y Newell’s para que se pueda dar un Clásico en la final de la Copa Argentina? se publicó primero en El…",
-   "link": "https://elciudadanoweb.com/cual-es-el-camino-que-tendran-central-y-newells-para-que-se-pueda-dar-un-clasico-en-la-final-de-la-copa-argentina-2/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-22T18:30:36.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/12/copa-argerntina.webp",
-   "revisada": 2
-  },
-  {
-   "id": "86fd90959249",
-   "titulo": "Se sorteó la Copa Argentina 2027, Central debuta ante Douglas Haig y Newell's va contra Cañuelas: cómo qued...",
-   "resumen": "La copa nacional tendrá a 64 equipos que jugarán cruces mano a mano empezando en 32avos de final. En caso de empate, los clasificados se definirán en tanda de penales",
-   "link": "http://ecos365.rosario3.com/deportes/se-sorteo-la-copa-argentina-2027-central-debuta-ante-douglas-haig-y-newells-va-contra-canuelas-20261222-0039.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-22T18:19:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.rosario3.com/__export/1797963251082/sites/rosario3/img/2026/12/22/copa-argeinta.jpg_928314580.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f9e9ed6852ef",
-   "titulo": "Newell's busca reducir la sanción a Lucas Carrizo para que pueda jugar contra Central el clásico del Apertura",
-   "resumen": "El jugador recibió cuatro fechas de suspensión por los incidentes al final del partido con Gimnasia y no podría jugar el clásico",
-   "link": "https://www.lacapital.com.ar/ovacion/newells-busca-reducir-la-sancion-lucas-carrizo-que-pueda-jugar-contra-central-el-clasico-del-apertura-n10299021.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T18:16:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/3184d9e7a338b0d00cddea268b5a83de/adjuntos/203/imagenes/103/513/0103513258/lucas-carrizo-newells-union.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "d815afb13258",
-   "titulo": "Rosario Central renovó con Jorge Almirón y apuesta fuerte a la Copa Libertadores 2027",
-   "resumen": "El Canalla aseguró la continuidad de su entrenador hasta diciembre de 2027, pese al interés de Tigres de México.",
-   "link": "https://www.lt9.com.ar/rosario-central-renovo-con-jorge-almiron-y-apuesta-fuerte-a-la-copa-libertadores-2027/",
-   "fuente": "lt9.com.ar",
-   "fecha": "2026-12-22T17:43:50.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.lt9.com.ar/wp-content/uploads/2026/12/1200x675-2026-12-22T143947.330.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "54bc4d1a7a8c",
-   "titulo": "Gonzalo Belloso, entre la autocrítica y la ambición de Rosario Central: \"Lo que el hincha nos exige es pele...",
-   "resumen": "",
-   "link": "https://www.directvsports.com/futbol/gonzalo-belloso-entre-la-autocritica-y-la-ambicion-de-rosario-central-lo-que-el-hincha-nos-exige-es-pelear-arriba-20261222-0025.html",
-   "fuente": "DSports",
-   "fecha": "2026-12-22T17:24:31.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "35cbf92eec10",
-   "titulo": "Los rivales de Central en el torneo Apertura 2027: programa confirmado",
-   "resumen": "El Canalla ya confirmó la continuidad de Jorge Almirón como entrenador y afrontará la triple competencia durante el próximo año",
-   "link": "https://www.lacapital.com.ar/ovacion/los-rivales-central-el-torneo-apertura-2027-programa-confirmado-n10299003.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T17:15:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "18cc1a465b68",
-   "titulo": "Fixture definido: Central y Newell’s ya saben cómo será su camino en la temporada 2027, con el Clásico en una fecha especial",
-   "resumen": "La Lepra iniciará contra Barracas como local en el Coloso, mientras que el Canalla visitará a Riestra en el Bajo Flores. La ciudad se paralizará el 14 de febrero, día de los enamorados, donde se medirán rojinegros y auriazules en el Parque Independencia. Nuevo formato para la competencia La…",
-   "link": "https://elciudadanoweb.com/fixture-definido-central-y-newells-ya-saben-como-sera-su-camino-en-la-temporada-2027-con-el-clasico-en-una-fecha-especial/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-22T16:47:36.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/09/CLASICO.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d6c52e0c4285",
-   "titulo": "Clásicos confirmados: Newell's y Central ya conocen el fixture de la Liga Profesional 2027",
-   "resumen": "Con el cronograma en mano, la Lepra y el Canalla ya saben cuándo se disputarán los clásicos rosarinos de 2027. Todos los detalles, en esta nota",
-   "link": "https://www.lacapital.com.ar/ovacion/clasicos-confirmados-newells-y-central-ya-conocen-el-fixture-la-liga-profesional-2027-n10298987.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-22T16:04:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/303042060787706218cb1062094e1fa8/adjuntos/203/imagenes/103/522/0103522364/ibarra-central-guch-newells-clasico-rosarino.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "bc16c73d9a05",
-   "titulo": "rosario central depor - Temas",
-   "resumen": "",
-   "link": "https://www.cadena3.com/pagina/tag/rosario-central-depor",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-22T15:51:22.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.cadena3.com/img/conductores-placas/generica.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "4f3ec56fd2d4",
-   "titulo": "“No se me va a ir de la cabeza”: la revelación de Marcos Senesi sobre la jugada que pudo cambiar la final del Mundial entre Argentina y España",
-   "resumen": "El zaguero central analizó una acción ocurrida a los 119 minutos del partido disputado en Nueva Jersey",
-   "link": "https://www.infobae.com/deportes/2026/07/23/no-se-me-va-a-ir-de-la-cabeza-la-revelacion-de-marcos-senesi-sobre-la-jugada-que-pudo-cambiar-la-final-del-mundial-entre-argentina-y-espana/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:12:58.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.infobae.com/resizer/v2/AA3RWXLZ7RDZNI2SS67XHDR2IA.JPG?auth=beb1599bbba0023deeb27019666043fecf27b046d25af832a34f66ee37f856ca&smart=true&width=1200&height=630&quality=85",
-   "revisada": 2
-  },
-  {
-   "id": "1590b0ec52db",
-   "titulo": "Malestar en Newell’s por la sanción de AFA a Lucas Carrizo que choca con el clásico ante Rosario Central",
-   "resumen": "La Liga Profesional de Fútbol confirmó las fechas del próximo torneo local y la resolución sobre el clásico rosarino generó polémica en Newell's. Tras la confirmación del fixture de la Liga Profesiona ...",
-   "link": "https://www.msn.com/es-ar/noticias/otras/malestar-en-newell-s-por-la-sanci%C3%B3n-de-afa-a-lucas-carrizo-que-choca-con-el-cl%C3%A1sico-ante-rosario-central/ar-AA2k8Nf3",
-   "fuente": "Bolavip on MSN",
-   "fecha": "2026-12-22T15:03:19.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.bing.com/th?id=ONUT.otiCeEgT0fCAG9-Tz8Pgsg&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "d0bd1847d98c",
-   "titulo": "Rosario Central comunicó su decisión con Jorge Almirón tras perder la final ante River",
-   "resumen": "",
-   "link": "https://www.mdzol.com/deportes/2026/12/22/rosario-central-comunico-su-decision-con-jorge-almiron-tras-perder-la-final-ante-river-2003859.html",
-   "fuente": "MDZ Online",
-   "fecha": "2026-12-22T13:18:40.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "edb5b00e7796",
-   "titulo": "Veinte entradas por partido: el circuito de tickets de protocolo de Rosario Central que manejaba una facción de Los Menores",
-   "resumen": "Una investigación del Ministerio Público de la Acusación reveló que “la Empresa”, una célula criminal ligada a la banda narcocriminal, tenía asegurado un cupo fijo de localidades para los encuentros del Canalla. Audios, mensajes y transferencias exponen cómo se repartían y revendían los tickets,…",
-   "link": "https://elciudadanoweb.com/veinte-entradas-por-partido-el-circuito-de-tickets-de-protocolo-de-rosario-central-que-manejaba-una-faccion-de-los-menores/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-22T13:03:25.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2025/09/laucha-portada-min-scaled-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "81523b726fd9",
-   "titulo": "Boca busca a Ignacio Ovando, pero Rosario Central se plantó: cuál es la postura del club",
-   "resumen": "El Xeneize volvió a consultar por el defensor de 19 años, uno de los futbolistas que pretende Rodolfo Arruabarrena para reforzar la última línea.",
-   "link": "https://www.minutouno.com/deportes/boca-busca-ignacio-ovando-pero-rosario-central-se-planto-cual-es-la-postura-del-club-n6358509",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-22T12:51:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.minutouno.com/p/29b7cf0b72a98e149bcb5ccf117c1245/adjuntos/150/imagenes/043/848/0043848187/1200x675/976x397:996x417/ignacio-ovando-2.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "72d93d598c44",
-   "titulo": "Pese al interés del exterior, Jorge Almirón acordó su continuidad en Rosario Central para 2027",
-   "resumen": "Strong",
-   "link": "https://www.mundopoder.com/2026/12/22/pese-al-interes-del-exterior--jorge-almiron-acordo-su-continuidad-en-rosario-central-para-2027",
-   "fuente": "Mundo Poder",
-   "fecha": "2026-12-22T12:13:19.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.mundopoder.com/contenido/noticias/original/2026/12/22/1797941618.webp",
    "revisada": 2
   }
  ]
