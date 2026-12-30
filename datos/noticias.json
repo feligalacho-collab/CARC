@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-30T07:32:54.442Z",
+ "actualizado": "2026-12-30T15:29:14.805Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 4
+   "cantidad": 5
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -84,28 +84,204 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 14
+   "cantidad": 15
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 7
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 8
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
+  {
+   "id": "61edf90fa578",
+   "titulo": "Baja de peso para Almirón: Julián Fernández se despidió de Rosario Central con un emotivo posteo y vuelve a la MLS",
+   "resumen": "El extremo zurdo de 22 a�os cerr� su pr�stamo tras marcar seis goles en 33 partidos y deber� regresar a New York City para la pr�xima temporada.",
+   "link": "https://www.cronica.com.ar/depo/actualidad/julian-fernandez-despedida-rosario-central-new-york-city-mls-almiron/",
+   "fuente": "Crónica",
+   "fecha": "2026-12-30T13:28:57.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.cronica.com.ar/files/image/1753/1753111/6b3508146713d_600_315!.jpg?s=214da0b4008d0fe4ec996a570e869616&d=1798599600",
+   "revisada": 2
+  },
+  {
+   "id": "f577f2a0ea34",
+   "titulo": "Los 7 titulares \"tocados\" de Boca que no estarían ante Rosario Central: la decisión de Arruabarrena",
+   "resumen": "Boca Juniors tiene varios titulares \"tocados\" que podrían perderse la semifinal del Torneo Clausura ante Rosario Central y Arruabarrena tomó una decisión.",
+   "link": "https://www.eldestapeweb.com/centroatras/futbol/7-titulares-tocados-boca-no-estarian-rosario-central-decision-arruabarrena-2026123163729",
+   "fuente": "El Destape",
+   "fecha": "2026-12-30T12:30:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://cdn.eldestapeweb.com/eldestape/122026/1796323303241.jpeg?&cw=1600&ch=900&ma=4",
+   "revisada": 2
+  },
+  {
+   "id": "83d4207d91ea",
+   "titulo": "Bombazo: Giovani Lo Celso, en conversaciones para retornar a Rosario Central",
+   "resumen": "Tras compartir un almuerzo en la Ciudad Deportiva de Granadero Baigorria, la dirigencia de Rosario Central se ilusiona con repatriar al “Monito” y juntarlo con el “Fideo”. Su contrato con el Real Betis vence en 2028, pero una salida anticipada en buenos términos es bien vista por ambas partes. Del l",
+   "link": "https://www.dobleamarilla.com.ar/liga-/bombazo--giovani-lo-celso--en-conversaciones-para-retornar-a-rosario-central_a6b34e17862ae7c232ff53783",
+   "fuente": "Doble Amarilla",
+   "fecha": "2026-12-30T11:07:09.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b34e17862ae7c232ff53783/facebook?v=1b92f505927686c6561163cc67240f25&s=7ce7bdad61b967f89fc748348d5a3d61",
+   "revisada": 2
+  },
+  {
+   "id": "c66b1ca82979",
+   "titulo": "Jugador muy valioso: la millonaria cifra que pretende Rosario Central para permitir la salida de Vicente Pizarro",
+   "resumen": "Colo Colo está pendiente del futuro del volante, ya que mantiene el 20% de una futura venta. En su primer año, el jugador solo faltó a cuatro de los 50 partidos que disputó el finalista del Clausura argentino.",
+   "link": "https://www.latercera.com/el-deportivo/noticia/jugador-muy-valioso-la-millonaria-cifra-que-pretende-rosario-central-para-permitir-la-salida-de-vicente-pizarro/",
+   "fuente": "La Tercera",
+   "fecha": "2026-12-30T10:06:37.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.latercera.com/resizer/v2/AKMIMZEVKVDK5IQKHZCKNRQO4I.jpg?auth=37bd6438aed90d124723f2649d71b3b369159344aeca425b8565e3db76eac4c5&height=630&width=1200&smart=true",
+   "revisada": 2
+  },
+  {
+   "id": "e45356ffb9e4",
+   "titulo": "Gonzalo Belloso inició negociaciones por otra figura de la selección Argentina para Rosario Central",
+   "resumen": "Gonzalo Belloso se reunió con el mediocampista en Granadero Baigorria y le propuso volver para integrar el proyecto deportivo de Rosario Central con horizonte en 2027.",
+   "link": "https://elintransigente.com/2026/12/30/gonzalo-belloso-inicio-negociaciones-otra-figura-seleccion-argentina-rosario-central/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-30T09:16:01.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/09/C381ngel20Di20MarC3ADa20y20Gonzalo20Belloso.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "8f7d15e66870",
+   "titulo": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y muchísimo protagonismo",
+   "resumen": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
+   "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-muchisimo-protagonismo-n10300023.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-30T09:00:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "f977237560a5",
+   "titulo": "Rosario Central pierde a Julián Fernández: se despidió del club y regresará a la MLS",
+   "resumen": "La salida se suma a las definiciones que Rosario Central debe resolver para conformar el plantel de la próxima temporada. Por ahora, el club no anunció refuerzos y las principales novedades pasaron ...",
+   "link": "https://11noticias.com/deportes/rosario-central-pierde-a-julian-fernandez-se-despidio-del-club-y-regresara-a-la-mls_54454",
+   "fuente": "11Noticias",
+   "fecha": "2026-12-30T06:08:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://11noticias.com/logos/logo.webp",
+   "revisada": 2
+  },
+  {
+   "id": "839dc40a76c1",
+   "titulo": "Colo Colo puede recibir un lindo botín: Rosario Central le pone un alto precio a Vicente Pizarro",
+   "resumen": "El volante chileno tuvo una destacada participación en la temporada 2026 con la camiseta del Canalla y su valor de mercado sube. Los dólares siempre escasean en los equipos chilenos, es por ello que u ...",
+   "link": "https://www.msn.com/es-cl/deportes/futbol/colo-colo-puede-recibir-un-lindo-bot%C3%ADn-rosario-central-le-pone-un-alto-precio-a-vicente-pizarro/ar-AA2kBWLB",
+   "fuente": "RedGol on MSN",
+   "fecha": "2026-12-30T06:05:45.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "a32a8b883aee",
+   "titulo": "Por ahora sin refuerzos en Central, Julián Fernández se despidió y vuelve a la MLS",
+   "resumen": "El extremo de 22 años publicó un mensaje de despedida para los hinchas canallas y deberá regresar a New York City, dueño de su pase. Almirón pierde una alternativa importante en ataque de cara a la te ...",
+   "link": "https://www.rosario3.com/deportes/por-ahora-sin-refuerzos-en-central-julian-fernandez-se-despidio-y-vuelve-a-la-mls-20261230-0027.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-30T05:39:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://www.rosario3.com/__export/1794087136412/sites/rosario3/img/2026/11/07/gol_fernandez_central.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "15234e6375d8",
+   "titulo": "Ojo Colo Colo: Rosario Central le pone precio a Vicente Pizarro por una posible venta",
+   "resumen": "El Vicho tuvo un gran 2026 en Rosario Central y, por lo mismo, el cuadro Canalla comienza a fijarle precio ante una eventual salida. Esto lo sigue de cerca Colo Colo, ya que tiene un 20% de su carta.",
+   "link": "https://www.msn.com/es-cl/deportes/futbol/ojo-colo-colo-rosario-central-le-pone-precio-a-vicente-pizarro-por-una-posible-venta/ar-AA2kBGNs",
+   "fuente": "Dale Albo on MSN",
+   "fecha": "2026-12-30T03:22:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.UJARBvIH4YkMcI2sMnX_Bg&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "67bc6907b1a8",
+   "titulo": "Se agotaron las entradas para la final del Clausura entre River y Rosario Central",
+   "resumen": "",
+   "link": "https://www.confirmado.com.ar/vernota.asp?id_noticia=35818",
+   "fuente": "Confirmado.com.ar",
+   "fecha": "2026-12-30T02:18:25.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "8cbdcd07b2a4",
+   "titulo": "El negocio que ilusiona a Colo-Colo: Rosario Central fija millonario precio por Vicente Pizarro",
+   "resumen": "El mediocampista chileno tuvo una destacada primera temporada en el fútbol argentino y su buen rendimiento elevó su cotización ...",
+   "link": "https://www.encancha.cl/chilenos-por-el-mundo/2026/12/30/rosario-central-fija-millonario-precio-por-vicente-pizarro-330725.html",
+   "fuente": "En Cancha",
+   "fecha": "2026-12-30T02:10:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.eth2dcbdigP9OAu--IPTDA&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "077635eecc2d",
+   "titulo": "Di María pierde a un socio en Rosario Central: se despidió a los 22 años y vuelve a la MLS",
+   "resumen": "Julián Fernández se despidió de los hinchas de Rosario Central y regresará al New York City, club de la Major League Soccer, para la temporada 2027.",
+   "link": "https://elintransigente.com/2026/12/30/di-maria-pierde-socio-rosario-central-despidio-22-anos-vuelve-mls/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-30T02:09:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/J.20FernaCC81ndez2C20nuCC81mero201820sobre20el20ceCC81sped.webp",
+   "revisada": 2
+  },
+  {
+   "id": "413e72c3e5d6",
+   "titulo": "Dejó a Boca sin final con un golazo y Rosario Central ya le puso precio para venderlo",
+   "resumen": "El volante llegó en enero desde Colo Colo y jugó 46 de los 50 partidos del año. El club chileno se queda con una parte de la próxima venta.",
+   "link": "https://elintransigente.com/2026/12/30/vicente-pizarro-rosario-central-precio-venta-gol-boca-semifinal/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-30T01:24:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/1230-vicente-pizarro-rosario-central-precio-venta-gol-boca-semifinal.webp?fit=1600%2C900&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "5c562c1d54aa",
+   "titulo": "Rosario Central pierde una pieza clave: Julián Fernández se despidió y volverá a la MLS",
+   "resumen": "El delantero no continuará en el Canalla durante la próxima temporada y deberá regresar a New York City, club dueño de su pase. En su paso por el equipo rosarino disputó 33 partidos y convirtió seis g ...",
+   "link": "https://www.infocielo.com/santa-fe/rosario-central-pierde-una-pieza-clave-julian-fernandez-se-despidio-y-volvera-a-la-mls",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-30T01:09:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261230-WA0006.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "7045050de297",
+   "titulo": "Julián Fernández se despidió de Rosario Central y deberá volver a la MLS",
+   "resumen": "Su pase pertenece a New York City y tras 33 encuentros en el club santafesino, donde marcó 6 goles, retornará a Estados Unidos.",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/julian-fernandez-rosario-central-id776704.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-30T00:18:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/30/1014009/julian-fernandez-se-despidio-de-rosario-central-1_1440x810.webp",
+   "revisada": 2
+  },
   {
    "id": "34abd3cda605",
    "titulo": "Tres que irán por la gloria: las pibas de Central, San Telmo de Funes y Banco serán las representantes rosarinas en la Copa Federación",
@@ -1328,6 +1504,17 @@
    "revisada": 2
   },
   {
+   "id": "db84e9e6889d",
+   "titulo": "Paulo Ferrari y su salida de Rosario Central rumbo a River: \"Yo hice todo bien\"",
+   "resumen": "El excoordinador de Inferiores del Canalla se defendi&oacute; del malestar que gener&oacute; su decisi&oacute;n en el p&uacute;blico: \"Hubo desinformaci&oacute;n que me doli&oacute;, se dijeron pavadas\".",
+   "link": "https://www.tycsports.com/liga-profesional-de-futbol/paulo-ferrari-y-su-salida-rosario-central-rumbo-river-yo-hice-todo-bien-id776279.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-24T01:34:10.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/12/23/1013225/paulo-ferrari_862x485.webp?v=1",
+   "revisada": 2
+  },
+  {
    "id": "0691565a01de",
    "titulo": "La fortuna que Rosario Central le pidió a Boca por Ignacio Ovando",
    "resumen": "La dirigencia xeneize volvió a consultar por el defensor de 19 años, pero el club rosarino no quiere negociarlo con otro equipo argentino y lo cotizó cerca de 10 millones de dólares.",
@@ -1592,6 +1779,17 @@
    "revisada": 2
   },
   {
+   "id": "8a14f6ecae79",
+   "titulo": "Rosario Central celebra sus 137 años con ula tradicional fiesta en la sede fundacional",
+   "resumen": "11Noticias medio de comunicación del cordón Industrial. 16 Años informando",
+   "link": "https://11noticias.com/deportes/rosario-central-celebra-sus-137-anos-con-ula-tradicional-fiesta-en-la-sede-fundacional_54368",
+   "fuente": "11 Noticias",
+   "fecha": "2026-12-23T16:59:56.000Z",
+   "etiqueta": null,
+   "imagen": "https://11noticias.com/logos/logo.webp",
+   "revisada": 2
+  },
+  {
    "id": "a442941a7912",
    "titulo": "Rosario Central vs. Boca (22 de Ago., 2027) Resultados en Vivo",
    "resumen": "",
@@ -1644,171 +1842,6 @@
    "fecha": "2026-12-23T15:37:00.000Z",
    "etiqueta": "copa-argentina",
    "imagen": "https://www.soloascenso.com.ar/Noticias/ndouglashaigpergamino.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "d839d7006da9",
-   "titulo": "Rosario Central recupera al héroe del título de 2023 y Jorge Almirón deberá definir su futuro",
-   "resumen": "Maximiliano Lovera regresará del fútbol colombiano y Jorge Almirón tendrá que decidir qué lugar ocupará en el plantel de Rosario Central durante la temporada 2027.",
-   "link": "https://elintransigente.com/2026/12/23/rosario-central-recupera-heroe-titulo-2023-jorge-almiron-debera-definir-futuro/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-23T14:42:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Almiron-4.webp",
-   "revisada": 2
-  },
-  {
-   "id": "db84e9e6889d",
-   "titulo": "Paulo Ferrari y su salida de Rosario Central rumbo a River: \"Yo hice todo bien\"",
-   "resumen": "El excoordinador de Inferiores del Canalla se defendió del malestar que generó su decisión en el público: \"Hubo desinformación que me dolió, se dijeron pavadas\".",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/paulo-ferrari-y-su-salida-rosario-central-rumbo-river-yo-hice-todo-bien-id776279.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-23T14:34:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://media.tycsports.com/files/2026/12/23/1013225/paulo-ferrari_862x485.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "f17aabf76acd",
-   "titulo": "Rosario Central saldó una deuda de 30 años con el club donde nació la leyenda de Ángel Di María",
-   "resumen": "La promesa que Rosario Central hizo hace 30 años, como parte del traspaso del joven Ángel Di María, finalmente se cumplió. Las 26 pelotas llegaron a El Torito, el club que sigue formando futuros talentos.",
-   "link": "https://ciudadano.news/deportes/rosario-central-saldo-una-deuda-30-anos-club-donde-nacio-leyenda-angel-di-maria-n88938",
-   "fuente": "Ciudadano News",
-   "fecha": "2026-12-23T13:22:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.ciudadano.news/2024/10/6713eb170ea7a.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "8fea77181fd2",
-   "titulo": "Gonzalo Belloso reveló el mensaje que recibió de Ángel Di María tras el sorteo del fixture 2027",
-   "resumen": "El presidente de Central contó que el delantero le hizo hincapié en que el primer clásico del año ante Newell's coincidirá con la fecha de su cumpleaños",
-   "link": "https://www.lacapital.com.ar/ovacion/gonzalo-belloso-revelo-el-mensaje-que-recibio-angel-di-maria-el-sorteo-del-fixture-2027-n10299109.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-23T12:12:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/31fe6fcf94ac488e837e6ef8bc27288e/adjuntos/203/imagenes/102/878/0102878534/belloso.JPG",
-   "revisada": 2
-  },
-  {
-   "id": "9772ad0b5b6f",
-   "titulo": "Di María le escribió al presidente de Rosario Central apenas conoció la fecha del clásico con Newell's",
-   "resumen": "El sorteo de la Liga Profesional dejó una coincidencia de calendario para el clásico rosarino de 2027, que enfrentará a Rosario Central y Newell’s.",
-   "link": "https://elintransigente.com/2026/12/23/di-maria-le-escribio-presidente-rosario-central-apenas-conocio-fecha-clasico-newell/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-23T11:40:30.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Di-Maria-Rosario-Central-1200x800-1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "144e9fa14701",
-   "titulo": "Boca preguntó por Ignacio Ovando: la postura de Rosario Central ante el interés xeneize",
-   "resumen": "El Xeneize busca reforzar su defensa y volvió a consultar por el joven zaguero del Canalla. Sin embargo, desde Rosario no tienen intenciones de venderlo a otro equipo del fútbol argentino y lo cotizaron en una cifra cercana a los diez millones de dólares.",
-   "link": "https://infodelestero.com/2026/12/21/boca-pregunto-por-ignacio-ovando-la-postura-de-rosario-central-ante-el-interes-xeneize",
-   "fuente": "Info del Estero",
-   "fecha": "2026-12-23T11:33:03.000Z",
-   "etiqueta": null,
-   "imagen": "https://cdn.sanity.io/images/wp253i6j/production/7ce94ac03b1054ecc4969e2de4b90c038667162c-1200x740.jpg?rect=0,51,1200,630&w=1200&h=630",
-   "revisada": 2
-  },
-  {
-   "id": "c12b0cf3323c",
-   "titulo": "Fatu Broun con Olé: del \"nerviosismo\" de seguir a Rosario Central por TV a \"El Diego creó el aura\"",
-   "resumen": "El ex arquero Canalla contó la reliquia de Maradona que tiene viene guardada, bancó a Di María en su última polémica y habló de River y de Correa... ",
-   "link": "https://www.ole.com.ar/rosario-central/entrevista-fatura-broun-rosario-central-river-final_0_SXqLoHNYan.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-23T11:14:20.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/11/9f4pkrmql_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a94b9611a3ea",
-   "titulo": "Rosario Central vs Argentinos Juniors",
-   "resumen": "undefined-Clausura",
-   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-argentinos-juniors-2027-09-05",
-   "fuente": "beIN SPORTS",
-   "fecha": "2026-12-23T11:06:13.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
-   "revisada": 2
-  },
-  {
-   "id": "1f1b439acd6d",
-   "titulo": "Rosario Central vs Sarmiento",
-   "resumen": "undefined-Apertura",
-   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/rosario-central-vs-sarmiento-2027-01-31",
-   "fuente": "beIN SPORTS",
-   "fecha": "2026-12-23T11:02:36.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
-   "revisada": 2
-  },
-  {
-   "id": "fec5f0d752bc",
-   "titulo": "Defensa y Justicia vs Rosario Central",
-   "resumen": "undefined-Clausura",
-   "link": "https://www.beinsports.com/en-us/soccer/liga-profesional-argentina/defensa-y-justicia-vs-rosario-central-2027-07-11",
-   "fuente": "beIN SPORTS",
-   "fecha": "2026-12-23T11:00:47.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
-   "revisada": 2
-  },
-  {
-   "id": "c7c39646f7ec",
-   "titulo": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
-   "resumen": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
-   "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-23T09:10:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
-   "revisada": 2
-  },
-  {
-   "id": "679800e340ce",
-   "titulo": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's recién un mes más tarde",
-   "resumen": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
-   "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-recien-un-mes-mas-tarde-n10298847.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-23T09:10:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
-   "revisada": 2
-  },
-  {
-   "id": "5a87c4ff3411",
-   "titulo": "El \"kilometraje\" del fútbol argentino en 2027: cuáles son los equipos de Primera más y menos perjudicados por el fixture",
-   "resumen": "El formato \"todos contra todos\" dejó recorridos desiguales para los 30 clubes. Deportivo Madryn, recién ascendido, deberá hacer más de 37 mil kilómetros. En el AMBA, Barracas Central será el más exigido de la temporada.",
-   "link": "https://www.clarin.com/deportes/kilometraje-futbol-argentino-2027-equipos-primera-perjudicados-fixture_0_yyMnozF3BS.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-23T09:01:51.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.clarin.com/img/2026/12/22/U5qm-0bI9_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "8a14f6ecae79",
-   "titulo": "Rosario Central celebra sus 137 años con ula tradicional fiesta en la sede fundacional",
-   "resumen": "El pueblo canalla se reunirá este miércoles 23 de diciembre para conmemorar un nuevo aniversario de la institución. El encuentro será desde las 21 en Alberdi 23 bis, el lugar donde nació el club. La c ...",
-   "link": "https://11noticias.com/deportes/rosario-central-celebra-sus-137-anos-con-ula-tradicional-fiesta-en-la-sede-fundacional_54368",
-   "fuente": "11Noticias",
-   "fecha": "2026-12-23T08:56:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/14911ff8305fcec1.webp",
-   "revisada": 2
-  },
-  {
-   "id": "04a92037f452",
-   "titulo": "Central empieza a rearmar el plantel de Almirón y debe resolver el futuro de varios jugadores",
-   "resumen": "Con la continuidad del entrenador confirmada, el Canalla comienza a planificar una temporada que tendrá varias competencias, incluida la Copa Libertadores. Maximiliano Lovera, Tomás O’Connor, Alan Rod ...",
-   "link": "https://11noticias.com/deportes/central-empieza-a-rearmar-el-plantel-de-almiron-y-debe-resolver-el-futuro-de-varios-jugadores_54367",
-   "fuente": "11Noticias",
-   "fecha": "2026-12-23T08:43:00.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/04d547b57eb7e7cc.webp",
    "revisada": 2
   }
  ]
