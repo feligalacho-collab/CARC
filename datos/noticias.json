@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-30T15:29:14.805Z",
+ "actualizado": "2026-12-30T21:33:34.099Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "La Capital",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 7
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "Infobae",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 76
+   "cantidad": 73
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 15
+   "cantidad": 9
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,83 @@
   }
  ],
  "noticias": [
+  {
+   "id": "e4a6e5f7b50b",
+   "titulo": "Matías Pellegrini se despidió de Vélez: ¿se va al Atlas junto a Franco Ibarra?",
+   "resumen": "El extremo pasó por la Villa Olímpica para un último adiós. Su futuro estaría en México, en el equipo de Hernán Crespo, junto al volante de Rosario Central.",
+   "link": "https://www.ole.com.ar/futbol-primera/matias-pellegrini-despidio-velez-va-atlas-junto-franco-ibarra-rosario-central_0_N9yFZFvuKm.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-30T19:28:33.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/12/30/JgyQs-UKT_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "f93a0f98b543",
+   "titulo": "Alerta en Central: en México dan como confirmada la llegada de Franco Ibarra a Atlas",
+   "resumen": "Según publicó un sitio azteca, el volante central canalla tiene todo acordado de palabra y esta misma semana viajaría. En Arroyito no hubo confirmación",
+   "link": "https://www.lacapital.com.ar/ovacion/alerta-central-mexico-dan-como-confirmada-la-llegada-franco-ibarra-atlas-n10300335.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-30T18:18:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/26d65ea491c2354fef51facf000c1f5f/adjuntos/203/imagenes/103/621/0103621797/ibarracml.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "b0799c0e5d67",
+   "titulo": "Racing de Teodelina debutará ante Rosario Central en la Copa Federación 2027",
+   "resumen": "La Academia será la única representante de la Liga Venadense de Fútbol entre los 16 equipos que irán en busca del título provincial.",
+   "link": "https://www.sur24.com.ar/noticias/racing-de-teodelina-debutara-ante-rosario-central-en-la-copa-federacion-2027",
+   "fuente": "Sur 24 Noticias",
+   "fecha": "2026-12-30T17:43:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://n2.cdnartic.ar/_TVpu2_d6gu2mXeQf2n5iIgJih8=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/racing_teo.webp",
+   "revisada": 2
+  },
+  {
+   "id": "8d50929cb858",
+   "titulo": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y mucho protagonismo",
+   "resumen": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
+   "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-mucho-protagonismo-n10300023.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-30T16:37:00.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "a672b7d12cc6",
+   "titulo": "Otra baja en Central: Julián Fernández se despidió y emprenderá su regreso a la MLS",
+   "resumen": "Tras finalizar su préstamo con el Canalla, el extremo de 22 años publicó un mensaje de despedida antes de volver al New York City, club dueño de su pase",
+   "link": "https://www.lacapital.com.ar/ovacion/otra-baja-central-julian-fernandez-se-despidio-y-emprendera-su-regreso-la-mls-n10300287.html",
+   "fuente": "La Capital",
+   "fecha": "2026-12-30T16:18:00.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://media.lacapital.com.ar/p/bc7867e4ac3b883b9d914f5a65c5ef9a/adjuntos/203/imagenes/103/093/0103093707/1200x675/smart/julianlv.JPG",
+   "revisada": 2
+  },
+  {
+   "id": "185ba8455281",
+   "titulo": "Racing de Teodelina debutará ante Rosario Central en la Copa Federación femenina",
+   "resumen": "",
+   "link": "https://novedadesdelsur.com.ar/contenido/97301/racing-de-teodelina-debutara-ante-rosario-central-en-la-copa-federacion-femenina",
+   "fuente": "Novedades del Sur",
+   "fecha": "2026-12-30T15:57:17.000Z",
+   "etiqueta": "femenino",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "68f7338daa69",
+   "titulo": "Julián Fernández se despidió de Rosario Central y debe volver al New York City de la MLS",
+   "resumen": "El extremo zurdo de 22 a&ntilde;os disput&oacute; 33 partidos y anot&oacute; seis goles en el club durante este a&ntilde;o, incluido el tanto que defini&oacute; la Supercopa Internacional. Su salida representa una baja ofensiva para el equipo de Jorge Almir&oacute;n de cara a 2027.",
+   "link": "https://rosario.mitelefe.com/deportes/julian-fernandez-se-despidio-de-rosario-central-y-debe-volver-al-new-york-city-de-la-mls-pid2575982",
+   "fuente": "Telefe Rosario",
+   "fecha": "2026-12-30T14:58:13.000Z",
+   "etiqueta": null,
+   "imagen": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-30-115613-6b351c0586f95.png",
+   "revisada": 2
+  },
   {
    "id": "61edf90fa578",
    "titulo": "Baja de peso para Almirón: Julián Fernández se despidió de Rosario Central con un emotivo posteo y vuelve a la MLS",
@@ -129,6 +206,17 @@
    "revisada": 2
   },
   {
+   "id": "b18ce1d8fb2d",
+   "titulo": "Julián Fernández se despidió de Rosario Central: \"Elijo quedarme con todo lo lindo\"",
+   "resumen": "Rosario Central tendrá una nueva baja para 2027: Julián Fernández confirmó su despedida a través de las redes sociales y volverá a New York City, club de la Major League Soccer (MLS) que tiene los ...",
+   "link": "https://www.ole.com.ar/rosario-central/jugador-pierde-central-2027-julian-fernandez-mls-new-york_0_ex08B1RrQC.html",
+   "fuente": "Olé",
+   "fecha": "2026-12-30T11:33:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.ole.com.ar/images/2026/02/11/tYduPfePI_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "83d4207d91ea",
    "titulo": "Bombazo: Giovani Lo Celso, en conversaciones para retornar a Rosario Central",
    "resumen": "Tras compartir un almuerzo en la Ciudad Deportiva de Granadero Baigorria, la dirigencia de Rosario Central se ilusiona con repatriar al “Monito” y juntarlo con el “Fideo”. Su contrato con el Real Betis vence en 2028, pero una salida anticipada en buenos términos es bien vista por ambas partes. Del l",
@@ -137,6 +225,17 @@
    "fecha": "2026-12-30T11:07:09.000Z",
    "etiqueta": null,
    "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b34e17862ae7c232ff53783/facebook?v=1b92f505927686c6561163cc67240f25&s=7ce7bdad61b967f89fc748348d5a3d61",
+   "revisada": 2
+  },
+  {
+   "id": "01e702fda684",
+   "titulo": "Cuánto recibiría Colo Colo si Rosario Central vende a Pizarro por lo que pide",
+   "resumen": "Rosario Central fijó un piso de 4,5 millones de dólares por Vicente Pizarro. Transfermarkt lo valora en 7 millones de euros y Macul conserva una parte: las cuentas.",
+   "link": "https://www.msn.com/es-cl/deportes/futbol/cu%C3%A1nto-recibir%C3%ADa-colo-colo-si-rosario-central-vende-a-pizarro-por-lo-que-pide/ar-AA2kDmaF",
+   "fuente": "AlAireLibre.cl on MSN",
+   "fecha": "2026-12-30T10:58:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.oxY0jYPNhrol_kzvoox1Rw&pid=News&w=800&h=800&c=7",
    "revisada": 2
   },
   {
@@ -173,6 +272,17 @@
    "revisada": 2
   },
   {
+   "id": "1b486d573149",
+   "titulo": "Bombazo Canalla: Giovani Lo Celso, en conversaciones para regresar a Central",
+   "resumen": "La dirigencia de Rosario Central se ilusiona con repatriar al “Monito” y juntarlo con Di María. Su contrato con el Real Betis vence en 2028, pero una salida anticipada en buenos términos es bien vista ...",
+   "link": "https://www.rionegro.com.ar/deportes/bombazo-canalla-giovani-lo-celso-en-conversaciones-para-regresar-a-central-4854303/",
+   "fuente": "Diario Río Negro",
+   "fecha": "2026-12-30T06:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Gio-Lo-Celso.jpg?w=1200&h=630&crop=1&resize=1200,630",
+   "revisada": 2
+  },
+  {
    "id": "f977237560a5",
    "titulo": "Rosario Central pierde a Julián Fernández: se despidió del club y regresará a la MLS",
    "resumen": "La salida se suma a las definiciones que Rosario Central debe resolver para conformar el plantel de la próxima temporada. Por ahora, el club no anunció refuerzos y las principales novedades pasaron ...",
@@ -203,6 +313,17 @@
    "fecha": "2026-12-30T05:39:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://www.rosario3.com/__export/1794087136412/sites/rosario3/img/2026/11/07/gol_fernandez_central.jpg_506286608.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4ea97673b4ee",
+   "titulo": "Riquelme le quiere robar a Rosario Central una figura de selección",
+   "resumen": "El Real Betis pide alrededor de 10 millones de dólares por el pase del volante, cuyo contrato vence en junio de 2028, una cifra que complica a Central.",
+   "link": "https://elintransigente.com/2026/12/30/riquelme-le-quiere-robar-rosario-central-figura-seleccion/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-30T04:45:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/10/Riquelme205.webp?fit=1600%2C800&quality=95&ssl=1",
    "revisada": 2
   },
   {
@@ -753,6 +874,17 @@
    "fecha": "2026-12-27T09:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/09ffe7ddf740cf650af30dcb031f46dd/adjuntos/203/imagenes/103/615/0103615203/werner4cml.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "1467d8cdf3ca",
+   "titulo": "Godoy Cruz vs. Rosario Central (10 de Oct., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.pe/futbol/partido/_/juegoId/401951023/rosario-central-godoy-cruz-antonio-tomba",
+   "fuente": "espn.com.pe",
+   "fecha": "2026-12-27T07:26:36.000Z",
+   "etiqueta": null,
+   "imagen": null,
    "revisada": 2
   },
   {
@@ -1460,6 +1592,17 @@
    "revisada": 2
   },
   {
+   "id": "8f426cdc31e4",
+   "titulo": "Ángel Correa sorprendió al visitar una tienda de Rosario Central en Funes durante sus vacaciones: el mensaje especial que recibió",
+   "resumen": "El delantero de River aprovechó su tiempo de descanso para regresar a Santa Fe y pasó por un comercio que vende indumentaria de la Academia. La foto con un e…",
+   "link": "https://www.examedia.com.ar/portada/post/88488376",
+   "fuente": "www.examedia.com.ar",
+   "fecha": "2026-12-24T03:54:12.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.fenix951.com.ar/imagenes/364903_1798070706.jpg",
+   "revisada": 2
+  },
+  {
    "id": "1e2cb9eba5a5",
    "titulo": "\"Hice todo bien\", se defendió Paulo Ferrari tras pasar de Rosario Central a River",
    "resumen": "El exdefensor dejó su cargo de coordinador de inferiores de Rosario Central para sumarse al cuerpo técnico de River, lo que desató la furia en Arroyito ...",
@@ -1471,6 +1614,17 @@
    "revisada": 2
   },
   {
+   "id": "a0b58a377ec6",
+   "titulo": "Paulo Ferrari atacó la polémica tras su salida de Rosario Central para sumarse al cuerpo técnico de Ponzio ...",
+   "resumen": "En medio de la polémica en Rosario por la repentina salida de Paulo Ferrari, el exjugador apuntó contra sus detractores y reiteró su felicidad de sumarse al cuerpo técnico de River.",
+   "link": "https://bolavip.com/ar/futbolargentino/paulo-ferrari-ataco-la-polemica-tras-su-salida-de-rosario-central-para-sumarse-al-cuerpo-tecnico-de-ponzio-en-river-se-dijeron-pavadas",
+   "fuente": "Bolavip Argentina",
+   "fecha": "2026-12-24T03:07:41.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/23232339/ferrari-1200x740.webp",
+   "revisada": 2
+  },
+  {
    "id": "d1d37b135e96",
    "titulo": "Qué pasó un 24 de diciembre: de la fundación de Rosario Central al cumpleaños de Ricky Martin y la muerte de Tita Merello",
    "resumen": "En plena víspera de Navidad, la historia reúne hitos inolvidables del fútbol argentino, la cultura nacional y la música internacional",
@@ -1479,6 +1633,17 @@
    "fecha": "2026-12-24T03:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://la100.cienradios.com/resizer/v2/U3ZGLDQU2NCIHHNPVF77IZUK4Q.png?smart=true&auth=000c450e184f16c0bcbd9d202f1a11503f4b41f8572e9e1a9677d920ea04c6f9&width=1200&height=630",
+   "revisada": 2
+  },
+  {
+   "id": "b9436b5a5e93",
+   "titulo": "Douglas Haig volverá a enfrentarse a Rosario Central",
+   "resumen": "Se sortearon los 32avos de final de la Copa Argentina 2027 y Douglas Haig se medirá frente a Rosario Central. El conjunto pergaminense tendrá la oportunidad de tomar revancha.",
+   "link": "https://www.soloascenso.com.ar/notas/independiente-de-chivilcoy/douglas-haig-volvera-a-enfrentarse-a-rosario-central/235438",
+   "fuente": "Solo Ascenso",
+   "fecha": "2026-12-24T02:36:17.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.soloascenso.com.ar/Noticias/ndouglashaigpergamino.jpg",
    "revisada": 2
   },
   {
@@ -1545,303 +1710,6 @@
    "fecha": "2026-12-23T21:58:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "2542c49499c0",
-   "titulo": "Belgrano vs. Rosario Central (31 Oct., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.pa/futbol/partido/_/juegoId/401950992/rosario-central-belgrano-cordoba",
-   "fuente": "ESPN Panamá",
-   "fecha": "2026-12-23T21:26:42.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "d61a7e5c8ce0",
-   "titulo": "Lanús vs. Rosario Central (1 Ago., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.pa/futbol/partido/_/juegoId/401951125/rosario-central-lanus",
-   "fuente": "ESPN Panamá",
-   "fecha": "2026-12-23T20:15:22.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "8f426cdc31e4",
-   "titulo": "Ángel Correa sorprendió al visitar una tienda de Rosario Central en Funes durante sus vacaciones y recibió un mensaje especial: \"Te esperamos\"",
-   "resumen": "El delantero de River aprovechó su tiempo de descanso para regresar a Santa Fe y pasó por un comercio que vende indumentaria de la Academia. La foto con un empleado del local se viralizó en las redes sociales.",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/23/angel-correa-sorprendio-al-visitar-una-tienda-de-rosario-central-en-funes-durante-sus-vacaciones-el-mensaje-especial-que-recibio/",
-   "fuente": "TN",
-   "fecha": "2026-12-23T20:15:04.000Z",
-   "etiqueta": null,
-   "imagen": "https://tn.com.ar/resizer/v2/angel-correa-visitio-un-local-de-rosario-central-en-funes-video-ig-pasioncanaya1889-LU26267N35GMZGZ2D2TQFIXZWE.jpg?auth=24cfc0f4fcd67a38684d246e582b95f6407f1f839996db4819180b78ebe94b20&width=1023",
-   "revisada": 2
-  },
-  {
-   "id": "ead426d9cb5f",
-   "titulo": "Central empieza a definir el plantel para 2027: qué pasa con Julián, Mallo y Ruben",
-   "resumen": "En la recta final de 2026, la dirigencia canalla deberá resolver varias cuestiones vinculadas al armado del plantel.  ",
-   "link": "https://www.cadena3.com/noticia/deportes-rosario/central-empieza-a-definir-el-plantel-para-2027-que-pasa-con-julian-mallo-y-ruben_624395",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-23T19:36:13.000Z",
-   "etiqueta": null,
-   "imagen": "https://images-tools.cadena3.com/tools/r/370be4cf-bb74-43b6-97e8-2c71e5c87527.jpg?width=1200&height=800",
-   "revisada": 2
-  },
-  {
-   "id": "4931f85151a9",
-   "titulo": "Douglas volverá a medirse con Rosario Central en su regreso a la Copa Argentina",
-   "resumen": "El sorteo definió que el “Rojinegro” chocará con el “Canalla” en 32avos. de final de la edición 2027. Será su novena presencia en el cuadro principal y reeditará el duelo de 2024.",
-   "link": "https://laopinionline.ar/articulo/douglas-volvera-a-medirse-con-rosario-central-en-su-regreso-a-la-copa-argentina",
-   "fuente": "La Opinión | Pergamino",
-   "fecha": "2026-12-23T19:27:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://laopinionline.ar/api/og/douglas-volvera-a-medirse-con-rosario-central-en-su-regreso-a-la-copa-argentina.jpg?v=1798054061502",
-   "revisada": 2
-  },
-  {
-   "id": "a0b58a377ec6",
-   "titulo": "Paulo Ferrari atacó la polémica tras su salida de Rosario Central para sumarse al cuerpo técnico de Ponzio en River: “Se dijeron pavadas”",
-   "resumen": "En medio de la polémica en Rosario por la repentina salida de Paulo Ferrari, el exjugador apuntó contra sus detractores y reiteró su felicidad de sumarse al cuerpo técnico de River. Poco después de qu ...",
-   "link": "https://www.msn.com/es-ar/deportes/futbol/paulo-ferrari-atac%C3%B3-la-pol%C3%A9mica-tras-su-salida-de-rosario-central-para-sumarse-al-cuerpo-t%C3%A9cnico-de-ponzio-en-river-se-dijeron-pavadas/ar-AA2keWmf",
-   "fuente": "Bolavip on MSN",
-   "fecha": "2026-12-23T19:08:45.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.xbF-_6DK60Zmalrvr_BMFQ&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "b6aa2a369a3a",
-   "titulo": "Central y la cuenta regresiva hacia la medianoche: se viene el festejo de un nuevo cumpleaños",
-   "resumen": "La sede fundacional será una vez más el epicentro de la celebración canalla por parte de los hinchas que desde hace muchos años se autoconvocan",
-   "link": "https://www.lacapital.com.ar/ovacion/central-y-la-cuenta-regresiva-la-medianoche-se-viene-el-festejo-un-nuevo-cumpleanos-n10299233.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-23T18:32:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/c90d489fa636ea7c72d408487bbf29d9/adjuntos/203/imagenes/103/609/0103609980/cumple2.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "c8f1abffe603",
-   "titulo": "Rosario Central vs. Gimnasia LP (17 Oct., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ec/futbol/partido/_/juegoId/401951009/gimnasia-la-plata-rosario-central",
-   "fuente": "ESPN Ecuador",
-   "fecha": "2026-12-23T18:10:21.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "11e19a955c36",
-   "titulo": "C. Córdoba (SE) vs. Rosario Central (18 de Jul., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951148/rosario-central-central-cordoba-santiago-del-estero",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "75d8dc7be2a8",
-   "titulo": "Rosario Central vs. Barracas (4 de Jul., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951179/barracas-central-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "1631c35d5c35",
-   "titulo": "Lanús vs. Rosario Central (1 de Ago., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951125/rosario-central-lanus",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "0f8309ca9961",
-   "titulo": "Rosario Central vs. Argentinos (5 de Sep., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951067/argentinos-juniors-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "1467d8cdf3ca",
-   "titulo": "Godoy Cruz vs. Rosario Central (10 de Oct., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951023/rosario-central-godoy-cruz-antonio-tomba",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "e3588476bc4f",
-   "titulo": "Belgrano vs. Rosario Central (31 de Oct., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950992/rosario-central-belgrano-cordoba",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "f96f6281c418",
-   "titulo": "Rosario Central vs. Gimnasia LP (17 de Oct., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951009/gimnasia-la-plata-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:50.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "7e64fb828c4c",
-   "titulo": "Def. y Jus. vs. Rosario Central (11 de Jul., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951169/rosario-central-defensa-y-justicia",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:49.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "1cd8726a1831",
-   "titulo": "Racing vs. Rosario Central (29 de Ago., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951085/rosario-central-racing-club",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:49.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "64be8303613b",
-   "titulo": "Tigre vs. Rosario Central (12 de Sep., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951054/rosario-central-tigre",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:49.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "2f5de51528d1",
-   "titulo": "Rosario Central vs. San Lorenzo (7 de Nov., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401950980/san-lorenzo-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:41:49.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "dd53e3f6da39",
-   "titulo": "Central crió un distinto: cómo ven a Ignacio Ovando a la distancia y de cara al mercado de pases",
-   "resumen": "Un periodista turco especializado en transferencias ponderó las virtudes del central canalla e hizo referencia a la chance de que clubes europeos vengan por él",
-   "link": "https://www.lacapital.com.ar/ovacion/central-crio-un-distinto-como-ven-ignacio-ovando-la-distancia-y-cara-al-mercado-pases-n10299212.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-23T17:18:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b83216e68593",
-   "titulo": "Rosario Central vs. Newell's (25 de Jul., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951132/newells-old-boys-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T17:13:43.000Z",
-   "etiqueta": "clasico",
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "8a14f6ecae79",
-   "titulo": "Rosario Central celebra sus 137 años con ula tradicional fiesta en la sede fundacional",
-   "resumen": "11Noticias medio de comunicación del cordón Industrial. 16 Años informando",
-   "link": "https://11noticias.com/deportes/rosario-central-celebra-sus-137-anos-con-ula-tradicional-fiesta-en-la-sede-fundacional_54368",
-   "fuente": "11 Noticias",
-   "fecha": "2026-12-23T16:59:56.000Z",
-   "etiqueta": null,
-   "imagen": "https://11noticias.com/logos/logo.webp",
-   "revisada": 2
-  },
-  {
-   "id": "a442941a7912",
-   "titulo": "Rosario Central vs. Boca (22 de Ago., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/futbol/partido/_/juegoId/401951096/boca-juniors-rosario-central",
-   "fuente": "ESPN Argentina",
-   "fecha": "2026-12-23T16:54:47.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "e5ad59d2edef",
-   "titulo": "Cuando Boca le ganó a Rosario Central una final en la cancha de River",
-   "resumen": "El 23 de diciembre de 1970, el equipo dirigido por José María Silvero se consagró campeón del Nacional tras ganar 2-1 en tiempo suplementario.",
-   "link": "https://www.cadena3.com/noticia/deportes/cuando-boca-le-gano-a-rosario-central-una-final-en-la-cancha-de-river_624315",
-   "fuente": "Cadena 3 Argentina",
-   "fecha": "2026-12-23T16:54:30.000Z",
-   "etiqueta": null,
-   "imagen": "https://images-tools.cadena3.com/tools/r/631459f3-ca9f-41da-bed9-2af6f8cdfec3.jpg?width=1200&height=718",
-   "revisada": 2
-  },
-  {
-   "id": "155747a84057",
-   "titulo": "Paulo Ferrari habló tras su salida de Central y explicó por qué se fue a River: \"Me dolió que se dijeran pavadas\"",
-   "resumen": "El exdefensor canalla habló en exclusiva en Radio 2 y se refirió a las repercusiones que generó su salida de Rosario Central para sumarse al cuerpo técnico de Leonardo Ponzio en River. 'Entiendo al hi ...",
-   "link": "https://www.rosario3.com/deportes/paulo-ferrari-hablo-tras-su-salida-de-central-y-explico-por-que-se-fue-a-river-me-dolio-que-se-dijeran-pavadas-20261223-0072.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-23T16:53:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1798073223968/sites/rosario3/img/2026/12/23/ferrari.jpg_928314581.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "f07ef6b4e2ed",
-   "titulo": "Increíble coincidencia en el fixture del Apertura: el clásico Newell's - Central el día del cumple de Di María",
-   "resumen": "El primer derbi rosarino del 2027 quedó pautado para el 14 de febrero, cuando Angelito cumplirá 39 años. Está invicto desde su regreso y le hizo dos goles en 3 PJ.",
-   "link": "https://www.ole.com.ar/rosario-central/increible-coincidencia-fixture-calendario-sorteo-apertura-clasico-newells-rosario-central-dia-cumpleanos-dimaria_0_RTFGDcfn3S.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-23T16:44:45.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://www.ole.com.ar/images/2026/12/23/AB-oLp5-y_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "b9436b5a5e93",
-   "titulo": "Douglas Haig volverá a enfrentarse a Rosario Central",
-   "resumen": "Se sortearon los 32avos de final de la Copa Argentina 2027 y Douglas Haig se medirá frente a Rosario Central. El conjunto pergaminense tendrá la oportunidad de tomar revancha.",
-   "link": "https://www.soloascenso.com.ar/notas/douglas-haig/douglas-haig-volvera-a-enfrentarse-a-rosario-central/235438",
-   "fuente": "soloascenso",
-   "fecha": "2026-12-23T15:37:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.soloascenso.com.ar/Noticias/ndouglashaigpergamino.jpg",
    "revisada": 2
   }
  ]
