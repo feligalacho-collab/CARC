@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-30T00:58:02.797Z",
+ "actualizado": "2026-12-30T07:32:54.442Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -42,7 +42,7 @@
    "fuente": "Clarín",
    "url": "https://www.clarin.com/rss/deportes/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "Infobae",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -96,13 +96,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 8
+   "cantidad": 9
   },
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
@@ -118,6 +118,17 @@
    "revisada": 2
   },
   {
+   "id": "43bf773eb1a0",
+   "titulo": "Una cabeza de chancho, cartas con amenazas y un regreso frustrado: 10 años de prisión para el exbarra de Newell's que postergó la vuelta de Di María a Central",
+   "resumen": "Alejandro \"Rengo\" Ficcadenti (33) fue condenado tras un acuerdo judicial, por las amenazas con disparos y notas intimidatorias de marzo y julio de 2024. Buscaba un golpe de efecto para que el líder de Los Monos lo colocara como líder en la tribuna de Newell's en Rosario.",
+   "link": "https://www.clarin.com/policiales/cabeza-chancho-cartas-amenazas-regreso-frustrado-10-anos-prision-exbarra-newells-postergo-vuelta-di-maria-central_0_IQ8tnci3pU.html",
+   "fuente": "Clarín",
+   "fecha": "2026-12-29T22:53:44.000Z",
+   "etiqueta": "clasico",
+   "imagen": "https://www.clarin.com/img/2024/07/22/12JnQ3Jvz_2000x1500__1.jpg",
+   "revisada": 2
+  },
+  {
    "id": "4477067d07a6",
    "titulo": "Entre los campeones del año en el fútbol argentino: Central se anotó un poroto",
    "resumen": "El Canalla festejó en la Supercopa Internacional. Los otros equipos que dieron una vuelta olímpica fueron Belgrano, Boca, River, Estudiantes y Lanús",
@@ -126,6 +137,17 @@
    "fecha": "2026-12-29T22:24:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/407220900caa718b48878453f49aa007/adjuntos/203/imagenes/103/620/0103620098/centralcalv.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "9b5560903525",
+   "titulo": "Douglas Haig enfrentará a Rosario Central en los 32avos de final de la Copa Argentina 2027",
+   "resumen": "El sorteo realizado este martes determinó que el Fogonero tendrá un exigente debut frente al Canalla. Será el tercer cruce entre ambos en los últimos años y una oportunidad de revancha para el conjunto pergaminense, que todavía no perdió ante los rosarinos en los 90 minutos de juego.",
+   "link": "https://www.primeraplana.com.ar/94839-deportes-douglas-haig-enfrentara-a-rosario-central-en-los-32avos-de-final-de-la-copa-argentina-2027",
+   "fuente": "primeraplana.com.ar",
+   "fecha": "2026-12-29T20:58:51.000Z",
+   "etiqueta": "copa-argentina",
+   "imagen": "https://www.primeraplana.com.ar/catalogo/noticias/94839/936088606_1485898993744187_7921869954559561959_n.jpeg",
    "revisada": 2
   },
   {
@@ -1625,6 +1647,17 @@
    "revisada": 2
   },
   {
+   "id": "d839d7006da9",
+   "titulo": "Rosario Central recupera al héroe del título de 2023 y Jorge Almirón deberá definir su futuro",
+   "resumen": "Maximiliano Lovera regresará del fútbol colombiano y Jorge Almirón tendrá que decidir qué lugar ocupará en el plantel de Rosario Central durante la temporada 2027.",
+   "link": "https://elintransigente.com/2026/12/23/rosario-central-recupera-heroe-titulo-2023-jorge-almiron-debera-definir-futuro/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-23T14:42:11.000Z",
+   "etiqueta": null,
+   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Almiron-4.webp",
+   "revisada": 2
+  },
+  {
    "id": "db84e9e6889d",
    "titulo": "Paulo Ferrari y su salida de Rosario Central rumbo a River: \"Yo hice todo bien\"",
    "resumen": "El excoordinador de Inferiores del Canalla se defendió del malestar que generó su decisión en el público: \"Hubo desinformación que me dolió, se dijeron pavadas\".",
@@ -1776,28 +1809,6 @@
    "fecha": "2026-12-23T08:43:00.000Z",
    "etiqueta": "libertadores",
    "imagen": "https://11noticias.com/cdn/imagen_nota/thumb/04d547b57eb7e7cc.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d839d7006da9",
-   "titulo": "Rosario Central recupera al héroe del título de 2023 y Jorge Almirón deberá definir su futuro",
-   "resumen": "Maximiliano Lovera regresará del fútbol colombiano y Jorge Almirón tendrá que decidir qué lugar ocupará en el plantel de Rosario Central durante la temporada 2027.",
-   "link": "https://elintransigente.com/2026/12/23/rosario-central-recupera-heroe-titulo-2023-jorge-almiron-debera-definir-futuro/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-23T03:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://elintransigente.com/wp-content/uploads/2026/12/Almiron-4.webp",
-   "revisada": 2
-  },
-  {
-   "id": "9b5560903525",
-   "titulo": "Douglas Haig enfrentará a Rosario Central en los 32avos de final de la Copa Argentina 2027",
-   "resumen": "El sorteo realizado este martes determinó que el Fogonero tendrá un exigente debut frente al Canalla. Será el tercer cruce entre ambos en los últimos años y una oportunidad de revancha para el conjunt ...",
-   "link": "https://www.primeraplana.com.ar/94839-deportes-douglas-haig-enfrentara-a-rosario-central-en-los-32avos-de-final-de-la-copa-argentina-2027",
-   "fuente": "primeraplana",
-   "fecha": "2026-12-23T02:51:00.000Z",
-   "etiqueta": "copa-argentina",
-   "imagen": "https://www.primeraplana.com.ar/catalogo/noticias/94839/936088606_1485898993744187_7921869954559561959_n.jpeg",
    "revisada": 2
   }
  ]
