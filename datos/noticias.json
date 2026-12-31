@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-30T21:33:34.099Z",
+ "actualizado": "2026-12-31T01:52:40.888Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 1
   },
   {
    "fuente": "ESPN",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
@@ -78,13 +78,13 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 73
+   "cantidad": 71
   },
   {
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Aole.com.ar%20OR%20site%3Aespn.com.ar%20OR%20site%3Atycsports.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 8
   },
   {
    "fuente": "Google Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 5
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "aab1b9e3edbd",
+   "titulo": "Riquelme llamó a una joya de 19 años de Rosario Central para reforzar Boca",
+   "resumen": "El defensor de 19 años tiene contrato con Rosario Central hasta diciembre de 2029 y disputó 49 partidos oficiales durante 2026, con cinco goles.",
+   "link": "https://elintransigente.com/2026/12/30/riquelme-llamo-joya-19-anos-rosario-central-reforzar-boca/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-30T22:11:21.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Riquelme20-20Arruabarrena-1.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
+   "id": "812e6ee7aa80",
+   "titulo": "Panorama auriazul: los desafíos de Central para 2027",
+   "resumen": "De la mano de Jorge Almirón y de un plantel con jerarquía ya mostrada, el Canalla buscará ser protagonista como lo fue en 2026. La Copa Libertadores, el gran anhelo del “mundo Central” La entrada Panorama auriazul: los desafíos de Central para 2027 se publicó primero en El Ciudadano .",
+   "link": "https://elciudadanoweb.com/panorama-auriazul-los-desafios-de-central-para-2027/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-30T21:12:40.000Z",
+   "etiqueta": "libertadores",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc1-2.webp",
+   "revisada": 2
+  },
   {
    "id": "e4a6e5f7b50b",
    "titulo": "Matías Pellegrini se despidió de Vélez: ¿se va al Atlas junto a Franco Ibarra?",
@@ -1471,6 +1493,17 @@
    "revisada": 2
   },
   {
+   "id": "6b500d773188",
+   "titulo": "Rosario Central avisó a Di Carlo que pretende dos borrados de Ponzio",
+   "resumen": "El club rosarino todavía no presentó ofertas formales por los dos futbolistas, y River evaluará una transferencia definitiva o una cesión con cargo según las condiciones económicas.",
+   "link": "https://elintransigente.com/2026/12/24/rosario-central-aviso-di-carlo-pretende-dos-borrados-ponzio/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T10:54:27.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/river-camiseta-3-5.webp?fit=1600%2C900&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "f68a1177f449",
    "titulo": "Rosario Central vs. Banfield (21 de Feb., 2027) Resultados en Vivo",
    "resumen": "",
@@ -1666,50 +1699,6 @@
    "fecha": "2026-12-24T02:09:00.000Z",
    "etiqueta": null,
    "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ignacio20Ovando.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "db84e9e6889d",
-   "titulo": "Paulo Ferrari y su salida de Rosario Central rumbo a River: \"Yo hice todo bien\"",
-   "resumen": "El excoordinador de Inferiores del Canalla se defendi&oacute; del malestar que gener&oacute; su decisi&oacute;n en el p&uacute;blico: \"Hubo desinformaci&oacute;n que me doli&oacute;, se dijeron pavadas\".",
-   "link": "https://www.tycsports.com/liga-profesional-de-futbol/paulo-ferrari-y-su-salida-rosario-central-rumbo-river-yo-hice-todo-bien-id776279.html",
-   "fuente": "TyC Sports",
-   "fecha": "2026-12-24T01:34:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.tycsports.com/files/2026/12/23/1013225/paulo-ferrari_862x485.webp?v=1",
-   "revisada": 2
-  },
-  {
-   "id": "0691565a01de",
-   "titulo": "La fortuna que Rosario Central le pidió a Boca por Ignacio Ovando",
-   "resumen": "La dirigencia xeneize volvió a consultar por el defensor de 19 años, pero el club rosarino no quiere negociarlo con otro equipo argentino y lo cotizó cerca de 10 millones de dólares.",
-   "link": "https://elintransigente.com/2026/12/23/fortuna-rosario-central-le-pidio-boca-ignacio-ovando/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-24T01:20:09.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/image-513.webp?fit=1200%2C740&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "6b500d773188",
-   "titulo": "Rosario Central avisó a Di Carlo que pretende dos borrados de Ponzio",
-   "resumen": "El club rosarino todavía no presentó ofertas formales por los dos futbolistas, y River evaluará una transferencia definitiva o una cesión con cargo según las condiciones económicas.",
-   "link": "https://elintransigente.com/2026/12/24/rosario-central-aviso-di-carlo-pretende-dos-borrados-ponzio/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-23T23:55:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/river-camiseta-3-5.webp?fit=1600%2C900&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "c742e658f236",
-   "titulo": "El detalle que descubrió Di María en el fixture 2027 sobre el clásico entre Newell's y Rosario Central",
-   "resumen": "Ángel Di María notó que el primer clásico rosarino de 2027 está previsto para el 14 de febrero, su cumpleaños, y le escribió al presidente de Central.",
-   "link": "https://www.minutouno.com/deportes/el-detalle-que-descubrio-di-maria-el-fixture-2027-el-clasico-newells-y-rosario-central-n6359259",
-   "fuente": "MinutoUno",
-   "fecha": "2026-12-23T21:58:00.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
    "revisada": 2
   }
  ]
