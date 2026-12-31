@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2026-12-31T01:52:40.888Z",
+ "actualizado": "2026-12-31T08:40:19.801Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -24,13 +24,13 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 7
+   "cantidad": 2
   },
   {
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 2
   },
   {
    "fuente": "ESPN",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 5
+   "cantidad": 7
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2286b77f2b83",
+   "titulo": "El mercado del básquet rosarino sigue picante: Ettorre a Central y Abeiro a Sportivo América",
+   "resumen": "Fue otro día movido en el mercado de pases de los clubes de la Rosarina de básquet, en varios casos con la mirada puesta en el doble objetivo de la Superliga local y la Liga Federal, pero en otros apuntando de lleno a los torneos de casa y no sólo de la elite La entrada El mercado del básquet…",
+   "link": "https://elciudadanoweb.com/el-mercado-del-basquet-rosarino-sigue-picante-ettorre-a-central-y-abeiro-a-sportivo-america/",
+   "fuente": "El Ciudadano",
+   "fecha": "2026-12-31T03:32:59.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/6196eb87-948a-4425-b798-7f8b25e3e207.webp",
+   "revisada": 2
+  },
   {
    "id": "aab1b9e3edbd",
    "titulo": "Riquelme llamó a una joya de 19 años de Rosario Central para reforzar Boca",
@@ -126,6 +137,28 @@
    "fecha": "2026-12-30T21:12:40.000Z",
    "etiqueta": "libertadores",
    "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc1-2.webp",
+   "revisada": 2
+  },
+  {
+   "id": "2cc04e932f90",
+   "titulo": "Ignacio Malcorra se rinde ante su exclub: \"Rosario Central tiene la mejor hinchada del fútbol argentino\"",
+   "resumen": "Ignacio Malcorra elogió a Rosario Central y aseguró que el conjunto auriazul cuenta con la mejor hinchada de todo el fútbol argentino. En una entrevista concedida a Radio Rivadavia y replicada por el ...",
+   "link": "https://tribuna.com/es/news/2026-12-31-ignacio-malcorra-se-rinde-ante-su-exclub-rosario-central-tiene-la-mejor-hinchada-del-futb/",
+   "fuente": "Tribuna",
+   "fecha": "2026-12-30T20:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.bing.com/th?id=ONUT.4d9QXMuT2N9Onv-ItJ0dvw&pid=News&w=800&h=800&c=7",
+   "revisada": 2
+  },
+  {
+   "id": "ac0f7f452072",
+   "titulo": "Julián Fernández se despidió de Arroyito y en Central aún esperan por la llegada de refuerzos",
+   "resumen": "El extremo de 22 años terminó el vínculo con el Canalla tras finalizar el préstamo y volverá al New York City de la MLS.",
+   "link": "https://www.rosarionuestro.com/julian-fernandez-se-despidio-de-arroyito-y-en-central-aun-esperan-por-la-llegada-de-refuerzos",
+   "fuente": "Rosario Nuestro",
+   "fecha": "2026-12-30T20:36:37.000Z",
+   "etiqueta": "mercado",
+   "imagen": "https://cdnartic.ar/KGHTIilBCGXE3-Hb8uhoF0cWEug=/1200x630/smart/filters:format(jpeg):quality(70)/https://rosarionuestro.cdnartic.ar/media/2026/02/central_julian_fernandez.jpeg",
    "revisada": 2
   },
   {
@@ -569,12 +602,34 @@
    "revisada": 2
   },
   {
+   "id": "5f54a3d7f188",
+   "titulo": "Watch River Plate vs CA Rosario Central",
+   "resumen": "Watch the River Plate vs CA Rosario Central game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks. Stream...",
+   "link": "https://www.fubo.tv/welcome/matches/EP015987116213",
+   "fuente": "Fubo",
+   "fecha": "2026-12-29T02:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://imgs.fubo.tv/s/page-manager/page-manager/common/slate?&auto=format&mask=ellipse2.png&mask-bg=636F56&bg=787878&mark-w=1.0&mark-h=1.0&mark-pad=0&mark64=aHR0cHM6Ly9pbWdzLmZ1Ym8udHYvcy9wYWdlLW1hbmFnZXIvcGFnZS1tYW5hZ2VyL2NvbW1vbi9zbGF0ZT93PTE5MjAmaD0xMDgwJmF1dG89Zm9ybWF0JmJsZW5kLW1vZGU9bm9ybWFsJmJsZW5kLXg9OTYwJmJsZW5kNjQ9YUhSMGNITTZMeTlwYldkekxtWjFZbTh1ZEhZdmN5OXJaM0poY0dndmRHVmhiVjlzYjJkdmN5OVNiM05oY21sdlgwTmxiblJ5WVd3dWNHNW5QM2M5T1RZd0ptZzlNVEE0TUNad1lXUTlNVEU1Sm5CaFpDMTBiM0E5TWpnMkpuQmhaQzFpYjNSMGIyMDlNamcySm5SeWFXMDlZV3h3YUdFbVptbDBQV1pwYkd3bVptbHNiRU52Ykc5eVBUQXdNREF3TURBdyZtYXJrLXg9MCZtYXJrLXBhZD0wJm1hcms2ND1hSFIwY0hNNkx5OXBiV2R6TG1aMVltOHVkSFl2Y3k5bmNtRmpaVzV2ZEdVdllYTnpaWFJ6TDNRMk5qZ3pYMnhmYURFMVgyRmlMbkJ1Wno5M1BUazJNQ1pvUFRFd09EQW1jR0ZrUFRFeE9TWndZV1F0ZEc5d1BUSTROaVp3WVdRdFltOTBkRzl0UFRJNE5pWjBjbWx0UFdGc2NHaGhKbVpwZEQxbWFXeHNKbVpwYkd4RGIyeHZjajB3TURBd01EQXdNQQ&kg=1?mark64=aHR0cHM6Ly9hc3NldHMtaW1neC5mdWJvLnR2L3dlbGNvbWUvdXMvZnVib2xvZ28ucG5n&w=1200&h=630&mark-align=bottom,right&mark-pad=40&mark-h=auto&mark-w=240",
+   "revisada": 2
+  },
+  {
    "id": "b0ce18351684",
    "titulo": "Instituto AC Cordoba vs. Rosario Central - Standings - February 28, 2027",
    "resumen": "View the live standings for the Instituto AC Cordoba vs. Rosario Central game played on February 28, 2027.  Standings will update live as this game and other concurrent games are taking place.",
    "link": "https://www.foxsports.com/soccer/argentina-primera-instituto-ac-cordoba-vs-rosario-central-feb-28-2027-game-boxscore-1168123?tab=standings",
    "fuente": "FOX Sports",
    "fecha": "2026-12-29T00:33:22.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
+   "revisada": 2
+  },
+  {
+   "id": "50812682baef",
+   "titulo": "Talleres vs. Rosario Central - Standings - May 02, 2027",
+   "resumen": "View the live standings for the Talleres vs. Rosario Central game played on May 02, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-talleres-vs-rosario-central-may-02-2027-game-boxscore-1168247?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-29T00:22:45.000Z",
    "etiqueta": null,
    "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
    "revisada": 2
@@ -610,6 +665,17 @@
    "fecha": "2026-12-28T22:47:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/9e0aeefd5f3675bdd062e1ed3d9e7bf9/adjuntos/203/imagenes/103/618/0103618145/1200x675/smart/image-2026-12-28t194325615.png",
+   "revisada": 2
+  },
+  {
+   "id": "843a41aee354",
+   "titulo": "Rosario Central vs. Sarmiento - Standings - January 31, 2027",
+   "resumen": "View the live standings for the Rosario Central vs. Sarmiento game played on January 31, 2027.  Standings will update live as this game and other concurrent games are taking place.",
+   "link": "https://www.foxsports.com/soccer/argentina-primera-rosario-central-vs-sarmiento-jan-31-2027-game-boxscore-1168063?tab=standings",
+   "fuente": "FOX Sports",
+   "fecha": "2026-12-28T20:52:54.000Z",
+   "etiqueta": null,
+   "imagen": "https://b.fssta.com/uploads/application/soccer/competition-logos/ArgentinaPrimeraDivision.vresize.200.200.medium.0.png",
    "revisada": 2
   },
   {
@@ -731,6 +797,17 @@
    "fecha": "2026-12-28T09:00:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "4a3304866adf",
+   "titulo": "Rosario Central campeón: Martina Clerc fue protagonista del regreso de las Guerreras a Primera",
+   "resumen": "",
+   "link": "https://www.eltiempodepergamino.com.ar/26957-deportes-rosario-central-campeon-martina-clerc-fue-protagonista-del-regreso-de-las-guerreras-a-primera",
+   "fuente": "El Tiempo de Pergamino",
+   "fecha": "2026-12-28T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.eltiempodepergamino.com.ar/catalogo/noticias/26957/837896256_972093928596917_2821559921725511663_n.jpg",
    "revisada": 2
   },
   {
@@ -1053,6 +1130,17 @@
    "revisada": 2
   },
   {
+   "id": "0f8309ca9961",
+   "titulo": "Rosario Central vs. Argentinos (5 de Sep., 2027) Resultados en Vivo",
+   "resumen": "",
+   "link": "https://www.espn.com.mx/futbol/partido/_/juegoId/401951067/argentinos-juniors-rosario-central",
+   "fuente": "ESPN México",
+   "fecha": "2026-12-25T20:10:29.000Z",
+   "etiqueta": null,
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "8cb965599bea",
    "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
    "resumen": "",
@@ -1218,6 +1306,17 @@
    "revisada": 2
   },
   {
+   "id": "db09f497321f",
+   "titulo": "Rosario Central inició sondeos por dos figuras de River y Ponzio avaló sus salidas",
+   "resumen": "Rosario Central inició contactos para incorporar a los dos futbolistas en 2027 y evalúa compras definitivas o cesiones con cargos significativos para reforzar su plantel.",
+   "link": "https://elintransigente.com/2026/12/24/rosario-central-inicio-sondeos-dos-figuras-river-ponzio-avalo-salidas/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T19:18:23.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2023/11/River-Central-4.jpg?fit=1210%2C800&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "bb58a2a98028",
    "titulo": "Rosario Central: de tocar fondo a volver a ocupar un lugar entre los grandes",
    "resumen": "Desde aquella caída en 2010 que sacudió los cimientos del club hasta las últimas consagraciones, el Canalla atravesó una reconstrucción que tuvo frustraciones, finales esquivas y una figura fundamental: Miguel Ángel Russo.",
@@ -1259,6 +1358,17 @@
    "fecha": "2026-12-24T16:07:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/aa4fc2acb03978d959c642778d5c540c/adjuntos/203/imagenes/103/611/0103611746/loncho.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "a5e0eb1ee631",
+   "titulo": "Rosario Central celebró sus 137 años con una multitudinaria fiesta bajo la lluvia y fuegos artificiales",
+   "resumen": "Los hinchas canallas coparon las calles de Arroyito y se reunieron frente a la sede fundacional para recibir un nuevo aniversario del club. Hubo banderas, c�nticos y un espect�culo de pirotecnia que ilumin� la madrugada rosarina, pese a la lluvia.",
+   "link": "https://www.somosjujuy.com.ar/deportes/rosario-central-celebro-sus-137-anos-una-multitudinaria-fiesta-lluvia-fuegos-artificiales-n129167",
+   "fuente": "Somos Jujuy",
+   "fecha": "2026-12-24T16:05:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://statics.somosjujuy.com.ar/2026/12/6b2d440bea56e.png",
    "revisada": 2
   },
   {
@@ -1350,6 +1460,17 @@
    "revisada": 2
   },
   {
+   "id": "71bd2f8134d5",
+   "titulo": "Boca consultó por Ignacio Ovando y Rosario Central rechazó venderlo al país",
+   "resumen": "Rosario Central fijó una cotización cercana a los 10 millones de dólares por Ignacio Ovando, defensor de 19 años que Boca consultó por segunda vez.",
+   "link": "https://elintransigente.com/2026/12/24/boca-consulto-ignacio-ovando-rosario-central-rechazo-venderlo-pais/",
+   "fuente": "El Intransigente",
+   "fecha": "2026-12-24T13:09:25.000Z",
+   "etiqueta": null,
+   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ignacio20Ovando.webp?fit=1200%2C740&quality=95&ssl=1",
+   "revisada": 2
+  },
+  {
    "id": "e459d2476e83",
    "titulo": "La visita de Correa a una tienda de Rosario Central durante sus vacaciones",
    "resumen": "<p>Video: @pasioncanaya.funes</p>",
@@ -1369,6 +1490,17 @@
    "fecha": "2026-12-24T12:58:02.000Z",
    "etiqueta": null,
    "imagen": "https://www.beinsports.com/images/bein_logo_social.webp",
+   "revisada": 2
+  },
+  {
+   "id": "46203f55079a",
+   "titulo": "Las imágenes de los festejos del aniversario 137º de Rosario Central bajo la lluvia",
+   "resumen": "El club de Arroyito celebró un nuevo cumpleaños en la Sede Fundacional. Mirá ",
+   "link": "https://www.rosario3.com/deportes/las-imagenes-de-los-festejos-del-aniversario-137-de-rosario-central-bajo-la-lluvia-20261224-0016.html",
+   "fuente": "Rosario3",
+   "fecha": "2026-12-24T12:57:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://www.rosario3.com/__export/1798115540332/sites/rosario3/img/2026/12/24/central_-1-.jpg_2106848869.jpg",
    "revisada": 2
   },
   {
@@ -1460,6 +1592,17 @@
    "revisada": 2
   },
   {
+   "id": "84f176e54f27",
+   "titulo": "Paulo Ferrari explicó su salida de Rosario Central para sumarse al cuerpo técnico de River",
+   "resumen": "El excoordinador de las divisiones inferiores del Canalla respondió a las críticas que recibió por su decisión de incorporarse al proyecto de Leonardo Ponzio.",
+   "link": "https://www.minutouno.com/deportes/paulo-ferrari-explico-su-salida-rosario-central-sumarse-al-cuerpo-tecnico-river-n6359388",
+   "fuente": "Minutouno",
+   "fecha": "2026-12-24T12:16:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.minutouno.com/p/814879ea286c56d49095d7467e078b29/adjuntos/150/imagenes/043/853/0043853962/1200x675/713x311:733x331/paulo-ferrari.jpg",
+   "revisada": 2
+  },
+  {
    "id": "4a3b39fb62b4",
    "titulo": "Rosario Central festejó sus 137 años con una importante convocatoria a pesar de la lluvia",
    "resumen": "El club auriazul reunió a su hinchada esta madrugada, quien le puso color y cánticos a un nuevo aniversario en la sede fundacional, en Alberdi al 23 bis.",
@@ -1479,6 +1622,17 @@
    "fecha": "2026-12-24T11:52:00.000Z",
    "etiqueta": null,
    "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2d6f838d0bc79a6863cc29/facebook?v=120382278116a7dd7e8798af477cb3fa&s=e1c8159f69ee2aa275175adaf92a9829",
+   "revisada": 2
+  },
+  {
+   "id": "1e2cb9eba5a5",
+   "titulo": "\"Hice todo bien\", se defendió Paulo Ferrari tras pasar de Rosario Central a River",
+   "resumen": "El exdefensor dejó su cargo de coordinador de inferiores de Rosario Central para sumarse al cuerpo técnico de River, lo que desató la furia en Arroyito",
+   "link": "https://www.diariouno.com.ar/ovacion/futbol/hice-todo-bien-se-defendio-paulo-ferrari-pasar-rosario-central-river-n1629101",
+   "fuente": "Diario UNO",
+   "fecha": "2026-12-24T11:50:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.diariouno.com.ar/p/854a44f7deb668d623e0f8a389d16785/adjuntos/298/imagenes/009/868/0009868064/1200x675/smart/paulo-ferrari.jpg",
    "revisada": 2
   },
   {
@@ -1534,171 +1688,6 @@
    "fecha": "2026-12-24T09:20:00.000Z",
    "etiqueta": null,
    "imagen": "https://www.rosario3.com/__export/1793146694636/sites/rosario3/img/2026/10/27/tribunales_federales.jpg_1825222445.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "db09f497321f",
-   "titulo": "Rosario Central inició sondeos por dos figuras de River y Ponzio avaló sus salidas",
-   "resumen": "Rosario Central inició contactos para incorporar a los dos futbolistas en 2027 y evalúa compras definitivas o cesiones con cargos significativos para reforzar su plantel.",
-   "link": "https://elintransigente.com/2026/12/24/rosario-central-inicio-sondeos-dos-figuras-river-ponzio-avalo-salidas/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-24T08:18:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2023/11/River-Central-4.jpg?fit=1210%2C800&quality=95&ssl=1",
-   "revisada": 2
-  },
-  {
-   "id": "4a3304866adf",
-   "titulo": "Rosario Central campeón: Martina Clerc fue protagonista del regreso de las Guerreras a Primera",
-   "resumen": "",
-   "link": "https://www.eltiempodepergamino.com.ar/26957-deportes-rosario-central-campeon-martina-clerc-fue-protagonista-del-regreso-de-las-guerreras-a-primera",
-   "fuente": "El Tiempo de Pergamino",
-   "fecha": "2026-12-24T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.eltiempodepergamino.com.ar/catalogo/noticias/26957/837896256_972093928596917_2821559921725511663_n.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "60d18c02d300",
-   "titulo": "Rosario Central cumple 137 años: la fiesta canalla en Arroyito y la historia de su fundación en 1889",
-   "resumen": "Una vez más, Rosario Central celebró su cumpleaños a lo grande. En la noche del 23 y las primeras horas de este 24 de diciembre, decenas de miles de hinchas se reunieron frente a la sede ...",
-   "link": "https://radiofonica.com/rosario-central-cumple-137-anos-la-fiesta-canalla-en-arroyito-y-la-historia-de-su-fundacion-en-1889/",
-   "fuente": "Radiofonica",
-   "fecha": "2026-12-24T05:24:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/HaRZGi5XcAAug1C.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a5e0eb1ee631",
-   "titulo": "Rosario Central celebró sus 137 años con una multitudinaria fiesta bajo la lluvia y fuegos artificiales",
-   "resumen": "Los hinchas canallas coparon las calles de Arroyito y se reunieron frente a la sede fundacional para recibir un nuevo aniversario del club. Hubo banderas, cánticos y un espectáculo de pirotecnia que i ...",
-   "link": "https://www.somosjujuy.com.ar/deportes/rosario-central-celebro-sus-137-anos-una-multitudinaria-fiesta-lluvia-fuegos-artificiales-n129167",
-   "fuente": "Somos Jujuy",
-   "fecha": "2026-12-24T05:05:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://statics.somosjujuy.com.ar/2026/12/6b2d440bea56e.png",
-   "revisada": 2
-  },
-  {
-   "id": "46203f55079a",
-   "titulo": "Las imágenes de los festejos del aniversario 137º de Rosario Central bajo la lluvia",
-   "resumen": "Rosario Central festejó este jueves 24 de diciembre sus 137 años de historia. Como cada año, los hinchas se juntaron en Arroyito para recibir el aniversario con fuegos artificiales, banderas y ...",
-   "link": "https://www.rosario3.com/deportes/las-imagenes-de-los-festejos-del-aniversario-137-de-rosario-central-bajo-la-lluvia-20261224-0016.html",
-   "fuente": "Rosario3",
-   "fecha": "2026-12-24T04:57:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.rosario3.com/__export/1798115540332/sites/rosario3/img/2026/12/24/central_-1-.jpg_2106848869.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "84f176e54f27",
-   "titulo": "Paulo Ferrari explicó su salida de Rosario Central para sumarse al cuerpo técnico de River",
-   "resumen": "El excoordinador de las divisiones inferiores del Canalla respondió a las críticas que recibió por su decisión de incorporarse al proyecto de Leonardo Ponzio.",
-   "link": "https://www.minutouno.com/deportes/paulo-ferrari-explico-su-salida-rosario-central-sumarse-al-cuerpo-tecnico-river-n6359388",
-   "fuente": "minutouno.com",
-   "fecha": "2026-12-24T04:16:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.minutouno.com/p/814879ea286c56d49095d7467e078b29/adjuntos/150/imagenes/043/853/0043853962/1200x675/713x311:733x331/paulo-ferrari.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "32bbdc4a96a8",
-   "titulo": "Rosario Central anunció la renovación del contrato de Jorge Almirón",
-   "resumen": "El “Canalla” oficializó la continuidad del DT campeón de la Supercopa Internacional por una temporada más. Viene de ser subcampeón de la Liga Profesional y del Torneo Clausura, y jugará la Libertadore ...",
-   "link": "https://ariesonline.com.ar/contenido/220027/rosario-central-anuncio-la-renovacion-del-contrato-de-jorge-almiron",
-   "fuente": "AriesOnLine",
-   "fecha": "2026-12-24T04:16:00.000Z",
-   "etiqueta": "liga",
-   "imagen": "https://www.bing.com/th?id=ONUT.mn5iMBzvz5db7Qc1h5cVsg&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "40343a2ef2cc",
-   "titulo": "Paulo Ferrari reveló cuándo lo llamó Ponzio para sumarse a su cuerpo técnico en River y habló de su salida de Rosario Central",
-   "resumen": "El ex lateral derecho estaba trabajando en Rosario Central y su partida generó malestar, por lo que debió salir a aclarar cómo se dio todo. Leonardo Ponzio anunció cambios en su cuerpo técnico tras fi ...",
-   "link": "https://www.msn.com/es-ar/deportes/general/paulo-ferrari-revel%C3%B3-cu%C3%A1ndo-lo-llam%C3%B3-ponzio-para-sumarse-a-su-cuerpo-t%C3%A9cnico-en-river-y-habl%C3%B3-de-su-salida-de-rosario-central/ar-AA2kgHys",
-   "fuente": "La Página Millonaria on MSN",
-   "fecha": "2026-12-24T03:59:10.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.0HKF8gbN1aj05na4W0JwvQ&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "8f426cdc31e4",
-   "titulo": "Ángel Correa sorprendió al visitar una tienda de Rosario Central en Funes durante sus vacaciones: el mensaje especial que recibió",
-   "resumen": "El delantero de River aprovechó su tiempo de descanso para regresar a Santa Fe y pasó por un comercio que vende indumentaria de la Academia. La foto con un e…",
-   "link": "https://www.examedia.com.ar/portada/post/88488376",
-   "fuente": "www.examedia.com.ar",
-   "fecha": "2026-12-24T03:54:12.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.fenix951.com.ar/imagenes/364903_1798070706.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "1e2cb9eba5a5",
-   "titulo": "\"Hice todo bien\", se defendió Paulo Ferrari tras pasar de Rosario Central a River",
-   "resumen": "El exdefensor dejó su cargo de coordinador de inferiores de Rosario Central para sumarse al cuerpo técnico de River, lo que desató la furia en Arroyito ...",
-   "link": "https://www.diariouno.com.ar/ovacion/futbol/hice-todo-bien-se-defendio-paulo-ferrari-pasar-rosario-central-river-n1629101",
-   "fuente": "Diario UNO",
-   "fecha": "2026-12-24T03:50:00.000Z",
-   "etiqueta": "inferiores",
-   "imagen": "https://media.diariouno.com.ar/p/854a44f7deb668d623e0f8a389d16785/adjuntos/298/imagenes/009/868/0009868064/1200x675/smart/paulo-ferrari.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "a0b58a377ec6",
-   "titulo": "Paulo Ferrari atacó la polémica tras su salida de Rosario Central para sumarse al cuerpo técnico de Ponzio ...",
-   "resumen": "En medio de la polémica en Rosario por la repentina salida de Paulo Ferrari, el exjugador apuntó contra sus detractores y reiteró su felicidad de sumarse al cuerpo técnico de River.",
-   "link": "https://bolavip.com/ar/futbolargentino/paulo-ferrari-ataco-la-polemica-tras-su-salida-de-rosario-central-para-sumarse-al-cuerpo-tecnico-de-ponzio-en-river-se-dijeron-pavadas",
-   "fuente": "Bolavip Argentina",
-   "fecha": "2026-12-24T03:07:41.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/23232339/ferrari-1200x740.webp",
-   "revisada": 2
-  },
-  {
-   "id": "d1d37b135e96",
-   "titulo": "Qué pasó un 24 de diciembre: de la fundación de Rosario Central al cumpleaños de Ricky Martin y la muerte de Tita Merello",
-   "resumen": "En plena víspera de Navidad, la historia reúne hitos inolvidables del fútbol argentino, la cultura nacional y la música internacional",
-   "link": "https://la100.cienradios.com/efemerides/que-paso-un-24-de-diciembre-de-la-fundacion-de-rosario-central-al-cumpleanos-de-ricky-martin-y-la-muerte-de-tita-merello/",
-   "fuente": "La 100",
-   "fecha": "2026-12-24T03:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://la100.cienradios.com/resizer/v2/U3ZGLDQU2NCIHHNPVF77IZUK4Q.png?smart=true&auth=000c450e184f16c0bcbd9d202f1a11503f4b41f8572e9e1a9677d920ea04c6f9&width=1200&height=630",
-   "revisada": 2
-  },
-  {
-   "id": "b9436b5a5e93",
-   "titulo": "Douglas Haig volverá a enfrentarse a Rosario Central",
-   "resumen": "Se sortearon los 32avos de final de la Copa Argentina 2027 y Douglas Haig se medirá frente a Rosario Central. El conjunto pergaminense tendrá la oportunidad de tomar revancha.",
-   "link": "https://www.soloascenso.com.ar/notas/independiente-de-chivilcoy/douglas-haig-volvera-a-enfrentarse-a-rosario-central/235438",
-   "fuente": "Solo Ascenso",
-   "fecha": "2026-12-24T02:36:17.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.soloascenso.com.ar/Noticias/ndouglashaigpergamino.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "9cdced6d5b8b",
-   "titulo": "Ferrari habló de su salida de Central y su llegada a River para trabajar con Ponzio: \"Hubo desinformación que me dolió, se dijeron pavadas\"",
-   "resumen": "El ex futbolista dejó su cargo de coordinador de las divisiones inferoriores del Canalla para sumarse al cuerpo técnico del León.",
-   "link": "https://www.ole.com.ar/river-plate/paulo-ferrari-hablo-salida-central-llegada-river-trabajar-ponzio_0_DbWUiEhjwt.html",
-   "fuente": "Olé",
-   "fecha": "2026-12-24T02:11:31.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.ole.com.ar/images/2026/12/24/77OTkVVG1_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "71bd2f8134d5",
-   "titulo": "Boca consultó por Ignacio Ovando y Rosario Central rechazó venderlo al país",
-   "resumen": "Rosario Central fijó una cotización cercana a los 10 millones de dólares por Ignacio Ovando, defensor de 19 años que Boca consultó por segunda vez.",
-   "link": "https://elintransigente.com/2026/12/24/boca-consulto-ignacio-ovando-rosario-central-rechazo-venderlo-pais/",
-   "fuente": "El Intransigente",
-   "fecha": "2026-12-24T02:09:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Ignacio20Ovando.webp?fit=1200%2C740&quality=95&ssl=1",
    "revisada": 2
   }
  ]
