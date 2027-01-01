@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2027-01-01T18:12:28.634Z",
+ "actualizado": "2027-01-01T23:32:05.225Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -30,7 +30,7 @@
    "fuente": "El Ciudadano",
    "url": "https://www.elciudadanoweb.com/feed/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "ESPN",
@@ -66,7 +66,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "fuente": "Bing Noticias",
@@ -106,6 +106,17 @@
   }
  ],
  "noticias": [
+  {
+   "id": "129bc2cbb6dd",
+   "titulo": "“Será un hasta siempre”: Marco Ruben le puso punto final a su sexta etapa en Rosario Central y anunció su retiro como profesional",
+   "resumen": "El histórico delantero del “Canalla” despidió el 2026 con una inesperada noticia. El campeón de la Copa Argentina y la Supercopa Internacional agradeció “de corazón” a quienes lo consideraron para formar parte del plantel, a los jugadores que lo acompañaron y al hincha “por nunca dejar de generar mo",
+   "link": "https://www.dobleamarilla.com.ar/liga-/-sera-un-hasta-siempre---marco-ruben-le-puso-punto-final-a-su-sexta-etapa-en-rosario-central-y-anuncio-su-retiro-como-profesional_a6b3809b6ee71b36639cb47bf",
+   "fuente": "Doble Amarilla",
+   "fecha": "2027-01-01T21:40:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b3809b6ee71b36639cb47bf/facebook?v=a123fa74228a0cb29b0c6cbdfb2b9886&s=a0ce2cfd5b8ae833015e63d7f7220bf8",
+   "revisada": 2
+  },
   {
    "id": "27470e5264f3",
    "titulo": "Marco Ruben se despidió de Rosario Central con un emotivo mensaje: «Será un hasta siempre",
@@ -1141,6 +1152,17 @@
    "revisada": 2
   },
   {
+   "id": "2f11b6475748",
+   "titulo": "Rosario Central vs Sarmiento (J) · 31/01/2027 · Apertura · Fecha 2 · Liga Profesional",
+   "resumen": "",
+   "link": "https://www.mundoascenso.com.ar/resumen-liga-profesional/1661476-rosario-central-vs-sarmiento-j-31-01-2027",
+   "fuente": "Mundo Ascenso",
+   "fecha": "2026-12-28T13:42:11.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
    "id": "b2aad1c8c3d3",
    "titulo": "Rosario Central vs San Lorenzo · 07/11/2027 · Clausura · Fecha 15 · Liga Profesional",
    "resumen": "",
@@ -1523,61 +1545,6 @@
    "fecha": "2026-12-25T23:32:24.000Z",
    "etiqueta": null,
    "imagen": "https://static.flashscore.com/res/image/data/Wr1x3UWg-W4FJ9MoL-tKzMrM58.png",
-   "revisada": 2
-  },
-  {
-   "id": "18575af5f2be",
-   "titulo": "Partidazo en el Gigante de Arroyito: Rosario Central recibe a Estudiantes",
-   "resumen": "",
-   "link": "https://www.espn.com.ar/video/clip?id=15163284",
-   "fuente": "ESPN Ecuador",
-   "fecha": "2026-12-25T22:52:16.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "6e40ceb5f2ec",
-   "titulo": "Con Eduardo Berizzo al mando y la mira puesta en el mercado, Newell’s pone primera en una exigente pretemporada",
-   "resumen": "El plantel rojinegro regresa a los entrenamientos en Bella Vista con Lorenzo Faravelli como única cara nueva confirmada, mientras la dirigencia acelera las gestiones para sumar refuerzos de jerarquía antes del debut oficial ante Barracas Central y el tempranero clásico rosarino La entrada Con…",
-   "link": "https://elciudadanoweb.com/con-eduardo-berizzo-al-mando-y-la-mira-puesta-en-el-mercado-newells-pone-primera-en-una-exigente-pretemporada/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-25T21:13:52.000Z",
-   "etiqueta": "clasico",
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
-   "revisada": 2
-  },
-  {
-   "id": "0f8309ca9961",
-   "titulo": "Rosario Central vs. Argentinos (5 de Sep., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.mx/futbol/partido/_/juegoId/401951067/argentinos-juniors-rosario-central",
-   "fuente": "ESPN México",
-   "fecha": "2026-12-25T20:10:29.000Z",
-   "etiqueta": null,
-   "imagen": null,
-   "revisada": 2
-  },
-  {
-   "id": "e2935c704f3c",
-   "titulo": "Aprovechando el receso por las fiestas y pensando en 2027, Rosario Central renovó el campo de juego del Gigante de Arroyito",
-   "resumen": "El “Canalla” anunció el final de las obras en el recinto de cara al inicio del Apertura 2027, cuando el recinto lucirá un césped renovado y mejorado. Detalles.",
-   "link": "https://www.dobleamarilla.com.ar/liga-/aprovechando-el-receso-por-las-fiestas-y-pensando-en-2027--rosario-central-renovo-el-campo-de-juego-del-gigante-de-arroyito_a6b2ec33742a69a214c3a64e3",
-   "fuente": "Doble Amarilla",
-   "fecha": "2026-12-25T20:01:07.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2ec33742a69a214c3a64e3/facebook?v=39bfafde506a7943123eddda9b1523de&s=9e28dd7d934e88fdc800dc52ea67fa89",
-   "revisada": 2
-  },
-  {
-   "id": "8cb965599bea",
-   "titulo": "Independiente vs. Rosario Central (14 de Mar., 2027) Resultados en Vivo",
-   "resumen": "",
-   "link": "https://www.espn.com.mx/futbol/partido/_/juegoId/401950036/rosario-central-independiente",
-   "fuente": "ESPN México",
-   "fecha": "2026-12-25T19:10:07.000Z",
-   "etiqueta": null,
-   "imagen": null,
    "revisada": 2
   }
  ]
