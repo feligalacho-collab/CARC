@@ -8,26 +8,6 @@ X-WR-TIMEZONE:America/Argentina/Buenos_Aires
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:401846923@central-al-dia
-DTSTAMP:20260211T220000Z
-DTSTART:20260211T220000Z
-DTEND:20260212T000000Z
-SUMMARY:⚽ Central vs Sp. Belgrano (2-0)
-LOCATION:15 de Abril
-DESCRIPTION:Copa Argentina · 32avos de final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
-URL:https://feligalacho-collab.github.io/CARC/#partidos
-END:VEVENT
-BEGIN:VEVENT
-UID:401873936@central-al-dia
-DTSTAMP:20260531T183000Z
-DTSTART:20260531T183000Z
-DTEND:20260531T203000Z
-SUMMARY:⚽ Estudiantes vs Central (3-0)
-LOCATION:Mario Alberto Kempes
-DESCRIPTION:Copa Argentina · 16avos de final\nProde\, TV y resultado en vivo: https://feligalacho-collab.github.io/CARC/#partidos
-URL:https://feligalacho-collab.github.io/CARC/#partidos
-END:VEVENT
-BEGIN:VEVENT
 UID:401950240@central-al-dia
 DTSTAMP:20270120T200000Z
 DTSTART:20270120T200000Z
