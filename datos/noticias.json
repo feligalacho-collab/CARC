@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2027-01-01T23:32:05.225Z",
+ "actualizado": "2027-01-02T03:38:17.935Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -12,7 +12,7 @@
    "fuente": "Olé",
    "url": "https://www.ole.com.ar/rss/futbol-primera/",
    "ok": true,
-   "cantidad": 1
+   "cantidad": 0
   },
   {
    "fuente": "La Capital",
@@ -24,7 +24,7 @@
    "fuente": "La Capital",
    "url": "https://www.lacapital.com.ar/rss/home.xml",
    "ok": true,
-   "cantidad": 3
+   "cantidad": 4
   },
   {
    "fuente": "El Ciudadano",
@@ -78,7 +78,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 62
+   "cantidad": 63
   },
   {
    "fuente": "Google Noticias",
@@ -101,11 +101,44 @@
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": true,
-   "cantidad": 15
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "noticias": [
+  {
+   "id": "3a756d535d34",
+   "titulo": "Un jugador sale de Santa Fe con rumbo a Rosario Central",
+   "resumen": "El futbolista no tuvo tanta continuidad en el León bajo la dirección técnica de Pablo Repetto.",
+   "link": "https://www.deportesrcn.com/futbol/liga-betplay/un-jugador-sale-de-santa-fe-con-rumbo-a-rosario-central-161105",
+   "fuente": "Deportes RCN",
+   "fecha": "2027-01-02T03:15:04.000Z",
+   "etiqueta": null,
+   "imagen": "https://i.deportesrcn.com/media/news-images/2027/01/02/023406/jugadorsaledesantafearosariocentral-1200x675.jpg?w=1280",
+   "revisada": 2
+  },
+  {
+   "id": "3f9596d2f48e",
+   "titulo": "El Rosario Central de Jorge Almirón cierra el 2026 con un título y dos finales más",
+   "resumen": "Cerró la temporada 2026 de la mano de Jorge Almirón con un título y dos subcampeonatos, de la Supercopa Internacional a la final del Clausura ante River.",
+   "link": "https://www.vavel.com/ar/futbol-argentino/2027/01/01/rosario-central/1285802-balance-de-la-temporada-2026-de-rosario-central.html",
+   "fuente": "VAVEL.com",
+   "fecha": "2027-01-02T01:34:18.000Z",
+   "etiqueta": null,
+   "imagen": "https://img.vavel.com/c169_img-2938-1798854177707-hizutf.jpg",
+   "revisada": 2
+  },
+  {
+   "id": "e223c94a7fb9",
+   "titulo": "Franco Ibarra: Central y Atlas de México aceleraron las negociaciones y la venta es inminente",
+   "resumen": "El volante central canalla está muy cerca de emigrar al fútbol mexicano y en el inicio de este 2027 las dirigencias intercambiaron los papeles correspondientes",
+   "link": "https://www.lacapital.com.ar/ovacion/franco-ibarra-central-y-atlas-mexico-aceleraron-las-negociaciones-y-la-venta-es-inminente-n10300664.html",
+   "fuente": "La Capital",
+   "fecha": "2027-01-02T00:19:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/9f6f647ab04ddcc2e0f5273c4fe565b9/adjuntos/203/imagenes/103/625/0103625063/1200x675/smart/image-5.jpg",
+   "revisada": 2
+  },
   {
    "id": "129bc2cbb6dd",
    "titulo": "“Será un hasta siempre”: Marco Ruben le puso punto final a su sexta etapa en Rosario Central y anunció su retiro como profesional",
@@ -1534,17 +1567,6 @@
    "fecha": "2026-12-26T08:00:00.000Z",
    "etiqueta": null,
    "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "80a185c8972f",
-   "titulo": "Deportivo Riestra vs Rosario Central 24/01/2027, Cuotas",
-   "resumen": "ARGENTINA: Liga Profesional - Apertura - Jornada 1",
-   "link": "https://www.flashscore.es/partido/futbol/deportivo-riestra-2iZ4q0z6/rosario-central-4QmJ2LNc/cuotas/",
-   "fuente": "Flashscore.es",
-   "fecha": "2026-12-25T23:32:24.000Z",
-   "etiqueta": null,
-   "imagen": "https://static.flashscore.com/res/image/data/Wr1x3UWg-W4FJ9MoL-tKzMrM58.png",
    "revisada": 2
   }
  ]
