@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2027-01-02T03:38:17.935Z",
+ "actualizado": "2027-01-02T10:47:01.616Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,13 +60,13 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 12
+   "cantidad": 0
   },
   {
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=Rosario%20Central%20canalla&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "fuente": "Bing Noticias",
@@ -90,7 +90,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22Rosario%20Central%22%20(site%3Alacapital.com.ar%20OR%20site%3Arosario3.com%20OR%20site%3Arosariocentral.com)%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "fuente": "Google Noticias",
@@ -101,8 +101,8 @@
   {
    "fuente": "Rosario Central",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRIiYwaYzI_8cvzkjdScK_Q",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "cantidad": 15
   }
  ],
  "noticias": [
@@ -698,6 +698,17 @@
    "fecha": "2026-12-30T09:00:00.000Z",
    "etiqueta": "clasico",
    "imagen": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
+   "revisada": 2
+  },
+  {
+   "id": "ce48fc5f7cf8",
+   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
+   "resumen": "El relator de Radio 2 de Rosario habló en Radio Buenos Aires AM 1350 sobre la repercusión de sus comentarios durante la definición del campeonato. Aclaró que hubo una confusión de apenas unos segundos durante el festejo de un gol de Boca y contó cómo recibió insultos y amenazas después de que se vir",
+   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
+   "fuente": "Radio Buenos Aires AM 1350",
+   "fecha": "2026-12-30T08:00:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
    "revisada": 2
   },
   {
@@ -1534,39 +1545,6 @@
    "fecha": "2026-12-26T13:42:00.000Z",
    "etiqueta": null,
    "imagen": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "fab9b56a404b",
-   "titulo": "Central frente a un nuevo mercado de pases: cómo les fue a los últimos que llegaron como refuerzos",
-   "resumen": "La gran mayoría de los que arribaron al Canalla en el último receso estuvieron por debajo de las expectativas. Un antecedente para tener en cuenta",
-   "link": "https://www.lacapital.com.ar/ovacion/central-frente-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-26T09:30:00.000Z",
-   "etiqueta": "mercado",
-   "imagen": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "096c0891a96c",
-   "titulo": "El dilema Lo Celso: el crack al que buscan varios clubes del fútbol argentino, pero casi nunca juega",
-   "resumen": "Zurdo, talentoso y con 30 años de edad, sería un refuerzo de lujo para cualquier equipo. Sin lugar en el Betis, suena en Boca, River y Rosario Central para jugar la Libertadores. El dato que genera dudas es su falta de rodaje por culpa de las lesiones.",
-   "link": "https://www.clarin.com/deportes/dilema-celso-crack-buscan-varios-clubes-futbol-argentino-juega_0_GZabFALzfB.html",
-   "fuente": "Clarín",
-   "fecha": "2026-12-26T09:00:37.000Z",
-   "etiqueta": "libertadores",
-   "imagen": "https://www.clarin.com/img/2026/12/25/Vj8Ey1pcx_2000x1500__1.jpg",
-   "revisada": 2
-  },
-  {
-   "id": "ce48fc5f7cf8",
-   "titulo": "Jesús Emiliano explicó la polémica transmisión de Rosario Central y denunció el hostigamiento en redes sociales",
-   "resumen": "El relator de Radio 2 de Rosario habló en Radio Buenos Aires AM 1350 sobre la repercusión de sus comentarios durante la definición del campeonato. Aclaró que hubo una confusión de apenas unos segundos durante el festejo de un gol de Boca y contó cómo recibió insultos y amenazas después de que se vir",
-   "link": "https://radiobuenosaires.com.ar/jesus-emiliano-explico-la-polemica-transmision-de-rosario-central-y-denuncio-el-hostigamiento-en-redes-sociales",
-   "fuente": "Radio Buenos Aires AM 1350",
-   "fecha": "2026-12-26T08:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://f005.backblazeb2.com/file/radiobuenosaires-media/4dcbuknj-hbgfdtr.jpg",
    "revisada": 2
   }
  ]
