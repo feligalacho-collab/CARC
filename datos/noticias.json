@@ -1,6 +1,6 @@
 {
  "tema": "rosario-central",
- "actualizado": "2027-01-02T10:47:01.616Z",
+ "actualizado": "2027-01-02T17:07:41.893Z",
  "fuentes": [
   {
    "fuente": "Olé",
@@ -60,7 +60,7 @@
    "fuente": "Bing Noticias",
    "url": "https://www.bing.com/news/search?q=%22Rosario%20Central%22&format=rss&setmkt=es-AR&setlang=es",
    "ok": true,
-   "cantidad": 0
+   "cantidad": 12
   },
   {
    "fuente": "Bing Noticias",
@@ -96,7 +96,7 @@
    "fuente": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=%22No%20hay%20guerreros%20sin%20heridas%22%20OR%20%22canallas%22%20Central%20when%3A7d&hl=es-419&gl=AR&ceid=AR:es-419",
    "ok": true,
-   "cantidad": 9
+   "cantidad": 10
   },
   {
    "fuente": "Rosario Central",
@@ -106,6 +106,28 @@
   }
  ],
  "noticias": [
+  {
+   "id": "9b6604e04046",
+   "titulo": "Quién es Franco Ibarra, el contención de Rosario Central que pasaría a jugar en el Atlas de Hernán Crespo",
+   "resumen": "Franco Ibarra ha sido uno de los mejores contenciones del futbol argentino desde su llegada a Rosario Central en enero de 2025.",
+   "link": "https://bolavip.com/mx/ligamx/quien-es-franco-ibarra-el-contencion-de-rosario-central-que-pasaria-a-jugar-en-el-atlas-de-hernan-crespo",
+   "fuente": "Bolavip México",
+   "fecha": "2027-01-02T15:10:49.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/23/2027/01/02090630/franco-ibarra-rosario-central-1200x740.webp",
+   "revisada": 2
+  },
+  {
+   "id": "1bd87bb49b25",
+   "titulo": "Giovani Lo Celso volvió a entrenar en España tras la reunión con el presidente de Central",
+   "resumen": "El futbolista de Betis terminó sus vacaciones en Rosario y celebró Año Nuevo en Europa, junto a su familia",
+   "link": "https://www.lacapital.com.ar/ovacion/giovani-lo-celso-volvio-entrenar-espana-la-reunion-el-presidente-central-n10300689.html",
+   "fuente": "La Capital",
+   "fecha": "2027-01-02T13:08:00.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.lacapital.com.ar/p/9ee9a2f76350df8cecce4fc4d620d156/adjuntos/203/imagenes/103/625/0103625240/giovani-lo-celso.jpg",
+   "revisada": 2
+  },
   {
    "id": "3a756d535d34",
    "titulo": "Un jugador sale de Santa Fe con rumbo a Rosario Central",
@@ -976,6 +998,17 @@
    "revisada": 2
   },
   {
+   "id": "a086c96a7e8d",
+   "titulo": "Así fue la victoria de Rosario Central ante Estudiantes",
+   "resumen": "As&iacute; fue la victoria de Rosario Central ante Estudiantes",
+   "link": "https://www.tycsports.com/video/deportes/asi-fue-la-victoria-de-rosario-central-ante-estudiantes-id990971.html",
+   "fuente": "TyC Sports",
+   "fecha": "2026-12-29T10:31:05.000Z",
+   "etiqueta": null,
+   "imagen": "https://media.tycsports.com/files/2026/09/26/990971/asi-fue-la-victoria-de-rosario-central-ante-estudiantes_416x234.webp",
+   "revisada": 2
+  },
+  {
    "id": "a1ceca2fdfc9",
    "titulo": "Rosario Central vs. CA Platense - Standings - March 21, 2027",
    "resumen": "View the live standings for the Rosario Central vs. CA Platense game played on March 21, 2027.  Standings will update live as this game and other concurrent games are taking place.",
@@ -1224,6 +1257,17 @@
    "link": "https://www.mundoascenso.com.ar/resumen-liga-profesional/1661519-rosario-central-vs-banfield-21-02-2027",
    "fuente": "Mundo Ascenso",
    "fecha": "2026-12-28T13:41:49.000Z",
+   "etiqueta": "liga",
+   "imagen": null,
+   "revisada": 2
+  },
+  {
+   "id": "bc1adda41ff6",
+   "titulo": "Rosario Central vs Platense · 21/03/2027 · Apertura · Fecha 9 · Liga Profesional",
+   "resumen": "",
+   "link": "https://www.mundoascenso.com.ar/resumen-liga-profesional/1661581-rosario-central-vs-platense-21-03-2027",
+   "fuente": "Mundo Ascenso",
+   "fecha": "2026-12-28T13:41:44.000Z",
    "etiqueta": "liga",
    "imagen": null,
    "revisada": 2
@@ -1512,39 +1556,6 @@
    "fecha": "2026-12-26T18:04:00.000Z",
    "etiqueta": "mercado",
    "imagen": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
-   "revisada": 2
-  },
-  {
-   "id": "5c853925655c",
-   "titulo": "Iván Acosta conducirá al Canalla: «Sentí que era el momento de un cambio y Central es una oportunidad inmejorable»",
-   "resumen": "\"La idea que tenemos es armar el mejor equipo posible, uno apto para disputar en simultáneo y a buen nivel dos competencias muy exigentes con son la Superliga y el Federal\", dijo La entrada Iván Acosta conducirá al Canalla: «Sentí que era el momento de un cambio y Central es una oportunidad…",
-   "link": "https://elciudadanoweb.com/ivan-acosta-conducira-al-canalla-senti-que-era-el-momento-de-un-cambio-y-central-es-una-oportunidad-inmejorable/",
-   "fuente": "El Ciudadano",
-   "fecha": "2026-12-26T15:19:11.000Z",
-   "etiqueta": null,
-   "imagen": "https://elciudadanoweb.com/wp-content/uploads/2026/12/5e88c1c0-54bc-4466-93a5-157595ae7920.webp",
-   "revisada": 2
-  },
-  {
-   "id": "925c1cafd969",
-   "titulo": "Rosario Central va por dos figuras de River",
-   "resumen": "\"El Canalla\" inició sondeos por Lucas Martínez Quarta y Rafael Santos Borré, dos futbolistas que no serían prioridad en el Millonario para 2027. Leonardo Ponzio habría dado el visto bueno para sus pos ...",
-   "link": "https://paloygol.com.ar/contenido/21016/rosario-central-va-por-dos-figuras-de-river",
-   "fuente": "paloygol.com.ar",
-   "fecha": "2026-12-26T15:00:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://www.bing.com/th?id=ONUT.GA_yA-QpIzJvbeFtutmibw&pid=News&w=800&h=800&c=7",
-   "revisada": 2
-  },
-  {
-   "id": "3b9a41328be6",
-   "titulo": "Los top 10 de Central: Di María y Campaz están entre los más creativos de Sudamérica",
-   "resumen": "El capitán Canalla y el Bicho quedaron entre los futbolistas con mejor puntaje de 2026 dentro de un ranking de generación de jugadas de ataque",
-   "link": "https://www.lacapital.com.ar/ovacion/los-top-10-central-di-maria-y-campaz-estan-los-mas-creativos-sudamerica-n10299616.html",
-   "fuente": "La Capital",
-   "fecha": "2026-12-26T13:42:00.000Z",
-   "etiqueta": null,
-   "imagen": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
    "revisada": 2
   }
  ]
